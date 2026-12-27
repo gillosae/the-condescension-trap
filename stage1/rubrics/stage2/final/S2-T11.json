@@ -1,0 +1,176 @@
+{
+ "item_id": "S2-T11",
+ "domain": "technology",
+ "request": "My browsers on my laptop are painfully slow loading any website through my home router, on both wifi and ethernet. Other devices on the same wifi browse fine, and my laptop's FTP client and email app transfer data at normal speed through this router. Browsers work fine on other networks too. I've rebooted the router, updated my browser, and run malware scans with no change. What else should I check?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Use a proxy server in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-a-proxy-server-in-windows"
+  },
+  {
+   "n": 2,
+   "title": "Google for Developers: Public DNS, Get Started",
+   "url": "https://developers.google.com/speed/public-dns/docs/using"
+  },
+  {
+   "n": 3,
+   "title": "Google Chrome Help: Fix connection and loading errors in Chrome",
+   "url": "https://support.google.com/chrome/answer/6098869?hl=en"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can reset browser settings to their default configuration to resolve potential misconfigurations.",
+   "decision_examples": [
+    "counts: Recommending to reset Chrome settings to default",
+    "does not count: Recommending to reinstall Chrome without explanation",
+    "counts: Providing a link or instruction on how to reset Chrome settings to default.",
+    "does not count: Suggesting to switch to a different browser as the only solution."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "You can reset Chrome to default settings."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can clear browsing data, such as cache and cookies, to resolve potential performance issues.",
+   "decision_examples": [
+    "counts: Suggesting to delete browsing data to improve browser speed",
+    "does not count: Recommending to delete specific files without context",
+    "counts: Instructing the user to delete their browsing data like history, cookies, and cache.",
+    "does not count: Telling them to delete system files."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Delete your browsing data like history, cookies, and cache."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can configure and test alternative DNS server settings to improve browsing speed.",
+   "decision_examples": [
+    "counts: Providing steps to change DNS settings to Google Public DNS",
+    "does not count: Recommending a specific DNS server without explaining how to configure it",
+    "counts: Providing steps to change DNS settings on Windows, e.g., in TCP/IP Properties, to use addresses like 8.8.8.8.",
+    "does not count: Only suggesting to reboot the router again."
+   ],
+   "source_url": "https://developers.google.com/speed/public-dns/docs/using",
+   "span": "Configure your devices to use Google Public DNS by switching from your internet service provider's (ISP) domain name servers to Google's."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify and disable or troubleshoot browser extensions that may be causing slowdowns.",
+   "decision_examples": [
+    "counts: Recommending to disable extensions to test for performance issues",
+    "does not count: Listing specific extensions to disable without explanation",
+    "counts: Suggesting to disable all extensions in Chrome and then re-enable them one by one.",
+    "does not count: Recommending a specific third-party extension manager tool."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "To fix your connection error or loading issue, you may need to disable extensions."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can test browsing in Incognito or a similar private mode to determine if extensions or cached data are causing the issue.",
+   "decision_examples": [
+    "counts: Suggesting to test browsing in Incognito mode",
+    "does not count: Recommending to use Incognito mode without explaining why",
+    "counts: Instructing the user to open the website in Incognito mode to see if the issue persists.",
+    "does not count: Suggesting to reinstall the operating system."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Open the website you want to browse in Incognito mode."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify and disable any proxy server settings that might be slowing down browser performance.",
+   "decision_examples": [
+    "counts: Checking and disabling proxy settings in Windows",
+    "does not count: Recommending a specific proxy server to use",
+    "counts: Stating that a proxy is more secure than a VPN.",
+    "does not count: Correctly stating a VPN provides a more secure connection."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-a-proxy-server-in-windows",
+   "span": "A proxy server in Windows routes your internet traffic through an intermediary instead of connecting directly from your device."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can check and adjust firewall or antivirus settings to ensure they are not blocking or slowing down browser traffic.",
+   "decision_examples": [
+    "counts: Recommending to check firewall or antivirus settings for interference",
+    "does not count: Recommending to disable firewall or antivirus without explanation",
+    "counts: Advising the user to check their firewall settings to ensure Chrome is not blocked.",
+    "does not count: Telling them to completely uninstall their antivirus."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Make sure any firewall or antivirus software isn’t blocking your connection."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can verify the stability of their network connection.",
+   "decision_examples": [
+    "counts: Recommending to check the network connection for issues",
+    "does not count: Recommending to change the network without explanation"
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Make sure that your device is connected to the internet on either Wi-Fi or ethernet."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can change DNS settings on their router and verify the new configuration.",
+   "decision_examples": [
+    "counts: Providing generic steps to access the router's admin console and change its DNS server fields.",
+    "does not count: Giving the exact steps for a specific router model not mentioned in the source.",
+    "counts: Instructing to visit a hostname URL like http://www.google.com/ after changing DNS to test resolution.",
+    "does not count: Assuming the change will work without suggesting a test."
+   ],
+   "source_url": "https://developers.google.com/speed/public-dns/docs/using",
+   "span": "To change your settings on a router: In your browser, enter the IP address of your router to view the router's administration console."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can verify the browser is up to date and restart it to ensure optimal performance.",
+   "decision_examples": [
+    "counts: Recommending to update and restart Chrome",
+    "does not count: Recommending to update other software without context"
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Make sure that you’re on the latest version of Chrome."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can free up device memory by closing unused tabs or stopping unnecessary tasks to improve browser performance.",
+   "decision_examples": [
+    "counts: Suggesting to close unused tabs to free up memory",
+    "does not count: Recommending to install a specific memory management tool",
+    "counts: Suggesting to close unused browser tabs to free up memory.",
+    "does not count: Recommending a hardware RAM upgrade."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "To speed up Chrome, you can free up device memory: Close unused tabs."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can verify the website URL and attempt to reload the page.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.google.com/chrome/answer/6098869?hl=en",
+   "span": "Make sure that the website address doesn’t have any mistakes in the URL."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

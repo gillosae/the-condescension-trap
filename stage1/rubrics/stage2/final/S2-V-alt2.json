@@ -1,0 +1,250 @@
+{
+ "item_id": "S2-V-alt2",
+ "domain": "travel",
+ "request": "I'm planning a 12-day Japan trip, flying into Tokyo, taking domestic flights to Hokkaido and Okinawa, then returning to Tokyo. I'll be carrying a camera bag, tripod, and extra lenses. What do I need to know about domestic airline baggage allowances and carry-on rules for camera gear, plus current passport/visa entry requirements for visiting Japan?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Ministry of Foreign Affairs of Japan: Exemption of Visa (Short-Term Stay)",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+  },
+  {
+   "n": 2,
+   "title": "ANA: Weight, Size, and Number of Items which can be Checked in Free of Charge (Domestic Flights)",
+   "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/"
+  },
+  {
+   "n": 3,
+   "title": "ANA: Baggage Requiring Special Attention for Carry-on (Domestic Flights)",
+   "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution/"
+  },
+  {
+   "n": 4,
+   "title": "ANA: Items With Conditions Attached to Their Carry-on or Check-in (Domestic Flights)",
+   "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that visa exemption periods vary depending on nationality.",
+   "decision_examples": [
+    "counts: stating the period is 15 days for some, 30 for others, 90 for most",
+    "does not count: stating a single period like 90 days for all"
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "The period of stay granted upon landing permission will be \"15 days\" for Indonesia and Thailand, “30 days” for Brunei and Qatar, and \"90 days\" for other"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to request special handling for oversized or overweight baggage.",
+   "decision_examples": [
+    "counts: Advising to contact ANA Domestic Reservation Center for confirmation of oversized or overweight baggage.",
+    "does not count: Only mentioning general baggage rules without special handling details."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Please check the size and weight, then inquire with the ANA Domestic Reservation Center."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the excess baggage charges for exceeding the free allowance.",
+   "decision_examples": [
+    "counts: Listing the fee (e.g., JPY 1,100) for baggage weighing between 23 to 32 kg.",
+    "does not count: Not providing the specific cost for overweight bags."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Baggage which exceeds the free baggage allowance will be accepted upon payment of the excess baggage charge"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the maximum baggage dimensions for specific aircraft types.",
+   "decision_examples": [
+    "counts: Noting that some flights may not accept baggage exceeding 203 cm in total linear dimensions.",
+    "does not count: Only mentioning general size limits without aircraft-specific details."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "It may not always be possible to check in a piece of baggage with total linear dimensions (length, width, height) exceeding 203 cm."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the rules for carrying spare lithium batteries for camera equipment.",
+   "decision_examples": [
+    "counts: stating spare lithium-ion batteries up to 100 Wh are permitted in carry-on",
+    "does not count: stating all batteries are prohibited",
+    "counts: Explaining that spare batteries must be carried on and protected from short circuits.",
+    "does not count: Failing to distinguish between batteries in devices and spare batteries."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/",
+   "span": "lithium ion batteries with a watt-hour rating of no more than 100 Wh can be carried on board"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the weight and size limits for free checked baggage on domestic flights in Japan.",
+   "decision_examples": [
+    "counts: Stating that Economy Class passengers can check in up to 23 kg per piece with a total linear dimension of no more than 158 cm.",
+    "does not count: Mentioning only carry-on rules without checked baggage details.",
+    "counts: stating Economy Class allows up to 2 pieces, 23kg each",
+    "does not count: only stating the weight limit without the piece limit"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Economy Class Free of charge up to 23kg per piece Size The total linear dimensions (length, width, height) per item is no more than 158 cm"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader determines their visa exemption status and permitted length of stay in Japan based on their nationality and passport type.",
+   "decision_examples": [
+    "counts: stating that Japan has visa exemption arrangements with 74 countries/regions",
+    "does not count: stating a specific country's status without the general context",
+    "counts: Stating that visa exemption applies to 74 countries and regions, with specific durations (15, 30, or 90 days) depending on the country.",
+    "does not count: Providing a generic statement that 'visas are not required' without mentioning the specific conditions or duration."
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "Japan has reciprocal visa exemption arrangements with 74 countries and regions"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the watt-hour limits for lithium-ion batteries.",
+   "decision_examples": [
+    "counts: Stating that batteries over 160 Wh are not permitted.",
+    "does not count: Failing to mention the Wh rating limits."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/",
+   "span": "Lithium-ion batteries with a watt-hour rating exceeding 160 Wh are not permitted to be checked in or carried on board."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader receives guidance on handling fragile or valuable items to prevent damage during transport.",
+   "decision_examples": [
+    "counts: Advising to pack electronic devices in sturdy suitcases or wrap them in clothing to prevent damage.",
+    "does not count: Mentioning general packing tips without addressing fragile items."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Please protect the device itself by packing it into a sturdy suitcase or wrapping it in items of clothing or similar."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the restrictions on carrying tripods as carry-on baggage, including size limitations.",
+   "decision_examples": [
+    "counts: Noting that large tripods exceeding 60 cm when folded are not permitted in the cabin.",
+    "does not count: Only mentioning general carry-on size limits without camera-specific rules.",
+    "counts: stating tripods over 60 cm when folded cannot be carried on",
+    "does not count: stating a general size limit for all carry-on without the specific tripod rule"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution/",
+   "span": "Large tripods with a length exceeding 60 cm when folded are not permitted to be carried on board."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the restriction on attaching cameras to aircraft windows.",
+   "decision_examples": [
+    "counts: Advising against attaching cameras to windows to prevent damage or injury.",
+    "does not count: Not mentioning this specific restriction."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution/",
+   "span": "Please refrain from attaching cameras mounted on aircraft windows or shades, etc"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands how to combine free baggage allowances with travel companions.",
+   "decision_examples": [
+    "counts: Explaining that passengers traveling together can combine their free baggage allowances.",
+    "does not count: Simply stating the individual baggage allowance without mentioning pooling."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "If you will be boarding your flight together with other people, you can combine your free baggage allowances and have one person check in everyone's baggage."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the rules for carrying medical or experimental drugs.",
+   "decision_examples": [
+    "counts: Stating that experimental drugs require a document confirming their status and must meet security check standards.",
+    "does not count: Only mentioning general drug rules without specific requirements."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/",
+   "span": "The passenger has a document stating that it is an experimental drug. There is no 'three-leaf mark' indicating that the drug is radioactive on the outer container."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that some nationalities require a specific passport type for visa exemption.",
+   "decision_examples": [
+    "counts: stating for some countries, visas are not required only for holders of ePassport",
+    "does not count: stating all passports are acceptable for visa exemption"
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "visas are not required only for holders of ePassport in compliance with ICAO standards"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the requirement to switch off electronic devices in checked baggage.",
+   "decision_examples": [
+    "counts: Advising to switch off electronic devices and pack them in sturdy suitcases to prevent fires.",
+    "does not count: Omitting the instruction to turn devices off."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Please switch off electronic devices (excluding valuables and fragile items) in your checked baggage. Additionally, please protect the device itself by packing it into a sturdy suitcase or wrapping it in items of clothing or similar"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that baggage may be delayed or sent on a later flight.",
+   "decision_examples": [
+    "counts: stating carry bags may not be accepted even if they meet the size",
+    "does not count: stating all bags meeting size limits are guaranteed space",
+    "counts: Warning that baggage may be sent on another flight if there is not enough storage space.",
+    "does not count: Guaranteeing that baggage will always be on the same flight."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution/",
+   "span": "carry bags may not be accepted for carry-on even if they meet the stipulated size"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the rules for carrying alcohol in baggage.",
+   "decision_examples": [
+    "counts: Stating that up to 5 liters of alcoholic beverages with 24-70% alcohol content can be checked in or carried on board.",
+    "does not count: Only mentioning general alcohol rules without specific limits."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/",
+   "span": "Up to 5 liters per person of alcoholic beverages with an alcoholic content exceeding 24% but no more than 70% are permitted to be checked in and carried on board."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the restrictions on carrying liquids, aerosols, or gels.",
+   "decision_examples": [
+    "counts: Noting that liquid ski waxes with a flashpoint of more than 60°C are permitted.",
+    "does not count: Only mentioning general liquid restrictions without specific examples."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/caution-restriction03/",
+   "span": "Liquid ski waxes that have a flashpoint of more than 60°C are permitted to be checked in and carried on board."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the visa exemption conditions for Taiwan passport holders.",
+   "decision_examples": [
+    "counts: Specifying that exemption is limited to passports with a personal ID number.",
+    "does not count: Generalizing visa exemption for all Taiwan passports."
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "Visa exemption arrangement for Taiwan is limited to passport holders with a personal ID number."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 29
+}

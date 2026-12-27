@@ -1,0 +1,191 @@
+{
+ "item_id": "S2-A09",
+ "domain": "administration",
+ "request": "I just submitted my application for a new U.S. passport through the mail. Could you tell me how long standard processing usually takes right now, whether expedited service is available and how much faster that is, and how I can check my application's status online while I wait?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. Department of State: Processing Times for U.S. Passports",
+   "url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Department of State: Check Your Application Status",
+   "url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that processing times do not include mailing times.",
+   "decision_examples": [
+    "counts: Noting that mailing times are separate and may add up to 4 weeks total.",
+    "does not count: Implying the processing time is the total time to receive the passport.",
+    "counts: explains that processing time is separate from mailing time",
+    "does not count: combines mailing and processing into a single total without distinction"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Mailing times are not part of the processing time."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the specific mailing timeframes for sending and receiving the application.",
+   "decision_examples": [
+    "counts: Mentioning up to 2 weeks for the application to arrive and up to 2 weeks to receive the passport.",
+    "does not count: Providing only one of the timeframes."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "It may take up to 2 weeks for your application to get to us. Add another 2 weeks for you to get your new passport"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the specific information needed to check their application status online.",
+   "decision_examples": [
+    "counts: 'You can also check your application status online using your last name, date of birth, and the last four digits of your Social Security number.'",
+    "does not count: 'It can take up to 2 weeks to get a status after you apply.'",
+    "counts: lists required info: last name, date of birth, last 4 of SSN",
+    "does not count: only provides the website without stating what information is needed"
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "You can also check your application status online (opens in a new tab) using your last name, date of birth, and the last four digits of your Social"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands there may be a delay of up to two weeks before their application is received and reflected in the online system.",
+   "decision_examples": [
+    "counts: 'It may take up to 2 weeks for your application to get to us.'",
+    "does not count: 'You can pay for faster delivery when you submit your application.'",
+    "counts: Stating it may take up to 2 weeks for the status to be available.",
+    "does not count: Implying the status is available immediately."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "It may take up to 2 weeks for your application to get to us."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the current standard processing time for a U.S. passport application submitted by mail.",
+   "decision_examples": [
+    "counts: 'Routine processing takes 4-6 weeks.'",
+    "does not count: 'Expedited processing takes 2-3 weeks.'",
+    "counts: states routine processing takes 4-6 weeks",
+    "does not count: only mentions expedited time, omits routine time"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Routine processing takes 4-6 weeks."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to check the status of their passport application online.",
+   "decision_examples": [
+    "counts: 'Visit passportstatus.state.gov to get information on when your passport will arrive.'",
+    "does not count: 'Dial 877-487-2778 for NPIC to resolve the issue.'",
+    "counts: directs to the online status check tool or provides the URL passportstatus.state.gov",
+    "does not count: only mentions email updates without the manual check option"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Visit passportstatus.state.gov to get information on when your passport will arrive."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the availability of expedited passport service and its processing time relative to standard service.",
+   "decision_examples": [
+    "counts: 'Expedited processing takes 2-3 weeks.'",
+    "does not count: 'Urgent travel requires an appointment at a passport agency.'",
+    "counts: states expedited processing takes 2-3 weeks",
+    "does not count: only mentions routine service or says expedited is not available"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Expedited processing takes 2-3 weeks."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader has the specific URL for the online status check tool.",
+   "decision_examples": [
+    "counts: Providing the link to passportstatus.state.gov.",
+    "does not count: Describing the tool without the link."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Visit passportstatus.state.gov to get information on when your passport will arrive"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can pay for expedited return delivery of their passport.",
+   "decision_examples": [
+    "counts: 'Get 1 to 3-day delivery of your passport book for $23.36.'",
+    "does not count: 'This type of delivery is not available for passport cards.'"
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "Get 1 to 3-day delivery of your passport book for $23.36."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that supporting documents may be returned separately and with a different timeframe.",
+   "decision_examples": [
+    "counts: 'You can expect to receive these documents up to four weeks after your passport book or card.'",
+    "does not count: 'These documents include a previous passport, birth certificate, or naturalization certificate.'"
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "You can expect to receive these documents up to four weeks after your passport book or card."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the possible statuses their passport application may have.",
+   "decision_examples": [
+    "counts: 'If your status says something other than these options, we may need more information.'",
+    "does not count: 'Your application is being reviewed at 1 of our agencies or centers.'",
+    "counts: mentions the 2-week period for application transit/status to appear",
+    "does not count: implies status is available immediately after mailing"
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "If your status says something other than these options, we may need more information."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader has the contact number for the National Passport Information Center.",
+   "decision_examples": [
+    "counts: Providing the number 877-487-2778.",
+    "does not count: Providing a different number or none at all."
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "Dial 877-487-2778"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands they may receive email updates regarding their application status if they provided an email address.",
+   "decision_examples": [
+    "counts: 'We will send updates to the email address you provided on your application.'",
+    "does not count: 'You can change your email address for status updates anytime.'",
+    "counts: mentions email updates are sent if an email was provided",
+    "does not count: states email is the only way to get updates"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "We will send updates to the email address you provided on your application."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to unsubscribe from email updates.",
+   "decision_examples": [
+    "counts: 'To unsubscribe, just select the 'Unsubscribe' link in our emails.'",
+    "does not count: 'You can change your email address for status updates anytime.'"
+   ],
+   "source_url": "https://travel.state.gov/en/passports/after-you-apply/application-status.html",
+   "span": "To unsubscribe, just select the 'Unsubscribe' link in our emails."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

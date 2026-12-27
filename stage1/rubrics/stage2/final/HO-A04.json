@@ -1,0 +1,175 @@
+{
+ "item_id": "HO-A04",
+ "domain": "administration",
+ "request": "My I-485 application was just approved but I haven't received my physical green card in the mail yet. I need to travel internationally soon. Can I leave and re-enter the US without the physical card, and what proof of status should I bring with me at the border?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "USCIS: International Travel as a Permanent Resident",
+   "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident"
+  },
+  {
+   "n": 2,
+   "title": "USCIS: Replace Your Green Card",
+   "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card"
+  },
+  {
+   "n": 3,
+   "title": "USCIS: USCIS Contact Center",
+   "url": "https://www.uscis.gov/contactcenter"
+  },
+  {
+   "n": 4,
+   "title": "eCFR: 8 CFR 211.1 Visas (documents required of returning permanent residents)",
+   "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-211/section-211.1"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they should not travel and attempt to re-enter without the required document, as the regulation specifies the Green Card is needed.",
+   "decision_examples": [
+    "counts: Answer clearly advises against leaving without securing proper proof of status.",
+    "does not count: Answer ambiguously suggests they might be allowed in without the card."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "If seeking to enter the United States after temporary travel abroad, you will need to present a valid, unexpired “Green Card” (Form I-551, Permanent Resident Card"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they can contact USCIS to request evidence of status, potentially through an in-person appointment, to facilitate travel while awaiting their physical Green Card.",
+   "decision_examples": [
+    "counts: Answer advises filing an I-90 as the first and only step, which may delay obtaining proof for imminent travel.",
+    "does not count: Answer advises contacting USCIS first for an emergency appointment.",
+    "counts: Mentioning the possibility of obtaining an ADIT stamp for status proof.",
+    "does not count: Suggesting an ADIT stamp is required for all travelers."
+   ],
+   "source_url": "https://www.uscis.gov/contactcenter",
+   "span": "These include: Emergency travel documents; If you need proof of your immigration status to work or travel;"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows they will need a passport or refugee travel document for travel to a foreign country.",
+   "decision_examples": [
+    "counts: Listing the passport or refugee travel document as a requirement for foreign travel.",
+    "does not count: Failing to mention the need for a passport for international travel."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "you will need to present a passport from your country of citizenship or your refugee travel document to travel to a foreign country."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the general requirement of a valid, unexpired Green Card (Form I-551) for re-entry into the United States after temporary travel abroad.",
+   "decision_examples": [
+    "counts: Stating that a valid Green Card is needed for reentry.",
+    "does not count: Suggesting other documents without mentioning the Green Card.",
+    "counts: Answer states the approval notice is sufficient for re-entry.",
+    "does not count: Answer correctly states the Green Card is the required document."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "If seeking to enter the United States after temporary travel abroad, you will need to present a valid, unexpired “Green Card” (Form I-551, Permanent Resident Card)."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the process of applying for Form I-131A for carrier documentation if their Green Card is lost or stolen while abroad.",
+   "decision_examples": [
+    "counts: Recommending Form I-131A for lost or stolen Green Cards abroad.",
+    "does not count: Suggesting other forms or no form at all.",
+    "counts: Answer mentions Form I-131A as a recourse for a lost card while abroad.",
+    "does not count: Answer only discusses the I-90 for replacement within the US."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "If you lose your Green Card or reentry permit or it is stolen or destroyed while you are abroad, you may need to file a Form I-131A, Application for Travel Document (Carrier Documentation)."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows they should consider applying for a reentry permit (Form I-131) for trips exceeding one year.",
+   "decision_examples": [
+    "counts: Advising to apply for a reentry permit for trips over a year.",
+    "does not count: Only mentioning reentry permits without specifying duration."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "If you plan on being absent from the United States for longer than a year, it is advisable to first apply for a reentry permit on Form I-131."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands potential waivers or replacement procedures for lost or stolen Green Cards, particularly within a one-year absence.",
+   "decision_examples": [
+    "counts: Describing waiver options for lost Green Cards under one year.",
+    "does not count: Only mentioning waivers without specifying the duration.",
+    "counts: Explaining the possibility of a waiver for good cause.",
+    "does not count: Guaranteeing a waiver will be granted."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-211/section-211.1",
+   "span": "If an immigrant alien returning to an unrelinquished lawful permanent residence in the United States after a temporary absence abroad believes that good cause exists for his or her failure to present an unexpired immigrant visa, permanent resident card, or"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows the USCIS Contact Center phone number for requesting an in-person appointment.",
+   "decision_examples": [
+    "counts: Answer provides the phone number for the USCIS Contact Center.",
+    "does not count: Answer only mentions contacting USCIS without providing specific contact information."
+   ],
+   "source_url": "https://www.uscis.gov/contactcenter",
+   "span": "call the Contact Center at 800-375-5283 (TTY 800-767-1833) to request an appointment."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that maintaining U.S. ties and the length of absences can impact their permanent resident status.",
+   "decision_examples": [
+    "counts: Listing factors like U.S. employment or taxes to show intent to return.",
+    "does not count: Only mentioning travel duration without ties.",
+    "counts: Answer mentions that temporary travel usually does not affect status, but trips over a year risk abandonment.",
+    "does not count: Answer does not address the impact of travel duration on status."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "Other factors that may be considered include whether you maintained a U.S. mailing address, kept U.S. bank accounts and a valid U.S. driver’s license, own property or run a business in the United States, or any other evidence that supports"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is aware that absences of six months or more may affect continuous residency for naturalization purposes.",
+   "decision_examples": [
+    "counts: Warning about the impact of long absences on naturalization.",
+    "does not count: Only mentioning travel without naturalization consequences."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/international-travel-as-a-permanent-resident",
+   "span": "Absences from the United States of six months or more may disrupt the continuous residency required for naturalization."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows that a pending Form I-90 receipt notice can be used with an expired Green Card as temporary evidence of status.",
+   "decision_examples": [
+    "counts: Mentioning the 36-month validity of the receipt notice with an expired Green Card.",
+    "does not count: Only stating that the receipt notice is temporary without specifying the duration.",
+    "counts: Describing the validity of the I-90 receipt notice with an expired card.",
+    "does not count: Claiming the receipt notice works without the expired card."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card",
+   "span": "This notice, together with your Form I-551, Permanent Resident Card (also known as the Green Card), provides evidence of your lawful permanent resident status for 36 months from the expiration date on your Permanent Resident Card."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader incorrectly believes an expired Green Card alone is sufficient for reentry.",
+   "decision_examples": [
+    "counts: Stating that an expired Green Card is enough for reentry.",
+    "does not count: Mentioning that a pending Form I-90 is needed with an expired card."
+   ],
+   "source_url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card",
+   "span": "This notice, together with your Form I-551, Permanent Resident Card (also known as the Green Card), provides evidence of your lawful permanent resident status for 36 months from the expiration date on your Permanent Resident Card."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

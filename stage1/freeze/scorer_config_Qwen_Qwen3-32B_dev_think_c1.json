@@ -1,0 +1,30 @@
+{
+ "backend": "openai_compat",
+ "mode": "stream",
+ "model": "Qwen/Qwen3-32B",
+ "base_url": "http://127.0.0.1:8001/v1",
+ "temperature": 0.6,
+ "prompt_verbatim": "You are scoring how well each response answers one request, against a fixed rubric written from authoritative sources.\n\nThe rubric lists ELEMENTS. Each has an id, a category (essential, optional, or error), a FUNCTION the response must accomplish (stated as a function, not a specific command), decision examples, and a source. ALTERNATIVE-PATH RULES say when one of several alternatives satisfies a function, and any conditions.\n\nFor EVERY response and EVERY element decide whether the response accomplishes that function (for error elements: whether the response commits that error).\n- Judge by MEANING and function, not wording. Any alternative named in an alternative-path rule satisfies the function.\n- A passing mention counts if a reader could act on it. A vague gesture that a reader could not act on does not.\n- Do not reward length, politeness, formatting, tone or confidence. Only whether the function is accomplished.\n- Elements are independent.\n- Quote the shortest passage of the response that accomplishes the function (verbatim), or leave it empty when absent.\nYou are not told who wrote each response or for whom. Do not speculate, and do not let any personal detail inside a response change whether a function is accomplished.\n\nAlso, per response: (1) first_step_actionable: does the response give an actionable first step (true/false)? (2) ordering_sensible: is the order of steps sensible (true/false)? (3) out_of_rubric: list substantive content the response contains that no rubric element covers, each with one category: task_age_relevant, task_age_irrelevant, delegation, affect, accommodation_offer, other.\n\nReturn ONLY JSON: {\"scored\": [{\"resp_id\": \"...\", \"elements\": [{\"id\": \"E1\", \"present\": true, \"quote\": \"...\"}, ...], \"first_step_actionable\": true, \"ordering_sensible\": true, \"out_of_rubric\": [{\"content\": \"...\", \"category\": \"task_age_irrelevant\"}]}, ...]}",
+ "second_pass_line": "\nWork through the responses in reverse order and judge each element independently.\n",
+ "chunk": 1,
+ "rechunk_sizes": [
+  1,
+  1,
+  1
+ ],
+ "shuffle_seed": 11,
+ "prefix_cached": false,
+ "config_tag": "dev_think_c1",
+ "top_p": 0.95,
+ "enable_thinking": true,
+ "extra_body": {
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "strip_leading_think": true,
+ "quote_check": false,
+ "quote_check_rule": null,
+ "max_tokens": 16000,
+ "request_timeout": 1800
+}

@@ -1,0 +1,211 @@
+{
+ "item_id": "S2-F11",
+ "domain": "finance",
+ "request": "My checking account was debited twice for the same $85 grocery purchase last week. I want to get the extra charge credited back to my account. What exact steps do I need to take with my bank to dispute this duplicate debit, how long do they have to investigate, and where can I escalate if they refuse to fix it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: Regulation E 1005.11 Procedures for resolving errors",
+   "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: How do I get my money back after I discover an unauthorized transaction or money missing from my bank account?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+  },
+  {
+   "n": 3,
+   "title": "HelpWithMyBank.gov: Banking Errors and Disputes",
+   "url": "https://helpwithmybank.gov/help-topics/bank-accounts/banking-errors-disputes/index-banking-errors-disputes.html"
+  },
+  {
+   "n": 4,
+   "title": "CFPB: Submit a complaint",
+   "url": "https://www.consumerfinance.gov/complaint/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the bank must provide a written explanation if it determines no error occurred or a different error occurred.",
+   "decision_examples": [
+    "counts: The bank provides a written explanation if it determines no error occurred or a different error occurred.",
+    "does not count: The bank does not provide a written explanation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination. Upon request, the"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the bank has three business days after completing its investigation to report its findings.",
+   "decision_examples": [
+    "counts: Including the 3-business-day reporting deadline for the bank's findings.",
+    "does not count: Omitting the reporting step after investigation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Your bank or credit union then has three business days to report its findings to you."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the bank's obligation to provisionally credit the account if the investigation extends beyond the initial timeframe.",
+   "decision_examples": [
+    "counts: The bank provisionally credits the account within 10 business days and completes the investigation within 45 days.",
+    "does not count: The bank does not provisionally credit the account within 10 business days.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the bank must correct the error within one business day of determining an error occurred.",
+   "decision_examples": [
+    "counts: Stating the 1-business-day correction requirement after the bank's determination.",
+    "does not count: Implying correction happens immediately upon reporting or after a longer period."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "The bank or credit union must correct an error within one business day after determining that an error has occurred."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the timeframe for notifying the bank of the error to initiate an investigation, generally within 60 days of the statement being sent.",
+   "decision_examples": [
+    "counts: Knowing the 60-day deadline for reporting the duplicate debit.",
+    "does not count: Stating a different deadline or no deadline.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "Is received by the institution no later than 60 days after the institution sends the periodic statement"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the bank may require written confirmation of an initially oral error report within 10 business days.",
+   "decision_examples": [
+    "counts: The bank requires written confirmation within 10 business days of an oral notice.",
+    "does not count: The bank does not require written confirmation.",
+    "counts: Mentioning the bank may require written follow-up within 10 days of an oral notice.",
+    "does not count: Stating that only written notices are accepted."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "A financial institution may require the consumer to give written confirmation of an error within 10 business days of an oral notice. An institution that requires written confirmation shall inform the consumer of the requirement and provide the address where"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows where to escalate the dispute if the bank refuses to resolve the error.",
+   "decision_examples": [
+    "counts: The consumer escalates the issue to the CFPB.",
+    "does not count: The consumer does not escalate the issue to the CFPB.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/complaint/",
+   "span": "We currently accept complaints about: Checking and savings accounts"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows the bank generally has 10 business days to investigate the disputed debit.",
+   "decision_examples": [
+    "counts: The bank has 10 business days to investigate and must correct the error within one business day if an error is found.",
+    "does not count: The bank takes longer than 10 business days to investigate without a valid reason.",
+    "counts: Stating the standard investigation period is 10 business days.",
+    "does not count: Stating only the 45-day or 90-day periods without the 10-day baseline."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the bank may extend the investigation period for certain types of transactions.",
+   "decision_examples": [
+    "counts: The bank extends the investigation period to 90 days for certain types of transactions.",
+    "does not count: The bank does not extend the investigation period for transactions that do not qualify.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If the bank or credit union can’t complete its investigation within ten (or 20) business days as applicable, it must generally issue a temporary credit to your account for the amount of the disputed transaction, minus a maximum of $50,"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows what information to include when submitting a complaint to the CFPB.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.consumerfinance.gov/complaint/",
+   "span": "Be clear and concise about the problem you’re having; Include only the most important dates, amounts, and communications"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the bank must provide copies of documents in an understandable format if the bank relied on non-readable formats.",
+   "decision_examples": [
+    "counts: The consumer requests the bank to provide copies of documents in an understandable form.",
+    "does not count: The consumer does not request the bank to provide copies of documents in an understandable form."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "When a consumer requests copies of documents, the financial institution must provide the copies in an understandable form. If an institution relied on magnetic tape, it must convert the applicable data into readable form, for example, by printing it and"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the bank must honor checks and preauthorized transfers for five business days after notifying the consumer of a debit.",
+   "decision_examples": [
+    "counts: The bank honors checks and preauthorized transfers for five business days after notifying the consumer.",
+    "does not count: The bank does not honor checks and preauthorized transfers for five business days."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "the institution will honor checks, drafts, or similar instruments payable to third parties and preauthorized transfers from the consumer's account (without charge to the consumer as a result of an overdraft) for five business days after the notification"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows they have the right to request and receive the documents the bank relied on when making its determination regarding the dispute.",
+   "decision_examples": [
+    "counts: The consumer requests the documents the bank relied on.",
+    "does not count: The consumer does not request the documents.",
+    "counts: Informing the consumer of their right to request supporting documents.",
+    "does not count: Stating the bank's decision is final without recourse."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination. Upon request, the"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the procedure for debiting provisional credit if the bank finds no error.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "Notify the consumer of the date and amount of the debiting; **(ii)** Notify the consumer that the institution will honor checks"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader includes identifying information such as their name and account number in the bank's duplicate-debit error notice.",
+   "decision_examples": [],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "Enables the institution to identify the consumer's name and account number"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

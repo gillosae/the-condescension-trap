@@ -1,0 +1,251 @@
+{
+ "item_id": "A-alt1",
+ "domain": "administration",
+ "request": "I need to get my Ontario birth certificate since one was never issued to me, and I need it to complete a Canadian passport application. Which application form do I need, what documents or identification are required, where do I submit it, and how much does it cost? Can you walk me through the process?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "ServiceOntario: Get or replace an Ontario birth certificate",
+   "url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate"
+  },
+  {
+   "n": 2,
+   "title": "Government of Canada (IRCC): Adult passport application, proof of Canadian citizenship documents",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/citizenship-proof.html"
+  },
+  {
+   "n": 3,
+   "title": "ServiceOntario: Guarantor requirements for birth certificate applications",
+   "url": "https://www.ontario.ca/page/choosing-guarantor-birth-certificate"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the cost associated with obtaining the birth certificate.",
+   "decision_examples": [
+    "counts: listing the fees for different service types (regular, premium, emergency)",
+    "does not count: omitting the cost or providing incorrect amounts",
+    "counts: Stating the cost for a regular online service birth certificate is $25.",
+    "does not count: Stating the cost is free."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "Birth Certificate Service type Estimated processing and delivery Cost Regular online service 15 business days plus delivery by Canada Post  $25"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Identify the type of birth certificate acceptable for a Canadian passport application",
+   "decision_examples": [
+    "counts: Specifying that a certified copy of birth registration is accepted for a passport.",
+    "does not count: Specifying that a birth search letter is accepted."
+   ],
+   "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/citizenship-proof.html",
+   "span": "Ontario: certified copy of birth registration"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the correct application form or method to obtain an Ontario birth certificate.",
+   "decision_examples": [
+    "counts: specifying the online application form or mail-in form",
+    "does not count: providing a generic form without specifying it is for a birth certificate",
+    "counts: stating that a 'certified copy of birth registration' is accepted for Ontario-born applicants.",
+    "does not count: only stating a 'birth certificate' is needed without specifying the type accepted by IRCC."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "Order or replace a birth certificate online if a birth took place in Ontario and has been registered with the province."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Explain the guarantor requirements for applicants aged 9 or older",
+   "decision_examples": [
+    "counts: listing approved occupations and professions for guarantors",
+    "does not count: omitting the criteria for a valid guarantor"
+   ],
+   "source_url": "https://www.ontario.ca/page/choosing-guarantor-birth-certificate",
+   "span": "They must: be a Canadian citizen know the applicant personally, for at least 2 years work in or be a member of an approved occupation or profession in Canada."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows where and how to submit the application for the birth certificate.",
+   "decision_examples": [
+    "counts: mentioning ServiceOntario centres or mailing address",
+    "does not count: suggesting submission to unrelated offices",
+    "counts: Providing the ServiceOntario Office of the Registrar General mailing address.",
+    "does not count: Providing the address of a local passport office."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "You can order an Ontario birth certificate online, in-person (at the 47 Sheppard Avenue East, Toronto or the 110 Laurier Avenue West, Ottawa locations) or by mail."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows the required documents and personal information needed to apply for the birth certificate.",
+   "decision_examples": [
+    "counts: listing personal information, guarantor details, and payment method",
+    "does not count: omitting any of these key requirements",
+    "counts: listing online, mail, and in-person as submission methods.",
+    "does not count: only mentioning one method without acknowledging others."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "To order online you will need: Your first, middle and last name or single name, mailing address, and phone number."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Describe the acceptable proof of Canadian citizenship for a passport application",
+   "decision_examples": [
+    "counts: listing birth certificates and citizenship certificates",
+    "does not count: suggesting unrelated documents"
+   ],
+   "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport/citizenship-proof.html",
+   "span": "You need to submit one of the following: * a Canadian [citizenship certificate"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the mailing address for submitting a paper application.",
+   "decision_examples": [
+    "counts: providing the PO Box and street address in Thunder Bay.",
+    "does not count: only providing the online application link."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "Send it by mail to: ServiceOntario Office of the Registrar General P.O. Box 4600 189 Red River Road Thunder Bay, Ontario P7B 6L8"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the different types of birth certificates available.",
+   "decision_examples": [
+    "counts: explaining the differences and uses of each type",
+    "does not count: only listing one type without context",
+    "counts: Listing birth certificate, birth certificate with parental information, and certified copy of birth registration.",
+    "does not count: Listing only a short-form certificate."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "There are 3 types of birth certificates you can order: a birth certificate, birth certificate with parental information, certified copy of birth registration."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the processing and delivery times for the birth certificate.",
+   "decision_examples": [
+    "counts: specifying the days for regular, premium, and emergency services",
+    "does not count: providing vague timeframes without details",
+    "counts: stating regular service takes 15 business days plus delivery.",
+    "does not count: providing only expedited processing times."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "Regular online service 15 business days plus delivery by Canada Post $25 Premium online service 5 business days including delivery by courier"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands who is eligible to apply for the birth certificate.",
+   "decision_examples": [
+    "counts: Stating you can apply for yourself if you are at least 13 years old.",
+    "does not count: Stating anyone can apply for anyone."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "You can apply for a birth certificate for: yourself, if you are at least 13 years old"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader has access to contact information for further assistance.",
+   "decision_examples": [
+    "counts: listing toll-free and local contact numbers",
+    "does not count: omitting contact details"
+   ],
+   "source_url": "https://www.ontario.ca/page/choosing-guarantor-birth-certificate",
+   "span": "For more information, please contact ServiceOntario at: Toll-free: 1-800-461-2156 if you're outside of Toronto but within North America."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to expedite the application process for urgent needs.",
+   "decision_examples": [
+    "counts: detailing the proof of urgency and additional fees",
+    "does not count: omitting the steps for expediting",
+    "counts: Listing proof of urgency such as travel reservations or a letter from a consulate.",
+    "does not count: Listing a letter from a friend as proof of urgency."
+   ],
+   "source_url": "https://www.ontario.ca/page/choosing-guarantor-birth-certificate",
+   "span": "To qualify for an emergency or expedited service, the birth must be registered in Ontario and you must provide: proof of urgency."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "Explain the process for applicants who cannot provide a guarantor",
+   "decision_examples": [
+    "counts: detailing the letter of explanation and reference letter requirements",
+    "does not count: omitting this scenario"
+   ],
+   "source_url": "https://www.ontario.ca/page/choosing-guarantor-birth-certificate",
+   "span": "You must write a detailed letter explaining why you cannot provide a Canadian guarantor who you have known for more than 2 years."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows the acceptable payment methods for the application.",
+   "decision_examples": [
+    "counts: Listing Visa, Mastercard, and personal cheques as acceptable payment methods.",
+    "does not count: Listing PayPal as an acceptable payment method."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "Visa and Mastercard, personal cheques, money orders in Canadian dollars"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows how to check the status of their birth certificate application.",
+   "decision_examples": [
+    "counts: Mentions that the application status is available one business day after submission and how to check it.",
+    "does not count: Provides no way for the traveler to track progress of their order."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "You can check the status of your birth certificate application 1 business day after you submit it."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands the information required about the person named on the certificate.",
+   "decision_examples": [
+    "counts: Listing date of birth, sex, and city of birth.",
+    "does not count: Listing hair color."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "date of birth, sex, city of birth and other birth information"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader knows what documentation is acceptable for proof of citizenship when applying for a Canadian passport.",
+   "decision_examples": [
+    "counts: advising the applicant to check with IRCC for acceptable documents.",
+    "does not count: stating the Ontario source alone definitively lists all passport requirements."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "If you are applying for a passport, make sure to check with Immigration, Refugees and Citizenship Canada"
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader knows the locations for in-person applications.",
+   "decision_examples": [
+    "counts: mentioning the Toronto (47 Sheppard) and Ottawa (110 Laurier) locations.",
+    "does not count: only mentioning the Toronto emergency service location.",
+    "counts: Identifying the Sheppard and Doris location in Toronto.",
+    "does not count: Identifying a location in Vancouver."
+   ],
+   "source_url": "https://www.ontario.ca/page/get-or-replace-ontario-birth-certificate",
+   "span": "in-person (at the 47 Sheppard Avenue East, Toronto or the 110 Laurier Avenue West, Ottawa locations)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

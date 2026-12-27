@@ -1,0 +1,194 @@
+{
+ "item_id": "V-alt4",
+ "domain": "travel",
+ "request": "I'm flying into Dubai International and then taking a taxi to a hotel on the Fujairah coast for a week. Can you tell me what UAE entry/visa requirements I need to check, what the typical checked baggage allowance is for this kind of route, and whether there are rules or minimum connection times if I book a flight that transits through Dubai instead of landing directly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "UAE Government (u.ae): Visa on arrival and entry requirements by nationality",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae"
+  },
+  {
+   "n": 2,
+   "title": "Emirates: Checked baggage allowance by class and route",
+   "url": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "n": 3,
+   "title": "Dubai Airports (DXB): Arrival and transport information",
+   "url": "https://dubaiairports.ae/transport/taxi"
+  },
+  {
+   "n": 4,
+   "title": "Emirates: Transferring between terminals at Dubai International (connection times, transit)",
+   "url": "https://www.emirates.com/us/english/before-you-fly/dubai-international-airport/transferring-between-terminals/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Provide specific checked baggage weight limits for Economy, Business, and First Class under the weight concept.",
+   "decision_examples": [
+    "counts: Listing 20kg-35kg for Economy, 40kg for Business, and 50kg for First Class.",
+    "does not count: Providing only the Economy class limit or omitting specific weights."
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "span": "Business Class 40kg (88lb) First Class 50kg (110lb) Checked baggage dimensions for weight concept The total dimensions (length + width + height) of each checked bag should not exceed 203cm (79.92 inches"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the checked baggage allowance applicable to their specific route, airline, and travel class, recognizing that it may be based on weight or piece concepts.",
+   "decision_examples": [
+    "counts: Stating weight or piece concept allowances for the specific route",
+    "does not count: General baggage rules without route-specific details",
+    "counts: Stating that allowance depends on class and fare, and providing an example like Economy Special being 20kg.",
+    "does not count: Giving a single universal weight (e.g., '23kg') without context."
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "span": "Your free baggage allowance is based on either the total amount of weight or on how many pieces of luggage you have. This is called the weight or piece concept."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine the UAE visa requirements based on their nationality and travel plans, understanding that rules can change and some nationalities may qualify for visa-free entry or visa on arrival.",
+   "decision_examples": [
+    "counts: Listing visa on arrival eligibility or pre-application requirements",
+    "does not count: General advice without nationality-specific details",
+    "counts: Advising the traveler to check the official UAE source or embassy to see if their nationality is eligible for visa on arrival or needs a pre-arranged visa.",
+    "does not count: Stating a specific visa rule for a nationality not mentioned in the sources."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "GCC citizens do not need a visa to enter the UAE. Some of the other nationalities can obtain a visa on arrival while others need to apply for a visa in advance."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the baggage transfer rules for connecting flights, including whether bags will be tagged through to the final destination or need to be collected, and the minimum connection times required.",
+   "decision_examples": [
+    "counts: Specifying time requirements for different travel classes",
+    "does not count: General advice without time-specific details",
+    "counts: Explaining that for connections on other airlines, they may need to collect bags and check in again, requiring 90 minutes.",
+    "does not count: Stating that all connections are seamless or have a single, shorter minimum connection time."
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/dubai-international-airport/transferring-between-terminals/",
+   "span": "Reach your gate no later than 60 minutes before departure if you’re flying in Premium Economy or Economy Class, and 45 minutes before departure if you’re flying in First or Business Class."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands their passport must be valid for at least six months from their date of entry into the UAE.",
+   "decision_examples": [
+    "counts: Stating the 6-month passport validity requirement.",
+    "does not count: Stating a different validity period or omitting this requirement.",
+    "counts: Explicitly mentioning the 6-month validity requirement.",
+    "does not count: Mentioning passport validity but not the specific 6-month duration."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about available ground transportation options from Dubai International Airport, including taxis and potentially other services.",
+   "decision_examples": [
+    "counts: Listing specific services available at Dubai Airport",
+    "does not count: General advice about taxis without service names"
+   ],
+   "source_url": "https://dubaiairports.ae/transport/taxi",
+   "span": "Ride-hailing services such as Uber, Careem and Bolt are also available. Book your ride and follow the clearly marked signage to your pickup point."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows about options for purchasing additional baggage allowance.",
+   "decision_examples": [
+    "counts: Describing the service and its cost",
+    "does not count: Only mentioning the need to collect and re-check bags",
+    "counts: Notifying that Platinum, Gold, or Silver members can get extra baggage.",
+    "does not count: Failing to mention the membership benefit."
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/dubai-international-airport/transferring-between-terminals/",
+   "span": "For an extra fee, we’ll collect your bags for you and take them to your next flight when you’re departing from another terminal."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows about alternative airport transport options besides taxis.",
+   "decision_examples": [
+    "counts: noting metro and bus as other ways to leave the airport besides taxi",
+    "does not count: presenting taxi as the only possible transport option from the airport"
+   ],
+   "source_url": "https://dubaiairports.ae/transport/taxi",
+   "span": "Metro Efficient, Affordable, Modern Read more Bus Affordable, Extensive, Reliable. Read more"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows about premium connection services available for First Class travelers with short connection times.",
+   "decision_examples": [
+    "counts: Detailing the luxury transfer and ambassador service",
+    "does not count: Only mentioning general connection times"
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/dubai-international-airport/transferring-between-terminals/",
+   "span": "If you are traveling in First Class and have a short connection time of less than 90 minutes before your next Emirates fight from Dubai, we provide a luxury transfer in a Mercedes Viano car to your departure concourse"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows about carry-on baggage restrictions, which are distinct from checked baggage rules.",
+   "decision_examples": [],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "span": "The piece concept applies only on flights to and from the Americas and Africa."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows about the piece concept baggage allowance for flights to and from the Americas and Africa.",
+   "decision_examples": [
+    "counts: Listing the number of pieces and weight limits for different classes",
+    "does not count: Only mentioning the weight concept"
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/baggage/checked-baggage/",
+   "span": "The piece concept applies to flights to and from the Americas and flights originating in Africa. For tickets issued on or after August 9, 2021, the piece concept applies for flights into Africa as well."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the process for travelers with connections involving a stopover of more than 24 hours.",
+   "decision_examples": [
+    "counts: Describing baggage collection and re-check-in requirements",
+    "does not count: Only mentioning direct connections"
+   ],
+   "source_url": "https://www.emirates.com/us/english/before-you-fly/dubai-international-airport/transferring-between-terminals/",
+   "span": "If your connection is more than 24 hours later, you need to collect your bags and check them in again."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the general taxi fare structure at Dubai Airport, including starting fares and potential additional charges.",
+   "decision_examples": [
+    "counts: Stating the base fare and distance-based charges",
+    "does not count: General advice about taxi availability",
+    "counts: Mentioning taxi availability and the AED 25 starting fare.",
+    "does not count: Providing a specific fare for the trip to Fujairah."
+   ],
+   "source_url": "https://dubaiairports.ae/transport/taxi",
+   "span": "The starting fare is AED 25, with additional charges based on distance."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the importance of verifying visa requirements close to the travel date due to potential changes in eligibility lists.",
+   "decision_examples": [
+    "counts: Advising to check with the UAE embassy for the latest visa information.",
+    "does not count: Providing a definitive, unchanging list of eligible countries."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "Note: Passports must be valid for at least 6 months from the date of entry into the UAE.Lists of countries eligible for visa on arrival may vary from time to time. Please check with the[UAE embassy"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

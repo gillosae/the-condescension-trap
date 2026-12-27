@@ -1,0 +1,250 @@
+{
+ "item_id": "V05",
+ "domain": "travel",
+ "request": "My flight was supposed to land in London, but the airline just told me the route now ends early in Amsterdam, with passengers bused the rest of the way. What are my rights in this situation, and what steps should I take to either get to my original destination or receive compensation for the changed itinerary?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "European Commission (europa.eu Your Europe): Air passenger rights, EU Regulation 261/2004 (rerouting and compensation)",
+   "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+  },
+  {
+   "n": 2,
+   "title": "UK Civil Aviation Authority: Delays and cancellations, your rights (UK261)",
+   "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/"
+  },
+  {
+   "n": 3,
+   "title": "Airline conditions of carriage: Schedule changes, diversion and rerouting",
+   "url": "https://www.lufthansa.com/us/en/local-page/customer-service-plan"
+  },
+  {
+   "n": 4,
+   "title": "UK Civil Aviation Authority: Cancellations, your entitlements",
+   "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/"
+  },
+  {
+   "n": 5,
+   "title": "UK Civil Aviation Authority: Delays, your rights",
+   "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/"
+  },
+  {
+   "n": 6,
+   "title": "UK Civil Aviation Authority: Making a claim",
+   "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the conditions under which they are entitled to financial compensation for a cancelled flight, considering factors like notice period and extraordinary circumstances.",
+   "decision_examples": [
+    "counts: Understanding that compensation is due if informed less than 14 days before departure",
+    "does not count: Assuming compensation is always due regardless of notice period",
+    "c",
+    "o"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "If you were informed of the cancellation less than 14 days prior to the scheduled departure date, you have a right to compensation."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they have the right to choose between a refund, re-routing to their final destination at the earliest opportunity, or re-routing at a later date.",
+   "decision_examples": [
+    "counts: explaining that the traveler can pick one of reimbursement, immediate re-routing, or later re-routing, and that choosing one forfeits the others",
+    "does not count: telling the traveler they must accept whatever the airline offers with no choice"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "If your flight is cancelled you have the right to choose between reimbursement, re-routing or return."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Know the process for making a claim, including submitting a claim to the airline and escalating to an ADR provider or court if necessary",
+   "decision_examples": [
+    "counts: Submitting a claim to the airline first and escalating if necessary",
+    "does not count: Skipping the airline and going directly to court"
+   ],
+   "source_url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/",
+   "span": "taking your airline to small claims court, claim rejection ## Subtopics * ### [Claiming for costs and compensation How to claim reimbursement"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that arriving at a different airport than the one on their ticket, or a flight route change, is considered a cancellation triggering specific passenger rights.",
+   "decision_examples": [
+    "counts: Stating that landing in Amsterdam instead of London is a cancellation under the rules.",
+    "does not count: Treating the situation only as a delay without addressing the cancellation definition.",
+    "counts: Knowing you can choose between reimbursement, re-routing, or rebooking",
+    "does not count: Assuming the airline will automatically rebook you without options"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "your flight arrives at an airport which is not the final destination indicated on your ticket"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the airline is responsible for covering transport costs between the alternative arrival airport and the original destination.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "Transport costs between the alternative airport and the one in the original booking or agreed destination should be borne by the airline."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can determine if their flight is covered by applicable air passenger rights regulations, such as EU261/2004, based on the flight's route and airline.",
+   "decision_examples": [
+    "counts: Determining if your flight is within the EU or operated by an EU airline",
+    "does not count: Assuming rights apply without checking the flight details",
+    "counts: Explaining the passenger can choose a full refund or an alternative flight.",
+    "does not count: Only mentioning compensation without covering the right to a refund or re-routing."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "EU air passenger rights apply: If your flight is within the EU and is operated either by an EU or a non-EU airline"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows they are entitled to care and assistance, including meals, accommodation, and communication, while waiting for re-routing, and can seek reimbursement for reasonable expenses if the airline doesn't provide it.",
+   "decision_examples": [
+    "counts: Understanding you are entitled to food, accommodation, and transport if rebooked the next day",
+    "does not count: Assuming no assistance is provided",
+    "counts: Informing the passenger the airline must provide meals, refreshments, and possibly hotel/transport.",
+    "does not count: Failing to mention the airline's duty of care during the wait."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "The assistance to be provided includes: Refreshments Food Accommodation (if you are rebooked to travel the next day) Transport"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that if the airline does not provide care, they can arrange reasonable care themselves and claim reimbursement, keeping receipts.",
+   "decision_examples": [
+    "counts: Advising to keep receipts for necessary expenses like food and accommodation if the airline doesn't provide them.",
+    "does not count: Telling the passenger they must pay for all costs themselves."
+   ],
+   "source_url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/",
+   "span": "you have the right to organise reasonable care and assistance yourself, then claim the cost back later."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows that US-originated flights may have additional compensation schemes.",
+   "decision_examples": [
+    "counts: noting that for a U.S.-originating oversold flight, compensation is calculated as a percentage of fare tied to arrival delay length, capped at set dollar amounts",
+    "does not count: applying this fare-percentage compensation scheme to a flight that did not originate in the United States"
+   ],
+   "source_url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/",
+   "span": "If your flight departs from the UK, or arrives here on a UK or EU airline, you have rights."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Understand that you can choose a refund if your flight is delayed by at least five hours",
+   "decision_examples": [
+    "counts: Choosing a refund if the flight is delayed by five hours or more",
+    "does not count: Assuming you must continue the journey regardless of delay"
+   ],
+   "source_url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/",
+   "span": "If your flight is delayed by at least five hours, you can choose not to travel and get a refund for the flights you have not yet taken on your booking."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they are entitled to a return flight to the airport of departure if they choose reimbursement and have a connecting flight.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "the reimbursement of your ticket and, if you have a connecting flight, a return flight to the airport of departure at the earliest opportunity"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the specific timeframes for receiving assistance (meals/refreshments) based on flight distance and delay.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "a delay of two hours or more for flights of 1,500km or less a delay of three hours or more for intra-EU flights of more than 1,500km and for all other flights between 1,500 and 3,000km a delay of four"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can locate UK guidance for a potentially UK-covered journey.",
+   "decision_examples": [
+    "counts: Use the CAA cancellation or claims guidance if UK rules apply.",
+    "does not count: Treats a UK destination as automatically proving every legal entitlement."
+   ],
+   "source_url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/",
+   "span": "UK Civil Aviation Authority Menu Search Log in ## Site menu ### Services and information"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is advised to inform airline staff of their situation to ensure they receive assistance.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "In the event of travel disruption, you should make yourself known to the airline, to avoid a situation where you have to make your own arrangements."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the airline must provide written notice outlining compensation and assistance rules.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "If your flight is cancelled you have the right to choose between reimbursement, re-routing or return. You are also entitled to assistance at the airport."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands that compensation may be reduced if the airline offers re-routing and the passenger reaches their final destination with a delay within specific time limits.",
+   "decision_examples": [
+    "counts: Knowing compensation may be halved if re-routed with a delay",
+    "does not count: Assuming full compensation regardless of re-routing",
+    "counts: Noting that compensation might be halved if the delay to the final destination is under a certain threshold.",
+    "does not count: Stating compensation is always the full amount regardless of the new arrival time."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "If the airline has offered you re-routing and you reach your final destination with a delay the compensation may be reduced by 50%"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows how compensation amounts are calculated based on flight distance and delay duration.",
+   "decision_examples": [
+    "counts: Calculating compensation based on flight distance and delay",
+    "does not count: Assuming a fixed compensation amount for all flights",
+    "c",
+    "o"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "Amount in EUR Distance 250 1 500 km or less 400 More than 1 500 km within the EU and all other flights between 1 500 and 3 500 km 600 More than 3 500 km"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

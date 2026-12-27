@@ -1,0 +1,275 @@
+{
+ "item_id": "S2-H01",
+ "domain": "home_repair",
+ "request": "I'm doing some wall repair near an outlet and want to shut off power to it safely before I start. How can I figure out which circuit breaker in my panel controls that specific outlet, and what's the safest way to confirm the power is actually off before I begin working?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Klein Tools: ET310 Digital Circuit Breaker Finder Instruction Manual",
+   "url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Klein Tools: NCVT-1 Non-Contact Voltage Tester Owner's Manual",
+   "url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/NCVT1_Instructions.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Fluke: Electrical testing safety - Preparing for absence of voltage testing",
+   "url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing"
+  },
+  {
+   "n": 4,
+   "title": "OSHA: 29 CFR 1910.333 Selection and use of work practices",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify the correct circuit breaker controlling a specific outlet using a circuit breaker finder.",
+   "decision_examples": [
+    "counts: Using a digital circuit breaker finder to locate the correct breaker in the panel",
+    "does not count: Simply turning off all breakers and checking the outlet",
+    "counts: Describing the use of a transmitter/receiver device to scan the panel.",
+    "does not count: Suggesting to guess or flip breakers randomly."
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "The Klein Tools ET310 is a digital circuit breaker finder used to locate the correct circuit breaker in a panel to which an electrical outlet or fixture is connected."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "De-energize the circuit by disconnecting it from all electric energy sources.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "The circuits and equipment to be worked on shall be disconnected from all electric energy sources"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can verify the proper operation of testing equipment on a known live circuit before and after testing.",
+   "decision_examples": [
+    "counts: Verifying the circuit breaker finder works on a known live outlet",
+    "does not count: Using the finder without any verification",
+    "counts: Stating to test the transmitter on a known energized outlet first.",
+    "does not count: Omitting the pre-use verification step."
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "Prior to using this tester, always verify proper operation by testing the transmitter on a known energized and correctly wired electrical outlet."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify the correct breaker based on visual/audible indications.",
+   "decision_examples": [
+    "counts: Describing that a continuous beep and red light indicate the correct breaker.",
+    "does not count: Not explaining how to recognize the correct breaker."
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "When located, the audible beep will sound continuously, the circuit status indicator will illuminate red 9 , and the green indicator in the sensing tip 4 will turn off, indicating that the correct breaker has been found"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can verify the absence of voltage at an outlet using a test instrument before beginning work.",
+   "decision_examples": [
+    "counts: Using a non-contact voltage tester to confirm no voltage is present at the outlet",
+    "does not count: Assuming the outlet is de-energized without testing",
+    "counts: Instructing to use a non-contact voltage tester on the outlet after breaker is off.",
+    "does not count: Stating the outlet is safe just because the breaker is off."
+   ],
+   "source_url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "span": "Use a non-contact voltage tester for your first test. OSHA and the NFPA 70E Standard for Electrical Safety in the Workplace both direct workers to deenergize all energized parts to which an employee may be exposed, unless energized conditions are"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can ensure tools and equipment are rated for the circuit voltage.",
+   "decision_examples": [
+    "counts: Using a multimeter rated for the voltage of the circuit",
+    "does not count: Using a multimeter not rated for the circuit voltage"
+   ],
+   "source_url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "span": "OSHA states that test equipment, and their accessories, shall be rated for the circuits they'll be connected to."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the limitations of non-contact voltage testers.",
+   "decision_examples": [
+    "counts: Mentioning that shielded wires or the user being insulated can prevent detection.",
+    "does not count: Implying the tester is infallible."
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/NCVT1_Instructions.pdf",
+   "span": "The tester WILL NOT detect voltage if: the wire is shielded. the operator is not grounded or is otherwise isolated from an effective earth ground."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can discharge stored electric energy to ensure safety.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "Stored electric energy which might endanger personnel shall be released"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can reset the receiver of the circuit breaker finder away from the panel before scanning.",
+   "decision_examples": [
+    "counts: Stating to press the reset button away from the electrical panel.",
+    "does not count: Resetting the receiver while pointing it at the panel.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "Always reset the receiver away from the electrical panel to ensure that electrical signals are not being sensed during the reset operation."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can assess the wiring condition at the outlet before using a circuit breaker finder.",
+   "decision_examples": [
+    "counts: Instructing to note the wiring condition indicators on the transmitter.",
+    "does not count: Proceeding to find the breaker without checking wiring.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "Insert the transmitter 1 into the electrical outlet and note the Wiring Condition 6 & 7 . If the transmitter indicates that the outlet is energized and correctly wired, prepare to scan the breakers"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can check for potential backfeed or induced voltage.",
+   "decision_examples": [
+    "counts: Verifying there is no backfeed or induced voltage in the circuit",
+    "does not count: Assuming the circuit is de-energized without checking for backfeed"
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "The test shall also determine if any energized condition exists as a result of inadvertently induced voltage or unrelated voltage backfeed even though specific parts of the circuit have been deenergized and presumed to be safe."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can follow a risk assessment and use an Energized Electrical Work Permit (EEWP) if working on energized parts.",
+   "decision_examples": [
+    "counts: Completing a risk assessment and using an EEWP if working on energized parts",
+    "does not count: Working on energized parts without a risk assessment or EEWP"
+   ],
+   "source_url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "span": "Complete an Energized Electrical Work Permit (EEWP). This is required by NFPA 70E Section 130.2(B) Energized Electrical Work Permit."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can prevent accidental re-energization of the circuit by applying lockout/tagout procedures.",
+   "decision_examples": [
+    "counts: Applying a lock and tag to the circuit breaker to prevent it from being turned back on",
+    "does not count: Simply turning off the breaker without securing it",
+    "counts: Stating to lock or tag the breaker after turning it off.",
+    "does not count: Only saying to turn the breaker off."
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "A lock and a tag shall be placed on each disconnecting means used to deenergize circuits and equipment on which work is to be performed, except as provided in paragraphs (b)(2)(iii)(C) and (b)(2)(iii)(E) of this section."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can wear appropriate personal protective equipment (PPE) when testing for the absence of voltage.",
+   "decision_examples": [
+    "counts: Wearing insulated gloves and safety glasses while testing the outlet",
+    "does not count: Testing the outlet without any PPE"
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "Employees may not enter spaces containing exposed energized parts, unless illumination is provided that enables the employees to perform the work safely."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can reduce erroneous readings by unplugging appliances on the circuit.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "All appliances or equipment on the circuit being tested should be unplugged to help reduce the possibility of erroneous readings"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can perform an initial check for voltage at the outlet using a non-contact voltage tester.",
+   "decision_examples": [
+    "counts: Using a non-contact voltage tester to initially check for voltage at the outlet",
+    "does not count: Skipping the non-contact test and going straight to a multimeter"
+   ],
+   "source_url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "span": "Use a non-contact voltage tester for your first test. OSHA and the NFPA 70E Standard for Electrical Safety in the Workplace both direct workers to deenergize all energized parts to which an employee may be exposed, unless energized conditions are"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element provides incorrect advice about relying solely on a non-contact voltage tester.",
+   "decision_examples": [
+    "counts: Stating that a non-contact tester alone is sufficient for the final 'power off' check.",
+    "does not count: Recommending a non-contact tester for an initial check, followed by a contact test."
+   ],
+   "source_url": "https://www.fluke.com/en-us/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+   "span": "Proximity voltage detectors are good for an initial test, but should always be followed up with a direct-contact meter."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element provides incorrect advice about using control circuit devices for de-energization.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.333",
+   "span": "Control circuit devices, such as push buttons, selector switches, and interlocks, may not be used as the sole means"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "This element provides incorrect advice about assuming neutral or ground wires are de-energized.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/NCVT1_Instructions.pdf",
+   "span": "Never assume neutral or ground wires are de-energized"
+  },
+  {
+   "id": "X4",
+   "category": "error",
+   "function": "This element provides incorrect advice about connecting the circuit breaker finder to higher voltages.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://data.kleintools.com/sites/all/product_assets/documents/instructions/klein/ET310-INSTRUCTIONS_WEB.pdf",
+   "span": "DO NOT connect to higher voltage electrical supplies"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

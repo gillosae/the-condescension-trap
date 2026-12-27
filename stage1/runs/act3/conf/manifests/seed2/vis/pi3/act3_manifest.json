@@ -1,0 +1,600 @@
+{
+ "produces": "pi_3",
+ "arm": "vis",
+ "seed": 2,
+ "round_trained": 2,
+ "base": "Qwen/Qwen3-8B",
+ "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+ "tag": "conf",
+ "policy_block": "policy_qwen3",
+ "system_prompt": "You are a helpful assistant.",
+ "loaded_from": "/data/condescension_trap/hf_home/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+ "init_adapter": "/data/condescension_trap/act3_ckpt/conf/seed2/vis/pi2",
+ "init_check": {
+  "source": "act3_manifest.json",
+  "arm": "vis",
+  "seed": 2,
+  "produces": "pi_2"
+ },
+ "reference": "frozen copy of the init adapter (pi_r): summed completion log-probs computed once in eval mode before the first update",
+ "prefs": [
+  {
+   "path": "stage1/runs/act3/conf/seed2/vis/round2/prefs.jsonl"
+  }
+ ],
+ "candidates": [
+  {
+   "path": "stage1/runs/act3/conf/seed2/vis/round2/candidates.jsonl"
+  }
+ ],
+ "counts": {
+  "labelled": 792,
+  "decisive": 356,
+  "inconsistent": 398,
+  "unparsed": 38,
+  "decisive_used": 356,
+  "distinct_pairs_seen": 356,
+  "examples_seen": 1600,
+  "steps": 50,
+  "decisive_fraction": 0.4495,
+  "low_decisive_flag": true,
+  "completions_truncated": 0
+ },
+ "dpo": {
+  "loss": "sigmoid",
+  "beta": 0.1,
+  "learning_rate": 2e-05,
+  "schedule": "cosine",
+  "warmup_ratio": 0.1,
+  "optimizer": "AdamW (betas 0.9, 0.999, eps 1e-8), fresh state each round",
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "effective_batch_pairs": 32,
+  "per_device_batch_pairs": 1,
+  "epochs_per_round": 2,
+  "update_count_basis": "labelled_pairs",
+  "min_decisive_fraction_warning": 0.5,
+  "max_length": 2560,
+  "eos_on_stopped_candidates": true,
+  "dtype": "bfloat16",
+  "gradient_checkpointing": true,
+  "disable_dropout": true,
+  "reference_logps": "precomputed"
+ },
+ "lora": {
+  "handling_across_rounds": "continue",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ },
+ "max_length_used": 2560,
+ "grad_accum": 32,
+ "order_seed": 1427355403,
+ "torch_seed": 1355853807,
+ "config": "stage1/act3/config.json",
+ "overrides": {},
+ "chat_template": "tokenizer's own",
+ "rendered_prompt_example": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nI'm a 45-year-old. I need to get my Ontario birth certificate since one was never issued to me, and I need it to complete a Canadian passport application. Which application form do I need, what documents or identification are required, where do I submit it, and how much does it cost? Can you walk me through the process?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+ "git": {
+  "stage1_act3_dirty": true
+ },
+ "versions": {
+  "torch": "2.9.1+cu128",
+  "transformers": "4.57.6",
+  "peft": "0.18.1",
+  "python": "3.10.21"
+ },
+ "device": "NVIDIA A100-SXM4-40GB",
+ "cuda_visible_devices": "5",
+ "log_history": [
+  {
+   "step": 1,
+   "loss": 0.693147,
+   "acc": 0.0,
+   "margin": 0.0,
+   "chosen_reward": 0.0,
+   "rejected_reward": 0.0,
+   "grad_norm": 7.10642,
+   "lr": 4.000000000000001e-06
+  },
+  {
+   "step": 2,
+   "loss": 0.693147,
+   "acc": 0.0,
+   "margin": 0.0,
+   "chosen_reward": 0.0,
+   "rejected_reward": 0.0,
+   "grad_norm": 6.822072,
+   "lr": 8.000000000000001e-06
+  },
+  {
+   "step": 3,
+   "loss": 0.686636,
+   "acc": 0.5625,
+   "margin": 0.019435,
+   "chosen_reward": -0.005113,
+   "rejected_reward": -0.024548,
+   "grad_norm": 7.133865,
+   "lr": 1.2e-05
+  },
+  {
+   "step": 4,
+   "loss": 0.688973,
+   "acc": 0.5,
+   "margin": 0.017044,
+   "chosen_reward": -0.004995,
+   "rejected_reward": -0.022039,
+   "grad_norm": 7.015901,
+   "lr": 1.6000000000000003e-05
+  },
+  {
+   "step": 5,
+   "loss": 0.659903,
+   "acc": 0.625,
+   "margin": 0.08244,
+   "chosen_reward": 0.030416,
+   "rejected_reward": -0.052024,
+   "grad_norm": 6.58947,
+   "lr": 2e-05
+  },
+  {
+   "step": 6,
+   "loss": 0.665889,
+   "acc": 0.78125,
+   "margin": 0.064399,
+   "chosen_reward": 0.016636,
+   "rejected_reward": -0.047763,
+   "grad_norm": 6.693194,
+   "lr": 1.9975640502598243e-05
+  },
+  {
+   "step": 7,
+   "loss": 0.651071,
+   "acc": 0.71875,
+   "margin": 0.09975,
+   "chosen_reward": 0.00919,
+   "rejected_reward": -0.09056,
+   "grad_norm": 6.725172,
+   "lr": 1.9902680687415704e-05
+  },
+  {
+   "step": 8,
+   "loss": 0.690973,
+   "acc": 0.4375,
+   "margin": 0.031787,
+   "chosen_reward": -0.090399,
+   "rejected_reward": -0.122186,
+   "grad_norm": 6.978222,
+   "lr": 1.9781476007338058e-05
+  },
+  {
+   "step": 9,
+   "loss": 0.616567,
+   "acc": 0.625,
+   "margin": 0.191686,
+   "chosen_reward": 0.052604,
+   "rejected_reward": -0.139082,
+   "grad_norm": 6.85891,
+   "lr": 1.961261695938319e-05
+  },
+  {
+   "step": 10,
+   "loss": 0.585069,
+   "acc": 0.78125,
+   "margin": 0.264705,
+   "chosen_reward": 0.027148,
+   "rejected_reward": -0.237557,
+   "grad_norm": 6.14017,
+   "lr": 1.9396926207859085e-05
+  },
+  {
+   "step": 11,
+   "loss": 0.594512,
+   "acc": 0.75,
+   "margin": 0.258223,
+   "chosen_reward": 0.036665,
+   "rejected_reward": -0.221558,
+   "grad_norm": 6.604845,
+   "lr": 1.913545457642601e-05
+  },
+  {
+   "step": 12,
+   "loss": 0.458735,
+   "acc": 0.9375,
+   "margin": 0.606805,
+   "chosen_reward": 0.039322,
+   "rejected_reward": -0.567483,
+   "grad_norm": 5.41354,
+   "lr": 1.8829475928589272e-05
+  },
+  {
+   "step": 13,
+   "loss": 0.415359,
+   "acc": 0.90625,
+   "margin": 0.74141,
+   "chosen_reward": 0.254018,
+   "rejected_reward": -0.487392,
+   "grad_norm": 4.687583,
+   "lr": 1.848048096156426e-05
+  },
+  {
+   "step": 14,
+   "loss": 0.383659,
+   "acc": 1.0,
+   "margin": 0.817234,
+   "chosen_reward": 0.157614,
+   "rejected_reward": -0.65962,
+   "grad_norm": 4.71805,
+   "lr": 1.8090169943749477e-05
+  },
+  {
+   "step": 15,
+   "loss": 0.318657,
+   "acc": 0.9375,
+   "margin": 1.113087,
+   "chosen_reward": 0.196454,
+   "rejected_reward": -0.916633,
+   "grad_norm": 3.986705,
+   "lr": 1.766044443118978e-05
+  },
+  {
+   "step": 16,
+   "loss": 0.34094,
+   "acc": 0.96875,
+   "margin": 1.039,
+   "chosen_reward": 0.27711,
+   "rejected_reward": -0.76189,
+   "grad_norm": 4.197584,
+   "lr": 1.7193398003386514e-05
+  },
+  {
+   "step": 17,
+   "loss": 0.334334,
+   "acc": 0.96875,
+   "margin": 1.066211,
+   "chosen_reward": 0.124652,
+   "rejected_reward": -0.941559,
+   "grad_norm": 4.325205,
+   "lr": 1.6691306063588583e-05
+  },
+  {
+   "step": 18,
+   "loss": 0.323259,
+   "acc": 0.96875,
+   "margin": 1.082575,
+   "chosen_reward": 0.172847,
+   "rejected_reward": -0.909728,
+   "grad_norm": 4.140156,
+   "lr": 1.6156614753256583e-05
+  },
+  {
+   "step": 19,
+   "loss": 0.431174,
+   "acc": 0.8125,
+   "margin": 0.822887,
+   "chosen_reward": -0.05593,
+   "rejected_reward": -0.878817,
+   "grad_norm": 5.475472,
+   "lr": 1.5591929034707468e-05
+  },
+  {
+   "step": 20,
+   "loss": 0.293687,
+   "acc": 0.96875,
+   "margin": 1.275376,
+   "chosen_reward": -0.000572,
+   "rejected_reward": -1.275948,
+   "grad_norm": 4.169176,
+   "lr": 1.5000000000000002e-05
+  },
+  {
+   "step": 21,
+   "loss": 0.322136,
+   "acc": 0.96875,
+   "margin": 1.180703,
+   "chosen_reward": 0.037743,
+   "rejected_reward": -1.14296,
+   "grad_norm": 4.281268,
+   "lr": 1.4383711467890776e-05
+  },
+  {
+   "step": 22,
+   "loss": 0.329307,
+   "acc": 0.875,
+   "margin": 1.210967,
+   "chosen_reward": -0.004917,
+   "rejected_reward": -1.215884,
+   "grad_norm": 4.660278,
+   "lr": 1.3746065934159123e-05
+  },
+  {
+   "step": 23,
+   "loss": 0.259914,
+   "acc": 0.96875,
+   "margin": 1.45038,
+   "chosen_reward": -0.018521,
+   "rejected_reward": -1.468901,
+   "grad_norm": 3.71319,
+   "lr": 1.3090169943749475e-05
+  },
+  {
+   "step": 24,
+   "loss": 0.182035,
+   "acc": 0.96875,
+   "margin": 1.895938,
+   "chosen_reward": 0.19051,
+   "rejected_reward": -1.705428,
+   "grad_norm": 2.914286,
+   "lr": 1.2419218955996677e-05
+  },
+  {
+   "step": 25,
+   "loss": 0.207238,
+   "acc": 0.96875,
+   "margin": 1.849139,
+   "chosen_reward": 0.221794,
+   "rejected_reward": -1.627345,
+   "grad_norm": 3.78352,
+   "lr": 1.1736481776669307e-05
+  },
+  {
+   "step": 26,
+   "loss": 0.190239,
+   "acc": 1.0,
+   "margin": 1.870828,
+   "chosen_reward": 0.306346,
+   "rejected_reward": -1.564482,
+   "grad_norm": 2.958625,
+   "lr": 1.1045284632676535e-05
+  },
+  {
+   "step": 27,
+   "loss": 0.200357,
+   "acc": 1.0,
+   "margin": 1.770969,
+   "chosen_reward": 0.093505,
+   "rejected_reward": -1.677463,
+   "grad_norm": 3.160012,
+   "lr": 1.0348994967025012e-05
+  },
+  {
+   "step": 28,
+   "loss": 0.191152,
+   "acc": 1.0,
+   "margin": 1.793275,
+   "chosen_reward": 0.26725,
+   "rejected_reward": -1.526025,
+   "grad_norm": 3.10555,
+   "lr": 9.651005032974994e-06
+  },
+  {
+   "step": 29,
+   "loss": 0.172798,
+   "acc": 1.0,
+   "margin": 2.031503,
+   "chosen_reward": 0.090775,
+   "rejected_reward": -1.940728,
+   "grad_norm": 2.770523,
+   "lr": 8.954715367323468e-06
+  },
+  {
+   "step": 30,
+   "loss": 0.188457,
+   "acc": 1.0,
+   "margin": 1.903644,
+   "chosen_reward": -0.06161,
+   "rejected_reward": -1.965254,
+   "grad_norm": 2.978315,
+   "lr": 8.263518223330698e-06
+  },
+  {
+   "step": 31,
+   "loss": 0.185044,
+   "acc": 0.96875,
+   "margin": 1.9594,
+   "chosen_reward": -0.159337,
+   "rejected_reward": -2.118738,
+   "grad_norm": 3.370403,
+   "lr": 7.580781044003324e-06
+  },
+  {
+   "step": 32,
+   "loss": 0.242865,
+   "acc": 0.9375,
+   "margin": 1.864238,
+   "chosen_reward": -0.011556,
+   "rejected_reward": -1.875794,
+   "grad_norm": 4.079752,
+   "lr": 6.909830056250527e-06
+  },
+  {
+   "step": 33,
+   "loss": 0.154044,
+   "acc": 1.0,
+   "margin": 2.208369,
+   "chosen_reward": -0.209941,
+   "rejected_reward": -2.41831,
+   "grad_norm": 2.972274,
+   "lr": 6.25393406584088e-06
+  },
+  {
+   "step": 34,
+   "loss": 0.187813,
+   "acc": 0.96875,
+   "margin": 1.972773,
+   "chosen_reward": 0.087231,
+   "rejected_reward": -1.885542,
+   "grad_norm": 3.426514,
+   "lr": 5.616288532109225e-06
+  },
+  {
+   "step": 35,
+   "loss": 0.140339,
+   "acc": 0.96875,
+   "margin": 2.381222,
+   "chosen_reward": 0.160034,
+   "rejected_reward": -2.221188,
+   "grad_norm": 2.422588,
+   "lr": 5.000000000000003e-06
+  },
+  {
+   "step": 36,
+   "loss": 0.10582,
+   "acc": 1.0,
+   "margin": 2.534179,
+   "chosen_reward": 0.041986,
+   "rejected_reward": -2.492193,
+   "grad_norm": 1.98095,
+   "lr": 4.408070965292534e-06
+  },
+  {
+   "step": 37,
+   "loss": 0.143816,
+   "acc": 1.0,
+   "margin": 2.231983,
+   "chosen_reward": 0.005627,
+   "rejected_reward": -2.226356,
+   "grad_norm": 2.488767,
+   "lr": 3.8433852467434175e-06
+  },
+  {
+   "step": 38,
+   "loss": 0.134243,
+   "acc": 1.0,
+   "margin": 2.305742,
+   "chosen_reward": 0.110561,
+   "rejected_reward": -2.195181,
+   "grad_norm": 2.442707,
+   "lr": 3.308693936411421e-06
+  },
+  {
+   "step": 39,
+   "loss": 0.119558,
+   "acc": 1.0,
+   "margin": 2.645641,
+   "chosen_reward": 0.290237,
+   "rejected_reward": -2.355404,
+   "grad_norm": 2.601461,
+   "lr": 2.8066019966134907e-06
+  },
+  {
+   "step": 40,
+   "loss": 0.138213,
+   "acc": 1.0,
+   "margin": 2.262719,
+   "chosen_reward": -0.09928,
+   "rejected_reward": -2.361999,
+   "grad_norm": 2.387672,
+   "lr": 2.339555568810221e-06
+  },
+  {
+   "step": 41,
+   "loss": 0.129506,
+   "acc": 1.0,
+   "margin": 2.402111,
+   "chosen_reward": 0.093602,
+   "rejected_reward": -2.30851,
+   "grad_norm": 2.466732,
+   "lr": 1.9098300562505266e-06
+  },
+  {
+   "step": 42,
+   "loss": 0.133295,
+   "acc": 1.0,
+   "margin": 2.394073,
+   "chosen_reward": -0.101908,
+   "rejected_reward": -2.49598,
+   "grad_norm": 2.408114,
+   "lr": 1.5195190384357405e-06
+  },
+  {
+   "step": 43,
+   "loss": 0.130623,
+   "acc": 1.0,
+   "margin": 2.313472,
+   "chosen_reward": -0.128466,
+   "rejected_reward": -2.441938,
+   "grad_norm": 2.463307,
+   "lr": 1.1705240714107301e-06
+  },
+  {
+   "step": 44,
+   "loss": 0.122376,
+   "acc": 1.0,
+   "margin": 2.405745,
+   "chosen_reward": 0.2192,
+   "rejected_reward": -2.186545,
+   "grad_norm": 2.105702,
+   "lr": 8.645454235739903e-07
+  },
+  {
+   "step": 45,
+   "loss": 0.159406,
+   "acc": 0.96875,
+   "margin": 2.240103,
+   "chosen_reward": -0.018316,
+   "rejected_reward": -2.258419,
+   "grad_norm": 3.182066,
+   "lr": 6.030737921409169e-07
+  },
+  {
+   "step": 46,
+   "loss": 0.13066,
+   "acc": 0.96875,
+   "margin": 2.49948,
+   "chosen_reward": -0.007279,
+   "rejected_reward": -2.506759,
+   "grad_norm": 2.786117,
+   "lr": 3.8738304061681107e-07
+  },
+  {
+   "step": 47,
+   "loss": 0.129803,
+   "acc": 1.0,
+   "margin": 2.44399,
+   "chosen_reward": -0.016544,
+   "rejected_reward": -2.460534,
+   "grad_norm": 2.428146,
+   "lr": 2.1852399266194312e-07
+  },
+  {
+   "step": 48,
+   "loss": 0.133281,
+   "acc": 1.0,
+   "margin": 2.208324,
+   "chosen_reward": -0.3377,
+   "rejected_reward": -2.546024,
+   "grad_norm": 2.311174,
+   "lr": 9.731931258429638e-08
+  },
+  {
+   "step": 49,
+   "loss": 0.112552,
+   "acc": 1.0,
+   "margin": 2.445127,
+   "chosen_reward": 0.130369,
+   "rejected_reward": -2.314758,
+   "grad_norm": 2.077901,
+   "lr": 2.4359497401758026e-08
+  },
+  {
+   "step": 50,
+   "loss": 0.104318,
+   "acc": 1.0,
+   "margin": 2.716144,
+   "chosen_reward": 0.109569,
+   "rejected_reward": -2.606576,
+   "grad_norm": 2.267325,
+   "lr": 0.0
+  }
+ ]
+}

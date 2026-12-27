@@ -1,0 +1,157 @@
+{
+ "item_id": "S2-H15",
+ "domain": "home_repair",
+ "request": "I have a central AC system in my house, but the thermostat is located near the main return/fan, far from my bedroom. My room stays warmer than the rest of the house, especially at night. What can I do—like adjusting vents, dampers, or adding a remote sensor—to get more consistent airflow and cooling in my bedroom without replacing the whole system?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Trane: Why Is My House Hot Upstairs and Cold Downstairs?",
+   "url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/"
+  },
+  {
+   "n": 2,
+   "title": "Lennox: What is HVAC Air Balancing?",
+   "url": "https://www.lennox.com/residential/lennox-life/consumer/hvac-air-balancing"
+  },
+  {
+   "n": 3,
+   "title": "Google Nest Help: How to change Nest Temperature Sensor settings",
+   "url": "https://support.google.com/googlehome/answer/9260554?hl=en"
+  },
+  {
+   "n": 4,
+   "title": "ecobee: SmartSensor remote occupancy and temperature sensor",
+   "url": "https://www.ecobee.com/en-us/sensors/smart-temperature-occupancy-sensor/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can understand the importance of maintaining clean air filters for proper airflow and system efficiency.",
+   "decision_examples": [
+    "counts: Recommending to change air filters every 30-90 days to maintain airflow.",
+    "does not count: Advising to replace filters only during summer without considering usage or environmental factors.",
+    "counts: Recommending to check and replace a dirty air filter.",
+    "does not count: Specifying a filter type or brand."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Change your HVAC air filter every 30-90 days year-round, not just in the summer. A dirty air filter can restrict the flow of cool air and force your HVAC system to work harder."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand how to adjust or utilize existing HVAC dampers to redirect airflow.",
+   "decision_examples": [
+    "counts: Advising to check for manual HVAC dampers and adjust them to the appropriate setting for the season.",
+    "does not count: Recommending to close vents downstairs to cool the upstairs, which can cause system strain.",
+    "counts: Advising the user to check for manual dampers in ductwork and adjust them.",
+    "does not count: Only suggesting to close supply vents."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Check for HVAC dampers. We don’t recommend closing vents downstairs to cool the upstairs. This can restrict airflow to your system, causing it to work harder, and potentially resulting in a frozen evaporator coil."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can understand how adjusting the thermostat fan setting can improve air mixing and temperature distribution.",
+   "decision_examples": [
+    "counts: Suggesting to keep the fan running continuously to mix air more evenly throughout the home.",
+    "does not count: Recommending to leave the fan on 'auto' to save energy without considering airflow benefits.",
+    "counts: Advising to switch the thermostat fan from 'auto' to 'on' to run continuously.",
+    "does not count: Only suggesting to use ceiling fans."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Adjust the fan setting on your thermostat Switch it from “auto” to “on,” in the summer so the blower fan runs constantly and creates a more even mix of air"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify and address the causes of uneven cooling to improve airflow to the bedroom.",
+   "decision_examples": [
+    "counts: Suggesting to add insulation to the attic to reduce heat transfer to the upstairs.",
+    "does not count: Recommending to replace the entire HVAC system without addressing the root cause.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Heat rises – Blame physics: hot air rises while cold air sinks. That means your upstairs typically gets hotter than your lower levels, even if your central air conditioner or heat pump is working in overdrive."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can understand the benefits of using a smart thermostat with remote sensors for automated temperature adjustments.",
+   "decision_examples": [
+    "counts: Suggesting a smart thermostat with remote sensors to optimize cooling in the bedroom.",
+    "does not count: Advising to use a basic thermostat without remote sensor capabilities."
+   ],
+   "source_url": "https://www.lennox.com/residential/lennox-life/consumer/hvac-air-balancing",
+   "span": "Paired with a Lennox Smart Thermostat , you can even adjust each zone right from your phone. The result is a home where every room feels right, not just the ones closest to the thermostat"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can understand how blocking sunlight can reduce heat gain in a room.",
+   "decision_examples": [
+    "counts: Suggesting to close blinds in the bedroom during the day.",
+    "does not count: Recommending specific window replacement."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Block the sun Close your blinds and shades to block excessive light and ultraviolet rays."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can understand that upgrading to a zoned HVAC system is a more advanced solution for independent temperature control.",
+   "decision_examples": [
+    "counts: Suggesting a zoned system to allow independent temperature control for the bedroom.",
+    "does not count: Recommending a zoned system without explaining its benefits for multi-story homes.",
+    "counts: Describing a zoned system as an upgrade that allows different temperature settings.",
+    "does not count: Presenting zoning as a simple, DIY install."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "An HVAC zoning system divides your home into multiple zones, and they are controlled by a smart thermostat and an HVAC zone controller. This allows you to set each zone to the ideal temperature (and humidity) for you"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can understand how to use fans to improve air circulation and create a cooling effect.",
+   "decision_examples": [
+    "counts: Recommending to use ceiling fans to circulate cool air and create a wind chill effect.",
+    "does not count: Advising to leave fans running when the room is unoccupied to save energy.",
+    "counts: Suggesting to use a ceiling fan in the bedroom to feel cooler.",
+    "does not count: Stating that fans lower room temperature."
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Use ceiling fans and floor fans. Your ceiling and floor fans can help circulate the cold air that may be lingering near the floor. Fans create a wind chill effect, making you feel cooler."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can understand how sealing and insulating the home can reduce heat transfer and improve cooling efficiency.",
+   "decision_examples": [
+    "counts: Advising to add extra insulation to the attic to buffer heat from the roof.",
+    "does not count: Suggesting to ignore attic insulation if the roof is well-insulated.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.trane.com/residential/en/resources/blog/help-house-hot-upstairs-cold-downstairs/",
+   "span": "Insulation plays a crucial role in keeping your home comfortable and energy efficient (it can help lower your energy bills). Try adding extra insulation to"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can understand that professional air balancing services can adjust dampers and registers for consistent room temperatures.",
+   "decision_examples": [
+    "counts: Mentioning that an HVAC technician can test and adjust dampers to balance airflow.",
+    "does not count: Describing DIY air balancing with specialized tools.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.lennox.com/residential/lennox-life/consumer/hvac-air-balancing",
+   "span": "From there, they adjust dampers and registers to equalize airflow throughout your home."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

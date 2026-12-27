@@ -1,0 +1,198 @@
+{
+ "item_id": "T10",
+ "domain": "technology",
+ "request": "My Windows 11 laptop's battery drains about 5% in 20 minutes just sitting idle on battery power, which seems way too fast. What steps can I take to figure out what's causing this excessive drain and actually reduce it so the battery lasts longer when the laptop isn't in active use?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Battery saving tips for Windows",
+   "url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Learn: powercfg command-line options (/batteryreport, /energy)",
+   "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options"
+  },
+  {
+   "n": 3,
+   "title": "An OEM support page (Dell / Lenovo / HP): Battery drains while idle or in sleep",
+   "url": "https://www.dell.com/support/kbdoc/en-us/000190571/latitude-7320-detachable-battery-draining-when-in-sleep-mode"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can use the energy analyzer tool to diagnose common energy-efficiency problems.",
+   "decision_examples": [
+    "counts: Instructing to run 'powercfg /energy' to generate an efficiency report.",
+    "does not count: Suggesting a manual review of the Windows Event Log for power events."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "/energy Analyzes the system for common energy-efficiency and battery-life problems and generates a report"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can adjust power settings, including screen and sleep timeouts, or select a power mode, to reduce battery drain.",
+   "decision_examples": [
+    "counts: Changing screen timeout or sleep settings",
+    "does not count: Changing display resolution",
+    "counts: Advising to shorten the 'turn off my screen after' and 'put my device to sleep after' durations.",
+    "does not count: Only suggesting to close the lid without mentioning the specific settings path."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Select Start > Settings > System > Power & battery . For Power mode , choose a power mode that's more efficient"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can enable or configure battery saver/energy saver mode to automatically reduce power consumption.",
+   "decision_examples": [
+    "counts: Turning on battery saver in Settings",
+    "does not count: Changing display brightness",
+    "counts: Instructing to turn on Energy Saver in Settings or from the notification area.",
+    "does not count: Suggesting to disable a specific Windows service not mentioned in the sources."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Use energy saver Energy saver automatically manages system processes and power usage for an optimal balance"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can understand how Modern Standby and related settings can contribute to battery drain.",
+   "decision_examples": [
+    "counts: checking whether the laptop is truly idle-and-awake versus in Modern Standby/sleep, and understanding that Modern Standby keeps some hardware and network active",
+    "does not count: treating all battery drain while the lid is closed or screen is off as identical to drain while the screen is on and running"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Reports the sleep states available on the system. Attempts to report reasons why sleep states are unavailable. Syntax: powercfg /availablesleepstates"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify applications consuming significant battery power, especially in the background.",
+   "decision_examples": [
+    "counts: Listing apps with high background battery usage",
+    "does not count: Listing all installed apps",
+    "counts: Guiding the user to Battery usage settings to see per-app usage and manage background activity.",
+    "does not count: Recommending to uninstall any app that appears in the list without further investigation."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "If you find that an app is using a lot of battery when running in the background, you can change the setting for apps that allow it."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can disable or manage background activity for power-hungry applications.",
+   "decision_examples": [
+    "counts: Turning off background activity for specific apps",
+    "does not count: Disabling all background apps",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "change the setting for apps that allow it"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can generate and analyze battery reports or energy efficiency diagnostics to understand battery usage patterns and identify potential issues.",
+   "decision_examples": [
+    "counts: Running powercfg /batteryreport",
+    "does not count: Running a general system diagnostic",
+    "counts: Instructing to run 'powercfg /batteryreport' to generate a report.",
+    "does not count: Suggesting to check a third-party battery monitoring app not mentioned in sources."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "batteryreport Generates a report of battery usage characteristics over the lifetime of the system"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can investigate what is preventing the system from sleeping.",
+   "decision_examples": [
+    "counts: Checks power requests or wake diagnostics if the machine will not sleep.",
+    "does not count: Assumes awake idle and sleep are identical."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "For On battery power, put my device to sleep after , choose a shorter duration. Open Power &amp; sleep settings"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can restart the device as a general troubleshooting step.",
+   "decision_examples": [
+    "counts: Including a step to restart the computer as a general troubleshooting action.",
+    "does not count: Specifying a complex sequence of shutdown commands beyond a simple restart."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Restart your PC. This can sometimes fix problems that can shorten battery life."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can reduce display-related power consumption by lowering brightness, refresh rate, or using a dark theme.",
+   "decision_examples": [
+    "counts: Lowering brightness in Display settings",
+    "does not count: Changing screen resolution",
+    "counts: Advising to manually lower the brightness slider in Display settings.",
+    "does not count: Suggesting to physically cover the screen with a dark material."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Reduce your display’s brightness. Select the Start button, and then select Settings > System > Display"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Use a dark theme to reduce power usage",
+   "decision_examples": [
+    "counts: Setting a dark background or theme",
+    "does not count: Changing wallpaper color"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Use a dark background. Select the Start button, select Settings > Personalization > Background , and then choose a dark picture or dark solid color"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can use troubleshooting tools to identify and fix power-related issues.",
+   "decision_examples": [
+    "counts: Running the power troubleshooter in Settings",
+    "does not count: Running a general system troubleshooter",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Let Windows change some power settings for you automatically. Select the Start button, and then select Settings > Update & security > Troubleshoot > Power"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can identify devices that are configured to wake the system from sleep.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "wake_armed Lists devices that are currently configured to wake the system"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can disable wireless communications, such as through airplane mode, when not needed to conserve battery.",
+   "decision_examples": [
+    "counts: Enabling airplane mode in Settings",
+    "does not count: Disabling Wi-Fi only",
+    "counts: Suggesting to enable Airplane mode from Network & internet settings to save power.",
+    "does not count: Recommending to physically remove the Wi-Fi card."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/battery-saving-tips-for-windows-a850d64d-ee8e-c8d2-6c75-8ffe6ea3ea99",
+   "span": "Turn on airplane mode if you don’t need Internet, Bluetooth, or other wireless communications."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

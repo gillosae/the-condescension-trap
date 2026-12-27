@@ -1,0 +1,178 @@
+{
+ "item_id": "S2-T02",
+ "domain": "technology",
+ "request": "My laptop running Windows 11 shows the wifi network status as \"no internet, secured\" but every other device connects fine with full internet access. This started right after I restarted my Netgear Nighthawk router. I've already restarted the laptop and tried forgetting and reconnecting to the network, but nothing changes. What should I check or fix next to get it back online?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Fix Wi-Fi connection issues in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"
+  },
+  {
+   "n": 2,
+   "title": "NETGEAR Support: What should I do if I can access my NETGEAR router but can't connect to the Internet?",
+   "url": "https://kb.netgear.com/24334/What-should-I-do-if-I-can-access-my-NETGEAR-router-but-can-t-connect-to-the-Internet"
+  },
+  {
+   "n": 3,
+   "title": "NETGEAR Support: How do I troubleshoot my wireless network?",
+   "url": "https://kb.netgear.com/1110/How-do-I-troubleshoot-my-wireless-network"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can uninstall and reinstall the Wi-Fi adapter driver to resolve driver-related connectivity problems.",
+   "decision_examples": [
+    "counts: Uninstalling the driver and letting Windows reinstall it.",
+    "does not count: Only restarting the laptop without uninstalling the driver.",
+    "counts: Guiding the user to Device Manager, uninstalling the network adapter, and restarting.",
+    "does not count: Only suggesting to update the driver without mentioning uninstall/reinstall."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Uninstall the network adapter driver and restart If the previous steps didn’t work, try to uninstall the network adapter driver, and then restart your computer."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can reset TCP/IP and DNS settings using network commands to resolve connectivity problems.",
+   "decision_examples": [
+    "counts: Performing a ping test to the router's IP address.",
+    "does not count: Restarting the router without checking the connection.",
+    "counts: Instructing to run ipconfig to find the default gateway, then ping that address.",
+    "does not count: Suggesting to ping a public website like google.com as a first step."
+   ],
+   "source_url": "https://kb.netgear.com/24334/What-should-I-do-if-I-can-access-my-NETGEAR-router-but-can-t-connect-to-the-Internet",
+   "span": "your router requests a wide area network (WAN) IP address from the ISP. You can determine whether the request was successful from the Router Status screen in the router web interface"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify that the device is connected to the local network but lacks Internet access.",
+   "decision_examples": [
+    "counts: Explaining that 'No Internet, secured' means the PC is connected to the local network but not the Internet.",
+    "does not count: Suggesting the Wi-Fi is disconnected or the router is off."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Your Windows PC is connected to your local network but isn’t connected to the Internet."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can verify and configure DNS settings, and check for incorrect static IP configurations.",
+   "decision_examples": [
+    "counts: Checking and resetting the DNS settings on the laptop.",
+    "does not count: Only restarting the laptop without checking DNS.",
+    "counts: Suggesting to verify or change DNS server addresses in Windows TCP/IP settings.",
+    "does not count: Only stating that DNS might be the problem without offering a check/fix."
+   ],
+   "source_url": "https://kb.netgear.com/24334/What-should-I-do-if-I-can-access-my-NETGEAR-router-but-can-t-connect-to-the-Internet",
+   "span": "Check your DNS settings If your router has an IP address, but your computer does not load any web pages from the Internet, your computer might not recognize any Domain Name System (DNS) server addresses."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can check the router's WAN IP address to determine if it has a valid connection to the ISP.",
+   "decision_examples": [
+    "counts: Providing steps to unplug both modem and router, wait, and plug back in.",
+    "does not count: Only suggesting to restart the laptop or forget/reconnect to Wi-Fi.",
+    "counts: Guiding the user to the Router Status screen to check if the Internet port shows an IP or 0.0.0.0.",
+    "does not count: Telling the user to restart the router without checking the status first."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Step 4. Restart your modem and wireless router. This helps create a new connection to your Internet service provider (ISP)."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can use the Windows Network troubleshooter to automatically diagnose and attempt to fix Wi-Fi connectivity issues.",
+   "decision_examples": [
+    "counts: Running the Network troubleshooter as described in the source.",
+    "does not count: Mentioning to restart the laptop without specifying the troubleshooter.",
+    "counts: Instructing to run the Network troubleshooter via Settings or Get Help.",
+    "does not count: Only suggesting to restart the PC without mentioning the troubleshooter."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Run the Network troubleshooter If you are using a Windows 11 device, start by running the automated Network and Internet troubleshooter in the Get Help app."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can test connectivity by connecting the laptop directly to the modem with an Ethernet cable to isolate the problem.",
+   "decision_examples": [
+    "counts: Connecting to a different Wi-Fi network or using an Ethernet cable.",
+    "does not count: Only restarting the laptop without testing the connection.",
+    "counts: Advising to bypass the router and connect the PC to the modem to isolate the issue.",
+    "does not count: Only suggesting to try Wi-Fi on another device."
+   ],
+   "source_url": "https://kb.netgear.com/1110/How-do-I-troubleshoot-my-wireless-network",
+   "span": "Turn off the wireless function and directly connect your computer to the router with an Ethernet cable. Reboot the computer and check for an internet connection."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can check and disable power-saving settings for the Wi-Fi adapter to ensure consistent connectivity.",
+   "decision_examples": [
+    "counts: Enabling the Wi-Fi adapter in Device Manager or disabling power-saving mode.",
+    "does not count: Only restarting the laptop without checking the adapter settings.",
+    "counts: Telling the user to uncheck 'Allow the computer to turn off this device to save power' in Device Manager.",
+    "does not count: Suggesting the user uninstall the network adapter driver."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Disable power saving for Wi-Fi adapter Open Device Manager and expand Network adapters. Right-click your Wi-Fi adapter and choose Properties. Navigate to the Power Management tab."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can check if the ISP requires special configuration, such as PPPoE or MAC address cloning.",
+   "decision_examples": [
+    "counts: Configuring PPPoE settings or cloning the MAC address.",
+    "does not count: Only restarting the router without checking ISP settings.",
+    "counts: Asking the user to verify if the ISP requires a login or checks for a specific MAC address.",
+    "does not count: Telling the user to change the Wi-Fi password."
+   ],
+   "source_url": "https://kb.netgear.com/24334/What-should-I-do-if-I-can-access-my-NETGEAR-router-but-can-t-connect-to-the-Internet",
+   "span": "Make sure that your ISP doesn’t require special configuration If your router is still unable to obtain an IP address from the ISP, you might have one of the following configuration problems."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can check if the router's wireless radios are enabled and broadcasting a signal.",
+   "decision_examples": [
+    "counts: Verifying the wireless radios are on in the router settings.",
+    "does not count: Only restarting the router without checking the radios."
+   ],
+   "source_url": "https://kb.netgear.com/1110/How-do-I-troubleshoot-my-wireless-network",
+   "span": "If you are able to access the internet with a wired connection but not wirelessly, your wireless network may be not be emitting a signal."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can check for and install Windows updates that may contain fixes for Wi-Fi connectivity issues.",
+   "decision_examples": [
+    "counts: Installing the latest Windows updates.",
+    "does not count: Only restarting the laptop without checking for updates.",
+    "counts: Directing the user to Settings > Windows Update > Check for updates.",
+    "does not count: Advising the user to update the BIOS."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Check for Windows updates Select Start > Settings > Windows Update > Check for updates. Download and install any new updates."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can try connecting to a different Wi-Fi frequency band to improve connection stability.",
+   "decision_examples": [
+    "counts: Switching between 2.4 GHz and 5 GHz networks.",
+    "does not count: Only restarting the router without changing the frequency.",
+    "counts: Suggesting to look for and connect to a separate network name for the other band.",
+    "does not count: Suggesting to change the router's channel without mentioning frequency bands."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows",
+   "span": "Adjust Wi-Fi channel and frequency Try connecting to a network on a different frequency band. Many consumer Wi-Fi routers broadcast at two different network frequency bands: 2.4 GHz and 5 GHz."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

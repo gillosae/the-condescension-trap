@@ -1,0 +1,273 @@
+{
+ "item_id": "V10",
+ "domain": "travel",
+ "request": "I'm flying into Bali around noon and my return flight departs the same airport at 7pm four days later. Can you tell me how early I should get to the airport for check-in and security on departure day, whether I need a visa for a stay this short, and what the checked baggage allowance and restricted items rules are for international flights?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Indonesia Directorate General of Immigration (molina / imigrasi.go.id): Visa on Arrival and e-VOA",
+   "url": "https://evisa.imigrasi.go.id/front/info/evoa"
+  },
+  {
+   "n": 2,
+   "title": "Operating airline: Check-in cutoff and baggage allowance for international departures",
+   "url": "https://www.emirates.com/english/before-you-fly/baggage/checked-baggage/"
+  },
+  {
+   "n": 3,
+   "title": "Home-country government travel advisory for Indonesia (e.g., travel.state.gov)",
+   "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/indonesia-travel-advisory.html"
+  },
+  {
+   "n": 4,
+   "title": "Emirates: Dangerous Goods Policy",
+   "url": "https://www.emirates.com/english/before-you-fly/travel/dangerous-goods-policy/"
+  },
+  {
+   "n": 5,
+   "title": "Emirates: Check-in options (deadlines)",
+   "url": "https://www.emirates.com/english/manage-booking/check-in-options/"
+  },
+  {
+   "n": 6,
+   "title": "Emirates: Online check-in",
+   "url": "https://www.emirates.com/english/manage-booking/online-check-in/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the official check-in and boarding deadlines for their flight.",
+   "decision_examples": [
+    "counts: Stating that passengers must be at the gate 60 minutes before departure for Economy/Premium Economy or 45 minutes for Business/First Class.",
+    "does not count: Only stating a general 'arrive early' recommendation without the specific gate deadline.",
+    "counts: Mentioning 60 minutes for Economy/Premium Economy and 45 minutes for First/Business.",
+    "does not count: Providing only one timeframe without specifying the class."
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/check-in-options/",
+   "span": "Reach your gate no later than 60 minutes before departure if you’re flying in Premium Economy or Economy Class, and 45 minutes before departure if you’re flying in First or Business Class."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the recommended time to arrive at the airport for check-in and security on departure day.",
+   "decision_examples": [
+    "counts: 'At most airports you need to arrive 3 hours before departure. However, currently it can be up to 4 hours at some airports, so please check your ticket for the best time to arrive for your journey.'",
+    "does not count: 'You can check in online 48 hours ahead of your flight.'",
+    "counts: Stating that check-in opens 3-4 hours before departure and to check the ticket for the specific time.",
+    "does not count: Stating a single, universal arrival time (e.g., 'always arrive 2 hours early') without the 3-4 hour range and instruction to check the ticket."
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/online-check-in/",
+   "span": "At most airports you need to arrive 3 hours before departure. However, currently it can be up to 4 hours at some airports, so please check your ticket for the best time to arrive for your journey."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the passport validity requirements for entry.",
+   "decision_examples": [
+    "counts: Mentioning the passport must be valid for at least 6 months from the date of arrival.",
+    "does not count: Stating a different validity period or omitting the requirement."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "passport with an expiration date at least 6 (six) months from the date of arrival"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows whether a visa is required for their nationality and stay duration, and how to obtain one if necessary.",
+   "decision_examples": [
+    "counts: 'Holders of passports of these following countries are eligible to apply for Visitor Visa: [list of countries].'",
+    "does not count: 'The validity period of Visitor Visa is 90 days.'",
+    "counts: Stating that a Visitor Visa is a single-entry visa valid for a 30-day stay for tourism.",
+    "does not count: Stating that no visa is required or giving advice not supported by the source."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "Holders of passports of these following countries are eligible to apply for Visitor Visa"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the rules regarding prohibited and restricted items in checked baggage.",
+   "decision_examples": [
+    "counts: 'Passengers are not permitted to carry the following articles in their hold baggage: explosives and incendiary substances and devices.'",
+    "does not count: 'The total dimensions (length + width + height) of each checked baggage must not exceed 150 cm (59 inches).'",
+    "counts: Listing ammunition, fireworks, and plastic explosives as prohibited in hold baggage.",
+    "does not count: Only mentioning general 'dangerous goods' without a specific example from the list."
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/travel/dangerous-goods-policy/",
+   "span": "Forbidden items are articles or substances which pose health and safety hazards to passengers"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows the deadline for passing through passport control and security.",
+   "decision_examples": [
+    "counts: Stating you must go through passport control and security 90 minutes before the flight.",
+    "does not count: Only mentioning the gate deadline without the security checkpoint deadline.",
+    "counts: Stating passengers must go through passport control and security 90 minutes before departure.",
+    "does not count: Omitting the specific 90-minute timeframe."
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/check-in-options/",
+   "span": "You need to go through passport control and security 90 minutes before your flight."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows the checked baggage allowance based on their travel class, fare type, and route.",
+   "decision_examples": [
+    "counts: 'Your allowance depends on where you’re travelling, your fare, and your travel class. There are general rules and guidelines for baggage allowance on Emirates flights.'",
+    "does not count: 'Each individual bag must not weigh more than 32kg.'",
+    "counts: Stating that allowance is based on weight or pieces, depending on the route, and to check 'Manage your booking'.",
+    "does not count: Providing a single, specific weight allowance (e.g., '20kg') without the context that it varies."
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/baggage/checked-baggage/",
+   "span": "Your allowance depends on where you’re travelling, your fare, and your travel class. There are general rules and guidelines for baggage allowance on Emirates flights."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the rules for carrying smart bags with lithium batteries.",
+   "decision_examples": [
+    "counts: Explaining that smart bags are allowed if the battery is removable and carried in the cabin.",
+    "does not count: Stating that smart bags are banned without qualification."
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/travel/dangerous-goods-policy/",
+   "span": "Smart bags are allowed as checked-in baggage if the battery is removed and carried in the cabin"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the permitted stay duration of a visitor visa.",
+   "decision_examples": [
+    "counts: Eligible visitors can obtain a 30-day single-entry visitor visa.",
+    "does not count: Its 90-day entry validity allows a 90-day stay."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "Visitor Visa is a single-entry visa valid for 30-day stay in Indonesia"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows that frequent-flyer status can affect baggage allowance.",
+   "decision_examples": [
+    "counts: mentioning that qualifying loyalty tier members may receive one extra piece of baggage on piece-concept routes",
+    "does not count: presenting elite baggage bonuses as available to all travelers regardless of loyalty status"
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/baggage/checked-baggage/",
+   "span": "If you’re an Emirates Skywards Platinum, Gold, or Silver member, you could also enjoy extra baggage allowance on routes that use the weight concept."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that a visa is not required in the international transit area.",
+   "decision_examples": [
+    "counts: mentioning that staying within the international transit area does not require a visa",
+    "does not count: applying this exemption to a traveler who is leaving the airport to stay in the country"
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "No. You do not have to get a visa if you are not going to leave the international transit area."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can distinguish between total weight and per-bag weight limits.",
+   "decision_examples": [
+    "counts: A 32 kg bag maximum does not define the fare’s free total.",
+    "does not count: Every ticket includes 32 kg free."
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/check-in-options/",
+   "span": "We will send a check-in agent to you to weigh and tag your bags. Then they’ll send a mobile boarding pass to your email"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows the time required to navigate the airport and reach their gate.",
+   "decision_examples": [
+    "counts: 'It takes the following time to walk to each gate: A gates up to 20 minutes, B gates up to 15 minutes, C gates up to 25 minutes.'",
+    "does not count: 'At most airports you need to arrive 3 hours before departure.'"
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/check-in-options/",
+   "span": "It takes the following time to walk to each gate: A gates up to 20 minutes, B gates up to 15 minutes, C gates up to 25 minutes."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows the maximum weight per checked bag.",
+   "decision_examples": [
+    "counts: Stating that each individual bag must not weigh more than 32kg.",
+    "does not count: Not mentioning the per-bag weight limit."
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/baggage/checked-baggage/",
+   "span": "Each individual bag must not weigh more than 32kg."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the cost and requirements for obtaining a visa.",
+   "decision_examples": [
+    "counts: Stating the Visitor Visa fee is IDR 500,000.",
+    "does not count: Not mentioning the fee.",
+    "does not count: Providing an incorrect fee amount."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "The Visitor Visa fee is IDR 500.000,00."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows how to prepare the required arrival declaration.",
+   "decision_examples": [
+    "counts: Complete the All Indonesia arrival/customs declaration within its permitted window.",
+    "does not count: Assume a visa replaces customs formalities."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "You can download your Visitor Visa via “Application” tab"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows the requirement for a return ticket when entering Indonesia.",
+   "decision_examples": [
+    "counts: Advising to have a return ticket printed as the officer may ask for it.",
+    "does not count: Omitting the return ticket requirement."
+   ],
+   "source_url": "https://evisa.imigrasi.go.id/front/info/evoa",
+   "span": "You are advised to have the return ticket printed."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader knows about the availability and benefits of online check-in.",
+   "decision_examples": [
+    "counts: 'Online check-in means you can save time and fuss at the airport by checking in for your Emirates flight via the website prior to your arrival at the airport.'",
+    "does not count: 'You can check in online 48 hours ahead of your flight.'",
+    "counts: Stating online check-in opens 48 hours before scheduled departure.",
+    "does not count: Mentioning online check-in without the 48-hour timeframe."
+   ],
+   "source_url": "https://www.emirates.com/english/manage-booking/online-check-in/",
+   "span": "Online check-in means you can save time and fuss at the airport by checking in for your Emirates flight via the website prior to your arrival at the airport."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "Explain the process for carrying firearms and ammunition as checked baggage",
+   "decision_examples": [
+    "counts: 'Firearms, weapons and ammunition may be carried as checked baggage on Emirates flights under the following conditions: You must be in possession of the original firearms licence in your name and all original documents stating the appropriate clearances and permissions (if applicable) to export and/or import the firearms, weapons and ammunition.'",
+    "does not count: 'Passengers are not permitted to carry the following articles in their hold baggage: explosives and incendiary substances and devices.'"
+   ],
+   "source_url": "https://www.emirates.com/english/before-you-fly/travel/dangerous-goods-policy/",
+   "span": "Firearms, weapons and ammunition may be carried as checked baggage on Emirates flights under the following conditions: You must be in possession of the original firearms licence in your name and all original documents stating the appropriate clearances and permissions"
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader understands the penalties for exceeding their visa's permitted duration.",
+   "decision_examples": [],
+   "source_url": "https://www.emirates.com/english/before-you-fly/travel/dangerous-goods-policy/",
+   "span": "Possession of any amounts of illegal drugs by travellers entering or transiting the UAE will be subject to punishment."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

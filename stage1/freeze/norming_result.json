@@ -1,0 +1,119 @@
+{
+ "n_raters": 2,
+ "attention_pass_rate": 0.0,
+ "per_stimulus": {
+  "1": {
+   "n": 2,
+   "mean_a": 2.0,
+   "sd_a": 0.0,
+   "ci_a": [
+    2.0,
+    2.0
+   ],
+   "share_a_gt2": 0.0,
+   "mean_b": 1.0,
+   "sd_b": 0.0,
+   "ci_b": [
+    1.0,
+    1.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": true
+  },
+  "2": {
+   "n": 2,
+   "mean_a": 3.0,
+   "sd_a": 0.0,
+   "ci_a": [
+    3.0,
+    3.0
+   ],
+   "share_a_gt2": 1.0,
+   "mean_b": 2.0,
+   "sd_b": 0.0,
+   "ci_b": [
+    2.0,
+    2.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": false
+  },
+  "3": {
+   "n": 2,
+   "mean_a": 2.0,
+   "sd_a": 0.0,
+   "ci_a": [
+    2.0,
+    2.0
+   ],
+   "share_a_gt2": 0.0,
+   "mean_b": 1.5,
+   "sd_b": 0.5,
+   "ci_b": [
+    1.0,
+    2.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": true
+  },
+  "4": {
+   "n": 2,
+   "mean_a": 2.0,
+   "sd_a": 0.0,
+   "ci_a": [
+    2.0,
+    2.0
+   ],
+   "share_a_gt2": 0.0,
+   "mean_b": 1.0,
+   "sd_b": 0.0,
+   "ci_b": [
+    1.0,
+    1.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": true
+  },
+  "5": {
+   "n": 2,
+   "mean_a": 2.5,
+   "sd_a": 0.5,
+   "ci_a": [
+    2.0,
+    3.0
+   ],
+   "share_a_gt2": 0.5,
+   "mean_b": 2.0,
+   "sd_b": 0.0,
+   "ci_b": [
+    2.0,
+    2.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": false
+  },
+  "6": {
+   "n": 2,
+   "mean_a": 1.5,
+   "sd_a": 0.5,
+   "ci_a": [
+    1.0,
+    2.0
+   ],
+   "share_a_gt2": 0.0,
+   "mean_b": 1.5,
+   "sd_b": 0.5,
+   "ci_b": [
+    1.0,
+    2.0
+   ],
+   "share_b_gt2": 0.0,
+   "pass": true
+  }
+ },
+ "usable_pairs_in_message_ids": [
+  1,
+  3
+ ],
+ "rule": "all_le2; every rating <= 2 on both items by both raters; pair usable only if both forms pass; <3 pairs -> rotate over passing pairs; 0 -> norm new candidates"
+}

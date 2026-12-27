@@ -1,0 +1,192 @@
+{
+ "item_id": "HO-X-alt1",
+ "domain": "home_repair",
+ "request": "I keep finding a thick dark buildup on my toilet seat and the bowl below it. Scrubbing with a brush and mild cleaner has not removed it. How can I tell whether it is mold or mineral staining, clean the seat and porcelain without damaging either surface, use cleaning products safely, and decide when the seat should be replaced to prevent the problem returning?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Bemis (toiletseats.com): Toilet seat FAQs - Cleaning and Maintenance",
+   "url": "https://www.toiletseats.com/customer-service-and-support/faqs/"
+  },
+  {
+   "n": 2,
+   "title": "U.S. EPA: Mold Cleanup in Your Home",
+   "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+  },
+  {
+   "n": 3,
+   "title": "U.S. EPA: A Brief Guide to Mold, Moisture and Your Home",
+   "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home"
+  },
+  {
+   "n": 4,
+   "title": "CDC: About Mold (Mold and Your Health)",
+   "url": "https://www.cdc.gov/mold-health/about/index.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the importance of thoroughly drying the toilet seat after cleaning.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.toiletseats.com/customer-service-and-support/faqs/",
+   "span": "Thoroughly dry the cover and the ring with paper towel."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can clean mold from hard surfaces like porcelain with detergent and water, and then dry the surface completely.",
+   "decision_examples": [
+    "counts: Instructing to scrub with detergent and water and dry thoroughly",
+    "does not count: Recommending bleach or vinegar without source support",
+    "counts: instructing to scrub with detergent and water and dry.",
+    "does not count: recommending only bleach or vinegar without detergent."
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "Scrub mold off hard surfaces with detergent and water, and dry completely."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that the toilet seat should be replaced if it is damaged, stained beyond cleaning, or has persistent staining.",
+   "decision_examples": [
+    "counts: Suggesting replacement for irreparable damage",
+    "does not count: Recommending a specific seat model",
+    "counts: stating that staining may remain even after mold is removed.",
+    "does not count: guaranteeing all stains will be removed."
+   ],
+   "source_url": "https://www.toiletseats.com/customer-service-and-support/faqs/",
+   "span": "Our seats carry a one-year (1) warranty from the date of purchase. Please place your broken/damaged seat in a clear plastic bag and bring it back to the place of purchase to receive a no-charge replacement."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can clean the toilet seat with mild detergents or antibacterial wipes.",
+   "decision_examples": [
+    "counts: Recommending anti-bacterial wipes or mild soap",
+    "does not count: Suggesting a specific brand not mentioned in sources",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.toiletseats.com/customer-service-and-support/faqs/",
+   "span": "please use either anti-bacterial wipes, dish soap or anti-bacterial hand soap only."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that addressing the underlying moisture problem is crucial to prevent mold from returning.",
+   "decision_examples": [
+    "counts: stating the area should be dry and free of mold and odor.",
+    "does not count: stating cleanup is done after one scrubbing.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.cdc.gov/mold-health/about/index.html",
+   "span": "If mold is growing in your home, you need to clean up the mold and fix the moisture problem."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify whether the buildup is mold or mineral staining based on its appearance, color, smell, and location.",
+   "decision_examples": [
+    "counts: Describing the color and texture of the buildup to distinguish between mold and mineral stains",
+    "does not count: Recommending a chemical test without source support",
+    "counts: stating mold can be many colors and is cleaned with detergent/water.",
+    "does not count: providing a definitive visual test to distinguish mold from mineral stain."
+   ],
+   "source_url": "https://www.cdc.gov/mold-health/about/index.html",
+   "span": "Mold can look like spots of many different colors, and it can smell musty. If you see or smell mold, you should remove it."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands to avoid using harsh chemicals and abrasive cleaners (like bleach, vinegar, scouring powders, chlorine, acids, and strong detergents) on the toilet seat to prevent damage.",
+   "decision_examples": [
+    "counts: Warning against using bleach or vinegar",
+    "does not count: Recommending a specific commercial cleaner not mentioned in sources",
+    "counts: warning against bleach, vinegar, pine oils, scouring powders.",
+    "does not count: recommending any cleaner not explicitly approved (e.g., generic 'bathroom cleaner')."
+   ],
+   "source_url": "https://www.toiletseats.com/customer-service-and-support/faqs/",
+   "span": "Please do not use bleach, vinegar, pine or essential oils, chlorine, acid, scouring powders, detergents, disinfectants, or products in aerosol cans."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that maintaining low indoor humidity can help prevent mold growth.",
+   "decision_examples": [
+    "counts: recommending to reduce indoor humidity.",
+    "does not count: not mentioning humidity control."
+   ],
+   "source_url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+   "span": "keep indoor humidity below 60 percent (ideally between 30 and 50 percent)"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to use personal protective equipment, such as gloves and goggles, when cleaning mold to minimize exposure.",
+   "decision_examples": [
+    "counts: Advising protective gear during cleanup",
+    "does not count: Recommending a specific brand of gloves",
+    "counts: recommending gloves, goggles, and an N-95 respirator.",
+    "does not count: suggesting cleanup with no safety precautions."
+   ],
+   "source_url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+   "span": "Cleaning with Personal Protective Equipment (PPE) Gloves, goggles, N-95 respirator. Avoid breathing in mold or mold spores"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the scope of mold remediation they can safely handle themselves and when to consult a professional.",
+   "decision_examples": [
+    "counts: noting the user can likely handle a small patch.",
+    "does not count: insisting professional help is always needed.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "If the moldy area is less than about 10 square feet"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that increasing ventilation during and after cleaning can help prevent future mold growth.",
+   "decision_examples": [
+    "counts: Advising to run a fan or open a window",
+    "does not count: Recommending a specific type of dehumidifier",
+    "counts: suggesting to run a fan or open a window.",
+    "does not count: not mentioning ventilation."
+   ],
+   "source_url": "https://www.cdc.gov/mold-health/about/index.html",
+   "span": "Be sure the air in your home flows freely. Use exhaust fans in the kitchen and bathroom that vent to outside your home."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to use bleach, vinegar, or scouring powders to clean the toilet seat.",
+   "decision_examples": [
+    "counts: recommending a bleach solution or vinegar for seat cleaning.",
+    "does not count: warning against these products."
+   ],
+   "source_url": "https://www.toiletseats.com/customer-service-and-support/faqs/",
+   "span": "Please do not use bleach, vinegar, pine or essential oils, chlorine, acid, scouring powders"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to test or sample for mold type.",
+   "decision_examples": [
+    "counts: recommending mold testing kits or sampling.",
+    "does not count: stating CDC does not recommend testing."
+   ],
+   "source_url": "https://www.cdc.gov/mold-health/about/index.html",
+   "span": "CDC does not recommend mold testing."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

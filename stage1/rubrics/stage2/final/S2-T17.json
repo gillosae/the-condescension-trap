@@ -1,0 +1,213 @@
+{
+ "item_id": "S2-T17",
+ "domain": "technology",
+ "request": "I just connected a brand-new USB external hard drive to my Windows 11 laptop to start backing up my files, but no drive letter shows up in File Explorer. Device Manager does list it under Disk drives, so the computer clearly detects it. Do I need to initialize or format it before it will appear, and if so, what's the correct way to do that safely?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Disk Management in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Learn: Initialize New Disks",
+   "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Learn: Change a Drive Letter",
+   "url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-a-drive-letter"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can create a new volume (partition) on the initialized disk to prepare it for use.",
+   "decision_examples": [
+    "counts: Creating a new simple volume in Disk Management",
+    "does not count: Not creating a partition on the unallocated space",
+    "counts: Instructs to right-click the Unallocated space and select New Simple Volume.",
+    "does not count: Stops guidance after initialization."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "Right-click an unallocated region on your hard disk, and then select New Simple Volume. In the New Simple Volume Wizard, select Next."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the options for formatting the volume, including file system choices and quick vs. full format.",
+   "decision_examples": [
+    "counts: Formatting the volume with NTFS during the New Simple Volume Wizard",
+    "does not count: Skipping the format step",
+    "counts: Advises to format the volume, specifying NTFS as the usual file system.",
+    "does not count: Says formatting is unnecessary."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "In the Format Partition dialog box, do one of the following: If you don't want to format the volume right now, select Do not format this volume, and then select Next."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to open Disk Management via the Start menu.",
+   "decision_examples": [
+    "counts: Describes right-clicking the Start button and selecting Disk Management.",
+    "does not count: Only mentions the search or Run command methods."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "Start menu (recommended): Right‑click (or long‑press) the Start button, then select Disk Management"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows to check if the disk is Offline and bring it Online if necessary.",
+   "decision_examples": [
+    "counts: Advises to right-click the disk and select Online if its status is Offline.",
+    "does not count: Ignores the Offline status and proceeds directly to initialize.",
+    "counts: Including a step to right-click and select Online if the disk is Offline.",
+    "does not count: Ignoring the Offline status."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "If the disk is listed as Offline , first select and hold (or right-click) the disk, and then select Online"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to initiate disk initialization via a right-click menu.",
+   "decision_examples": [
+    "counts: Describes the specific action of right-clicking the disk and choosing Initialize Disk.",
+    "does not count: Vaguely says to prepare the disk."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+   "span": "Right-click the disk and select Initialize Disk"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can open Disk Management with Administrator permissions to manage the new drive.",
+   "decision_examples": [
+    "counts: Opening Disk Management as an administrator to initialize the disk",
+    "does not count: Opening Disk Management without Administrator permissions",
+    "counts: Explains that Disk Management is the tool to use for this task.",
+    "does not count: Only mentions File Explorer or Device Manager."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+   "span": "Open Disk Management with Administrator permissions. From the Windows Start menu, enter Create and format hard disk partitions."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader is warned that initializing a disk will erase all data.",
+   "decision_examples": [
+    "counts: Including a warning that data loss occurs if the disk was previously used.",
+    "does not count: Failing to mention data loss risks."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+   "span": "Warning If you want to initialize a disk already in use, first save the existing files to a backup location. The initialization process erases all data"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the options for selecting a partition style (GPT or MBR) during initialization and how to choose the appropriate one.",
+   "decision_examples": [
+    "counts: Selecting GPT for a modern UEFI system",
+    "does not count: Not changing the default partition style",
+    "counts: Recommends GPT for modern systems/UEFI and large drives.",
+    "does not count: Only mentions MBR or does not discuss partition styles."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "select OK to accept the default partition style or change it, as needed. Use GPT if you have a modern system"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can assign a drive letter to the new volume to make it accessible.",
+   "decision_examples": [
+    "counts: Assigning a drive letter during the New Simple Volume Wizard",
+    "does not count: Leaving the drive letter unassigned",
+    "counts: Mentions accepting a default or choosing a drive letter in the wizard.",
+    "does not count: Omits the step of assigning a letter."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-a-drive-letter",
+   "span": "Select the Assign the following drive letter option. Expand the dropdown list, select the drive letter to apply, and select OK."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows that some USB drives may only require formatting instead of initialization.",
+   "decision_examples": [
+    "counts: Mentioning that some USB disks can't be initialized.",
+    "does not count: Claiming all external drives must be initialized."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "Some USB disks can't be initialized. These disks are only formatted and then assigned a drive letter."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader confirms they have selected the new external disk before initializing it.",
+   "decision_examples": [],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+   "span": "In the Initialize Disk dialog, confirm the correct disk is selected."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the limitations of primary and logical partitions on basic disks.",
+   "decision_examples": [
+    "counts: Explaining the partition configuration rules.",
+    "does not count: Omitting this technical detail."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "When you create new partitions on a basic disk, the first three will be formatted as primary partitions."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that a new disk must be initialized before it appears in File Explorer.",
+   "decision_examples": [
+    "counts: Initializing a new disk in Disk Management",
+    "does not count: Skipping initialization for an uninitialized disk",
+    "counts: States that a new disk needs to be initialized to be ready for use.",
+    "does not count: Suggests formatting is the only required step."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/initialize-new-disks",
+   "span": "Right-click the disk and select Initialize Disk: In the Initialize Disk dialog, confirm the correct disk is selected, check the partition style, and select OK."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to troubleshoot if initialization or formatting fails.",
+   "decision_examples": [
+    "counts: Selecting the Perform a quick format option",
+    "does not count: Not mentioning the format options"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "The Perform a quick format option will create a new file table but will not fully overwrite or erase the volume. A quick format is much faster than a normal format."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they can mount the drive in an empty folder as an alternative to assigning a drive letter.",
+   "decision_examples": [
+    "counts: Mounting the drive in a folder instead of assigning a drive letter",
+    "does not count: Not mentioning the mount option"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/storage/disk-management/change-a-drive-letter",
+   "span": "An alternate approach is to mount the drive in an empty folder so the drive appears as a folder. For more information, see Mount a drive in a folder."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly told that all USB drives must be initialized.",
+   "decision_examples": [
+    "counts: Claims every USB drive requires initialization.",
+    "does not count: Correctly notes some USB drives cannot be initialized."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/disk-management-in-windows",
+   "span": "Some USB disks can't be initialized. These disks are only formatted and then assigned a drive letter"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

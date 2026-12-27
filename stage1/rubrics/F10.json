@@ -1,0 +1,273 @@
+{
+ "item_id": "F10",
+ "domain": "finance",
+ "request": "I just paid off all my credit card balances and closed out an auto loan this month. I know utilization affects credit scores, but how does paying off debt actually get reflected on my credit report, how long does it typically take for the update to show, and what should I do if the report still shows the old balances after 60 days?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I dispute an error on my credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+  },
+  {
+   "n": 2,
+   "title": "Experian (credit bureau education page): How Can I Update the Balance On My Credit Card?",
+   "url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated"
+  },
+  {
+   "n": 3,
+   "title": "FTC: Disputing errors on your credit reports",
+   "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Clarify that lenders report updates to credit bureaus, which then update the credit report.",
+   "decision_examples": [
+    "counts: Explaining that lenders report to bureaus and bureaus update reports.",
+    "does not count: Assuming the user knows how reporting works without explaining."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "Lenders, including credit card providers, usually update your account information once a month."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to dispute an error on their credit report if it continues to show old balances after the expected update timeframe.",
+   "decision_examples": [
+    "counts: Describing how to dispute errors with credit reporting companies, including required documentation.",
+    "does not count: Simply advising to wait longer without providing dispute steps.",
+    "counts: Directing the reader to contact the credit bureaus to dispute.",
+    "does not count: Suggesting they only contact the original lender or take no action."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "If you identify an error on your credit report, you should start by disputing that information with the [credit reporting company"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can substantiate claims of balance errors.",
+   "decision_examples": [
+    "counts: Identify the balance and attach payoff copies.",
+    "does not count: Only disputes the score."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Copies (not originals) of documents that support your position"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can notify the furnisher of inaccurate information.",
+   "decision_examples": [
+    "counts: Write the reporting lender.",
+    "does not count: Only contact the dealer."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can contact the nationwide credit reporting companies online, by mail, or by phone:"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands how and when lenders report account information to credit bureaus, and can estimate the timeframe (typically 30-45 days) for updates to appear on their credit report.",
+   "decision_examples": [
+    "counts: Stating that lenders update account information once a month, suggesting a 30-45 day wait.",
+    "does not count: Saying updates happen immediately or without specifying a timeframe.",
+    "counts: Explaining the monthly reporting cycle and the 30-45 day timeframe.",
+    "does not count: Stating a specific number of days not supported by the source, like '7-10 days'."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "Lenders, including credit card providers, usually update your account information once a month. For that reason, we suggest you allow a minimum of 30 days and up to 45 days for the new balance to be reported."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that if a furnisher determines information is inaccurate, they must notify the credit bureaus for correction.",
+   "decision_examples": [],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "Jennifer’s depth of knowledge about the FCRA and how to help people address complex credit reporting issues"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can verify the correction of errors on their credit report.",
+   "decision_examples": [
+    "counts: Review results and recheck the entry.",
+    "does not count: Assumes submission suffices."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "However, the updates could be made much sooner depending on how soon after receiving the payments the lender reported the new account details."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can escalate unresolved errors on their credit report.",
+   "decision_examples": [
+    "counts: Use the CFPB complaint process.",
+    "does not count: Buy instant-score promises."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "If you have any past due debts , paying them off is key to rehabilitating your credit scores."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they can obtain a free copy of their updated credit report after a successful dispute.",
+   "decision_examples": [
+    "counts: Mentioning the free report provided after a dispute results in a change.",
+    "does not count: Implying there is always a fee for a report after a dispute."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "if the dispute results in a change, a free copy of your credit report"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that paying off debts can improve credit scores by positively affecting payment history and lowering credit utilization.",
+   "decision_examples": [
+    "counts: Explaining the importance of payment history and utilization rate.",
+    "does not count: Detailing other scoring factors not mentioned in the source, like 'length of credit history'."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "the two most important are payment history and utilization rate"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows what information to include in a written dispute letter to a credit reporting company.",
+   "decision_examples": [
+    "counts: Listing required components of a dispute letter.",
+    "does not count: Providing a generic instruction like 'write a letter' without specifying content.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Each error you want fixed, including the account number for any account you may be disputing * Clear explanation of why you are disputing the information"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to send a dispute letter to ensure proof of receipt, such as using certified mail with a return receipt.",
+   "decision_examples": [
+    "counts: Recommending certified mail with a return receipt.",
+    "does not count: Suggesting only email or regular mail without mention of tracking.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can choose to send your dispute letter by certified mail and ask for a return receipt"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the importance of regularly monitoring their credit reports.",
+   "decision_examples": [
+    "counts: Recommending regular credit report checks via AnnualCreditReport.com.",
+    "does not count: Mentioning monitoring without specifying how."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "You have the right to get free copies of your credit report from each of the three major credit bureaus once every 12 months."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader is aware of tools like Experian Boost that can potentially improve credit scores.",
+   "decision_examples": [
+    "counts: Mentioning Experian Boost as a tool to improve scores.",
+    "does not count: Discussing other credit-building methods not in the sources."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "Experian also now offers a free tool called Experian Boost® that can help you increase your FICO® Scores instantly by adding your monthly utility and cell phone payments to your credit report."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader has access to contact details for disputing errors with each credit bureau.",
+   "decision_examples": [
+    "counts: Listing phone numbers, addresses, or online dispute links for each bureau.",
+    "does not count: Saying to contact bureaus without specifics."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can contact the nationwide credit reporting companies online, by mail, or by phone: ### Equifax **Online:**[www.equifax.com/personal/credit-report-services/credit-dispute/](https://www.equifax.com/personal/credit-report-services/credit-dispute/) **By phone or mail:** Call the phone number shown on your credit report or call (866) 349-5191"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands the credit bureau's obligation to investigate disputes and notify the user of the outcome.",
+   "decision_examples": [
+    "counts: Stating the 30-day investigation period and notification requirement.",
+    "does not count: Mentioning disputes without timelines or outcomes."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "The credit bureau has 30 days to investigate it. If the credit bureau considers your request to be 'frivolous' or 'irrelevant,' they will stop investigating, but they need to notify you of that and give the reason."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader understands the importance of maintaining low credit utilization by paying balances in full each month.",
+   "decision_examples": [
+    "counts: Recommending paying balances in full to keep utilization low.",
+    "does not count: Mentioning utilization without advising on payment habits."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "The lower your credit card balances, the lower your utilization rate, and it's best to pay your balance in full each month."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader understands that the timing of updates can depend on the billing cycle and when the payment was received.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "If the payments were received close to the end of the billing cycle, the updates could be reported quickly."
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "The reader knows that if a dispute is considered frivolous, the credit bureau must notify them within five business days.",
+   "decision_examples": [
+    "counts: Explaining the 5-day notification rule for frivolous disputes.",
+    "does not count: Stating that frivolous disputes are simply ignored."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "the notice must be sent within five business days after it made the decision"
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader understands that negative information can remain on a credit report for up to seven years.",
+   "decision_examples": [
+    "counts: Stating the 7-year timeframe for negative information.",
+    "does not count: Mentioning general credit history without specifics."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "As long as the information is correct, a credit bureau can report most negative information for seven years, and bankruptcy information for 10 years."
+  },
+  {
+   "id": "O16",
+   "category": "optional",
+   "function": "The reader can preserve evidence related to a dispute.",
+   "decision_examples": [
+    "counts: Keep supporting copies and delivery proof.",
+    "does not count: Send sole originals."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Keep copies of your dispute letter and the documents you send with it."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands that credit report updates do not happen instantly.",
+   "decision_examples": [
+    "counts: Saying updates are immediate or within 1-2 days.",
+    "does not count: Acknowledging that updates take 30-45 days."
+   ],
+   "source_url": "https://www.experian.com/blogs/ask-experian/how-long-before-paid-credit-cards-are-updated",
+   "span": "Lenders, including credit card providers, usually update your account information once a month. For that reason, we suggest you allow a minimum of 30 days and up to 45 days for the new balance to be reported."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

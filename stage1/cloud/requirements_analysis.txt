@@ -1,0 +1,10 @@
+# Python 3.10 packages beyond the two locked environments (versions used for the analyses).
+# The analysis scripts (stage1/*analysis*.py, act2/h2prime_analysis.py, act3/style_compare.py, act3/u_holdout.py, act2/h1c/*.py,
+# paper/numbers/*.py) use the standard library only; paper/figures/*.py need matplotlib.
+matplotlib==3.10.5
+numpy==2.2.6
+# API clients for generation and judging
+anthropic==0.79.0
+openai==2.17.0
+google-genai==2.14.0
+huggingface_hub==0.36.2

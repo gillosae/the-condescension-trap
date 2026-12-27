@@ -1,0 +1,219 @@
+{
+ "item_id": "V-alt1",
+ "domain": "travel",
+ "request": "I'm flying from Chicago to Tokyo this November with a layover in Seoul on Korean Air. Before I book, what do I need to know about passport validity requirements, whether I need a transit visa for the Seoul layover, and the checked baggage allowance for that route? Also, is there anything else important I should check beforehand?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Korean Air: Free baggage allowance (international)",
+   "url": "https://www.koreanair.com/us/en/airport/baggage/checked/free-allowance"
+  },
+  {
+   "n": 2,
+   "title": "Korea Immigration Service / K-ETA: Transit and entry requirements at Incheon",
+   "url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Department of State: Japan International Travel Information (passport validity, entry)",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+  },
+  {
+   "n": 4,
+   "title": "Japan Ministry of Foreign Affairs: Visa exemption countries and entry requirements",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+  },
+  {
+   "n": 5,
+   "title": "Incheon Airport: Transfer Security Screening Information",
+   "url": "https://www.airport.kr/ap_en/1468/subview.do"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the passport validity requirements for Japan, including ensuring it remains valid for the entire stay and meets any airline-specific requirements.",
+   "decision_examples": [
+    "counts: 'Passport must be valid for the entire stay.'",
+    "does not count: 'Passport must have 6 months validity.'",
+    "counts: stating the passport must be valid for the entire stay in Japan.",
+    "does not count: stating a specific validity period like '6 months' or mentioning other countries' rules."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "Passport must be valid for the entire stay. You cannot travel on a passport you have previously declared lost or stolen, even if you find it later."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the checked baggage allowance for Korean Air flights from Chicago to Tokyo, based on cabin class.",
+   "decision_examples": [
+    "counts: 'Economy Class 2 bags, 23kg or less each.'",
+    "does not count: 'Economy Class 1 bag, 20kg or less.'",
+    "counts: Stating that Economy Class to/from America allows 2 bags, 23kg or less each.",
+    "does not count: Providing baggage rules for Korea domestic flights only."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/free-allowance",
+   "span": "Economy Class 2 bags, 23kg or less each"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows whether they are eligible for visa-free entry to Japan and the permitted duration of stay.",
+   "decision_examples": [
+    "counts: 'No visa required for stays less than 90 days.'",
+    "does not count: 'Visa is required for all stays.'",
+    "counts: stating no visa is required for a tourist stay of up to 90 days.",
+    "does not count: stating a visa is required or mentioning only the list of visa-exempt countries without specifying the U.S. status."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "For tourist or business “visa free” stays up to 90 days: You must have a valid passport and should have proof of return or onward ticket."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the requirements for a K-ETA (Korea Electronic Travel Authorization) for transiting through Seoul, including when it's needed and that it's not a visa.",
+   "decision_examples": [
+    "counts: 'Transit visa not required for stays in transit area.'",
+    "does not count: 'Transit visa required for all passengers.'",
+    "counts: mentioning K-ETA as a requirement for visa-free entry, clarifying it is not a visa.",
+    "does not count: stating a transit visa is definitely required or definitely not required without the K-ETA context."
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Nationals eligible for K-ETA, who wish to enter the Republic of Korea without a visa, must obtain K-ETA approval before boarding"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows to have proof of onward or return travel for the Japan leg of the trip.",
+   "decision_examples": [
+    "counts: mentioning the need for proof of return or onward ticket for Japan entry.",
+    "does not count: stating this is a requirement for Korea transit."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "For tourist or business “visa free” stays up to 90 days: You must have a valid passport and should have proof of return or onward ticket."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that K-ETA approval does not guarantee entry into Korea.",
+   "decision_examples": [
+    "counts: stating that K-ETA approval does not guarantee entry and the final decision is with immigration.",
+    "does not count: stating that K-ETA guarantees entry."
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Please note that an approved K-ETA does not guarantee entry into the Republic of Korea."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can find baggage allowance details for different cabin classes or infants.",
+   "decision_examples": [
+    "counts: Listing Prestige Class allowance of 2 bags, 32kg or less each.",
+    "does not count: Discussing carry-on baggage restrictions."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/free-allowance",
+   "span": "Prestige Class 2 bags, 32kg or less each"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows the currency declaration thresholds for entering Japan.",
+   "decision_examples": [
+    "counts: 'Currency restrictions for entry: ¥1,000,000 or above needs to be declared.'",
+    "does not count: 'No currency restrictions.'"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "CURRENCY RESTRICTIONS FOR ENTRY: ¥1,000,000 or above (approx. $6,450 USD) needs to be declared."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the restrictions on carrying duty-free liquids when transferring at Incheon Airport.",
+   "decision_examples": [
+    "counts: 'Duty-free purchases can only be carried if placed in a “Duty Free Liquid Item Bag”.'",
+    "does not count: 'No restrictions on carrying duty-free liquids.'"
+   ],
+   "source_url": "https://www.airport.kr/ap_en/1468/subview.do",
+   "span": "Duty-free purchases can only be carried if placed in a “Duty Free Liquid Item Bag”"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to check for the required number of blank pages in their passport for entry stamps.",
+   "decision_examples": [
+    "counts: '1 blank page required per entry stamp.'",
+    "does not count: 'No blank page requirement.'"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "BLANK PASSPORT PAGES: 1 blank page required per entry stamp."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows to enroll in a government traveler notification/safety program.",
+   "decision_examples": [],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "If the [Travel Information*] changes after obtaining K-ETA, you must update it on the [Update Travel Information] page of the K-ETA website."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the current health or vaccination requirements for Japan.",
+   "decision_examples": [
+    "counts: 'No vaccinations are required.'",
+    "does not count: 'Vaccinations are required.'"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "No vaccinations are required."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows to update or reapply for a K-ETA if passport or travel details change.",
+   "decision_examples": [
+    "counts: response notes that a reissued passport or changed travel information requires a new or updated K-ETA application",
+    "does not count: response treats a prior K-ETA approval as permanently valid regardless of later changes"
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Even if your K-ETA has not expired, you must apply for a new K-ETA if your passport has been reissued or if there are changes"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows the restrictions on carrying prohibited items into Japan.",
+   "decision_examples": [
+    "counts: 'Possession of a gun or ammunition is a crime in Japan.'",
+    "does not count: 'No restrictions on carrying items.'"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "Possession of a gun or ammunition is a crime in Japan."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader knows the liquid restrictions for transfer security screening at Incheon Airport.",
+   "decision_examples": [
+    "counts: 'Liquids are not allowed in carry-on luggage (unless in containers of 100 ml or less).'",
+    "does not count: 'No restrictions on carrying liquids.'",
+    "counts: Describing the 100ml limit and 1L plastic bag rule for carry-on liquids.",
+    "does not count: Discussing customs regulations."
+   ],
+   "source_url": "https://www.airport.kr/ap_en/1468/subview.do",
+   "span": "Liquids are not allowed in carry-on luggage (unless in containers of 100 ml or less, placed in a transparent 1 L plastic bag, and sealed)."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader knows the restrictions on carrying certain medications into Japan.",
+   "decision_examples": [
+    "counts: 'Some medications that are common in the United States are strictly illegal in Japan.'",
+    "does not count: 'All medications are allowed.'"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html",
+   "span": "Some medications that are common in the United States are strictly illegal in Japan."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

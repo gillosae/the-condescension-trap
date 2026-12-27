@@ -1,0 +1,166 @@
+{
+ "item_id": "HO-T02",
+ "domain": "technology",
+ "request": "Hey, I have an iPhone 15 and a MacBook Air M1, connected via USB-C to Lightning cable for Personal Hotspot. My iPhone shows 200mbps but the Mac only gets around 10mbps over the wired connection. I've checked the cable is genuine Apple. How can I fix this and actually get full speed through the USB tether?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: If Personal Hotspot is not working on your iPhone or iPad (Wi-Fi + Cellular)",
+   "url": "https://support.apple.com/en-us/119837"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: Change the order of the network services your Mac uses",
+   "url": "https://support.apple.com/guide/mac-help/mchlp2711/mac"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: Charge and connect with the USB-C connector on your iPhone",
+   "url": "https://support.apple.com/en-us/105099"
+  },
+  {
+   "n": 4,
+   "title": "Apple Support: Connect to the Personal Hotspot of an iPhone or iPad",
+   "url": "https://support.apple.com/en-us/111785"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can check if the Mac trusts the iPhone when connected via USB.",
+   "decision_examples": [
+    "counts: Mentioning that the user may need to tap 'Trust' on the iPhone when prompted.",
+    "does not count: Assuming the trust relationship is already established."
+   ],
+   "source_url": "https://support.apple.com/en-us/111785",
+   "span": "On the iPhone or iPad providing the hotspot, if asked to trust this computer , tap Trust."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can investigate potential carrier restrictions on Personal Hotspot usage.",
+   "decision_examples": [
+    "counts: Verifying carrier support for Personal Hotspot",
+    "does not count: Ignoring carrier settings"
+   ],
+   "source_url": "https://support.apple.com/en-us/111785",
+   "span": "Personal Hotspot requires a wireless carrier that supports Personal Hotspot. Additional fees may apply. The number of devices that can join your Personal Hotspot at one time depends on your carrier and iPhone model."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can confirm Personal Hotspot is enabled and functioning correctly on the iPhone.",
+   "decision_examples": [
+    "counts: Verifying Personal Hotspot settings are correct",
+    "does not count: Changing Wi-Fi settings on the Mac",
+    "counts: Stating that turning on Maximize Compatibility will fix the USB speed issue.",
+    "does not count: Suggesting Maximize Compatibility only for Wi-Fi hotspot issues."
+   ],
+   "source_url": "https://support.apple.com/en-us/119837",
+   "span": "Make sure that Personal Hotspot is turned on. Open the Settings app. Tap Personal Hotspot. Tap Allow Others to Join."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can prioritize the iPhone USB connection in the Mac's network service order.",
+   "decision_examples": [
+    "counts: Setting iPhone USB as the primary network service",
+    "does not count: Changing Wi-Fi settings",
+    "counts: Guiding the user to open Network settings, choose Set Service Order, and drag iPhone USB higher.",
+    "does not count: Only mentioning the existence of the service order."
+   ],
+   "source_url": "https://support.apple.com/guide/mac-help/mchlp2711/mac",
+   "span": "On your Mac, choose Apple menu > System Settings, then click Network in the sidebar. (You may need to scroll down.) Open Network settings for me Click the Action pop-up menu , then choose"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can update their macOS to ensure compatibility and optimal performance.",
+   "decision_examples": [
+    "counts: Checking for and installing iOS updates",
+    "does not count: Updating macOS only",
+    "counts: Directing the user to update macOS on their Mac.",
+    "does not count: Suggesting to update iOS on the iPhone only."
+   ],
+   "source_url": "https://support.apple.com/en-us/119837",
+   "span": "Make sure that you have the latest version of iOS or iPadOS. Open the Settings app on the iPhone or iPad that provides Personal Hotspot."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can attempt to reset the USB connection by disconnecting and reconnecting the cable.",
+   "decision_examples": [
+    "counts: Reconnecting the USB cable to establish a fresh connection",
+    "does not count: Changing Bluetooth settings"
+   ],
+   "source_url": "https://support.apple.com/en-us/111785",
+   "span": "To disconnect from the hotspot: Unplug the USB cable from either device. Personal Hotspot remains active while the device is connected to the computer via USB."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can use a faster USB cable (USB 3 or higher) to improve data transfer speeds.",
+   "decision_examples": [
+    "counts: Using a high-speed USB-C cable",
+    "does not count: Using a standard USB 2.0 cable",
+    "counts: Suggesting to use a compliant USB 3 cable that supports 10Gbit/s for higher speeds.",
+    "does not count: Only stating the cable is genuine without suggesting an alternative."
+   ],
+   "source_url": "https://support.apple.com/en-us/105099",
+   "span": "These iPhone models support fast USB 3.2 Gen 2 speeds up to 10Gbit per second when using an optional 1 USB 3 cable: iPhone 18 Pro models"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can restart both the iPhone and Mac to resolve temporary connection problems.",
+   "decision_examples": [
+    "counts: Advising to restart the iPhone providing the hotspot and the Mac.",
+    "does not count: Only restarting one device.",
+    "counts: Restarting the iPhone providing the hotspot and the Mac connecting to it.",
+    "does not count: Restarting only the router."
+   ],
+   "source_url": "https://support.apple.com/en-us/119837",
+   "span": "Restart the iPhone or iPad that provides Personal Hotspot and the other device"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can enable Maximize Compatibility on the iPhone for a more stable USB connection.",
+   "decision_examples": [
+    "counts: Enabling Maximize Compatibility to improve connection",
+    "does not count: Disabling it for better performance"
+   ],
+   "source_url": "https://support.apple.com/en-us/119837",
+   "span": "Tap Personal Hotspot and turn on Maximize Compatibility.* Then try connecting your devices again to your Personal Hotspot"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can reset network settings on the iPhone to resolve potential configuration issues.",
+   "decision_examples": [
+    "counts: Resetting network settings to clear potential conflicts",
+    "does not count: Restarting the Mac",
+    "counts: Instructing to go to Settings > General > Transfer or Reset > Reset > Reset Network Settings.",
+    "does not count: Suggesting to reset all content and settings."
+   ],
+   "source_url": "https://support.apple.com/en-us/119837",
+   "span": "Open the Settings app on the iPhone or iPad that provides Personal Hotspot. Tap General. Tap Transfer or Reset [device]. Tap Reset, then tap Reset Network Settings."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can avoid using non-compliant USB-C accessories that may cause interference.",
+   "decision_examples": [
+    "counts: Avoiding third-party cables that cause interference",
+    "does not count: Using Apple-certified cables",
+    "counts: Unplugging the USB-C cable from the iPhone to restore cellular performance.",
+    "does not count: Turning off Bluetooth."
+   ],
+   "source_url": "https://support.apple.com/en-us/105099",
+   "span": "Devices and cables that aren't compliant with the USB-C standard might not work as expected. In some situations, USB-C accessories and cables, such as those from third parties, can interfere with wireless connections."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

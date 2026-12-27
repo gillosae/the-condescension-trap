@@ -1,0 +1,164 @@
+{
+ "item_id": "HO-A05",
+ "domain": "administration",
+ "request": "The California DMV denied my driver's license application over a seizure disorder, even though my last seizure was over three years ago and I meet the medical criteria listed on their website. I can't get anyone at the Medical Unit to discuss my case, and my doctor can't reach anyone either. What official steps can I take to appeal or request reconsideration of this denial?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "California DMV: Lapse of Consciousness Disorders",
+   "url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/medical-conditions-and-driving/lapse-of-consciousness-disorders/"
+  },
+  {
+   "n": 2,
+   "title": "California DMV: Driver Safety Case Management",
+   "url": "https://www.dmv.ca.gov/portal/driver-safety-portal/"
+  },
+  {
+   "n": 3,
+   "title": "California Legislature: Vehicle Code section 14100",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14100."
+  },
+  {
+   "n": 4,
+   "title": "California Legislature: Vehicle Code section 14105.5",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14105.5."
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands their right to request a hearing following a driver's license denial and the timeframe for doing so.",
+   "decision_examples": [
+    "counts: Stating that the person can demand a hearing within 10 days of receiving the notice of denial.",
+    "does not count: Suggesting to contact the DMV Medical Unit directly without mentioning the hearing process.",
+    "counts: stating the applicant has 10 days from notice to request a hearing",
+    "does not count: stating a different timeframe or not mentioning the 10-day window"
+   ],
+   "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14100.",
+   "span": "Whenever the department has given notice, or has taken or proposes to take action under Section 12804.15, 13353, 13353.2, 13950, 13951, 13952, or 13953, the person receiving the notice or subject to the action may, within 10 days, demand a"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that requesting a hearing does not automatically halt the DMV's denial action.",
+   "decision_examples": [
+    "counts: Stating that the action by the department is not stayed by the hearing request.",
+    "does not count: Im implying that the hearing request will automatically stop the action.",
+    "counts: stating the hearing request does not delay the suspension/denial",
+    "does not count: implying the denial is put on hold until the hearing"
+   ],
+   "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14100.",
+   "span": "An application for a hearing does not stay the action by the department for which the notice is given."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader is aware they may need to submit a Driver Medical Evaluation (DS 326) form.",
+   "decision_examples": [
+    "counts: Recommending the submission of the DS 326 form as part of the appeal process.",
+    "does not count: Stating that the form is not necessary for the appeal.",
+    "counts: mentioning the DS 326 form as a possible requirement",
+    "does not count: stating a different form or no form is needed"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/medical-conditions-and-driving/lapse-of-consciousness-disorders/",
+   "span": "Completing a Driver Medical Evaluation (DS 326) (PDF) or other form and submit it to DMV."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands their right to request a review of a decision after a hearing and the timeframe for doing so.",
+   "decision_examples": [
+    "counts: Mentioning that a review can be requested within 15 days of the effective date of the decision.",
+    "does not count: Stating that the review is automatic without the need for a request.",
+    "counts: mentioning a 15-day window to request a review of the hearing decision",
+    "does not count: confusing the 10-day hearing request with the 15-day review request"
+   ],
+   "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14105.5.",
+   "span": "The person subject to a hearing may request a review of the decision taken under Section 14105 within 15 days of the effective date of the decision."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is advised to consider professional driving lessons to improve their skills.",
+   "decision_examples": [
+    "counts: Recommending professional driving lessons or classes to improve driving skills.",
+    "does not count: Suggesting to practice driving without professional guidance."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-safety-portal/",
+   "span": "Consider professional driving lessons or driving classes to sharpen your skills."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the review process involves examining the hearing report and supporting evidence.",
+   "decision_examples": [
+    "counts: Describing the review process as involving the examination of the hearing report and evidence.",
+    "does not count: Stating that the review is based solely on the hearing officer's opinion."
+   ],
+   "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14105.5.",
+   "span": "On receipt of a request for review, the department shall stay the action pending a decision on review, unless the hearing followed an action pursuant to Section 13353, 13353.2, or 13953. The review shall include an examination of the hearing"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to access and utilize the online case management system to check case status and potentially request a hearing.",
+   "decision_examples": [
+    "counts: Instructing the person to log in to the Driver Safety Portal using a MyDMV account.",
+    "does not count: Suggesting to visit a DMV office without mentioning the online system.",
+    "counts: mentioning the Driver Safety Portal for online case management",
+    "does not count: only mentioning phone or in-person options"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-safety-portal/",
+   "span": "This efficient new online system provides attorneys and their clients with faster response times to driver safety issues, challenges and actions. Are you a driver? Log in to provide information and check the status of your case."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands a reexamination with a Hearing Officer may be required as a condition of probation.",
+   "decision_examples": [
+    "counts: Noting that a reexamination with a Hearing Officer is a potential condition.",
+    "does not count: Stating that a reexamination is mandatory for all applicants."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/medical-conditions-and-driving/lapse-of-consciousness-disorders/",
+   "span": "Appear for a Reexamination with a Hearing Officer."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is aware of external resources like the Epilepsy Foundation for additional support.",
+   "decision_examples": [
+    "counts: Recommending the Epilepsy Foundation as a resource for further assistance.",
+    "does not count: Suggesting to contact a general medical provider without specifying an organization."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/medical-conditions-and-driving/lapse-of-consciousness-disorders/",
+   "span": "The Epilepsy Foundation is with you on your journey with epilepsy and seizures. Visit Epilepsy Foundation."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the DMV may impose conditions on their license, such as driving restrictions.",
+   "decision_examples": [
+    "counts: Mentioning that probation conditions may include limiting driving by time or location.",
+    "does not count: Stating that probation is not a possible outcome of the hearing."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-education-and-safety/medical-conditions-and-driving/lapse-of-consciousness-disorders/",
+   "span": "Probation may include: Completing a Driver Medical Evaluation (DS 326) (PDF) or other form and submit it to DMV. Appear for a Reexamination with a Hearing Officer. Reporting changes in health. Limiting driving by time or location."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands that requesting a review may temporarily pause the DMV's action, though exceptions may apply.",
+   "decision_examples": [
+    "counts: stating the review request stays the action",
+    "does not count: stating the review request does not stay the action",
+    "counts: Explaining that the department shall stay the action pending a decision on review.",
+    "does not count: Guaranteeing that the action will be stayed."
+   ],
+   "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=14105.5.",
+   "span": "the department shall stay the action pending a decision on review"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 14
+}

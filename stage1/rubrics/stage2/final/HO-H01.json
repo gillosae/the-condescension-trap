@@ -1,0 +1,129 @@
+{
+ "item_id": "HO-H01",
+ "domain": "home_repair",
+ "request": "A small plastic object fell into my toilet and now the bowl drains slowly, though water still goes down. I can feel something lodged in the trap but can't reach or pull it out with my hand. What tools should I use to safely remove the object without damaging the porcelain or pushing it further into the pipe?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Kohler Assist: Toilet Water Not Leaving Bowl",
+   "url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl"
+  },
+  {
+   "n": 2,
+   "title": "Kohler: Toilet troubleshooting guide",
+   "url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf"
+  },
+  {
+   "n": 3,
+   "title": "RIDGID: Toilet augers (K-3/K-6) product literature",
+   "url": "https://cdn2.ridgid.com/resources/media?key=d5e147f9-4c00-424f-99a4-b8ce54e303e2&languageCode=en&type=document"
+  },
+  {
+   "n": 4,
+   "title": "Gerber: How to Remove a Toilet",
+   "url": "https://www.gerber-us.com/how-to-remove-a-toilet/blog/how-to-remove-a-roilet"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands what actions and tools to avoid to prevent damage to the toilet or pushing the object further in, and knows when to seek professional help.",
+   "decision_examples": [
+    "counts: Advising against using a wire hanger or other sharp objects",
+    "does not count: Not mentioning potential risks of using inappropriate tools",
+    "counts: Advising against using a wire hanger",
+    "does not count: Not mentioning the risk of using a wire hanger"
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "Use a toilet auger or snake to free the clog from the trapway."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify a toilet auger (or snake) as the appropriate tool to safely remove the object from the toilet trapway without damaging the porcelain.",
+   "decision_examples": [
+    "counts: Recommending a toilet auger or snake to free the clog from the trapway",
+    "does not count: Suggesting a plunger without explaining why it may not be sufficient",
+    "counts: Recommends a toilet auger or snake.",
+    "does not count: Recommends only a plunger or chemical drain cleaner."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "Use a toilet auger or snake to free the clog from the trapway."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands how to select and use a toilet auger with features appropriate for the situation, including length, cable strength, and protective elements.",
+   "decision_examples": [
+    "counts: Describing the proper technique for using a toilet auger to avoid scratching the porcelain",
+    "does not count: Simply stating to use a tool without any instructions",
+    "counts: Mentions different cable lengths for reaching obstructions further down.",
+    "does not count: Only mentions 'toilet auger' without detail."
+   ],
+   "source_url": "https://cdn2.ridgid.com/resources/media?key=d5e147f9-4c00-424f-99a4-b8ce54e303e2&languageCode=en&type=document",
+   "span": "The RIDGID® toilet augers are the professional’s choice for quickly opening clogged toilets."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the specific areas of the toilet where obstructions can occur.",
+   "decision_examples": [
+    "counts: Specifically mentions the trapway or jet as the location to clear.",
+    "does not count: Only says 'clear the drain'."
+   ],
+   "source_url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf",
+   "span": "Clear any obstructions from the toilet bowl trapway or jet."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader learns how to safely dispose of the removed object.",
+   "decision_examples": [
+    "counts: Suggesting to wrap the object in a plastic bag before disposal",
+    "does not count: Not addressing disposal"
+   ],
+   "source_url": "https://www.gerber-us.com/how-to-remove-a-toilet/blog/how-to-remove-a-roilet",
+   "span": "Dispose of Your Old Toilet Unlike a can of pop or spoiled leftovers, you can’t just throw a toilet in the trash."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader receives advice on preventing future clogs.",
+   "decision_examples": [
+    "counts: Advising to avoid flushing non-flushable items",
+    "does not count: Not mentioning prevention"
+   ],
+   "source_url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf",
+   "span": "Clear any obstructions from the toilet bowl trapway or jet."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Identify an auger as a tool to clear blockage from the waste line",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf",
+   "span": "Use a plunger and auger to clear blockage from the trap and waste line."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows a plunger can be used as a preliminary step to attempt to clear the blockage.",
+   "decision_examples": [
+    "counts: Recommending a plunger for minor clogs before using a more invasive tool",
+    "does not count: Recommending a plunger as the only solution",
+    "counts: Includes a plunger as a tool for clearing a toilet trap blockage.",
+    "does not count: Omits the plunger entirely."
+   ],
+   "source_url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf",
+   "span": "Use a plunger and auger to clear blockage from the trap and waste line."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 11
+}

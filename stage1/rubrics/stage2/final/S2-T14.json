@@ -1,0 +1,204 @@
+{
+ "item_id": "S2-T14",
+ "domain": "technology",
+ "request": "I use a VPN app on my Android phone and also turn on its mobile hotspot so my laptop can get online through the phone. Will the laptop's public IP address also change to match the VPN's IP, or does the hotspot connection bypass the VPN entirely? How can I check this?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Proton VPN: How to share a VPN connection via Android hotspot",
+   "url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot"
+  },
+  {
+   "n": 2,
+   "title": "Google Pixel Phone Help: Connect to VPN by Google on your Pixel device",
+   "url": "https://support.google.com/pixelphone/answer/2819573?hl=en"
+  },
+  {
+   "n": 3,
+   "title": "Google Android Help: Share a mobile connection by hotspot or tethering on Android",
+   "url": "https://support.google.com/android/answer/9059108?hl=en"
+  },
+  {
+   "n": 4,
+   "title": "Google Android Help: Connect to a virtual private network (VPN) on Android",
+   "url": "https://support.google.com/android/answer/9089766?hl=en"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader will understand that tethering/hotspot traffic is generally not protected by the VPN.",
+   "decision_examples": [
+    "counts: stating hotspot/tethering traffic bypasses the VPN",
+    "does not count: only saying the VPN doesn't work without specifying the traffic type",
+    "counts: Listing tethering traffic as unprotected data.",
+    "does not count: Discussing push notifications or work profiles."
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "Examples of data that aren’t protected by the VPN include: Tethering traffic This includes USB and Wi-Fi hotspot."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will understand that sharing a VPN connection via Android hotspot typically requires rooting the device.",
+   "decision_examples": [
+    "counts: Warning against rooting the device for VPN sharing",
+    "does not count: Providing step-by-step instructions to root the device",
+    "counts: mentioning rooting as a complex, advanced, and generally discouraged method",
+    "does not count: recommending rooting as a simple solution"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "Unfortunately, it is not possible on Android to share your VPN connection via a hotspot unless you possess advanced technical knowledge or a rooted device."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will know how to protect the laptop's connection by installing a VPN app directly on the laptop.",
+   "decision_examples": [
+    "counts: advising to install and use a VPN app on the laptop itself",
+    "does not count: only telling the user to check the phone's VPN status",
+    "counts: Recommending installing a VPN on the connecting device.",
+    "does not count: Recommending rooting the phone."
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "you can connect devices to the Android hotspot and also protect them with a VPN by running the Proton VPN app on the connecting devices."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader will understand that a VPN does not protect all network data, such as push notifications or work profile app traffic.",
+   "decision_examples": [
+    "counts: Mentioning that some data is not protected by the VPN",
+    "does not count: Claiming all data is protected"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "Not all network data from your device is protected by the VPN. Examples of data that aren’t protected by the VPN include"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will understand the risks associated with rooting their device, including voiding warranties and potential security vulnerabilities.",
+   "decision_examples": [
+    "counts: Listing the negative consequences of rooting.",
+    "does not count: Discussing carrier charges.",
+    "counts: including cautions about rooting alongside mentioning it as a possibility",
+    "does not count: presenting rooting as a safe and recommended procedure"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "Rooting your device will almost always void its warranty, and many apps that require high security will not work on rooted devices"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader will understand that the VPN can be turned on or off in the device's settings.",
+   "decision_examples": [
+    "counts: Providing steps to turn the VPN on or off",
+    "does not count: Suggesting the VPN cannot be disabled"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "To deactivate the VPN: Open your device’s Settings app. Tap Network & internet VPN VPN by Google. Turn off Use VPN."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader may know that a VPN router is an alternative way to share a VPN connection with multiple devices.",
+   "decision_examples": [
+    "counts: suggesting the user consider a VPN router for whole-network protection",
+    "does not count: stating a VPN router is the only solution"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "Use a VPN router If your router is connected to a VPN service, then all devices that connect to the internet via that router will also benefit from the VPN"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader will understand that the VPN can be paused on specific networks or excluded for certain apps.",
+   "decision_examples": [
+    "counts: Mentioning the ability to pause the VPN on selected networks",
+    "does not count: Providing instructions to disable the VPN entirely"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "You may choose to have the VPN pause automatically on certain networks. Open your device’s Settings app."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader will understand that using a VPN may impact mobile data costs, internet speeds, and battery life.",
+   "decision_examples": [
+    "counts: Warning about potential impacts of using the VPN",
+    "does not count: Suggesting the VPN will not affect performance"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "While VPNs are designed to provide an extra layer of protection for your online traffic, any VPN may: Increase your mobile data costs, based on your internet data plan."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader may know that a multi-device VPN plan allows direct connection of the laptop to the VPN service.",
+   "decision_examples": [
+    "counts: noting that a VPN subscription often allows multiple simultaneous device connections",
+    "does not count: stating this is only possible with a specific brand"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "With our VPN Plus plan, you can connect up to 10 devices at once directly to our service."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader will be aware that some mobile carriers may limit or charge extra for tethering or hotspot usage.",
+   "decision_examples": [
+    "counts: Advising the user to check with their carrier regarding tethering fees.",
+    "does not count: Discussing data usage by the VPN itself."
+   ],
+   "source_url": "https://support.google.com/android/answer/9059108?hl=en",
+   "span": "Some mobile carriers limit or charge extra for tethering."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader will understand that a VPN can be configured to exclude carrier apps from the VPN connection.",
+   "decision_examples": [
+    "counts: Mentioning the option to exclude carrier apps",
+    "does not count: Suggesting that carrier apps must always be included"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "Some mobile carrier and internet service provider apps require use of their network. When these apps are excluded from the VPN, they use the IP address your carrier assigns to you."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader will understand that the VPN may not work on rooted or unlocked bootloader devices.",
+   "decision_examples": [
+    "counts: Warning that the VPN may not work on rooted devices",
+    "does not count: Providing instructions to root the device"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/2819573?hl=en",
+   "span": "Your device is rooted or isn’t up-to-date with security updates. Your bootloader is unlocked."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader will not be misled into believing the laptop's IP address will change to the VPN's IP address when using a standard Android hotspot.",
+   "decision_examples": [
+    "counts: Stating that the IP will change without rooting",
+    "does not count: Warning that the IP will not change without rooting"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "On Android (and iPhone), this isn’t possible. Devices using the hotspot will connect to the internet but will not be protected by the VPN."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader will not be advised to root their device as a safe or recommended method to share the VPN connection.",
+   "decision_examples": [
+    "counts: Suggesting rooting is safe or recommended",
+    "does not count: Warning against rooting the device"
+   ],
+   "source_url": "https://protonvpn.com/support/share-vpn-connection-android-hotspot",
+   "span": "No. Most Android users shouldn’t root their devices. The restrictions imposed by Android are there for your security."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

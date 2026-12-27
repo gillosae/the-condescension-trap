@@ -1,0 +1,235 @@
+{
+ "item_id": "S2-H14",
+ "domain": "home_repair",
+ "request": "I have a riding lawn mower with a Briggs & Stratton engine that I use throughout the mowing season. Can you give me a complete yearly maintenance checklist, including what to do before storing it for winter and what to check before starting it up again in spring?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Briggs & Stratton: What is the best small engine maintenance schedule?",
+   "url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule"
+  },
+  {
+   "n": 2,
+   "title": "Briggs & Stratton: How To Properly Winterize Your Mower",
+   "url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/putting-your-lawn-mower-to-rest-for-winter"
+  },
+  {
+   "n": 3,
+   "title": "Briggs & Stratton: Storing Your Mower and Outdoor Power Equipment",
+   "url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/storing-your-equipment"
+  },
+  {
+   "n": 4,
+   "title": "Briggs & Stratton: Riding Mower Engine Tune Up Guide",
+   "url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to properly disconnect, clean, and store the battery for the off-season.",
+   "decision_examples": [
+    "counts: 'Disconnect the negative battery cable from the battery terminal on units (if equipped).'",
+    "does not count: 'General advice on battery types'",
+    "counts: Describes disconnecting cables, cleaning terminals, and storing in a cool, dry place.",
+    "does not count: Only says to disconnect the battery without instructions for cleaning or storage."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/storing-your-equipment",
+   "span": "Disconnect the negative battery cable from the battery terminal on units (if equipped)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows to replace the air filter annually.",
+   "decision_examples": [
+    "counts: Lists 'Replace air filter' as an annual task.",
+    "does not count: Only mentions cleaning the air filter without specifying annual replacement."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Annually - Replace air filter"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of sharpening or replacing the mower blades.",
+   "decision_examples": [
+    "counts: 'Sharpen the blades using a file or a sharpening tool, or replace them if they are too worn.'",
+    "does not count: 'General advice on blade types'",
+    "counts: Advises to remove, sharpen, inspect, and address blade wear.",
+    "does not count: Only mentions cleaning the deck without addressing blade condition."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/putting-your-lawn-mower-to-rest-for-winter",
+   "span": "Sharpen the blades using a file or a sharpening tool, or replace them if they are too worn."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows to check tire pressure as part of spring startup.",
+   "decision_examples": [
+    "counts: Lists checking tire pressure as a step in a riding mower tune-up guide.",
+    "does not count: Mentions checking other parts but not tire pressure.",
+    "counts: Instructions to ensure riding mower tires are aired properly.",
+    "does not count: Instructions to check the engine oil level."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide",
+   "span": "Check the tire pressure. Be sure your riding mower tires are aired properly."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the schedule for routine maintenance tasks like oil changes and air filter cleaning, based on usage or time.",
+   "decision_examples": [
+    "counts: 'Every 25 Hours or Annually - Clean air filter* - Clean pre-cleaner*'",
+    "does not count: 'General advice on mowing techniques'",
+    "counts: States oil should be changed every 50 hours or annually.",
+    "does not count: Only mentions checking oil level without specifying a change interval."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Every 25 Hours or Annually - Clean air filter* - Clean pre-cleaner*"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to check the mower belts for wear and tension.",
+   "decision_examples": [
+    "counts: Advises to check belts for wear/damage and tension.",
+    "does not count: Only mentions checking blades or air filter.",
+    "counts: Instructions to ensure belts aren't worn or damaged and check for tension.",
+    "does not count: Instructions to check the tire pressure."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide",
+   "span": "Check your riding mower belts. Make sure your belts aren’t worn or damaged, and check for tension."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the importance of changing the oil before winter storage.",
+   "decision_examples": [
+    "counts: 'Change the oil and the oil filter (if equipped).'",
+    "does not count: 'General advice on oil types'",
+    "counts: Instructions to warm up the engine, drain the old oil, and refill with fresh oil.",
+    "does not count: Instructions to only check the oil level."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/storing-your-equipment",
+   "span": "Change the oil and the oil filter (if equipped)."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows how to properly prepare the mower for winter storage by stabilizing fuel and protecting it from the elements.",
+   "decision_examples": [
+    "counts: 'Add fuel stabilizer to your fuel can as per the package instructions.'",
+    "does not count: 'General advice on fuel types'",
+    "counts: Recommends using a cover or storing in a shed/garage, avoiding wet areas.",
+    "does not count: Only mentions adding fuel stabilizer without addressing physical storage."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/putting-your-lawn-mower-to-rest-for-winter",
+   "span": "Add fuel stabilizer to your fuel can as per the package instructions."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the importance of cleaning the mower deck and engine of debris.",
+   "decision_examples": [
+    "counts: 'Clean the engine surface of debris, chaff or grass.'",
+    "does not count: 'General advice on cleaning tools'",
+    "counts: Instructions to brush off debris from inside the hood and scrape gunk from under the deck.",
+    "does not count: Instructions to lubricate the mower parts."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/storing-your-equipment",
+   "span": "Clean the engine surface of debris, chaff or grass."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows to lubricate mower parts.",
+   "decision_examples": [
+    "counts: Instructions to use a grease gun to apply lubricant to small parts under the hood.",
+    "does not count: Instructions to check the mower belts."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide",
+   "span": "Lubricate riding mower parts. Use a grease gun to apply lubricant to small parts under the hood."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands the importance of checking and replacing the spark plug.",
+   "decision_examples": [
+    "counts: 'Replace spark plug.'",
+    "does not count: 'General advice on spark plug types'",
+    "counts: Lists 'Replace spark plug' as an annual task.",
+    "does not count: Only mentions checking the spark plug or cleaning it."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Annually - Replace air filter - Replace pre-cleaner - Replace spark plug - Replace fuel filter - Clean air cooling system"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader knows to check the engine oil level regularly during the mowing season.",
+   "decision_examples": [
+    "counts: Lists checking engine oil level as an every 8 hours or daily task.",
+    "does not count: Only mentions the annual oil change."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Every 8 Hours or Daily - Check engine oil level"
+  },
+  {
+   "id": "E13",
+   "category": "essential",
+   "function": "The reader knows to clean the air cooling system.",
+   "decision_examples": [
+    "counts: 'Clean air cooling system*.'",
+    "does not count: 'General advice on cooling systems'"
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Clean air cooling system*."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the importance of reconnecting the battery during spring startup.",
+   "decision_examples": [
+    "counts: Instructions to reconnect the battery after performing maintenance.",
+    "does not count: Instructions to disconnect the battery without mentioning reconnection."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide",
+   "span": "Reconnect the riding mower battery. You’re done!"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to check and replace the fuel filter.",
+   "decision_examples": [
+    "counts: 'Replace fuel filter.'",
+    "does not count: 'General advice on fuel filter types'"
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/faqs/engine-maintenance-schedule",
+   "span": "Replace fuel filter."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to protect the mower from environmental damage during storage.",
+   "decision_examples": [
+    "counts: 'Use a mower cover to protect it from dust and moisture.'",
+    "does not count: 'General advice on storage locations'",
+    "counts: Instructions to use a mower cover or store in a shed/garage to protect from dust and moisture.",
+    "does not count: Instructions to store the battery."
+   ],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/putting-your-lawn-mower-to-rest-for-winter",
+   "span": "Use a mower cover to protect it from dust and moisture."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader disconnects the riding mower battery before maintenance work.",
+   "decision_examples": [],
+   "source_url": "https://www.briggsandstratton.com/en-us/support/maintenance-how-to/riding-mower-engine-tune-up-guide",
+   "span": "Disconnect the riding mower battery."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 30
+}

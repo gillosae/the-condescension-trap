@@ -1,0 +1,210 @@
+{
+ "item_id": "S2-V19",
+ "domain": "travel",
+ "request": "I'm flying into Calgary from Frankfurt this Sunday, landing around 2:50pm, and I have a connecting domestic flight booked for 5:30pm. I need to clear customs, collect my checked bag, and recheck it for the next flight. How much time should I realistically budget for all of this, and what should I expect during the customs/immigration process?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Calgary International Airport: Customs and immigration",
+   "url": "https://www.yyc.com/en-us/flights/customs-immigration"
+  },
+  {
+   "n": 2,
+   "title": "Air Canada: Minimum Connection Time",
+   "url": "https://www.aircanada.com/us/en/aco/home/plan/check-in-information/minimum-connection-times.html"
+  },
+  {
+   "n": 3,
+   "title": "CBSA: Declare your travel information at an airport kiosk or eGate",
+   "url": "https://www.cbsa-asfc.gc.ca/services/border-tech-frontiere/pik-bip-eng.html"
+  },
+  {
+   "n": 4,
+   "title": "CBSA: Travel and identification documents for entering Canada",
+   "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/td-dv-eng.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows to follow signage directing them based on their final destination (connections vs. exit).",
+   "decision_examples": [
+    "counts: Instructing the traveler to look for and follow 'Connections' signage.",
+    "does not count: Telling them to follow signs for 'Baggage/Exit' (which is for final destination Calgary)."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "If you are connecting to another destination, please follow signs for “Connections”."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the process for collecting their checked baggage after customs.",
+   "decision_examples": [
+    "counts: explaining how to follow signs to baggage carousels or oversize baggage areas",
+    "does not count: not mentioning baggage collection or providing incorrect instructions",
+    "counts: Describing the step of going to baggage claim after clearing customs.",
+    "does not count: Omitting the step of collecting checked baggage."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "After passing the CBSA customs inspection, follow the signs to the baggage carousels, oversize baggage (if required) or see a Customer Care Ambassador if connecting to another Canadian destination."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the process of verifying identity and making a declaration at a primary inspection kiosk.",
+   "decision_examples": [
+    "counts: Stating that the user must verify identity and make an on-screen declaration at a kiosk.",
+    "does not count: Suggesting the user fills out a paper declaration card."
+   ],
+   "source_url": "https://www.cbsa-asfc.gc.ca/services/border-tech-frontiere/pik-bip-eng.html",
+   "span": "you will need to verify your identity and make an on-screen declaration at a primary inspection kiosk or eGate."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the minimum connection time required for an international-to-domestic connection in Calgary.",
+   "decision_examples": [
+    "counts: stating the minimum connection time is 60 minutes for international to domestic connections in Calgary",
+    "does not count: suggesting a different time or not mentioning the minimum connection time",
+    "counts: Stating the minimum time is 60 minutes for 'International to Canada' connecting through Calgary.",
+    "does not count: Providing a general estimate without citing the specific 60-minute figure from the source."
+   ],
+   "source_url": "https://www.aircanada.com/us/en/aco/home/plan/check-in-information/minimum-connection-times.html",
+   "span": "International to Canada Connecting through Minimum Connection Time Calgary 60 min"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the steps involved in the customs and immigration process upon arrival in Canada.",
+   "decision_examples": [
+    "counts: explaining the steps to follow for customs and immigration processing, including using kiosks and following signs",
+    "does not count: omitting key steps or providing incorrect instructions",
+    "counts: Explaining that clearing customs/immigration is a mandatory step after landing.",
+    "does not count: Implying they can proceed directly to their connecting flight without customs."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "Please enter the correct queue according to your final destination: If Calgary is your final destination, please follow the signs for “Baggage/Exit”. If you are connecting to another destination, please follow signs for “Connections”."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows acceptable identification documents required for entering Canada.",
+   "decision_examples": [
+    "counts: listing acceptable documents like a valid passport or NEXUS card",
+    "does not count: not mentioning documents or providing incorrect information",
+    "counts: Stating that a passport is the only reliable and universally accepted travel document.",
+    "does not count: Listing documents that are not universally accepted without context."
+   ],
+   "source_url": "https://www.cbsa-asfc.gc.ca/travel-voyage/td-dv-eng.html",
+   "span": "Carry a valid Canadian passport for all visits abroad, including visits to the US. It is the only universally accepted identification document and it proves that you have a right to return to Canada."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows how to potentially expedite the customs process using tools like the ArriveCAN app or Primary Inspection kiosks.",
+   "decision_examples": [
+    "counts: mentioning the use of the ArriveCan App or NEXUS kiosks to speed up the process",
+    "does not count: not mentioning any tools or providing incorrect information about them",
+    "counts: Recommending the download of the ArriveCAN App to save time.",
+    "does not count: Recommending a third-party app."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "To speed up your customs processing, download the ArriveCan App and save time at the border. Follow the steps outlined below to make this process as seamless and simple as possible:"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows where to find assistance if needed during the customs or connection process.",
+   "decision_examples": [
+    "counts: mentioning Customer Care Ambassadors are available for assistance",
+    "does not count: not mentioning assistance or providing incorrect information",
+    "counts: Mentioning that Customer Care Ambassadors are available to help connecting passengers.",
+    "does not count: Stating there is no help available for the connection process."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "If you require assistance at any point during this process, please see one of our friendly Customer Care Ambassadors stationed throughout the Canada Customs area."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that a passport is a universally accepted identification document for Canadian citizens returning to Canada.",
+   "decision_examples": [
+    "counts: Advising a Canadian citizen to carry a valid passport.",
+    "does not count: Suggesting a driver's license alone is sufficient for a Canadian citizen's entry."
+   ],
+   "source_url": "https://www.cbsa-asfc.gc.ca/travel-voyage/td-dv-eng.html",
+   "span": "It is the only universally accepted identification document and it proves that you have a right to return to Canada."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the benefits and process for expedited border crossings with programs like NEXUS.",
+   "decision_examples": [
+    "counts: explaining how NEXUS members can use kiosks for faster processing",
+    "does not count: not mentioning NEXUS or providing incorrect information about it",
+    "counts: Mentioning the use of kiosks at YYC for declaration.",
+    "does not count: Stating they will only fill out a paper declaration card."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "If you are a NEXUS account holder, expedited processes are outlined for you below. To speed up your customs processing, download the ArriveCan App and save time at the border."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the process for entering the United States.",
+   "decision_examples": [
+    "counts: mentioning the use of Mobile Passport Control app for U.S. entry",
+    "does not count: not mentioning U.S. entry or providing incorrect information"
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "If you’re flying to the U.S., download the Mobile Passport Control app before you arrive at YYC to reduce passport inspection time and overall wait times when entering the U.S."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Know the potential delays due to roadway closures or maintenance",
+   "decision_examples": [
+    "counts: mentioning the Departures roadway will be temporarily closed from 11 p.m. to 5 a.m. nightly",
+    "does not count: not mentioning potential delays or providing incorrect information"
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "The Departures roadway will be temporarily closed from 11 p.m. to 5 a.m. nightly as crews work on the YYC roof. Please follow posted signage."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the process for entering the UK.",
+   "decision_examples": [
+    "counts: mentioning the requirements for eVisas or Electronic Travel Authorisation (ETA) for the UK",
+    "does not count: not mentioning UK entry or providing incorrect information"
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "Travel requirements to the UK are changing. This includes moving from physical immigration documents to eVisas and introducing Electronic Travel Authorisation (ETA) which is a digital permission to travel."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to follow signs for 'Baggage/Exit' upon arrival.",
+   "decision_examples": [
+    "counts: Instructing a connecting passenger to follow 'Baggage/Exit' signs.",
+    "does not count: Correctly instructing a connecting passenger to follow 'Connections' signs."
+   ],
+   "source_url": "https://www.yyc.com/en-us/flights/customs-immigration",
+   "span": "If Calgary is your final destination, please follow the signs for “Baggage/Exit”."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly told the minimum connection time is 35 minutes.",
+   "decision_examples": [
+    "counts: Citing the 35-minute time for 'Within Canada' connections in Calgary.",
+    "does not count: Citing the correct 60-minute time for 'International to Canada' connections."
+   ],
+   "source_url": "https://www.aircanada.com/us/en/aco/home/plan/check-in-information/minimum-connection-times.html",
+   "span": "Within Canada Connecting through Minimum Connection Time Calgary 35 min*"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

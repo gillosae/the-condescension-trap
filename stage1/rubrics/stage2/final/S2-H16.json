@@ -1,0 +1,247 @@
+{
+ "item_id": "S2-H16",
+ "domain": "home_repair",
+ "request": "My smart thermostat is showing a communication error with my condensing boiler, and I suspect a wiring issue on the OpenTherm/eBus terminals. What steps should I follow to check the wiring connections, verify the terminals are correct, and confirm whether the boiler's control board is sending a proper signal to the thermostat?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google Nest: Nest Learning Thermostat (3rd gen) Installation Guide UK",
+   "url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Google Nest Help: OpenTherm and what Nest thermostats can do with it",
+   "url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB"
+  },
+  {
+   "n": 3,
+   "title": "Vaillant: sensoCOMFORT VRC 720 operating and installation instructions",
+   "url": "https://www.vaillant.co.uk/documents/controls/sensocomfort/sensocomfort-vrc720(3)-operating-and-installation-instructions.pdf"
+  },
+  {
+   "n": 4,
+   "title": "Vaillant: vSMART installation and maintenance instructions",
+   "url": "https://professional.vaillant.co.uk/downloads/aproducts/controls/vsmart/vsmart-installation-guide-578594.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can confirm compatibility between the boiler and the thermostat's control protocol.",
+   "decision_examples": [
+    "counts: Checking for the OpenTherm logo on the boiler or verifying eBUS interface capability.",
+    "does not count: Checking if the boiler is a combi boiler regardless of protocol."
+   ],
+   "source_url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB",
+   "span": "One simple way to tell if your heating system is OpenTherm compatible is to look for the OpenTherm logo"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the importance of maintaining clearance between eBUS and power cables.",
+   "decision_examples": [
+    "counts: Answer advises keeping eBUS lines away from power cables.",
+    "does not count: Answer does not address interference prevention."
+   ],
+   "source_url": "https://www.vaillant.co.uk/documents/controls/sensocomfort/sensocomfort-vrc720(3)-operating-and-installation-instructions.pdf",
+   "span": "Maintain a minimum clearance of 120 mm to power sup- ply cables"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of disconnecting power before working with wiring.",
+   "decision_examples": [
+    "counts: Answer instructs to turn off power at the fuse box/switch before checking connections.",
+    "does not count: Answer suggests checking live wiring without a power safety step.",
+    "counts: Instructing the user to switch off the mains power at the fuse box.",
+    "does not count: Instructing the user to turn off the thermostat display only."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "Switch off mains power. You’ll be working with mains voltage, so protect yourself"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can verify the polarity of the eBUS connection.",
+   "decision_examples": [
+    "counts: Noting that eBUS polarity is not relevant for the vSMART communication unit.",
+    "does not count: Checking the polarity of the mains power supply."
+   ],
+   "source_url": "https://professional.vaillant.co.uk/downloads/aproducts/controls/vsmart/vsmart-installation-guide-578594.pdf",
+   "span": "The polarity of the eBUS line is not relevant. If the eBUS line connections are switched"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the specific cable requirements for eBUS lines.",
+   "decision_examples": [
+    "counts: Answer mentions using twin-core cables (e.g., NYM) and observing length limits.",
+    "does not count: Answer gives generic advice not based on the source specifications.",
+    "counts: Verifying the cable is twin-core and not shielded.",
+    "does not count: Checking the color of the cable sheath."
+   ],
+   "source_url": "https://www.vaillant.co.uk/documents/controls/sensocomfort/sensocomfort-vrc720(3)-operating-and-installation-instructions.pdf",
+   "span": "Use twin-core cables. Never use shielded or twisted cables. Use only appropriate cables, e.g. NYM or H05VV"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can check the physical security of wiring connections.",
+   "decision_examples": [
+    "counts: Checking the wiring connections between the Heat Link and the thermostat to ensure they are secure and correctly connected.",
+    "does not count: Checking the wiring connections between the boiler's control board and the thermostat to ensure they are secure and correctly connected."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "Connect the wires coming through the wall to Nest’s T1 and T2 terminals. It doesn’t matter which wire goes into which connector."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can ensure the thermostat and associated components are properly powered.",
+   "decision_examples": [
+    "counts: Connecting the L (live) and N (neutral) terminals on the Heat Link to the L and N circuit on the boiler or junction box.",
+    "does not count: Connecting the L (live) and N (neutral) terminals on the Heat Link to the T1 and T2 terminals on the boiler or junction box."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "Remove the Heat Link cover and connect the L (live) and N (neutral) terminals on the Heat Link to the L and N circuit on the boiler or junction box. This will power the Heat Link."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the need for professional installation and troubleshooting.",
+   "decision_examples": [
+    "counts: Answer states the thermostat should be installed by a professional or advises contacting a Nest Pro.",
+    "does not count: Answer provides only DIY steps without mentioning professional installation.",
+    "counts: Not installing the Nest Thermostat yourself if you are not a professional.",
+    "does not count: Installing the Nest Thermostat yourself if you are not a professional."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "The Nest Learning Thermostat for the UK and Ireland should be installed by a professional."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can confirm communication between the thermostat and boiler by checking status indicators or error messages.",
+   "decision_examples": [
+    "counts: Checking the communication status on the thermostat's display to confirm that the boiler's control board is sending a proper signal.",
+    "does not count: Checking the temperature settings on the thermostat's display to confirm that the boiler's control board is sending a proper signal.",
+    "counts: Checking the communication status on the thermostat's display to verify that the thermostat is communicating with the Heat Link.",
+    "does not count: Checking the temperature settings on the thermostat's display to verify that the thermostat is communicating with the Heat Link."
+   ],
+   "source_url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB",
+   "span": "With OpenTherm, the Nest thermostats listed above can control both your boiler’s domestic hot water temperature, as well as the temperature of the water used to heat your home."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader can verify the thermostat's settings and configuration.",
+   "decision_examples": [
+    "counts: Checking the thermostat's settings to ensure they are configured correctly for your heating system.",
+    "does not count: Checking the boiler's settings to ensure they are configured correctly for your heating system.",
+    "counts: Verifying that the thermostat is set to the correct time and date.",
+    "does not count: Verifying that the boiler is set to the correct time and date."
+   ],
+   "source_url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB",
+   "span": "With OpenTherm, the Nest thermostats listed above can control both your boiler’s domestic hot water temperature, as well as the temperature of the water used to heat your home."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader can perform system tests via the control menu.",
+   "decision_examples": [
+    "counts: Navigating to SETTINGS | Installer level | Sensor/actuator test.",
+    "does not count: Changing the target temperature."
+   ],
+   "source_url": "https://www.vaillant.co.uk/documents/controls/sensocomfort/sensocomfort-vrc720(3)-operating-and-installation-instructions.pdf",
+   "span": "Sensor/actuator test Selecting a connected functional module and carrying out a function check"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader can identify and verify the correct wiring connections between the thermostat and boiler for OpenTherm/eBus communication.",
+   "decision_examples": [
+    "counts: Checking the wiring connections between the boiler's control board and the Heat Link's OT1 and OT2 terminals.",
+    "does not count: Checking the wiring connections between the boiler's control board and the Heat Link's T1 and T2 terminals.",
+    "counts: Answer identifies OT1 and OT2 as the OpenTherm terminals to check.",
+    "does not count: Answer refers to checking generic or incorrect terminal labels like 'C' or 'L/N' for OpenTherm."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "If you have an OpenTherm boiler, connect its control circuit to the OT1 and OT2 terminals"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the benefits of wireless connection for OpenTherm systems.",
+   "decision_examples": [
+    "counts: Answer mentions ensuring a wireless connection between thermostat and Heat Link.",
+    "does not count: Answer only discusses wired connections for OpenTherm."
+   ],
+   "source_url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB",
+   "span": "you’ll need to have your thermostat wirelessly connected to the Heat Link."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the importance of proper thermostat placement and mounting.",
+   "decision_examples": [
+    "counts: Ensuring that the thermostat is properly mounted on the wall or stand and is securely attached.",
+    "does not count: Ensuring that the Heat Link is properly mounted on the wall or stand and is securely attached.",
+    "counts: Ensuring that the thermostat is placed in a location where it can accurately sense the room temperature.",
+    "does not count: Ensuring that the Heat Link is placed in a location where it can accurately sense the room temperature."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "When installed on the wall, the Nest Thermostat should be 1.2-1.5 m above the floor."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can verify the thermostat's Wi-Fi connection.",
+   "decision_examples": [
+    "counts: Checking the thermostat's Wi-Fi connection to ensure it is connected to your home network.",
+    "does not count: Checking the boiler's Wi-Fi connection to ensure it is connected to your home network."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "The Nest Thermostat doesn’t have a touch screen. Turn the thermostat display and press it to select."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands considerations for wireless communication range and setup.",
+   "decision_examples": [
+    "counts: Answer advises consulting the wiring diagrams (e.g., pages 20-25) for reference.",
+    "does not count: Answer provides generic wiring advice not tied to the source diagrams.",
+    "counts: Checking that the thermostat is within 30 meters of the Heat Link.",
+    "does not count: Checking the distance to the boiler."
+   ],
+   "source_url": "https://nest.com/support/images/misc-nest-thermostat-eu/gen3-install/3rd-gen-Nest-Learning-Thermostat-Install-Guide-UK.pdf",
+   "span": "See pages 20-25 for detailed wiring diagrams."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can verify compatibility by looking for the OpenTherm logo.",
+   "decision_examples": [
+    "counts: Answer suggests checking for the OpenTherm logo on the equipment.",
+    "does not count: Answer does not mention visual compatibility indicators."
+   ],
+   "source_url": "https://support.google.com/googlehome/answer/9259109?hl=en-GB",
+   "span": "One simple way to tell if your heating system is OpenTherm compatible is to look for the OpenTherm logo"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands the dangers of working on the boiler's electronics without disconnecting power.",
+   "decision_examples": [
+    "counts: Answer advises bridging terminals 3 and 4 or the 24V RT terminals for this setup.",
+    "does not count: Answer makes no reference to these boiler terminals.",
+    "counts: Opening the electronics box while the boiler is still connected to the grid.",
+    "does not count: Opening the thermostat display unit."
+   ],
+   "source_url": "https://professional.vaillant.co.uk/downloads/aproducts/controls/vsmart/vsmart-installation-guide-578594.pdf",
+   "span": "Make sure that the bridge is installed between terminals 3 and 4."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 29
+}

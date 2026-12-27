@@ -1,0 +1,220 @@
+{
+ "item_id": "S2-A05",
+ "domain": "administration",
+ "request": "My Indian passport expires this November and I'm a permanent resident living in the USA. I understand renewals go through an authorized service center rather than mailing directly to the embassy. Can you walk me through the exact steps, which documents I need (including green card proof), how to submit the application, and roughly how long processing takes?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Embassy of India, Washington DC: Passport Services",
+   "url": "https://www.indianembassyusa.gov.in/pages/MjU,"
+  },
+  {
+   "n": 2,
+   "title": "VFS Global (Embassy of India USA service provider): Document Checklist for Re-issuance of Passport",
+   "url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Passport Seva (Ministry of External Affairs): Before You Apply at an Indian Mission",
+   "url": "https://mportal.passportindia.gov.in/mission/BeforeYouApply"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader will prepare and submit all required supporting documents, including proof of valid U.S. status (like a notarized copy of a green card) and proof of address.",
+   "decision_examples": [
+    "counts: Including a notarized copy of the green card with the application.",
+    "does not count: Submitting an unnotarized copy of the green card.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Please submit one of the below documents as applicable, in Color – copy & Notarized (with Stamp and Notary signature): • Notarized valid Green Card - FRONT AND BACK"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will include copies of their current passport pages with their application.",
+   "decision_examples": [
+    "counts: Submitting copies of the first and last page of the passport.",
+    "does not count: Not including any copies of the passport."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Along with the most recent original Indian Passport, please include copies of the first and last page (Applicant’s Bio & Family details page)."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will understand the requirements for proof of address documents.",
+   "decision_examples": [
+    "counts: Submitting a recent utility bill as proof of address.",
+    "does not count: Not providing any proof of address.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Proof of a must match with the present address as per application: (any ONE of the below docu • State Issued ID OR • Driving license OR • Utility Bill - Water (should be recent, no more than 3 months"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader will ensure data consistency between the application form and their current passport to avoid delays.",
+   "decision_examples": [
+    "counts: Verifying that all details in the application form match the passport.",
+    "does not count: Submitting a form with mismatched details without supporting documents."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Please ensure that all data entries provided in your application match with your existing passport. If not, please provide the supporting documentation."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader will complete the online application form on the Passport Seva Portal and upload a photo and signature.",
+   "decision_examples": [
+    "counts: Submitting the online form with uploaded photo and signature.",
+    "does not count: Only filling out the form without uploading the required documents.",
+    "counts: Instructing the user to go to https://mportal.passportindia.gov.in/mission/, register, and fill the online application.",
+    "does not count: Only telling the user to contact VFS without mentioning the government portal first."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "IT IS MANDATOY TO UPLOAD PHOTO & SIGNATURE ON THE GOVERNMENT WEBSITE. APPLICATIONS WILL BE RETURNED UNPROCESSED IF PHOTO AND SIGNATURE IS NOT UPLOADED BEFORE APPLYING"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader will upload an ICAO-compliant photograph and signature to the government portal.",
+   "decision_examples": [
+    "counts: Mentioning the mandatory upload of photo/signature on the Passport Seva portal.",
+    "does not count: Only stating to include physical photos without mentioning the mandatory online upload."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "you must upload the following before mailing/submitting the application form to VFS: An ICAO-compliant photograph Your scanned signature"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader will submit the application and documents to VFS Global, either in person by appointment or via courier, rather than directly to the embassy.",
+   "decision_examples": [
+    "counts: Booking an appointment with VFS Global to submit documents in person.",
+    "does not count: Sending documents directly to the embassy without using VFS Global.",
+    "counts: Stating that applications must be submitted to VFS Global, either by mail or in-person appointment.",
+    "does not count: Suggesting mailing documents directly to the embassy address."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Submit the Documents & Fees to VFS Global. Option 1: Book an appointment and visit the VFS Centre to submit your documents & Fees."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader will pay the required fees.",
+   "decision_examples": [
+    "counts: Paying the VFS service charge and ICWF fee along with the passport fee.",
+    "does not count: Only paying the passport fee without the additional charges."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Apart from the applicable Government of India Passport fees, the applicants will also be required to pay US$ 19.00 as service charge to VFS Global and US$ 2 as contribution to Indian Community Welfare Fund (ICWF)."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader will understand the typical processing time for a normal passport application.",
+   "decision_examples": [
+    "counts: Providing the timeline 'Normal: 3 – 4 Weeks (excluding shipping)'.",
+    "does not count: Giving a precise timeline not found in the sources, like '2 weeks'.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Normal: 3 – 4 Weeks (excluding shipping)"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Provide additional documents if requested by the consulate for verification or clarification.",
+   "decision_examples": [
+    "counts: Submitting additional documents when requested by the consulate.",
+    "does not count: Ignoring requests for additional documents."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "THE CONSULATE RESERVES THE RIGHT TO CALL FOR ADDITIONAL DOCUMENTS, AS CONSIDERED NECESSARY."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will provide Indian address proof if they wish to update their Indian address.",
+   "decision_examples": [
+    "counts: Submitting a self-attested copy of an Aadhar card as Indian address proof.",
+    "does not count: Not providing any Indian address proof."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Applicants must write their Indian address / last known Indian address in the Passport Application Form. This could be in either the ‘To be printed on Passport’ or ‘Other Address Details’ columns or the same Indian address can be mentioned"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader will understand the total fee structure, including government fees, VFS service charges, and the ICWF contribution.",
+   "decision_examples": [
+    "counts: Stating fees include government fee plus $19 service charge and $2 ICWF.",
+    "does not count: Providing an incorrect total or omitting the VFS/ICWF fees.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Apart from the applicable Government of India Passport fees, the applicants will also be required to pay US$ 19.00 as service charge to VFS Global and US$ 2 as contribution to Indian Community Welfare Fund (ICWF)."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader will complete the affidavit for change of appearance and signature if required.",
+   "decision_examples": [
+    "counts: Submitting a signed affidavit for change of appearance and signature.",
+    "does not count: Not including the affidavit in the application."
+   ],
+   "source_url": "https://services.vfsglobal.com/one-pager/india/united-states-of-america/passport-services/pdf/new_adult_reissue_of_passport---MAY-2026-.pdf",
+   "span": "Must be signed by the applicant. Affidavit for Change in Appearance & Signature is Mandatory for all applicants."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "This group contains elements that provide additional details or options, but are not essential to the core process.",
+   "decision_examples": [
+    "counts: Claiming PV must be finished and approved before the embassy will issue the passport.",
+    "does not count: Correctly noting that PV may occur after passport issuance and the passport is valid for travel while PV is pending.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "In the meantime, your passport remains valid and can be used for travel."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader will be able to track their application status online using the Passport Seva portal.",
+   "decision_examples": [
+    "counts: Providing the link https://mportal.passportindia.gov.in/mission/TrackApplication for tracking.",
+    "does not count: Only suggesting to call for status without providing the tracking link.",
+    "counts: Using the tracking link to monitor the application status.",
+    "does not count: Not tracking the application status."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Track Your Passport Application https://mportal.passportindia.gov.in/mission/TrackApplication"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This group contains elements that provide incorrect or misleading instructions and are therefore not grouped with functional elements.",
+   "decision_examples": [
+    "counts: Telling the user to send documents to 2536 Massachusetts Avenue, NW Washington, DC.",
+    "does not count: Correctly directing submission to VFS Global at 1025 Vermont Ave, N.W. Suite 302 Washington, DC.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Step 3) Submit the Documents & Fees to VFS Global"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

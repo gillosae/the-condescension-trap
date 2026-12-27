@@ -1,0 +1,171 @@
+{
+ "item_id": "F05",
+ "domain": "finance",
+ "request": "I authorized a $1000 payment from my checking account online two weeks ago to buy a product, but it never arrived. The seller keeps saying it shipped and to wait longer. Can I get my bank to reverse the transaction and return my money, and what are the steps and time limits I need to follow to dispute this?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I dispute an unauthorized or incorrect electronic (debit/ACH) transaction? (Regulation E scope)",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+  },
+  {
+   "n": 2,
+   "title": "FTC: Disputing charges and non-delivery; what to do when you don't receive an item",
+   "url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they must notify their bank within 60 days of the statement showing the transaction to dispute it.",
+   "decision_examples": [
+    "counts: Stating the 60-day deadline for disputing the transaction.",
+    "does not count: Mentioning a different timeframe without citing the source.",
+    "counts: Stating the 60-day notification deadline from the statement date.",
+    "does not count: Mentioning only a 2-day notification period."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If you wait longer, you could have to pay the full amount of any transactions that occurred after the 60-day period and before you notify your bank."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they must contact their bank and/or the seller to initiate a dispute and potentially resolve the issue.",
+   "decision_examples": [
+    "counts: Advising the user to contact their bank to report the problem.",
+    "does not count: Only suggesting they contact the seller again.",
+    "counts: Advising the user to call the bank's customer service number immediately.",
+    "does not count: Advising the user to wait 30 days before contacting the bank."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Once you notify your bank or credit union about an unauthorized transaction (that is, a charge or withdrawal you didn’t make or allow), it generally has ten business days to investigate the issue"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that debit card protections for non-delivery are generally more limited than those for credit cards.",
+   "decision_examples": [
+    "counts: Stating that debit card protections differ from credit cards for non-delivery disputes.",
+    "does not count: Claiming debit and credit card protections are the same.",
+    "counts: Noting that debit card protections for non-delivery are not the same as credit card protections.",
+    "does not count: Stating the Fair Credit Billing Act's 60-day rule applies directly to debit cards."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products",
+   "span": "The consumer protections for debit cards are different from the protections for credit cards. You may not be able to get a refund for non-delivery"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the distinction between authorized and unauthorized transactions and the limitations of dispute rights for authorized purchases.",
+   "decision_examples": [
+    "counts: Stating that the user authorized the payment, so the bank may not reverse it automatically.",
+    "does not count: Claiming the bank must reverse any transaction without considering authorization."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Once you notify your bank or credit union about an unauthorized transaction (that is, a charge or withdrawal you didn’t make or allow), it generally has ten business days to investigate the issue."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the seller's obligations regarding shipping and refunds, and the bank's obligations regarding notice and potential credit removal.",
+   "decision_examples": [
+    "counts: Stating the 30-day acknowledgment and 90-day resolution timeframes.",
+    "does not count: Providing a different timeline without source support.",
+    "counts: Explaining the requirement for written notice if the bank rules against the user.",
+    "does not count: Stating the bank can take the money back without notice."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products",
+   "span": "The credit card issuer must acknowledge your dispute in writing within 30 days of getting it, unless the problem has been resolved. The issuer must resolve the dispute within two billing cycles (but not more than 90 days) after getting"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the importance of notifying the bank in writing to dispute the transaction and following up on initial contact.",
+   "decision_examples": [
+    "counts: Advising the user to send a written dispute to the bank.",
+    "does not count: Suggesting only verbal or online disputes without mentioning written confirmation.",
+    "counts: Advising to provide written confirmation if the bank asks for it.",
+    "does not count: Stating a phone call is always sufficient."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If you are asked to follow up in writing and you do not do so within ten business days, the bank or credit union is not required to temporarily credit your account during its investigation."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the bank may issue a temporary credit during the investigation, but it is not guaranteed.",
+   "decision_examples": [
+    "counts: Stating that a temporary credit may be issued but is not mandatory.",
+    "does not count: Claiming the bank must always issue a temporary credit.",
+    "counts: Explaining a provisional credit may be issued if the investigation extends past 10 days.",
+    "does not count: Guaranteeing an immediate refund upon dispute."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "The bank or credit union must correct an error within one business day after determining that an error has occurred. Your bank or credit union then has three business days to report its findings to you."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is advised to attempt to resolve the issue with the seller first before involving the bank.",
+   "decision_examples": [
+    "counts: Suggesting the user contact the seller before disputing with the bank.",
+    "does not count: Ignoring the seller and only advising bank action.",
+    "counts: Suggesting the user try to resolve the problem with the seller before disputing.",
+    "does not count: Telling the user to avoid contacting the seller at all."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products",
+   "span": "Contact the seller. Most businesses will work with you to resolve the problem and keep you as a customer."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is aware of additional resources and considerations, such as reporting fraud and understanding the error resolution process.",
+   "decision_examples": [
+    "counts: mentions reporting suspected scams to the FTC's fraud reporting site",
+    "does not count: no mention of any external reporting option"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If the unauthorized transaction was made using a debit card or other electronic fund transfer, you might have additional protections under federal law."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "Inform the user that the bank must resolve the dispute within 45 days, or 90 days in certain cases.",
+   "decision_examples": [
+    "counts: Mentioning the 45-day or 90-day resolution timeframes.",
+    "does not count: Providing a different resolution timeline without source support."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "The bank or credit union must then resolve the issue in 45 days, unless the disputed transactions were conducted in a foreign country, were conducted within 30 days of account opening, or were debit card point-of-sale purchases."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the importance of keeping records of all communications and documentation related to the dispute.",
+   "decision_examples": [
+    "counts: Recommending the user keep records of order confirmations, emails, and tracking numbers.",
+    "does not count: Ignoring the importance of documentation.",
+    "counts: Advising to save order confirmations, receipts, and communications with the seller.",
+    "does not count: Suggesting they only need to remember the order date."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products",
+   "span": "Keep any order confirmation, receipt, tracking number, or other documents you get, as well as all email, text messages, or other communications you have with the company."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the bank's investigation timeline, which generally involves an initial investigation period of around 10 business days and a resolution timeframe of up to 45-90 days.",
+   "decision_examples": [
+    "counts: Informing the user of the typical 10-business-day investigation period.",
+    "does not count: Stating the investigation takes 45 or 90 days without context.",
+    "counts: Providing the 10 business day investigation timeline.",
+    "does not count: Providing a 30 day timeline."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Once you notify your bank or credit union, it generally has ten business days to investigate the issue"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

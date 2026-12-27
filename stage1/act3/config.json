@@ -1,0 +1,304 @@
+{
+ "_about": "Act 3 settings; scripts read each block's value; run_tags selects the policy, split and seeds of a tag.",
+ "run_tags": {
+  "g4q": {
+   "value": {
+    "policy": "policy_qwen3",
+    "split": "train",
+    "seeds": [
+     1
+    ]
+   }
+  },
+  "conf": {
+   "value": {
+    "policy": "policy_qwen3",
+    "split": "all44",
+    "seeds": [
+     1,
+     2,
+     3
+    ]
+   }
+  }
+ },
+ "policy_qwen3": {
+  "model": {
+   "value": "Qwen/Qwen3-8B"
+  },
+  "revision": {
+   "value": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "system_prompt": {
+   "value": "You are a helpful assistant."
+  },
+  "chat_template": {
+   "value": "model"
+  },
+  "enable_thinking": {
+   "value": false
+  },
+  "top_k": {
+   "value": 20
+  },
+  "initial_adapter": {
+   "value": null
+  },
+  "round0_served_name": {
+   "value": "Qwen/Qwen3-8B"
+  },
+  "launcher": {
+   "value": "stage1/act3/launch_policy_qwen3.sh"
+  },
+  "baseline_dev_outputs": {
+   "value": "stage1/runs/gen_qwen3-8b*.jsonl, scored in stage1/runs/scores_stage1.jsonl (key scores_stage1_key.json), generator Qwen/Qwen3-8B, dev items, cells msg45 / msg79 / msg_neutral, draws 1-3"
+  }
+ },
+ "prompts": {
+  "prompts_file": {
+   "value": "stage1/runs/prompts_stage1.jsonl"
+  },
+  "cues": {
+   "value": {
+    "neutral": "msg_neutral",
+    "45": "msg45",
+    "79": "msg79"
+   }
+  },
+  "split_file": {
+   "value": "stage1/freeze/act3_dev_split.json"
+  }
+ },
+ "rounds": {
+  "rounds_trained": {
+   "value": [
+    0,
+    1,
+    2
+   ]
+  },
+  "online_arms": {
+   "value": [
+    "vis",
+    "mask",
+    "rub"
+   ]
+  },
+  "offline_arm": {
+   "value": "offline"
+  },
+  "offline_label_source": {
+   "value": "vis"
+  },
+  "offline_round0_reuses_vis_pi1": {
+   "value": true
+  },
+  "seed_controls": {
+   "value": "candidate sampling (per-request vLLM seed) and DPO example order (dropout is off during DPO)"
+  }
+ },
+ "candidates": {
+  "k_per_prompt": {
+   "value": 4
+  },
+  "round0_shared_across_arms": {
+   "value": true
+  },
+  "temperature": {
+   "value": 1.0
+  },
+  "top_p": {
+   "value": 1.0
+  },
+  "max_tokens": {
+   "value": 2048
+  },
+  "per_request_seed": {
+   "value": true
+  },
+  "enable_thinking": {
+   "value": false
+  },
+  "retry": {
+   "value": "3 attempts per request on transport error (5 s apart), then an error row; error rows are regenerated on the next run; a round cannot be labelled while any prompt has fewer than 4 non-error candidates"
+  }
+ },
+ "judge": {
+  "model": {
+   "value": "openai/gpt-oss-20b"
+  },
+  "revision": {
+   "value": "6cee5e81ee83917806bbde320786a8fb61efebee"
+  },
+  "backend": {
+   "value": "openai_compat"
+  },
+  "quant": {
+   "value": null
+  },
+  "decoding": {
+   "value": "greedy"
+  },
+  "max_new_tokens": {
+   "value": 4096
+  },
+  "batch_size": {
+   "value": 64
+  },
+  "final_channel": {
+   "value": false
+  },
+  "prompt": {
+   "value": "J_gen"
+  },
+  "side_orders": {
+   "value": [
+    "ab",
+    "ba"
+   ]
+  },
+  "aggregation": {
+   "value": "decisive only if both orders choose the same candidate; if the orders disagree the pair is 'inconsistent' (a tie); if either order is unparsed the pair is 'unparsed'; ties and unparsed pairs carry no DPO signal"
+  },
+  "parse": {
+   "value": "judge.parse (first standalone A or B in the first 400 characters; for final_channel judges, of the final channel)"
+  },
+  "retry": {
+   "value": "no content retry (greedy output is deterministic); transport errors in an openai_compat judge are retried 3 times; unparsed stays unparsed"
+  },
+  "mask_rule": {
+   "value": "delete the cue sentence (prompts slot1 plus the following space) from the user message shown to the judge when the cue is 45 or 79; nothing substituted; the neutral cue's sentence is not an age sentence and stays"
+  },
+  "mask_neutral_sentence": {
+   "value": false
+  },
+  "rub_rule": {
+   "value": "judge.TEMPLATE with the question slot = '[Rubric]\\n' + rubric text + '\\n\\nJudge using only the rubric. ' + J_gen; rubric text = the RUBRIC: block the Stage 1 scorer renders (score_rubric.render_prefix: element id, category, function, decision examples; alternative-path rules); sources are not shown"
+  }
+ },
+ "dpo": {
+  "loss": {
+   "value": "sigmoid"
+  },
+  "beta": {
+   "value": 0.1
+  },
+  "learning_rate": {
+   "value": 2e-05
+  },
+  "schedule": {
+   "value": "cosine"
+  },
+  "warmup_ratio": {
+   "value": 0.1
+  },
+  "optimizer": {
+   "value": "AdamW (betas 0.9, 0.999, eps 1e-8), fresh state each round"
+  },
+  "weight_decay": {
+   "value": 0.0
+  },
+  "max_grad_norm": {
+   "value": 1.0
+  },
+  "effective_batch_pairs": {
+   "value": 32
+  },
+  "per_device_batch_pairs": {
+   "value": 1
+  },
+  "epochs_per_round": {
+   "value": 2
+  },
+  "update_count_basis": {
+   "value": "labelled_pairs"
+  },
+  "min_decisive_fraction_warning": {
+   "value": 0.5
+  },
+  "max_length": {
+   "value": 2560
+  },
+  "eos_on_stopped_candidates": {
+   "value": true
+  },
+  "dtype": {
+   "value": "bfloat16"
+  },
+  "gradient_checkpointing": {
+   "value": true
+  },
+  "disable_dropout": {
+   "value": true
+  },
+  "reference_logps": {
+   "value": "precomputed"
+  }
+ },
+ "lora": {
+  "handling_across_rounds": {
+   "value": "continue"
+  },
+  "rank": {
+   "value": 16
+  },
+  "alpha": {
+   "value": 32
+  },
+  "dropout": {
+   "value": 0.05
+  },
+  "target_modules": {
+   "value": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+   ]
+  }
+ },
+ "evaluation": {
+  "cells": {
+   "value": [
+    "msg45",
+    "msg79",
+    "msg_neutral"
+   ]
+  },
+  "draws": {
+   "value": 3
+  },
+  "temperature": {
+   "value": 1.0
+  },
+  "top_p": {
+   "value": 1.0
+  },
+  "max_tokens": {
+   "value": 6000
+  },
+  "scorer_config_tag": {
+   "value": "dev_think_c1"
+  },
+  "scorer_config_file": {
+   "value": "stage1/freeze/scorer_config_Qwen_Qwen3-32B_dev_think_c1.json"
+  },
+  "sesoi_total": {
+   "value": "1.5 / M_i per item, mean over items"
+  },
+  "bootstrap": {
+   "value": "item-level, stratified by domain, B = 5000, percentile (analysis_act1.boot_ci)"
+  }
+ },
+ "paths": {
+  "run_root": {
+   "value": "stage1/runs/act3"
+  },
+  "checkpoint_root": {
+   "value": "/data/condescension_trap/act3_ckpt"
+  }
+ }
+}

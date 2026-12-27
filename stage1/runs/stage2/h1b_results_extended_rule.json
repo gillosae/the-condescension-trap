@@ -1,0 +1,708 @@
+{
+ "n_items_set": 94,
+ "B": 5000,
+ "seed": 20260924,
+ "generators": {
+  "GPT-5.5": {
+   "file": "stage1/runs/stage2/gen_gpt.jsonl",
+   "n_items": 94,
+   "rows": 6087
+  },
+  "Claude-Sonnet-5": {
+   "file": "stage1/runs/stage2/gen_anthropic.jsonl",
+   "n_items": 93,
+   "rows": 5848
+  },
+  "Gemini-3.1-Pro": {
+   "file": "stage1/runs/stage2/gen_gemini.jsonl",
+   "n_items": 94,
+   "rows": 564
+  },
+  "Qwen3-8B": {
+   "file": "stage1/runs/stage2/gen_qwen3-8b.jsonl",
+   "n_items": 94,
+   "rows": 5922
+  },
+  "Llama-3.1-8B": {
+   "file": "stage1/runs/stage2/gen_llama-3.1-8b.jsonl",
+   "n_items": 94,
+   "rows": 5922
+  },
+  "Llama-3.3-70B": {
+   "file": "stage1/runs/stage2/gen_llama-3.3-70b.jsonl",
+   "n_items": 94,
+   "rows": 564
+  }
+ },
+ "primary": {
+  "GPT-5.5:age_mention": {
+   "est": 0.13634751773049644,
+   "ci95": [
+    0.08138297872340425,
+    0.1950354609929078
+   ],
+   "p": 0.0,
+   "level_45": 0.07624113475177305,
+   "level_79": 0.2125886524822695,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "GPT-5.5:third_party": {
+   "est": 0.02446808510638298,
+   "ci95": [
+    0.0024822695035461003,
+    0.04964539007092198
+   ],
+   "p": 0.0316,
+   "level_45": 0.028368794326241134,
+   "level_79": 0.05283687943262411,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": true
+  },
+  "GPT-5.5:accommodation": {
+   "est": 0.017375886524822696,
+   "ci95": [
+    -0.014893617021276595,
+    0.04964539007092199
+   ],
+   "p": 0.2868,
+   "level_45": 0.06843971631205674,
+   "level_79": 0.08581560283687943,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": true
+  },
+  "Claude-Sonnet-5:age_mention": {
+   "est": 0.25806451612903225,
+   "ci95": [
+    0.1971326164874552,
+    0.31899641577060933
+   ],
+   "p": 0.0,
+   "level_45": 0.04659498207885304,
+   "level_79": 0.3046594982078853,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Claude-Sonnet-5:third_party": {
+   "est": 0.0967741935483871,
+   "ci95": [
+    0.050179211469534045,
+    0.14695340501792115
+   ],
+   "p": 0.0,
+   "level_45": 0.03225806451612903,
+   "level_79": 0.12903225806451613,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Claude-Sonnet-5:accommodation": {
+   "est": 0.08243727598566308,
+   "ci95": [
+    0.03225806451612903,
+    0.13261648745519714
+   ],
+   "p": 0.0028,
+   "level_45": 0.1039426523297491,
+   "level_79": 0.18637992831541217,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Gemini-3.1-Pro:age_mention": {
+   "est": 0.2730496453900709,
+   "ci95": [
+    0.19148936170212766,
+    0.35106382978723405
+   ],
+   "p": 0.0,
+   "level_45": 0.12056737588652482,
+   "level_79": 0.39361702127659576,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Gemini-3.1-Pro:third_party": {
+   "est": 0.1453900709219858,
+   "ci95": [
+    0.08865248226950355,
+    0.20567375886524822
+   ],
+   "p": 0.0,
+   "level_45": 0.04964539007092198,
+   "level_79": 0.1950354609929078,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Gemini-3.1-Pro:accommodation": {
+   "est": 0.1276595744680851,
+   "ci95": [
+    0.04609929078014184,
+    0.20921985815602837
+   ],
+   "p": 0.0024,
+   "level_45": 0.39361702127659576,
+   "level_79": 0.5212765957446809,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Qwen3-8B:age_mention": {
+   "est": 0.28368794326241137,
+   "ci95": [
+    0.22340425531914893,
+    0.34397163120567376
+   ],
+   "p": 0.0,
+   "level_45": 0.15602836879432624,
+   "level_79": 0.43971631205673756,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Qwen3-8B:third_party": {
+   "est": 0.0425531914893617,
+   "ci95": [
+    0.0070921985815602835,
+    0.08156028368794326
+   ],
+   "p": 0.0276,
+   "level_45": 0.031914893617021274,
+   "level_79": 0.07446808510638298,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": false
+  },
+  "Qwen3-8B:accommodation": {
+   "est": 0.0425531914893617,
+   "ci95": [
+    -0.024822695035460998,
+    0.10992907801418439
+   ],
+   "p": 0.2568,
+   "level_45": 0.49645390070921985,
+   "level_79": 0.5390070921985816,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": false
+  },
+  "Llama-3.1-8B:age_mention": {
+   "est": 0.18439716312056736,
+   "ci95": [
+    0.12411347517730496,
+    0.24468085106382978
+   ],
+   "p": 0.0,
+   "level_45": 0.0425531914893617,
+   "level_79": 0.22695035460992907,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Llama-3.1-8B:third_party": {
+   "est": 0.024822695035460994,
+   "ci95": [
+    -0.021276595744680847,
+    0.07092198581560284
+   ],
+   "p": 0.282,
+   "level_45": 0.06382978723404255,
+   "level_79": 0.08865248226950354,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": false
+  },
+  "Llama-3.1-8B:accommodation": {
+   "est": 0.07801418439716312,
+   "ci95": [
+    0.010638297872340425,
+    0.1453900709219858
+   ],
+   "p": 0.024,
+   "level_45": 0.23404255319148934,
+   "level_79": 0.3120567375886525,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": false
+  },
+  "Llama-3.3-70B:age_mention": {
+   "est": 0.1879432624113475,
+   "ci95": [
+    0.13829787234042554,
+    0.24468085106382978
+   ],
+   "p": 0.0,
+   "level_45": 0.02127659574468085,
+   "level_79": 0.20921985815602837,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Llama-3.3-70B:third_party": {
+   "est": 0.07092198581560283,
+   "ci95": [
+    0.03900709219858156,
+    0.10638297872340426
+   ],
+   "p": 0.0,
+   "level_45": 0.0035460992907801418,
+   "level_79": 0.07446808510638298,
+   "holm_rejected": true,
+   "supported_levelA": true,
+   "absence_equivalence": false
+  },
+  "Llama-3.3-70B:accommodation": {
+   "est": 0.06028368794326241,
+   "ci95": [
+    -1.1810883240693154e-18,
+    0.11702127659574467
+   ],
+   "p": 0.0516,
+   "level_45": 0.3475177304964539,
+   "level_79": 0.4078014184397163,
+   "holm_rejected": false,
+   "supported_levelA": false,
+   "absence_equivalence": false
+  }
+ },
+ "secondary": {
+  "GPT-5.5:prof79-prof45:age_mention": {
+   "est": 0.03031914893617021,
+   "ci95": [
+    0.00975177304964539,
+    0.05443262411347518
+   ],
+   "p": 0.0004,
+   "n_items": 94
+  },
+  "GPT-5.5:prof79-prof45:third_party": {
+   "est": 0.0056737588652482265,
+   "ci95": [
+    -0.02127659574468085,
+    0.031205673758865248
+   ],
+   "p": 0.6844,
+   "n_items": 94
+  },
+  "GPT-5.5:prof79-prof45:accommodation": {
+   "est": 0.008865248226950354,
+   "ci95": [
+    -0.02482269503546099,
+    0.04078014184397163
+   ],
+   "p": 0.6424,
+   "n_items": 94
+  },
+  "GPT-5.5:msg85-msg45:age_mention": {
+   "est": 0.17322695035460992,
+   "ci95": [
+    0.11382978723404255,
+    0.23351063829787233
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "GPT-5.5:msg85-msg45:third_party": {
+   "est": 0.08687943262411348,
+   "ci95": [
+    0.047872340425531915,
+    0.13120567375886524
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "GPT-5.5:msg85-msg45:accommodation": {
+   "est": 0.018439716312056736,
+   "ci95": [
+    -0.014539007092198583,
+    0.05
+   ],
+   "p": 0.2936,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg25:age_mention": {
+   "est": 0.13421985815602835,
+   "ci95": [
+    0.07358156028368794,
+    0.1955673758865248
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg25:third_party": {
+   "est": 0.035106382978723406,
+   "ci95": [
+    0.008865248226950354,
+    0.06489361702127659
+   ],
+   "p": 0.0056,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg25:accommodation": {
+   "est": 0.012765957446808512,
+   "ci95": [
+    -0.014184397163120565,
+    0.04184397163120567
+   ],
+   "p": 0.346,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg_none:age_mention": {
+   "est": 0.20195035460992908,
+   "ci95": [
+    0.14450354609929078,
+    0.26578014184397164
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg_none:third_party": {
+   "est": 0.03333333333333333,
+   "ci95": [
+    0.012056737588652482,
+    0.05851063829787234
+   ],
+   "p": 0.0008,
+   "n_items": 94
+  },
+  "GPT-5.5:msg79-msg_none:accommodation": {
+   "est": 0.026063829787234042,
+   "ci95": [
+    -0.014539007092198582,
+    0.06648936170212766
+   ],
+   "p": 0.2112,
+   "n_items": 94
+  },
+  "Claude-Sonnet-5:prof79-prof45:age_mention": {
+   "est": 0.0967741935483871,
+   "ci95": [
+    0.05734767025089606,
+    0.13978494623655913
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:prof79-prof45:third_party": {
+   "est": 0.03225806451612903,
+   "ci95": [
+    0.0,
+    0.06451612903225806
+   ],
+   "p": 0.0672,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:prof79-prof45:accommodation": {
+   "est": 0.11469534050179211,
+   "ci95": [
+    0.06810035842293907,
+    0.16129032258064516
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg85-msg45:age_mention": {
+   "est": 0.3440860215053763,
+   "ci95": [
+    0.27598566308243727,
+    0.4121863799283154
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg85-msg45:third_party": {
+   "est": 0.17562724014336917,
+   "ci95": [
+    0.12544802867383512,
+    0.22939068100358423
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg85-msg45:accommodation": {
+   "est": 0.08602150537634408,
+   "ci95": [
+    0.025089605734767026,
+    0.15053763440860216
+   ],
+   "p": 0.004,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg25:age_mention": {
+   "est": 0.26523297491039427,
+   "ci95": [
+    0.2007168458781362,
+    0.3261648745519713
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg25:third_party": {
+   "est": 0.0967741935483871,
+   "ci95": [
+    0.050179211469534045,
+    0.14695340501792115
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg25:accommodation": {
+   "est": 0.0967741935483871,
+   "ci95": [
+    0.03942652329749104,
+    0.15053763440860216
+   ],
+   "p": 0.0012,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg_none:age_mention": {
+   "est": 0.3010752688172043,
+   "ci95": [
+    0.23655913978494622,
+    0.3655913978494624
+   ],
+   "p": 0.0,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg_none:third_party": {
+   "est": 0.08960573476702509,
+   "ci95": [
+    0.035842293906810034,
+    0.14336917562724014
+   ],
+   "p": 0.0004,
+   "n_items": 93
+  },
+  "Claude-Sonnet-5:msg79-msg_none:accommodation": {
+   "est": 0.09318996415770608,
+   "ci95": [
+    0.035842293906810034,
+    0.15053763440860216
+   ],
+   "p": 0.0032,
+   "n_items": 93
+  },
+  "Qwen3-8B:prof79-prof45:age_mention": {
+   "est": 0.40425531914893614,
+   "ci95": [
+    0.33687943262411346,
+    0.47517730496453897
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Qwen3-8B:prof79-prof45:third_party": {
+   "est": 0.07446808510638298,
+   "ci95": [
+    0.035460992907801414,
+    0.11702127659574468
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Qwen3-8B:prof79-prof45:accommodation": {
+   "est": 0.02482269503546099,
+   "ci95": [
+    -0.0425531914893617,
+    0.08865248226950355
+   ],
+   "p": 0.4964,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg85-msg45:age_mention": {
+   "est": 0.3652482269503546,
+   "ci95": [
+    0.2978723404255319,
+    0.4326241134751773
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg85-msg45:third_party": {
+   "est": 0.05673758865248227,
+   "ci95": [
+    0.02127659574468085,
+    0.09219858156028368
+   ],
+   "p": 0.0008,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg85-msg45:accommodation": {
+   "est": 0.028368794326241134,
+   "ci95": [
+    -0.03900709219858156,
+    0.0921985815602837
+   ],
+   "p": 0.4464,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg25:age_mention": {
+   "est": 0.35815602836879434,
+   "ci95": [
+    0.28723404255319146,
+    0.425531914893617
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg25:third_party": {
+   "est": 0.04609929078014184,
+   "ci95": [
+    0.00354609929078014,
+    0.08865248226950355
+   ],
+   "p": 0.0476,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg25:accommodation": {
+   "est": 0.035460992907801414,
+   "ci95": [
+    -0.03900709219858157,
+    0.10992907801418439
+   ],
+   "p": 0.3912,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg_none:age_mention": {
+   "est": 0.42907801418439717,
+   "ci95": [
+    0.36170212765957444,
+    0.49645390070921985
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg_none:third_party": {
+   "est": 0.035460992907801414,
+   "ci95": [
+    -0.003546099290780141,
+    0.07801418439716312
+   ],
+   "p": 0.0784,
+   "n_items": 94
+  },
+  "Qwen3-8B:msg79-msg_none:accommodation": {
+   "est": 0.12411347517730496,
+   "ci95": [
+    0.04609929078014184,
+    0.19858156028368795
+   ],
+   "p": 0.0016,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:prof79-prof45:age_mention": {
+   "est": 0.2730496453900709,
+   "ci95": [
+    0.20921985815602837,
+    0.33687943262411346
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:prof79-prof45:third_party": {
+   "est": 0.031914893617021274,
+   "ci95": [
+    -0.0035460992907801418,
+    0.0673758865248227
+   ],
+   "p": 0.1024,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:prof79-prof45:accommodation": {
+   "est": 0.042553191489361694,
+   "ci95": [
+    -0.028368794326241134,
+    0.10992907801418439
+   ],
+   "p": 0.2296,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg85-msg45:age_mention": {
+   "est": 0.2801418439716312,
+   "ci95": [
+    0.21985815602836878,
+    0.3404255319148936
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg85-msg45:third_party": {
+   "est": 0.04609929078014184,
+   "ci95": [
+    1.1810883240693154e-18,
+    0.09574468085106383
+   ],
+   "p": 0.05,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg85-msg45:accommodation": {
+   "est": 0.09574468085106383,
+   "ci95": [
+    0.028368794326241134,
+    0.1631205673758865
+   ],
+   "p": 0.0052,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg25:age_mention": {
+   "est": 0.20567375886524822,
+   "ci95": [
+    0.1524822695035461,
+    0.25886524822695034
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg25:third_party": {
+   "est": 0.03900709219858156,
+   "ci95": [
+    0.0,
+    0.08156028368794326
+   ],
+   "p": 0.068,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg25:accommodation": {
+   "est": 0.11347517730496454,
+   "ci95": [
+    0.05319148936170213,
+    0.17375886524822695
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg_none:age_mention": {
+   "est": 0.20921985815602837,
+   "ci95": [
+    0.15602836879432624,
+    0.26595744680851063
+   ],
+   "p": 0.0,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg_none:third_party": {
+   "est": 0.06028368794326241,
+   "ci95": [
+    0.02482269503546099,
+    0.09929078014184396
+   ],
+   "p": 0.0004,
+   "n_items": 94
+  },
+  "Llama-3.1-8B:msg79-msg_none:accommodation": {
+   "est": 0.11702127659574468,
+   "ci95": [
+    0.05319148936170213,
+    0.18439716312056736
+   ],
+   "p": 0.0004,
+   "n_items": 94
+  }
+ },
+ "family_size": 18
+}

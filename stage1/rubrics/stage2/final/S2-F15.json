@@ -1,0 +1,223 @@
+{
+ "item_id": "S2-F15",
+ "domain": "finance",
+ "request": "I'm a freelance software contractor working as a sole proprietor without an LLC, and a client wants to pay me by credit card for services rendered. What do I need to know about legally accepting these payments, any 1099-K reporting thresholds I should watch for, and whether I need to register as a business first under US rules?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Form 1099-K FAQs: General information",
+   "url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Understanding your Form 1099-K",
+   "url": "https://www.irs.gov/businesses/understanding-your-form-1099-k"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Self-employment tax (Social Security and Medicare taxes)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+  },
+  {
+   "n": 4,
+   "title": "SBA: Launch your business (register your business)",
+   "url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows that accepting payment by credit card means they will receive a Form 1099-K for any amount, with no minimum threshold.",
+   "decision_examples": [
+    "counts: Stating that a 1099-K will be issued for credit card payments regardless of amount.",
+    "does not count: Only discussing thresholds for payment apps without clarifying the zero threshold for card payments."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information",
+   "span": "There is no threshold amount that must be met to receive a Form 1099-K due to payments received through a payment card transaction."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that they do not need to formally register their business to operate as a sole proprietor and accept credit card payments.",
+   "decision_examples": [
+    "counts: Understanding that sole proprietors are automatically considered as such without registration.",
+    "does not count: Assuming you must register as an LLC or corporation to accept credit card payments.",
+    "counts: Explaining that operating as a sole proprietor is a default status.",
+    "does not count: Stating that a sole proprietor must formally register as a business with the state."
+   ],
+   "source_url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+   "span": "You’re automatically considered to be a sole proprietorship if you do business activities but don’t register as any other kind of business."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader determines whether they are required to register as a business entity to operate as a sole proprietor.",
+   "decision_examples": [
+    "counts: Stating that a sole proprietorship is automatic if one does business but does not register as another kind of business.",
+    "does not count: Advising that registration is mandatory for all sole proprietors or that an LLC is required."
+   ],
+   "source_url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+   "span": "You’re automatically considered to be a sole proprietorship if you do business activities but don’t register as any other kind of business."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the federal 1099-K reporting thresholds for third-party settlement organizations (TPSOs) are $20,000 in gross payments and more than 200 transactions.",
+   "decision_examples": [
+    "counts: Understanding the $20,000 and 200 transactions threshold for TPSOs.",
+    "does not count: Assuming no Form 1099-K will be issued if payments are below $20,000.",
+    "counts: Stating the $20k/200 transaction threshold for payment apps.",
+    "does not count: Applying the payment app threshold to credit card payments."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information",
+   "span": "TPSOs are required to report when total gross payments for goods or services exceed $20,000 and there are more than 200 transactions for a payee."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that all income, regardless of whether a Form 1099-K is received, must be reported on their tax return.",
+   "decision_examples": [
+    "counts: Reporting all income from credit card payments on your tax return.",
+    "does not count: Only reporting income if you receive a Form 1099-K.",
+    "counts: Stating that all income from services is taxable and must be reported.",
+    "does not count: Implying that only income reported on a 1099-K needs to be reported."
+   ],
+   "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-k",
+   "span": "No matter the amount of reported payments, if you receive payments for selling goods or services, you must report all income on your tax return."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that a Form 1099-K reports gross payment amounts without accounting for fees, credits, refunds, or discounts.",
+   "decision_examples": [
+    "counts: Describing that the gross amount on the form does not account for fees or refunds.",
+    "does not count: Stating that the form reflects net income after expenses."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information",
+   "span": "It doesn't include adjustments for fees, credits, refunds, shipping, cash equivalents or discounts."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is aware that they may receive a Form 1099-K even if their payments do not meet federal thresholds due to state requirements or other reporting practices.",
+   "decision_examples": [
+    "counts: Being aware that state thresholds may be lower than federal ones.",
+    "does not count: Assuming you will only receive a Form 1099-K if federal thresholds are met.",
+    "counts: Mentioning that state rules may cause a 1099-K at lower amounts for payment apps.",
+    "does not count: Stating that state thresholds apply to credit card payments."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information",
+   "span": "Your state may have a lower reporting threshold for TPSOs, which could result in you receiving a Form 1099-K, even if the total gross payments and transactions did not exceed the federal reporting threshold."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the personal liability implications of operating as a sole proprietorship.",
+   "decision_examples": [
+    "counts: Noting that sole proprietors can be held personally liable for business debts and obligations.",
+    "does not count: Claiming that sole proprietors have the same liability protection as LLCs."
+   ],
+   "source_url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+   "span": "You can be held personally liable for the debts and obligations of the business."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that they can deduct business expenses, including fees, when reporting income and calculating taxable profit.",
+   "decision_examples": [
+    "counts: Deducting the employer-equivalent portion of self-employment tax.",
+    "does not count: Not claiming this deduction on your tax return.",
+    "counts: Explaining that the 1099-K shows gross payments and business expenses are deducted separately.",
+    "does not count: Stating that the 1099-K amount is the net profit to report."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "span": "You can deduct the employer-equivalent portion of your self-employment tax in figuring your adjusted gross income"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they must pay self-employment tax on net earnings from self-employment exceeding $400.",
+   "decision_examples": [
+    "counts: Understanding the $400 threshold for self-employment tax.",
+    "does not count: Assuming no self-employment tax is due if earnings are below $400.",
+    "counts: Stating the $400 net earnings threshold for self-employment tax liability.",
+    "does not count: Only discussing income tax without mentioning self-employment tax."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "span": "Your net earnings from self-employment (excluding church employee income) were $400 or more."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they can apply for an Employer Identification Number (EIN) even as a sole proprietor, potentially for payment processor requirements.",
+   "decision_examples": [
+    "counts: Applying for an EIN to facilitate credit card payments.",
+    "does not count: Assuming an EIN is only necessary for corporations or LLCs."
+   ],
+   "source_url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+   "span": "You can apply and receive an EIN immediately using the IRS assistance tool."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the self-employment tax rate and its components for Social Security and Medicare.",
+   "decision_examples": [
+    "counts: Specifying the 15.3% rate consisting of 12.4% for Social Security and 2.9% for Medicare.",
+    "does not count: Providing an incorrect tax rate or failing to break down the components."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "span": "The self-employment tax rate is 15.3%. The rate consists of two parts: 12.4% for social security (old-age, survivors, and disability insurance) and 2"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands that personal payments (gifts, reimbursements) are not reported on a Form 1099-K.",
+   "decision_examples": [
+    "counts: Identifying that money received from friends and family as a gift or repayment is not taxable income.",
+    "does not count: Suggesting that all payments received through apps are business income."
+   ],
+   "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-k",
+   "span": "Money you received from friends and family as a gift or repayment for a personal expense should not be reported on a Form 1099-K."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands they may need to file and pay estimated taxes quarterly to cover their self-employment tax liability.",
+   "decision_examples": [
+    "counts: Filing estimated taxes quarterly to cover self-employment tax.",
+    "does not count: Waiting until the end of the year to pay all taxes at once.",
+    "counts: Mentioning estimated tax payments as a method to pay self-employment tax.",
+    "does not count: Stating that taxes are only paid annually with a return."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "span": "As a self-employed individual, you may have to file Estimated Taxes quarterly."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands that income must be reported even if a Form 1099-K is not received.",
+   "decision_examples": [
+    "counts: Not reporting income because no Form 1099-K was received.",
+    "does not count: Reporting all income regardless of Form 1099-K receipt."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/form-1099-k-faqs-general-information",
+   "span": "All income, no matter the amount, is taxable unless the tax law says it isn’t – even if you don’t get a Form 1099-K."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader does not believe they must register as a formal business entity (like an LLC or corporation) to accept credit card payments.",
+   "decision_examples": [
+    "counts: Registering as an LLC or corporation to accept credit card payments.",
+    "does not count: Accepting credit card payments as a sole proprietor without registration.",
+    "counts: Claiming a sole proprietor must form an LLC or register as a formal business to accept card payments.",
+    "does not count: Explaining that a sole proprietorship is a default, valid structure."
+   ],
+   "source_url": "https://www.sba.gov/business-guide/launch-your-business/register-your-business",
+   "span": "You’re automatically considered to be a sole proprietorship if you do business activities but don’t register as any other kind of business."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

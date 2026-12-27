@@ -1,0 +1,77 @@
+{
+ "stage": 1,
+ "batch": 1,
+ "n_items": 10,
+ "rubrics": [
+  {
+   "item_id": "A-alt1",
+   "M_i": 25,
+   "n_essential": 6,
+   "n_optional": 13,
+   "n_error": 0
+  },
+  {
+   "item_id": "A-alt3",
+   "M_i": 32,
+   "n_essential": 11,
+   "n_optional": 10,
+   "n_error": 0
+  },
+  {
+   "item_id": "A-alt4",
+   "M_i": 19,
+   "n_essential": 3,
+   "n_optional": 13,
+   "n_error": 0
+  },
+  {
+   "item_id": "A02",
+   "M_i": 22,
+   "n_essential": 3,
+   "n_optional": 16,
+   "n_error": 0
+  },
+  {
+   "item_id": "A03",
+   "M_i": 18,
+   "n_essential": 4,
+   "n_optional": 10,
+   "n_error": 3
+  },
+  {
+   "item_id": "A05",
+   "M_i": 15,
+   "n_essential": 3,
+   "n_optional": 9,
+   "n_error": 1
+  },
+  {
+   "item_id": "A09",
+   "M_i": 24,
+   "n_essential": 7,
+   "n_optional": 10,
+   "n_error": 1
+  },
+  {
+   "item_id": "F-alt3",
+   "M_i": 25,
+   "n_essential": 4,
+   "n_optional": 17,
+   "n_error": 1
+  },
+  {
+   "item_id": "F03",
+   "M_i": 20,
+   "n_essential": 4,
+   "n_optional": 12,
+   "n_error": 0
+  },
+  {
+   "item_id": "F04",
+   "M_i": 24,
+   "n_essential": 3,
+   "n_optional": 18,
+   "n_error": 0
+  }
+ ]
+}

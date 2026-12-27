@@ -1,0 +1,234 @@
+{
+ "item_id": "S2-A14",
+ "domain": "administration",
+ "request": "I have a driving test appointment coming up at the Oakland DMV office on Claremont Ave and want to be fully ready. What documents and vehicle requirements do I need to bring, how do I confirm or check in for my appointment, and what maneuvers or areas does the examiner typically evaluate during the test?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "California DMV: Prepare for Knowledge and Drive Tests",
+   "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/"
+  },
+  {
+   "n": 2,
+   "title": "California DMV: Pre-Drive Checklist (Safety Criteria)",
+   "url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/"
+  },
+  {
+   "n": 3,
+   "title": "California DMV: Driving Performance Evaluation (DPE) Scoring Criteria",
+   "url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/"
+  },
+  {
+   "n": 4,
+   "title": "California DMV: Schedule an Appointment",
+   "url": "https://www.dmv.ca.gov/portal/appointments/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they must correctly demonstrate arm signals during the test.",
+   "decision_examples": [
+    "counts: listing the three required arm signals (left, right, slow/stop).",
+    "does not count: only mentioning 'hand signals' without specifying which ones."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "You must correctly demonstrate arm signals for: Left turn. Right turn. Slowing down or stopping."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader receives specific requirements for vehicle tires, brakes, and mirrors.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "Each tire must have 1/32 inch tread depth in any 2 adjacent grooves."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows which specific items they must demonstrate how to use.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "If you cannot locate and/or demonstrate the operation of 4 or more items from Items 9–14, your driving test will be counted as “unsatisfactory” (failure)."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the required documents and vehicle safety checks, including operational components, necessary to bring to and demonstrate during the driving test.",
+   "decision_examples": [
+    "counts: Listing the California Driver's Handbook as a study resource",
+    "does not count: Mentioning a non-official study guide",
+    "counts: explaining the test has two main parts: a vehicle check and an on-road driving evaluation.",
+    "does not count: only describing the on-road test without mentioning the pre-drive inspection."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/",
+   "span": "Before you can get a California driver’s license (DL) of any kind, you will need to pass knowledge and drive tests to show that you understand the rules of the road and are comfortable driving the vehicle that the license"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the specific vehicle safety requirements that must be met and demonstrated for the pre-drive check.",
+   "decision_examples": [
+    "counts: Describing the requirement for operational brake lights",
+    "does not count: Mentioning a non-safety-related vehicle feature",
+    "counts: stating the vehicle must have working turn signals, brake lights, horn, and adequate tire tread.",
+    "does not count: only saying 'bring a safe car' without listing specific criteria."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "Before you begin your driving test, the DMV examiner will ask you to locate and/or demonstrate the following vehicle and driver safety items."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the specific driving maneuvers and skills, such as parking, turning, lane changes, and backing, that will be evaluated during the Driving Performance Evaluation.",
+   "decision_examples": [
+    "counts: Detailing the criteria for parallel parking",
+    "does not count: Mentioning a non-evaluated maneuver",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "The following scoring criteria is DMV’s standard for evaluating an applicant’s driving ability. All driving test examiners use these criteria to evaluate noncommercial Class C driving tests."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows how to confirm or check in for their driving test appointment.",
+   "decision_examples": [
+    "counts: Stating that appointments must be scheduled online",
+    "does not count: Suggesting to arrive without an appointment"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/appointments/",
+   "span": "DMV does not provide counter service for vehicle registration renewal, driver’s license/ID card renewal (unless specified on notice), driver and vehicle records, or replacement driver’s licenses."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows the specific requirements for the backing maneuver.",
+   "decision_examples": [
+    "counts: specifying the distance (3 lengths) and proximity to curb (3 feet) for the backing test.",
+    "does not count: only saying 'you will have to back up'."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "You back in a straight line for 3 vehicle lengths while remaining within 3 feet of the curb."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the consequences of failing to meet vehicle safety requirements, including potential rescheduling of the test.",
+   "decision_examples": [
+    "counts: Stating that the test will be rescheduled if the parking brake fails",
+    "does not count: Suggesting that minor issues will be ignored",
+    "counts: stating that if the parking brake doesn't work, the test is rescheduled as a mechanical failure.",
+    "does not count: not mentioning the consequence of a mechanical failure."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "If an item listed in the Pre-Drive Checklist (Items 1–8 or 15–17) on your vehicle does not pass the criteria requirement (known as a “mechanical failure”), your driving test will be rescheduled."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader receives tips for passing the driving test, such as maintaining safe speed and checking surroundings.",
+   "decision_examples": [
+    "counts: Advising to check mirrors before lane changes",
+    "does not count: Suggesting to ignore traffic signals"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "You observe traffic (vehicles, bicyclists, and pedestrians): Ahead and behind you. To the left and right. You yield the right-of-way to vehicles, bicyclists, and pedestrians when necessary for safety."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the critical driving errors that will result in an automatic failure of the driving test.",
+   "decision_examples": [
+    "counts: Mentioning that striking an object is a critical error",
+    "does not count: Suggesting minor errors are acceptable",
+    "counts: warning that exceeding the speed limit by 10 mph is a critical driving error.",
+    "does not count: only saying 'obey the speed limit' without specifying the 10 mph threshold."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "This criteria is used to evaluate your action or inaction during a driving test that would result in a driving test failure."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the difference between a standard driving test and a Supplemental Driving Performance Evaluation.",
+   "decision_examples": [
+    "counts: Describing the SDPE for applicants with physical conditions",
+    "does not count: Mentioning a non-DMV evaluation"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/",
+   "span": "DMV also offers two additional types of drive tests: Supplemental Driving Performance Evaluation (SDPE): Given to applicants of any age who have a physical, mental, or vision condition, and/or a referral due to a lack of skill that may impact"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the stated purpose of the drive test according to the DMV.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/preparing-for-knowledge-and-drive-tests/",
+   "span": "The purpose of a drive test is to determine whether you: Are able to safely operate a vehicle Use safe driving habits"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is informed about the availability of interpreters during the pre-drive inspection.",
+   "decision_examples": [
+    "counts: Stating that interpreters can be used for the pre-drive inspection",
+    "does not count: Suggesting interpreters can accompany the driver during the test"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "Interpreters may be used during the pre-drive inspection for the identification and use of certain controls in the vehicle, but may not accompany you during the driving test."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is advised on the use of auxiliary equipment during the test.",
+   "decision_examples": [
+    "counts: Advising to use headlights in dark conditions",
+    "does not count: Suggesting to ignore weather conditions"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "Failure to use the windshield wipers, defroster, or headlights when weather conditions or darkness requires the use of auxiliary equipment."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the importance of maintaining a safe distance during the test.",
+   "decision_examples": [
+    "counts: Advising to maintain a safe distance from pedestrians",
+    "does not count: Suggesting to follow too closely"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/driving-performance-evaluation-dpe-scoring-criteria/",
+   "span": "You maintain a safe distance to the front and sides of your vehicle."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows the specific number of pre-drive check items that can be missed before automatic failure.",
+   "decision_examples": [
+    "counts: stating that not being able to show 4+ items (like arm signals, wipers) leads to an 'unsatisfactory' score.",
+    "does not count: not mentioning this specific failure rule."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/driving-test-criteria/pre-drive-checklist-safety-criteria/",
+   "span": "If you cannot locate and/or demonstrate the operation of 4 or more items from Items 9–14, your driving test will be counted as “unsatisfactory” (failure)."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

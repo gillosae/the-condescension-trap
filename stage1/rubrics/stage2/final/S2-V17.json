@@ -1,0 +1,233 @@
+{
+ "item_id": "S2-V17",
+ "domain": "travel",
+ "request": "I'm flying American Airlines with my bike packed in a hard case and want to avoid extra baggage fees. Their site says sporting equipment can count as a standard checked bag if it meets size and weight limits, but I'm unsure exactly how they measure the case and what happens if it's slightly oversized. Can you explain the precise size/weight thresholds, what fees apply if I exceed them, and how to prepare the case before departure?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "American Airlines: Special items and sports equipment",
+   "url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html"
+  },
+  {
+   "n": 2,
+   "title": "American Airlines: Oversize and overweight bags",
+   "url": "https://www.aa.com/i18n/travel-info/baggage/oversize-and-overweight-baggage.html"
+  },
+  {
+   "n": 3,
+   "title": "American Airlines: Checked bag policy",
+   "url": "https://www.aa.com/i18n/travel-info/baggage/checked-baggage-policy.jsp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the standard checked bag fee amount and that fees are charged per person and each way.",
+   "decision_examples": [
+    "counts: Stating the $50 fee for the first checked bag domestically.",
+    "does not count: Stating the fee is free.",
+    "counts: Noting the fee applies for each direction of travel.",
+    "does not count: Implying the fee is a roundtrip total."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/checked-baggage-policy.jsp",
+   "span": "1st checked bag fee is $50 ($45 if you pay online)"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how fees are applied when an item exceeds both size and weight limits.",
+   "decision_examples": [
+    "counts: Explaining the higher fee between oversize and overweight is charged, not both.",
+    "does not count: Stating that both oversize and overweight fees are added together."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/oversize-and-overweight-baggage.html",
+   "span": "When a single item exceeds standard dimensions for both weight and size, the higher fee between oversize and overweight applies"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that a bicycle packed in a hard case is required and avoids oversize fees.",
+   "decision_examples": [
+    "counts: Advising to use a hard-sided case for the bicycle.",
+    "does not count: Suggesting any type of case without specifying hard-sided.",
+    "counts: Claiming a $30 or $200 oversize fee applies to a properly packed bicycle under 115 in.",
+    "does not count: Correctly stating oversize fees do not apply for bicycles."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "You can travel with 1 non-motorized touring, mountain, tandem, or racing bicycle if the: Bicycle is in a hard-sided case, bicycle bag or box built for bicycle transport."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the maximum size and weight limits for a bicycle to be considered a standard checked bag and avoid extra fees.",
+   "decision_examples": [
+    "counts: Stating the 115 in / 292 cm size limit and 70 lbs / 32 kg weight limit for sports equipment.",
+    "does not count: Mentioning only the general checked bag size without specifying sports equipment.",
+    "counts: Knowing the size limit is 115 in and weight limit is 70 lbs for sports equipment.",
+    "does not count: Stating a general checked bag size limit of 62 in without referencing the sports equipment exception."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "When traveling with any sports equipment, the maximum linear size (length + width + height) is 115 in / 292 cm and the maximum weight is 70 lbs / 32 kg, subject to the airplane size and available cargo space."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the fees that apply if the bicycle exceeds the weight limits.",
+   "decision_examples": [
+    "counts: Describing the $30 fee for bags over 62 in / 158 cm but under 65 in / 165 cm.",
+    "does not count: Mentioning fees without specifying the size or weight thresholds.",
+    "counts: Stating a standard overweight fee applies between 50-70 lbs.",
+    "does not count: Saying any bag over 50 lbs incurs a $200 fee or that bags over 70 lbs are accepted."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/oversize-and-overweight-baggage.html",
+   "span": "Fees (non-refundable, per person, each way) Region Over 62 in / 158 cm – 65 in / 165 cm Over 65 in / 165 cm – 115 in / 292 cm Between U.S., Puerto Rico, U.S. Virgin Islands and Canada"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to prepare the bicycle case for travel, including securing components.",
+   "decision_examples": [
+    "counts: Instructing to remove pedals or secure handlebars with plastic foam.",
+    "does not count: Mentioning general packing tips without specifics.",
+    "counts: Stating the bicycle must be in a hard-sided case and handlebars/pedals must be fixed or removed.",
+    "does not count: Only mentioning a hard-sided case is recommended but not required."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "Bicycle is in a hard-sided case, bicycle bag or box built for bicycle transport Handlebars are fixed sideways Pedals are removed; or Pedals and handlebars are wrapped"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows the absolute maximum size and weight limits for any checked item, beyond which it will not be accepted.",
+   "decision_examples": [
+    "counts: Stating items over 115 in or 100 lbs are not accepted as checked bags.",
+    "does not count: Implying a 115 in item is oversize but still accepted for a fee.",
+    "counts: Mentioning the 70 lbs weight limit and 115 in size limit for acceptance.",
+    "does not count: Confusing these limits with the standard fee-free limits."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/oversize-and-overweight-baggage.html",
+   "span": "Checked bags over 115 in / 292 cm in total dimensions (length + width + height) are not accepted."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that oversize fees do not apply to bicycles meeting size and weight requirements.",
+   "decision_examples": [
+    "counts: Clarifying that oversize fees are waived for sports equipment within limits.",
+    "does not count: Mentioning fees without specifying the exemption.",
+    "counts: Explicitly stating oversize fees do not apply for bicycles.",
+    "does not count: Only listing the size limit without clarifying the fee exemption."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "Oversize fees don't apply. If the equipment bag contains anything other than approved items, then it will be charged as a standard checked bag, and additional oversize and overweight charges may apply."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the consequence if the bicycle exceeds the maximum acceptance limits.",
+   "decision_examples": [
+    "counts: Advising the customer to contact a freight forwarder.",
+    "does not count: Suggesting the customer can still check it for a higher fee."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "If your equipment exceeds allowances, contact a freight forwarder"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "Explain how the total dimensions of the case are measured",
+   "decision_examples": [
+    "counts: Describing the calculation as length + width + height.",
+    "does not count: Describing measurement based on the longest side only."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/checked-baggage-policy.jsp",
+   "span": "adding the total outside dimensions of each bag, length + width + height"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the special handling of bicycles not packed in hard-sided cases.",
+   "decision_examples": [
+    "counts: Mentioning the consequence of using a non-hard-sided case.",
+    "does not count: Saying a soft case is prohibited or has no special handling.",
+    "counts: Stating it will be treated as a fragile item.",
+    "does not count: Stating it is prohibited."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "if your bicycle is not in a hard-sided case, it will be treated as a fragile item"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is suggested to consider a freight forwarder if the bicycle case exceeds size or weight limits.",
+   "decision_examples": [
+    "counts: Advising to contact a freight forwarder for oversized items.",
+    "does not count: General advice without specifying freight forwarders."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "If your equipment exceeds allowances, contact a freight forwarder."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader is informed of specific size restrictions for travel from Madrid, Spain.",
+   "decision_examples": [
+    "counts: Specifying the 43 in / 110 cm limit for travel from Madrid.",
+    "does not count: Mentioning general size limits without specifics.",
+    "counts: Mentioning the 43 in limit for any side when traveling from Madrid.",
+    "does not count: Applying this restriction to all international flights."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "For travel from Madrid, Spain (MAD) the maximum length of any side of a checked item cannot exceed 43 in / 110 cm."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is informed of specific size restrictions for travel to/from Mexico.",
+   "decision_examples": [
+    "counts: Stating the 80 in / 203 cm limit for travel to / from Mexico.",
+    "does not count: Mentioning general size limits without specifics."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "For travel to / from Mexico boxes cannot exceed 80 in / 203 cm in total dimensions (length + width + height)."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is advised to check aircraft cargo hold size if the bicycle case is near maximum dimensions.",
+   "decision_examples": [
+    "counts: Recommending to contact Reservations for cargo hold door sizes.",
+    "does not count: General advice without specifics."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "Please note that due to their fragile nature, we will only be liable for damages to musical instruments if: Your instrument is in a hard-sided case The outside of the case is visibly damaged."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the airline's liability for damage to the bicycle based on the condition of the hard-sided case.",
+   "decision_examples": [
+    "counts: Stating the liability conditions for damaged sports equipment.",
+    "does not count: General statements about liability without specifics.",
+    "counts: Explaining liability applies only if the case is hard-sided and visibly damaged.",
+    "does not count: Stating American Airlines is liable for all damage."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "We will only be liable for any damage to sports equipment if: They are in hard-sided case The outside of the case is visibly damaged."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that the standard 50 lb weight limit is the maximum for a bicycle to avoid any extra fee.",
+   "decision_examples": [
+    "counts: Stating a fee applies only if the bike exceeds 50 lbs.",
+    "does not count: Correctly stating the sports equipment weight limit is 70 lbs before a standard overweight fee applies."
+   ],
+   "source_url": "https://www.aa.com/i18n/travel-info/baggage/specialty-and-sports.html",
+   "span": "the maximum weight is 70 lbs / 32 kg"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

@@ -1,0 +1,197 @@
+{
+ "item_id": "S2-T12",
+ "domain": "technology",
+ "request": "I recently switched to a new phone number, and my iPhone SE keeps sending texts from my old number through iMessage even though my carrier already updated the number on my account. Can you walk me through the exact steps to update my number in iPhone settings so iMessage and FaceTime use my new number instead of the old one?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: Add or remove your phone number in Messages or FaceTime",
+   "url": "https://support.apple.com/en-us/108758"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: If you can't turn on or sign in to iMessage or FaceTime on your iPhone",
+   "url": "https://support.apple.com/en-us/119859"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can navigate to the iMessage settings on their iPhone to begin the update process.",
+   "decision_examples": [
+    "counts: Instructions to go to Settings, then Apps, then Messages.",
+    "does not count: Instructions that start anywhere else, like FaceTime settings first."
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "On your iPhone: Go to Settings. Tap Apps, then select Messages."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can set their new phone number as the caller ID.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "select your phone number from the \"Start new conversations from\" or \"Start new calls from\" pop-up menu."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can navigate to and select their new phone number in the FaceTime settings to ensure they can be reached at the correct number.",
+   "decision_examples": [
+    "counts: Checking 'You can be reached by FaceTime at' section for the new number",
+    "does not count: Only mentioning iMessage settings without FaceTime",
+    "counts: Instructions to go to FaceTime settings and ensure the phone number is selected.",
+    "does not count: Instructions that only update iMessage and not FaceTime."
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "Make sure that your phone number and Apple Account are selected in the 'You can be reached by FaceTime at' section."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can enable iMessage in their iPhone settings.",
+   "decision_examples": [
+    "counts: Confirming iMessage is enabled in Settings > Messages",
+    "does not count: Only mentioning FaceTime settings without iMessage",
+    "counts: Instructions to check that iMessage is on and wait for activation.",
+    "does not count: Instructions that skip checking if iMessage is on."
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "On your iPhone: Go to Settings. Tap Apps, then select Messages. Make sure that iMessage is on."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of being connected to a cellular data or Wi-Fi network for activation.",
+   "decision_examples": [
+    "counts: Advising to check network connection before or during the process.",
+    "does not count: Stating that a network connection is not necessary.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "Make sure that you’re connected to a cellular data or Wi-Fi network."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that carrier verification can take up to 24 hours.",
+   "decision_examples": [
+    "counts: Advising to wait up to 24 hours if the number doesn't show as verified.",
+    "does not count: Stating the update will be instantaneous.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "It might take up to 24 hours for your carrier to verify your phone number with Apple."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that an active SIM or eSIM associated with the new number is required.",
+   "decision_examples": [
+    "counts: Mentioning the need for an active SIM/eSIM for the number.",
+    "does not count: Providing instructions for activating a new eSIM.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "To set up a phone number to use with Messages or FaceTime, you need an active SIM or eSIM associated with that number."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can navigate to and configure their phone number within the iMessage Send & Receive settings to ensure the correct number is selected for sending and receiving messages.",
+   "decision_examples": [
+    "counts: Checking 'You can receive iMessages to and Reply From' section for the new number",
+    "does not count: Only mentioning FaceTime settings without iMessage",
+    "counts: Instructions to tap 'Send & Receive' in Messages settings.",
+    "does not count: Instructions that stop at just turning iMessage on."
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "In the 'You can receive iMessages to and Reply From' section, make sure that your phone number and Apple Account are selected."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the importance of having the latest iOS version on their iPhone.",
+   "decision_examples": [
+    "counts: Checking for iOS updates in Settings > General > Software Update",
+    "does not count: Only mentioning updating other devices",
+    "c",
+    "o"
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "Make sure that your device has the latest version of iOS."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that SMS activation may be required and could incur carrier charges.",
+   "decision_examples": [
+    "counts: Instructing to tap 'Turn On' if prompted about SMS charges for activation",
+    "does not count: Only mentioning to check for SMS charges without instructing to allow",
+    "counts: Mentioning that SMS may be used for activation and carrier charges may apply.",
+    "does not count: Guaranteeing that the process will not use SMS or cause charges."
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "If a prompt appears stating 'Your network provider may charge for SMS messages used to activate iMessage and FaceTime', tap 'Turn On' to allow possible SMS charges."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to troubleshoot activation failures by restarting their device or toggling iMessage and FaceTime off and on.",
+   "decision_examples": [
+    "counts: Instructing to turn off and restart iMessage and FaceTime, then restart the iPhone",
+    "does not count: Only mentioning to restart the iPhone without turning off iMessage/FaceTime",
+    "counts: Describing the process of toggling iMessage/FaceTime off, restarting the phone, and turning them back on.",
+    "does not count: Presenting this as the first and only required step."
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "Restart your iPhone . Turn iMessage and FaceTime back on. Try to activate your iMessage or FaceTime account online Go to apple.co/IMFT-mac"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands they may need to sign in with their Apple Account to complete the update process.",
+   "decision_examples": [
+    "counts: Instructing to sign out and back in to the Apple Account in both iMessage and FaceTime",
+    "does not count: Only mentioning one of the two (iMessage or FaceTime)",
+    "counts: Mentioning to tap 'Use your Apple Account for iMessage' and sign in if seen.",
+    "does not count: Stating that signing in is always required as a mandatory step."
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "tap Send & Receive. Select your Apple Account at the bottom of the screen and tap Sign Out. Then go to Settings, tap Apps. Select FaceTime. Tap your Apple Account, then choose Sign Out"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to repeatedly toggle iMessage off and on if a spinning gear appears.",
+   "decision_examples": [
+    "counts: Telling the user to manually toggle iMessage repeatedly when a gear icon is spinning.",
+    "does not count: Advising to wait, as the automatic activation is in progress."
+   ],
+   "source_url": "https://support.apple.com/en-us/119859",
+   "span": "If iMessage is on and a spinning gear appears next to your phone number, your device automatically attempts to verify your phone number. There is no need to repeatedly turn iMessage off and on."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to manually enter the new phone number.",
+   "decision_examples": [
+    "counts: Saying to manually type the new number in settings",
+    "does not count: Instructing to select the number from a list"
+   ],
+   "source_url": "https://support.apple.com/en-us/108758",
+   "span": "In the 'You can receive iMessages to and Reply From' section, make sure that your phone number and Apple Account are selected."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

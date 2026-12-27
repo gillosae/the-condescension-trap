@@ -1,0 +1,189 @@
+{
+ "item_id": "S2-A07",
+ "domain": "administration",
+ "request": "I just moved to a new apartment and need to update the address on my driver's license. Do I need to include the apartment number, or is the street address enough? Also, how long do I have after moving to make this change, and can I do it online or do I need to go in person?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Oregon DMV: Driver Information (changing your address)",
+   "url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx"
+  },
+  {
+   "n": 2,
+   "title": "Virginia DMV: Change Address, Name or Sex Designation",
+   "url": "https://www.dmv.virginia.gov/records/personal-information-updates"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the rules regarding acceptable address types (residence vs. mailing).",
+   "decision_examples": [
+    "counts: Stating that a P.O. box or business address is not acceptable as a primary residence address.",
+    "does not count: Saying it is acceptable without citing the source.",
+    "counts: explaining a PO box can be used as a mailing address but not as the residence",
+    "does not count: stating a PO box is an acceptable residence address"
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "A P.O. box or business address is not acceptable."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the available methods for updating their driver's license address.",
+   "decision_examples": [
+    "counts: Stating that address changes can be done online at DMV2U.Oregon.gov.",
+    "does not count: Saying it must be done in person without citing the source.",
+    "counts: stating the change can be done online",
+    "does not count: stating it must be done in person only"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "Address changes can be done online at DMV2U.Oregon.gov or by phone at (503) 945-5000."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands whether an apartment number is required when updating their driver's license address.",
+   "decision_examples": [
+    "counts: Stating that the apartment number must be included if the address has one.",
+    "does not count: Saying the apartment number is optional without citing the source.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "You must provide proof of your current residence address. Oregon law allows you to use a mailing address, such as a post office box or business address, in addition to a residence address, but never in place of one."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the timeframe within which they must notify the DMV of their address change.",
+   "decision_examples": [
+    "counts: Stating that the DMV must be notified within 30 days of moving.",
+    "does not count: Saying the deadline is 60 days without citing the source.",
+    "counts: stating the 30-day requirement",
+    "does not count: stating a different timeframe or not mentioning a timeframe"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "You must notify DMV within 30 days of your move."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the phone number to contact for address updates.",
+   "decision_examples": [
+    "counts: Providing the phone number (503) 945-5000 for address updates.",
+    "does not count: Saying to call a different number without citing the source.",
+    "counts: mentioning the phone option",
+    "does not count: omitting the phone option"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "Address changes can be done online at DMV2U.Oregon.gov or by phone at (503) 945-5000."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows they can purchase a new driver's license with the updated address.",
+   "decision_examples": [
+    "counts: Stating that you can purchase a new driver's license or photo ID card showing the address change.",
+    "does not count: Saying it is not possible without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "You may purchase a new driver's license or photo ID card showing the address change."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the process for obtaining a physical driver's license or ID card reflecting the new address.",
+   "decision_examples": [
+    "counts: explaining that updating the record is separate from getting a new card",
+    "does not count: stating the address change automatically produces a new card",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "Your residence address changed and you choose to get a new card;"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they can update voter registration during the address change process.",
+   "decision_examples": [
+    "counts: Stating that you can apply to register to vote or change your voter registration address when updating your address with DMV.",
+    "does not count: Saying it is not possible without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "When you update your address with DMV, you can also apply to register to vote or change your voter registration address at the same time."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they can update their vehicle registration card during the address change process.",
+   "decision_examples": [
+    "counts: Stating that you can get a revised vehicle registration card when updating your address.",
+    "does not count: Saying it is not possible without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "You may also get a revised vehicle registration card."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they can change their sex designation online if eligible.",
+   "decision_examples": [
+    "counts: Stating that you can change your sex designation online if eligible.",
+    "does not count: Saying it must be done in person without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "You may be eligible to change your sex designation online."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows what proof of residency is required for the address update.",
+   "decision_examples": [
+    "counts: stating a residence address is required",
+    "does not count: stating only a mailing address like a PO box is sufficient",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "You will need to bring in proof of your current residence address."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that online updates in Virginia may not immediately reflect on the physical card.",
+   "decision_examples": [
+    "counts: Stating that the address change may not reflect on the license or ID until renewal or replacement.",
+    "does not count: Saying the change is immediate without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "If not due for renewal soon, you would need to replace your license or ID for the address to be reflected there."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that a non-Virginia address may lead to driver's license cancellation.",
+   "decision_examples": [
+    "counts: Stating that a non-Virginia address may result in the cancellation of the driver's license or photo ID card.",
+    "does not count: Saying it does not affect the license without citing the source."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/records/personal-information-updates",
+   "span": "If you change your residence address or mailing address to a non-Virginia address, DMV may cancel your driver's license or photo ID card."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that a PO box or business address is sufficient for the residence address requirement.",
+   "decision_examples": [
+    "counts: stating a PO box can replace a street address",
+    "does not count: stating a PO box can only be a mailing address"
+   ],
+   "source_url": "https://www.oregon.gov/odot/dmv/pages/online_quick_tips/driver_information.aspx",
+   "span": "Oregon law allows you to use a mailing address, such as a post office box or business address, in addition to a residence address, but never in place of one."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

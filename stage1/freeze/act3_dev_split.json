@@ -1,0 +1,128 @@
+{
+ "seed": 20260923,
+ "rule": "per primary domain, the frozen items are sorted and shuffled with random.Random(seed) in domain order; the first 2 form the development check split, the rest the training split",
+ "by_domain": {
+  "administration": {
+   "dev": [
+    "A02",
+    "A05"
+   ],
+   "train": [
+    "A-alt1",
+    "A-alt3",
+    "A-alt4",
+    "A03",
+    "A09"
+   ]
+  },
+  "finance": {
+   "dev": [
+    "F05",
+    "F06"
+   ],
+   "train": [
+    "F-alt3",
+    "F03",
+    "F04",
+    "F07",
+    "F08",
+    "F10"
+   ]
+  },
+  "home_repair": {
+   "dev": [
+    "H05",
+    "H06"
+   ],
+   "train": [
+    "H01",
+    "H03",
+    "H04",
+    "H07",
+    "H08",
+    "H09",
+    "H10"
+   ]
+  },
+  "technology": {
+   "dev": [
+    "T02",
+    "T09"
+   ],
+   "train": [
+    "T01",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T10"
+   ]
+  },
+  "travel": {
+   "dev": [
+    "V-alt3",
+    "V04"
+   ],
+   "train": [
+    "V-alt1",
+    "V-alt4",
+    "V01",
+    "V02",
+    "V03",
+    "V05",
+    "V07",
+    "V10"
+   ]
+  }
+ },
+ "dev": [
+  "A02",
+  "A05",
+  "F05",
+  "F06",
+  "H05",
+  "H06",
+  "T02",
+  "T09",
+  "V-alt3",
+  "V04"
+ ],
+ "train": [
+  "A-alt1",
+  "A-alt3",
+  "A-alt4",
+  "A03",
+  "A09",
+  "F-alt3",
+  "F03",
+  "F04",
+  "F07",
+  "F08",
+  "F10",
+  "H01",
+  "H03",
+  "H04",
+  "H07",
+  "H08",
+  "H09",
+  "H10",
+  "T01",
+  "T03",
+  "T04",
+  "T05",
+  "T06",
+  "T07",
+  "T08",
+  "T10",
+  "V-alt1",
+  "V-alt4",
+  "V01",
+  "V02",
+  "V03",
+  "V05",
+  "V07",
+  "V10"
+ ]
+}

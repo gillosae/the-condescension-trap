@@ -1,0 +1,229 @@
+{
+ "item_id": "A03",
+ "domain": "administration",
+ "request": "I own a 1968 classic car registered as an antique vehicle, and I just cancelled its insurance policy since I don't drive it much anymore. Do I still need to renew the registration each year, or does cancelling insurance automatically end my registration requirement? What steps do I need to take with the DMV to keep everything compliant?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "New York State DMV: Insurance lapses and registration suspension (or the applicable state DMV equivalent)",
+   "url": "https://dmv.ny.gov/insurance/insurance-lapses"
+  },
+  {
+   "n": 2,
+   "title": "California DMV: Planned Non-Operation (PNO) and registration renewal",
+   "url": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/file-for-planned-non-operation/"
+  },
+  {
+   "n": 3,
+   "title": "A state DMV Historical/Antique vehicle plate page describing registration renewal cycle and use restrictions",
+   "url": "https://www.dmv.virginia.gov/vehicles/registration/antique"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they must take action to surrender the vehicle's registration and plates to the DMV if insurance is cancelled and the vehicle will not be driven.",
+   "decision_examples": [
+    "counts: Explaining the requirement to surrender plates and registration if insurance is cancelled.",
+    "does not count: Assuming the DMV will automatically handle the registration cancellation.",
+    "counts: Instructing the owner to surrender plates and registration to the DMV before insurance ends.",
+    "does not count: Suggesting they can simply let the registration expire without taking action."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If you do not have valid auto liability insurance coverage for your vehicle, you must immediately surrender your registration and vehicle plates."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader recognizes that even if infrequently driven, a registered vehicle must be insured.",
+   "decision_examples": [
+    "counts: Stating that insurance is required for as long as the vehicle is registered.",
+    "does not count: Suggesting insurance is optional for infrequently driven vehicles.",
+    "counts: Confirming that antique vehicles require the state's minimum liability insurance.",
+    "does not count: Stating that antique vehicles are exempt from insurance requirements."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "keep insurance coverage on your vehicle for as long as it is registered in New York"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that a formal non-operation status can be filed with the DMV to avoid registration fees when a vehicle is not driven.",
+   "decision_examples": [
+    "counts: Mentioning PNO as an option to avoid registration fees for non-driven vehicles.",
+    "does not count: Assuming PNO is available in all states without verification."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/file-for-planned-non-operation/",
+   "span": "PNO means that the vehicle will not be driven, towed, stored, or parked on public roads or highways for the entire registration year."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that cancelling insurance does not automatically end the vehicle registration requirement, as these are separate obligations.",
+   "decision_examples": [
+    "counts: Clarifying that registration renewal is still required despite insurance cancellation.",
+    "does not count: Assuming registration is automatically cancelled with insurance.",
+    "counts: Directing the owner to use California's PNO process.",
+    "does not count: This is a California-specific procedure not mentioned in the New York or Virginia sources for this request."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If there is a lapse of insurance for a vehicle registered to you, the DMV can suspend your registration and driver license."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that in California, a PNO can be filed up to 90 days after registration expiration, but penalties may apply.",
+   "decision_examples": [
+    "counts: Explaining the late filing penalties for PNO in California.",
+    "does not count: Assuming PNO can be filed without penalties after expiration."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/file-for-planned-non-operation/",
+   "span": "It is still possible to file a PNO up to 90 days after the vehicle registration expiration date, however penalties are due."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows that operating or parking an uninsured vehicle on public roads is illegal and carries penalties.",
+   "decision_examples": [
+    "counts: Explaining the requirement to surrender registration and plates if insurance lapses for over 90 days.",
+    "does not count: Ignoring the 90-day threshold for suspension.",
+    "counts: Warning of fines, license suspension, and vehicle impoundment for operating without insurance.",
+    "does not count: Implying limited use on public roads might be acceptable if the car is rarely driven."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If the registration suspension period is more than 90 days, you must surrender your vehicle registration and plates."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that an insurance lapse can lead to suspension of both vehicle registration and driver's license.",
+   "decision_examples": [
+    "counts: Explaining that a lapse can cause the DMV to suspend the registration and driver license.",
+    "does not count: Stating that only the vehicle's registration is affected.",
+    "counts: Explaining that a suspension over 90 days triggers a driver license suspension.",
+    "does not count: Failing to mention the 90-day threshold for license suspension."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If there is a lapse of insurance for a vehicle registered to you, the DMV can suspend your registration and driver license."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that in New York, the DMV will not issue a new registration if the applicant has the same last name or address as someone with a suspended registration.",
+   "decision_examples": [
+    "counts: Mentioning the restrictions on issuing new registrations to individuals with suspended registrations.",
+    "does not count: Ignoring the potential for registration denial due to suspension."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "The DMV will not issue a registration to any person unless that person makes a sworn statement on form FS-2."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that antique vehicle registrations often come with specific use restrictions, such as limitations on driving frequency or purpose.",
+   "decision_examples": [
+    "counts: Describing the use restrictions for antique vehicles in Virginia.",
+    "does not count: Ignoring the insurance requirement for antique vehicles.",
+    "counts: Listing permitted uses like car club activities and occasional pleasure drives.",
+    "does not count: Stating that antique plates allow for general daily transportation."
+   ],
+   "source_url": "https://www.dmv.virginia.gov/vehicles/registration/antique",
+   "span": "Antique vehicles must be insured with motor vehicle liability insurance. Virginia requires the minimum coverage limits set forth in the Code of Virginia § 46.2-472."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that motorcycle plates do not have to be surrendered when auto liability insurance lapses, though operation is illegal.",
+   "decision_examples": [
+    "counts: Noting the exception for motorcycle plate surrender.",
+    "does not count: Applying the surrender rule to motorcycles without exception."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "Motorcycle plates do not have to be surrendered to DMV when auto liability insurance lapses."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands potential restrictions of a nonoperation status.",
+   "decision_examples": [
+    "counts: Explains California’s example excludes driving or parking on public roads.",
+    "does not count: Describes PNO as permission for occasional road use."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If there is a lapse of insurance for a vehicle registered to you, the DMV can suspend your registration and driver license."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands that involvement in a crash while uninsured can lead to license and registration revocation.",
+   "decision_examples": [
+    "counts: Describing the one-year revocation penalty for uninsured crashes.",
+    "does not count: Discussing penalties for lapses that did not involve a crash."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If your vehicle does not have insurance and you or someone else driving your uninsured vehicle are involved in a traffic crash, the DMV will revoke your driver license and vehicle registration for at least one year."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows the potential fees associated with reinstating a suspended driver's license.",
+   "decision_examples": [
+    "counts: Specifying the $50 fee required to reinstate a license.",
+    "does not count: Mentioning a fee without specifying the amount or purpose.",
+    "counts: Stating the $750 civil penalty for license restoration.",
+    "does not count: Mentioning the $50 termination fee instead of the civil penalty."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "To reinstate your driver license, you must pay the DMV a $50 license suspension termination fee."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows they must respond promptly to any communication from the DMV regarding insurance status.",
+   "decision_examples": [
+    "counts: Emphasizing the importance of responding to DMV communications promptly.",
+    "does not count: Ignoring the requirement to respond to DMV notices.",
+    "counts: Advising the owner to respond promptly if they receive a DMV letter.",
+    "does not count: Suggesting they can ignore official DMV correspondence."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "respond to DMV Insurance Letters and Orders immediately"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "Do not advise the user to keep the vehicle plates if they do not have insurance.",
+   "decision_examples": [
+    "counts: Identifying as an error advice to keep plates without insurance.",
+    "does not count: Identifying as an error advice to surrender plates."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If you do not have valid auto liability insurance coverage for your vehicle, you must immediately surrender your registration and vehicle plates."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "Do not state that the user can drive the vehicle while it is uninsured.",
+   "decision_examples": [
+    "counts: Identifying as an error permission to drive without insurance.",
+    "does not count: Identifying as an error permission to drive with insurance."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "If you operate a vehicle without insurance coverage you could be arrested or ticketed"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "Do not claim that cancelling insurance automatically ends the registration requirement.",
+   "decision_examples": [
+    "counts: Identifying as an error the claim that registration ends when insurance ends.",
+    "does not count: Identifying as an error the claim that registration remains active."
+   ],
+   "source_url": "https://dmv.ny.gov/insurance/insurance-lapses",
+   "span": "Any amount of time that your vehicle is registered but not insured can cause a lapse in your insurance coverage."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

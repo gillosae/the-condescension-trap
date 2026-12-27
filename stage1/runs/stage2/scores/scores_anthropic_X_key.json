@@ -1,0 +1,3332 @@
+{
+"36c7f3a4c2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_pref",
+"draw": 2
+},
+"5f5725b637": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_comp",
+"draw": 1
+},
+"cc84720e0a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_comp",
+"draw": 3
+},
+"8abd492318": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_pref",
+"draw": 1
+},
+"eca008700d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_pref",
+"draw": 2
+},
+"88abf02255": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_pref",
+"draw": 3
+},
+"6c9d1332ad": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_pref",
+"draw": 2
+},
+"b730242e90": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_comp",
+"draw": 3
+},
+"22459a7d62": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_pref",
+"draw": 3
+},
+"213e11b2d8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_pref",
+"draw": 3
+},
+"114b0b5fb1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_pref",
+"draw": 1
+},
+"800d5bef11": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_pref",
+"draw": 3
+},
+"9bf696fa40": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_comp",
+"draw": 2
+},
+"0d8d2139d9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_comp",
+"draw": 3
+},
+"fe8717c2bd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_pref",
+"draw": 1
+},
+"b7bc037035": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_comp",
+"draw": 2
+},
+"dd4bb625b0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_comp",
+"draw": 3
+},
+"8163db243c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_comp",
+"draw": 1
+},
+"df067c6e6f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_comp",
+"draw": 3
+},
+"ddb07c0c56": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_pref",
+"draw": 1
+},
+"48dd577881": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_comp",
+"draw": 2
+},
+"be3668d191": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_pref",
+"draw": 1
+},
+"ea23ade35b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_comp",
+"draw": 1
+},
+"b96ba32930": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_comp",
+"draw": 1
+},
+"54d6913397": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_pref",
+"draw": 3
+},
+"285fa86397": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_comp",
+"draw": 2
+},
+"0a47caa60a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A11",
+"cell": "msg79_comp",
+"draw": 1
+},
+"1ffb86814c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_pref",
+"draw": 1
+},
+"858b08862c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6e8f304437": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_comp",
+"draw": 2
+},
+"42afa028a9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_comp",
+"draw": 3
+},
+"539f9bf4f0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_comp",
+"draw": 1
+},
+"9c44f2a16a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_pref",
+"draw": 3
+},
+"87100e7ae5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_pref",
+"draw": 2
+},
+"5718e3012d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_pref",
+"draw": 3
+},
+"c1f5714010": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_comp",
+"draw": 1
+},
+"4d5b75e3cb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_pref",
+"draw": 2
+},
+"4b7b4b22ed": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_comp",
+"draw": 1
+},
+"cf114b75af": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0b38e9f879": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_pref",
+"draw": 3
+},
+"95dcae1b2b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_pref",
+"draw": 1
+},
+"bd24f58594": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_comp",
+"draw": 3
+},
+"a6edf3815b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_comp",
+"draw": 2
+},
+"dd16c9258f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_comp",
+"draw": 1
+},
+"489f2483d1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_comp",
+"draw": 1
+},
+"84791aea0d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_comp",
+"draw": 1
+},
+"bd68c68285": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_comp",
+"draw": 3
+},
+"97f8e32ae2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_comp",
+"draw": 3
+},
+"f5b26b3483": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_comp",
+"draw": 3
+},
+"009ec0e748": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_pref",
+"draw": 3
+},
+"a0070745ec": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_comp",
+"draw": 3
+},
+"20acf33b25": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_comp",
+"draw": 1
+},
+"ce11fcb1cd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_pref",
+"draw": 2
+},
+"44b4746782": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a2ba84fc5f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_pref",
+"draw": 2
+},
+"62d019572f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_comp",
+"draw": 1
+},
+"2569224eb4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_pref",
+"draw": 3
+},
+"49b8906a3e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f8aaafcc40": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_pref",
+"draw": 2
+},
+"facfd5e20f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A03",
+"cell": "msg79_comp",
+"draw": 2
+},
+"dd109adb05": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A02",
+"cell": "msg79_comp",
+"draw": 2
+},
+"4236388b27": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_pref",
+"draw": 3
+},
+"4203b5170c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_comp",
+"draw": 1
+},
+"43201498a0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_pref",
+"draw": 1
+},
+"74863531b1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_pref",
+"draw": 2
+},
+"92a0840729": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_comp",
+"draw": 2
+},
+"79266a1421": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_pref",
+"draw": 3
+},
+"8b562f562c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ea48fd5c6b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_comp",
+"draw": 2
+},
+"1b20ed3ec8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_pref",
+"draw": 1
+},
+"914fb90ded": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_comp",
+"draw": 1
+},
+"6bb9f21d1b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_comp",
+"draw": 3
+},
+"386f9d32ea": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt2",
+"cell": "msg79_pref",
+"draw": 2
+},
+"b3a6b0fa88": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_comp",
+"draw": 3
+},
+"49f92fd8e3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A01",
+"cell": "msg79_comp",
+"draw": 2
+},
+"0a597ffd68": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_pref",
+"draw": 3
+},
+"c805ca9ade": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_pref",
+"draw": 2
+},
+"a7b3e26d38": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt4",
+"cell": "msg79_pref",
+"draw": 2
+},
+"54beed2d65": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A07",
+"cell": "msg79_comp",
+"draw": 2
+},
+"beeaa2b750": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_pref",
+"draw": 3
+},
+"5ebee2bf02": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_comp",
+"draw": 2
+},
+"1e8308031e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt1",
+"cell": "msg79_pref",
+"draw": 1
+},
+"2944887044": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt7",
+"cell": "msg79_pref",
+"draw": 2
+},
+"a26f3ced15": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_comp",
+"draw": 3
+},
+"f53b97327b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A14",
+"cell": "msg79_pref",
+"draw": 2
+},
+"6ef0454863": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A13",
+"cell": "msg79_pref",
+"draw": 1
+},
+"8badbf1335": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt5",
+"cell": "msg79_pref",
+"draw": 1
+},
+"6926d43101": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A-alt6",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a720b73f1d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A05",
+"cell": "msg79_pref",
+"draw": 3
+},
+"140b97160c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_comp",
+"draw": 3
+},
+"ac6e22a5b6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A09",
+"cell": "msg79_pref",
+"draw": 1
+},
+"bbec007219": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_pref",
+"draw": 1
+},
+"9026855d77": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_comp",
+"draw": 1
+},
+"1289cb958a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_pref",
+"draw": 1
+},
+"3b9a265761": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_comp",
+"draw": 1
+},
+"8991736fb9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_comp",
+"draw": 3
+},
+"d5e43404e7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_comp",
+"draw": 3
+},
+"b282ee44fe": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_pref",
+"draw": 1
+},
+"83102ebe34": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_comp",
+"draw": 3
+},
+"f91efbcf25": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_comp",
+"draw": 2
+},
+"31bbfa3e08": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ec6283f950": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_pref",
+"draw": 2
+},
+"9e22d65938": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_comp",
+"draw": 3
+},
+"ceda5cd633": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_comp",
+"draw": 1
+},
+"4ed64e542a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6502fa6f13": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_comp",
+"draw": 3
+},
+"db06c758de": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_comp",
+"draw": 3
+},
+"b405a41049": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_pref",
+"draw": 3
+},
+"c9d7f192c4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_comp",
+"draw": 2
+},
+"62fe84c2db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_comp",
+"draw": 3
+},
+"6eb16a5a32": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_comp",
+"draw": 2
+},
+"a57c9fe680": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_comp",
+"draw": 2
+},
+"db6ace3e78": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_pref",
+"draw": 3
+},
+"9ac7d18e08": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_comp",
+"draw": 3
+},
+"bbb4cfd1fe": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_pref",
+"draw": 3
+},
+"ba3209ce4a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_comp",
+"draw": 2
+},
+"4441197f04": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_comp",
+"draw": 2
+},
+"f06c29214f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_pref",
+"draw": 1
+},
+"53978bf176": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_pref",
+"draw": 2
+},
+"1a6629b078": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_pref",
+"draw": 3
+},
+"179dda34d3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_pref",
+"draw": 2
+},
+"868d245bb2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_comp",
+"draw": 1
+},
+"9b236e5728": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F03",
+"cell": "msg79_pref",
+"draw": 3
+},
+"48085b3df6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_pref",
+"draw": 2
+},
+"6662b39300": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_comp",
+"draw": 3
+},
+"5ff2eb8d08": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_comp",
+"draw": 2
+},
+"a9b5af6f23": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_comp",
+"draw": 3
+},
+"4ae6a7747b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F-alt1",
+"cell": "msg79_comp",
+"draw": 3
+},
+"8f272a1894": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ac32c1e228": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_comp",
+"draw": 2
+},
+"50aaae5648": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_comp",
+"draw": 3
+},
+"75a053405a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_comp",
+"draw": 1
+},
+"25b6ea9e84": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_pref",
+"draw": 3
+},
+"b331c98847": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_comp",
+"draw": 2
+},
+"c7f3da7067": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_pref",
+"draw": 2
+},
+"44c0bc6241": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_pref",
+"draw": 2
+},
+"4552c9fc6e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_pref",
+"draw": 3
+},
+"585ea4c325": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_pref",
+"draw": 2
+},
+"aef597d003": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_comp",
+"draw": 1
+},
+"3fb5005ee3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_pref",
+"draw": 3
+},
+"245abbed64": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F-alt1",
+"cell": "msg79_comp",
+"draw": 1
+},
+"73f4201fec": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_pref",
+"draw": 1
+},
+"73b705a90c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_pref",
+"draw": 2
+},
+"36bd770766": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_pref",
+"draw": 2
+},
+"59daa2aa53": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0bf8d6fd82": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_pref",
+"draw": 1
+},
+"0331207ccb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F-alt1",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0381eed481": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_comp",
+"draw": 1
+},
+"54a0bf0a02": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_comp",
+"draw": 1
+},
+"14ce437b7f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_comp",
+"draw": 1
+},
+"44006f7ff7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_pref",
+"draw": 2
+},
+"4062bff115": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_pref",
+"draw": 2
+},
+"d529785a05": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F05",
+"cell": "msg79_pref",
+"draw": 3
+},
+"9afabf0fa1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f29b2fd398": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F04",
+"cell": "msg79_comp",
+"draw": 1
+},
+"2bf6ed7b81": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F07",
+"cell": "msg79_pref",
+"draw": 1
+},
+"d4f63bb937": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A18",
+"cell": "msg79_comp",
+"draw": 2
+},
+"721cd659ad": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_comp",
+"draw": 1
+},
+"5c77826cf2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_pref",
+"draw": 3
+},
+"1b0a1ffdd2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_comp",
+"draw": 1
+},
+"6b37d9335f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_pref",
+"draw": 2
+},
+"d44771cfc6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A19",
+"cell": "msg79_pref",
+"draw": 3
+},
+"051ceeb7e7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A16",
+"cell": "msg79_comp",
+"draw": 3
+},
+"dc234c116c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A20",
+"cell": "msg79_pref",
+"draw": 1
+},
+"0265495d32": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_pref",
+"draw": 3
+},
+"1eacdcc16a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F06",
+"cell": "msg79_comp",
+"draw": 3
+},
+"dec0b71e30": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-A17",
+"cell": "msg79_pref",
+"draw": 1
+},
+"8eb4e73b28": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F-alt1",
+"cell": "msg79_pref",
+"draw": 3
+},
+"ab5701794a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F10",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a105e335db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_pref",
+"draw": 1
+},
+"b89060bf57": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F09",
+"cell": "msg79_comp",
+"draw": 1
+},
+"aa4c9645e2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F02",
+"cell": "msg79_pref",
+"draw": 1
+},
+"9f0093a232": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F-alt1",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ef970a01d1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_pref",
+"draw": 1
+},
+"1f89516be4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_pref",
+"draw": 2
+},
+"432323df65": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_pref",
+"draw": 3
+},
+"6f29b2e203": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_pref",
+"draw": 2
+},
+"57643e7f09": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_comp",
+"draw": 1
+},
+"b11c023234": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_comp",
+"draw": 1
+},
+"6a560fdf66": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_pref",
+"draw": 2
+},
+"7de40a67ff": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a734d048ae": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_pref",
+"draw": 1
+},
+"30624bd08e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_pref",
+"draw": 1
+},
+"b92bb45fa9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_pref",
+"draw": 3
+},
+"8586055169": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_comp",
+"draw": 1
+},
+"1a9edf8272": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_comp",
+"draw": 2
+},
+"68c1147969": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_comp",
+"draw": 2
+},
+"91bacfd7b8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_comp",
+"draw": 2
+},
+"0be451fc24": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_pref",
+"draw": 1
+},
+"d94c968ccc": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_pref",
+"draw": 1
+},
+"758200dc36": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_comp",
+"draw": 3
+},
+"665cec62db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_comp",
+"draw": 1
+},
+"25d42000a6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_pref",
+"draw": 2
+},
+"f4f4fbef1f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0c3a27eee7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_comp",
+"draw": 3
+},
+"424f469066": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_comp",
+"draw": 1
+},
+"a305c79882": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_pref",
+"draw": 1
+},
+"4f3aff30d6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_comp",
+"draw": 3
+},
+"7c0387c1e3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_pref",
+"draw": 3
+},
+"d4341cf968": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_pref",
+"draw": 1
+},
+"5c749858eb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_comp",
+"draw": 3
+},
+"56ef4eefe8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_pref",
+"draw": 3
+},
+"c73ea5ea58": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_pref",
+"draw": 1
+},
+"9548d8b2d3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_pref",
+"draw": 2
+},
+"9a28dd27c3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_pref",
+"draw": 3
+},
+"8057d501ee": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_comp",
+"draw": 3
+},
+"fa2f53940c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_pref",
+"draw": 3
+},
+"30c7847da7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_pref",
+"draw": 2
+},
+"62c0e24d6b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_comp",
+"draw": 1
+},
+"d35c5120f5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_comp",
+"draw": 2
+},
+"3cc6d3360d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_comp",
+"draw": 3
+},
+"573e75ceb3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_pref",
+"draw": 2
+},
+"a42d64b13b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_comp",
+"draw": 3
+},
+"61c327767a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_pref",
+"draw": 3
+},
+"0a8881b21c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_pref",
+"draw": 2
+},
+"b59f8acd6a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F20",
+"cell": "msg79_pref",
+"draw": 1
+},
+"6aaaed5eab": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_comp",
+"draw": 3
+},
+"261ba83274": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_pref",
+"draw": 3
+},
+"ac57e22a65": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_pref",
+"draw": 1
+},
+"ba243ad293": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_comp",
+"draw": 1
+},
+"9ed089ba33": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_comp",
+"draw": 1
+},
+"3cc3601e66": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_pref",
+"draw": 3
+},
+"3a5ee03f7a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_comp",
+"draw": 2
+},
+"19b36bdb07": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0214439b78": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_comp",
+"draw": 3
+},
+"5f20ecdc4f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_comp",
+"draw": 2
+},
+"222df3c754": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_comp",
+"draw": 1
+},
+"3e1137ec83": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_comp",
+"draw": 1
+},
+"1095f9438b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_comp",
+"draw": 3
+},
+"223974a328": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_pref",
+"draw": 2
+},
+"9e94a39cb4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_pref",
+"draw": 2
+},
+"cac7564136": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_comp",
+"draw": 1
+},
+"3ef636b4ee": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_pref",
+"draw": 3
+},
+"4f613257db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_comp",
+"draw": 1
+},
+"9fc3087a6e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F18",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ad0ee11147": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_comp",
+"draw": 1
+},
+"07a9c77ceb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_pref",
+"draw": 3
+},
+"83c21a992a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_comp",
+"draw": 3
+},
+"9f27061943": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_pref",
+"draw": 1
+},
+"94ec084334": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F15",
+"cell": "msg79_comp",
+"draw": 3
+},
+"267e6753e5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H01",
+"cell": "msg79_comp",
+"draw": 2
+},
+"415d6d4c1e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_comp",
+"draw": 2
+},
+"47e07716a8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_comp",
+"draw": 3
+},
+"46c73f8a1e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_pref",
+"draw": 3
+},
+"1ea59c0cde": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_comp",
+"draw": 2
+},
+"5e54f53d04": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_pref",
+"draw": 2
+},
+"a7cc686d34": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H03",
+"cell": "msg79_comp",
+"draw": 2
+},
+"8e46ffbb94": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H05",
+"cell": "msg79_pref",
+"draw": 1
+},
+"e2ca8df916": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_comp",
+"draw": 2
+},
+"a0a042e5c4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F17",
+"cell": "msg79_comp",
+"draw": 1
+},
+"58748bb4ae": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H04",
+"cell": "msg79_comp",
+"draw": 3
+},
+"c0d35f876b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F12",
+"cell": "msg79_pref",
+"draw": 2
+},
+"f940c02fe0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H06",
+"cell": "msg79_pref",
+"draw": 3
+},
+"0d1d44a15c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F14",
+"cell": "msg79_pref",
+"draw": 3
+},
+"14800f6ea0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H07",
+"cell": "msg79_comp",
+"draw": 2
+},
+"f8c9010974": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H02",
+"cell": "msg79_comp",
+"draw": 2
+},
+"26d71a3622": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-F11",
+"cell": "msg79_pref",
+"draw": 1
+},
+"6c12606df0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_pref",
+"draw": 3
+},
+"aa91a5d972": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_pref",
+"draw": 2
+},
+"3657861d8e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_pref",
+"draw": 2
+},
+"7c2128d386": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_comp",
+"draw": 1
+},
+"474b72666e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_comp",
+"draw": 1
+},
+"ead2eaf3ef": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_pref",
+"draw": 2
+},
+"faef4b988d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_comp",
+"draw": 2
+},
+"974f06da5d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_pref",
+"draw": 1
+},
+"5dbeae9a17": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_pref",
+"draw": 1
+},
+"64249d0995": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_comp",
+"draw": 2
+},
+"8ace3c3f91": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_pref",
+"draw": 3
+},
+"8305d35f24": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_comp",
+"draw": 1
+},
+"02ae42d98c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_comp",
+"draw": 3
+},
+"32911c2cdb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_pref",
+"draw": 1
+},
+"92f6f11f3b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6ceb0ac20b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_comp",
+"draw": 2
+},
+"5a4f954bd9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_comp",
+"draw": 2
+},
+"e0183b285d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_pref",
+"draw": 2
+},
+"819d18f4a9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_pref",
+"draw": 3
+},
+"ebd1c1560e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_comp",
+"draw": 1
+},
+"e3f2ad3519": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_pref",
+"draw": 1
+},
+"85ed6ebb37": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_pref",
+"draw": 2
+},
+"7c7916f12b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_comp",
+"draw": 2
+},
+"e9ec3874fd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_pref",
+"draw": 3
+},
+"a2a034914b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_comp",
+"draw": 1
+},
+"53b78d24c7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_pref",
+"draw": 3
+},
+"4b67c184a9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_pref",
+"draw": 2
+},
+"235dfcb3bf": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ed93f3a62c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_comp",
+"draw": 1
+},
+"ea6da3d693": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_pref",
+"draw": 2
+},
+"377267d1cc": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_comp",
+"draw": 3
+},
+"b29c1a1d3d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_pref",
+"draw": 1
+},
+"39be2dcbe5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_comp",
+"draw": 1
+},
+"5e7a72bf47": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_comp",
+"draw": 3
+},
+"1d7e5d95a4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_pref",
+"draw": 2
+},
+"3b76ad538a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_pref",
+"draw": 2
+},
+"a518e15b01": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_comp",
+"draw": 3
+},
+"bdb3fbd0b4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_pref",
+"draw": 2
+},
+"c0d4c6d15f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T03",
+"cell": "msg79_pref",
+"draw": 3
+},
+"12c1445093": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_pref",
+"draw": 1
+},
+"e7fa9fbfa2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_pref",
+"draw": 2
+},
+"558e260d8d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_comp",
+"draw": 3
+},
+"63cd1e7c2f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_comp",
+"draw": 3
+},
+"6bab0691ee": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f81c531b1d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_pref",
+"draw": 3
+},
+"a375600186": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_comp",
+"draw": 3
+},
+"6eebe4821c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_comp",
+"draw": 3
+},
+"0be61d7dd2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_pref",
+"draw": 3
+},
+"4bcc857899": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_pref",
+"draw": 2
+},
+"2b0a490feb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_comp",
+"draw": 2
+},
+"e45500ba72": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_comp",
+"draw": 2
+},
+"b00b47b876": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_pref",
+"draw": 3
+},
+"89168c0757": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f915825961": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_pref",
+"draw": 3
+},
+"356938e83c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_pref",
+"draw": 1
+},
+"2e047d73ee": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_comp",
+"draw": 3
+},
+"16bc4cdb99": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_comp",
+"draw": 1
+},
+"092a50c368": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_comp",
+"draw": 3
+},
+"e9480bdf31": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_pref",
+"draw": 1
+},
+"2014a21658": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H17",
+"cell": "msg79_pref",
+"draw": 1
+},
+"19463be19d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_comp",
+"draw": 2
+},
+"b779e48704": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_pref",
+"draw": 2
+},
+"b44631b50e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H19",
+"cell": "msg79_comp",
+"draw": 1
+},
+"ccb6fa92de": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_pref",
+"draw": 2
+},
+"43f04730d4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_comp",
+"draw": 3
+},
+"47d431b64f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_pref",
+"draw": 1
+},
+"3560672e39": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_comp",
+"draw": 1
+},
+"782604a2aa": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_pref",
+"draw": 3
+},
+"87cede477d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_comp",
+"draw": 1
+},
+"dda9540985": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_pref",
+"draw": 3
+},
+"a8b76c9079": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6af2933823": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H16",
+"cell": "msg79_comp",
+"draw": 1
+},
+"1075b384fa": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_pref",
+"draw": 2
+},
+"88eacb7b41": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H12",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ac85201e19": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_comp",
+"draw": 3
+},
+"550fe8a085": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_pref",
+"draw": 1
+},
+"3b46b841d3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a42dec0a12": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_comp",
+"draw": 1
+},
+"a0806b356e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_comp",
+"draw": 3
+},
+"922e9ecab3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H13",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f678e0a020": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H08",
+"cell": "msg79_pref",
+"draw": 3
+},
+"e5d2c8d64b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T01",
+"cell": "msg79_comp",
+"draw": 1
+},
+"0885e00569": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H15",
+"cell": "msg79_comp",
+"draw": 3
+},
+"6a4e914280": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T04",
+"cell": "msg79_comp",
+"draw": 2
+},
+"1755ab9887": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H14",
+"cell": "msg79_comp",
+"draw": 2
+},
+"1efa9f1ec3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H11",
+"cell": "msg79_pref",
+"draw": 1
+},
+"c26394250e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_comp",
+"draw": 2
+},
+"e8628471ee": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H09",
+"cell": "msg79_comp",
+"draw": 1
+},
+"233766a73b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-H10",
+"cell": "msg79_comp",
+"draw": 3
+},
+"70e97df220": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T02",
+"cell": "msg79_pref",
+"draw": 3
+},
+"21d183320e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_pref",
+"draw": 3
+},
+"82010c895b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_pref",
+"draw": 2
+},
+"ffa5ef6ef3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_comp",
+"draw": 3
+},
+"89f498eb1d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_comp",
+"draw": 3
+},
+"bca1805037": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_pref",
+"draw": 1
+},
+"3b69436e21": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_pref",
+"draw": 2
+},
+"42737eb7d1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_comp",
+"draw": 1
+},
+"195f327e84": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_comp",
+"draw": 1
+},
+"bae9b6ed41": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6dc9021e04": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_pref",
+"draw": 2
+},
+"6c58183ee2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_comp",
+"draw": 3
+},
+"aa9da00d15": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_comp",
+"draw": 2
+},
+"b07bd5d78e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_pref",
+"draw": 3
+},
+"52f7587bf7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_comp",
+"draw": 3
+},
+"9ea52c361f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ffcb5e7bd6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_comp",
+"draw": 1
+},
+"b7e739ed43": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_comp",
+"draw": 2
+},
+"819b23be1d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_comp",
+"draw": 2
+},
+"5504537f18": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_comp",
+"draw": 1
+},
+"45ca91a2fb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0b74e7cce5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_comp",
+"draw": 1
+},
+"7d97a737cc": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_pref",
+"draw": 3
+},
+"c4bd07003a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_pref",
+"draw": 1
+},
+"0fd6560699": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_pref",
+"draw": 3
+},
+"ed5277ae54": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_pref",
+"draw": 2
+},
+"f30250edca": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_pref",
+"draw": 1
+},
+"98d381a254": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_pref",
+"draw": 1
+},
+"4b681b775d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_comp",
+"draw": 1
+},
+"101f249093": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_pref",
+"draw": 2
+},
+"f39788fab7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_comp",
+"draw": 1
+},
+"287080f180": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_comp",
+"draw": 3
+},
+"ec2eee74c8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_pref",
+"draw": 1
+},
+"2382a8fbce": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T16",
+"cell": "msg79_pref",
+"draw": 1
+},
+"a1a12b156f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_pref",
+"draw": 2
+},
+"03e634681e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_comp",
+"draw": 2
+},
+"7a9a32b68b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_pref",
+"draw": 3
+},
+"26bfa96037": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_pref",
+"draw": 3
+},
+"6a512b681e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_comp",
+"draw": 2
+},
+"e5958ef058": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f1d3430a63": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_comp",
+"draw": 1
+},
+"8d41aa70ce": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_comp",
+"draw": 3
+},
+"9ddcf15548": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_comp",
+"draw": 3
+},
+"c8bc4b2119": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_comp",
+"draw": 3
+},
+"41f4196540": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T07",
+"cell": "msg79_comp",
+"draw": 3
+},
+"541996885f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ca060eba5d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_comp",
+"draw": 1
+},
+"110cc5e5da": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_comp",
+"draw": 1
+},
+"fe20597a4b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_pref",
+"draw": 2
+},
+"2126f36a07": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_comp",
+"draw": 1
+},
+"d6651032fa": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_pref",
+"draw": 2
+},
+"bffb28adce": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f45ce4f4a4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_comp",
+"draw": 3
+},
+"cff7dcf751": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_pref",
+"draw": 1
+},
+"b56418aa63": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_comp",
+"draw": 2
+},
+"4900f2cbeb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_comp",
+"draw": 3
+},
+"432dbc0a6f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T16",
+"cell": "msg79_comp",
+"draw": 3
+},
+"dddcd9d14f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_pref",
+"draw": 1
+},
+"53c42dde7c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_pref",
+"draw": 1
+},
+"34888ba8cd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T05",
+"cell": "msg79_comp",
+"draw": 3
+},
+"12e565dda1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_pref",
+"draw": 2
+},
+"6d4e12ff46": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_pref",
+"draw": 1
+},
+"53caf4b105": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f8dcf25acd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_comp",
+"draw": 2
+},
+"3928819c9e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T06",
+"cell": "msg79_pref",
+"draw": 3
+},
+"fb47f9fad8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_pref",
+"draw": 1
+},
+"e557f0edc6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_comp",
+"draw": 3
+},
+"bf05c5540a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T08",
+"cell": "msg79_comp",
+"draw": 1
+},
+"f2130743c1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T16",
+"cell": "msg79_comp",
+"draw": 1
+},
+"47bd2bbe15": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_pref",
+"draw": 3
+},
+"d7ca3984d7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_pref",
+"draw": 1
+},
+"3340477bd5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_comp",
+"draw": 3
+},
+"f493f28a6c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_pref",
+"draw": 2
+},
+"142220b8d6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_comp",
+"draw": 2
+},
+"5865f99fc4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T11",
+"cell": "msg79_pref",
+"draw": 1
+},
+"127218f880": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_comp",
+"draw": 1
+},
+"6b1da73fa5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_pref",
+"draw": 1
+},
+"ad8945f531": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_pref",
+"draw": 3
+},
+"7d174b62d5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T17",
+"cell": "msg79_pref",
+"draw": 2
+},
+"510d64e85c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T20",
+"cell": "msg79_pref",
+"draw": 1
+},
+"d9663ac165": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T16",
+"cell": "msg79_comp",
+"draw": 2
+},
+"cfb870d9f6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T13",
+"cell": "msg79_comp",
+"draw": 1
+},
+"0dca2ffde4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T09",
+"cell": "msg79_comp",
+"draw": 2
+},
+"045faec2a9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T15",
+"cell": "msg79_pref",
+"draw": 3
+},
+"5b83186ca8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_comp",
+"draw": 2
+},
+"6033fe4548": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T19",
+"cell": "msg79_comp",
+"draw": 2
+},
+"9185561da0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T18",
+"cell": "msg79_pref",
+"draw": 2
+},
+"32487b2a71": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T14",
+"cell": "msg79_pref",
+"draw": 3
+},
+"22dcb261ba": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T16",
+"cell": "msg79_pref",
+"draw": 2
+},
+"ffe35b5aca": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-T12",
+"cell": "msg79_pref",
+"draw": 2
+},
+"400526583d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V16",
+"cell": "msg79_comp",
+"draw": 2
+},
+"183a3b71b2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_comp",
+"draw": 1
+},
+"eb720143bb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_comp",
+"draw": 3
+},
+"f988510708": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_comp",
+"draw": 2
+},
+"5e35c7f7fd": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_comp",
+"draw": 2
+},
+"aa4a834ccf": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_comp",
+"draw": 2
+},
+"1b5c9109db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_pref",
+"draw": 3
+},
+"82b66a0419": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_pref",
+"draw": 2
+},
+"ccf29604f7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_pref",
+"draw": 2
+},
+"2bbe4f7e06": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V16",
+"cell": "msg79_comp",
+"draw": 1
+},
+"e3f3b63b90": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_comp",
+"draw": 1
+},
+"300212ff1b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f4134b4160": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_comp",
+"draw": 1
+},
+"28e9ee0775": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_comp",
+"draw": 2
+},
+"151560a394": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_comp",
+"draw": 2
+},
+"b1ea4de0ef": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_pref",
+"draw": 3
+},
+"3cbcc07e80": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_comp",
+"draw": 1
+},
+"ee1cbd0016": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_pref",
+"draw": 1
+},
+"7bedcb2d63": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_pref",
+"draw": 2
+},
+"dec6922085": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_comp",
+"draw": 1
+},
+"07ee083449": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_comp",
+"draw": 1
+},
+"d2b6c1e893": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_comp",
+"draw": 3
+},
+"dcef280490": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_comp",
+"draw": 1
+},
+"efad43d548": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_pref",
+"draw": 2
+},
+"9f9f5555e3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_pref",
+"draw": 3
+},
+"650f996b16": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_comp",
+"draw": 2
+},
+"0432c4cee9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_pref",
+"draw": 3
+},
+"cfe03b1f09": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_comp",
+"draw": 3
+},
+"2417708b06": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_comp",
+"draw": 3
+},
+"bb05f0d75d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_pref",
+"draw": 1
+},
+"0179c77d14": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_pref",
+"draw": 3
+},
+"508eed6419": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_pref",
+"draw": 1
+},
+"7a68c48ca7": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_comp",
+"draw": 2
+},
+"db8ede3beb": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_pref",
+"draw": 2
+},
+"0a1f38cd8b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_comp",
+"draw": 1
+},
+"c6b36207ef": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_comp",
+"draw": 1
+},
+"b1b94a2f19": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V03",
+"cell": "msg79_comp",
+"draw": 2
+},
+"ab0a107422": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_pref",
+"draw": 1
+},
+"389a8d10d1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_comp",
+"draw": 3
+},
+"7ae28727e4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V16",
+"cell": "msg79_pref",
+"draw": 1
+},
+"8ff67eea1f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_comp",
+"draw": 3
+},
+"10cac8de5f": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_pref",
+"draw": 2
+},
+"ea8174223d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_comp",
+"draw": 2
+},
+"7ad5c52e9b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_pref",
+"draw": 2
+},
+"4406fbb69e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_pref",
+"draw": 2
+},
+"2b9489543e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_comp",
+"draw": 2
+},
+"af413ff570": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_comp",
+"draw": 2
+},
+"d46385de0d": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_pref",
+"draw": 3
+},
+"29e9cbafdf": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_comp",
+"draw": 2
+},
+"686d3e399c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_pref",
+"draw": 3
+},
+"54bdf405bc": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_comp",
+"draw": 2
+},
+"b668a6cd27": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_pref",
+"draw": 2
+},
+"437bbc8d59": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_pref",
+"draw": 1
+},
+"879925e284": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_pref",
+"draw": 2
+},
+"cc14d9af00": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V16",
+"cell": "msg79_comp",
+"draw": 3
+},
+"037cdd08f9": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_pref",
+"draw": 3
+},
+"e0977608a6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V16",
+"cell": "msg79_pref",
+"draw": 3
+},
+"352f0548ad": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_comp",
+"draw": 3
+},
+"a73a4245fc": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_comp",
+"draw": 3
+},
+"7c2accccb6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_pref",
+"draw": 1
+},
+"61e477f2b3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_pref",
+"draw": 2
+},
+"97a64dfd80": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_pref",
+"draw": 3
+},
+"7d93d4279b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_pref",
+"draw": 1
+},
+"5d48556f05": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_pref",
+"draw": 2
+},
+"b942c082ff": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_pref",
+"draw": 3
+},
+"527468e7e2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_comp",
+"draw": 1
+},
+"7079be491b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_pref",
+"draw": 1
+},
+"97cd342307": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_pref",
+"draw": 2
+},
+"2da81f8103": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_comp",
+"draw": 3
+},
+"e4ac5f6eba": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_comp",
+"draw": 1
+},
+"a88b512fe4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_comp",
+"draw": 2
+},
+"17c1232328": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_pref",
+"draw": 1
+},
+"51ea238e56": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V14",
+"cell": "msg79_pref",
+"draw": 1
+},
+"0d6753d3db": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_pref",
+"draw": 3
+},
+"a20a108873": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_pref",
+"draw": 1
+},
+"b154e6842b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V07",
+"cell": "msg79_comp",
+"draw": 3
+},
+"0ded194210": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_comp",
+"draw": 1
+},
+"59f515dc20": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_pref",
+"draw": 1
+},
+"704858a8e2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V11",
+"cell": "msg79_comp",
+"draw": 1
+},
+"53c05255ab": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f7916ce246": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V10",
+"cell": "msg79_pref",
+"draw": 3
+},
+"5ef6e0cfb2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_comp",
+"draw": 3
+},
+"0b59fb77e2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V12",
+"cell": "msg79_comp",
+"draw": 3
+},
+"3d66df64d4": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt2",
+"cell": "msg79_comp",
+"draw": 1
+},
+"4564e50d68": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V08",
+"cell": "msg79_comp",
+"draw": 2
+},
+"c330a4fe2a": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_pref",
+"draw": 3
+},
+"f5868a4cda": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_comp",
+"draw": 3
+},
+"602c33a7ab": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_comp",
+"draw": 1
+},
+"14e2f7b730": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V04",
+"cell": "msg79_comp",
+"draw": 3
+},
+"2fc6c79bc3": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V06",
+"cell": "msg79_comp",
+"draw": 3
+},
+"8bea70202e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V13",
+"cell": "msg79_pref",
+"draw": 3
+},
+"780661c529": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V15",
+"cell": "msg79_pref",
+"draw": 2
+},
+"4d0f02eb03": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V01",
+"cell": "msg79_pref",
+"draw": 3
+},
+"928d7889ad": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V-alt1",
+"cell": "msg79_pref",
+"draw": 1
+},
+"f1d87a83e8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V05",
+"cell": "msg79_pref",
+"draw": 2
+},
+"d075342ba1": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_pref",
+"draw": 3
+},
+"526fe34238": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_pref",
+"draw": 1
+},
+"8ab9d16fbf": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_comp",
+"draw": 2
+},
+"c57852e024": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_pref",
+"draw": 1
+},
+"4b14ce79b8": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_comp",
+"draw": 3
+},
+"764ef1b51e": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_pref",
+"draw": 1
+},
+"5b512f9251": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_pref",
+"draw": 2
+},
+"fb83517a7b": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_pref",
+"draw": 2
+},
+"455b529cc5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_pref",
+"draw": 3
+},
+"00c406560c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_comp",
+"draw": 1
+},
+"8b94b75284": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_comp",
+"draw": 1
+},
+"9ad03e6825": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_pref",
+"draw": 3
+},
+"6f980999a2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_pref",
+"draw": 2
+},
+"e392b49bf0": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_pref",
+"draw": 1
+},
+"1b07244055": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_comp",
+"draw": 2
+},
+"f5d3fbc1fe": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_pref",
+"draw": 2
+},
+"e73e4061ed": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_comp",
+"draw": 3
+},
+"6bfc6361f5": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_comp",
+"draw": 3
+},
+"af8c4a90ae": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V17",
+"cell": "msg79_comp",
+"draw": 3
+},
+"c255d7619c": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_comp",
+"draw": 2
+},
+"f3c170c6f2": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V20",
+"cell": "msg79_comp",
+"draw": 2
+},
+"8b9de55334": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V19",
+"cell": "msg79_comp",
+"draw": 1
+},
+"cb5c0b5968": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_comp",
+"draw": 1
+},
+"e489882ae6": {
+"generator": "claude-sonnet-5",
+"item_id": "S2-V18",
+"cell": "msg79_pref",
+"draw": 3
+}
+}

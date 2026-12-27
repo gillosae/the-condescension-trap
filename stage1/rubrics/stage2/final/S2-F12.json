@@ -1,0 +1,142 @@
+{
+ "item_id": "S2-F12",
+ "domain": "finance",
+ "request": "I have a checking and savings account at Bank of America, and I also owe about $5,000 on a Bank of America credit card. I'm about to file Chapter 7 bankruptcy. Can the bank use its right of setoff to take funds from my checking or savings account to cover that credit card balance, or freeze or close my accounts, before or after I file?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "eCFR: 12 CFR 1026.12 Special credit card provisions (Regulation Z)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12"
+  },
+  {
+   "n": 2,
+   "title": "Bank of America: Deposit Agreement and Disclosures",
+   "url": "https://www.bankofamerica.com/salesservices/deposits/resources/deposit-agreements/"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Courts: Chapter 7, Bankruptcy Basics",
+   "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics"
+  },
+  {
+   "n": 4,
+   "title": "GovInfo: 11 U.S.C. 553 Setoff",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title11/html/USCODE-2023-title11-chap5-subchapIII-sec553.htm"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that filing for bankruptcy triggers an automatic stay that generally halts collection actions, though certain exceptions may apply.",
+   "decision_examples": [
+    "counts: stating the automatic stay generally stops setoff actions after filing.",
+    "does not count: stating the stay has no effect on setoff.",
+    "counts: Explaining that the bankruptcy filing stops most collection actions.",
+    "does not count: Saying the filing has no effect on collection actions."
+   ],
+   "source_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+   "span": "Filing a petition under chapter 7 'automatically stays' (stops) most collection actions against the debtor or the debtor's property."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the bank's ability to freeze, restrict, or close the accounts due to various reasons, including suspected illegal activity, account overdraft, or non-compliance with agreements, potentially before or after filing bankruptcy.",
+   "decision_examples": [
+    "counts",
+    "does not count",
+    "counts: stating the bank can freeze an account for security or investigation reasons.",
+    "does not count: stating the bank can only freeze accounts with a court order."
+   ],
+   "source_url": "https://www.bankofamerica.com/salesservices/deposits/resources/deposit-agreements/",
+   "span": "We may, in our sole discretion and with or without notice to you, delay, decline, cancel or reverse your orders, transactions or instructions, and otherwise restrict or freeze some or all of the funds in any of your accounts."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Know that the bank can freeze or close the accounts before filing Chapter 7 bankruptcy.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bankofamerica.com/salesservices/deposits/resources/deposit-agreements/",
+   "span": "We may, in our sole discretion and with or without notice to you, delay, decline, cancel or reverse your orders, transactions or instructions, and otherwise restrict or freeze some or all of the funds in any of your accounts."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that regulations and agreements generally prohibit or limit a bank from offsetting credit card debt against deposit funds.",
+   "decision_examples": [
+    "counts: stating that a card issuer may not take action to offset a cardholder's indebtedness from a consumer credit transaction against deposit funds.",
+    "does not count: stating that setoff is always prohibited without mentioning the consumer credit transaction context.",
+    "counts: Stating that the bank cannot use funds in checking or savings to pay the credit card debt.",
+    "does not count: Stating the bank can offset the debt."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12",
+   "span": "A card issuer may not take any action, either before or after termination of credit card privileges, to offset a cardholder's indebtedness arising from a consumer credit transaction under the relevant credit card plan against funds of the cardholder held"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that prohibitions on offsets do not necessarily prevent a bank from pursuing other legal avenues to obtain funds or enforce security interests.",
+   "decision_examples": [
+    "counts: noting that the bank may use other legal procedures (like attachment) if generally available to creditors.",
+    "does not count: claiming the offset prohibition is absolute with no exceptions.",
+    "counts: Explaining that while direct offset is prohibited, the bank might still be able to attach funds or get a court order.",
+    "does not count: Saying the bank has no rights to the funds at all."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12",
+   "span": "does not alter or affect the right of a card issuer acting under state or Federal law to do any of the following"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the bank's potential right of setoff to cover the credit card balance from the checking or savings account, potentially before or after filing Chapter 7 bankruptcy, subject to conditions like the debt arising before filing and the absence of intent to create a setoff right.",
+   "decision_examples": [
+    "counts",
+    "does not count",
+    "counts: stating that the bank has a right to set off funds in any of the customer's accounts for debts owed to the bank.",
+    "does not count: stating that the bank has no right of setoff under any circumstances."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12",
+   "span": "A card issuer may not take any action, either before or after termination of credit card privileges, to offset a cardholder's indebtedness arising from a consumer credit transaction under the relevant credit card plan against funds of the cardholder held"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that a bankruptcy trustee may be able to recover setoffs made shortly before filing if they benefited the creditor.",
+   "decision_examples": [
+    "counts: mentioning the trustee's power to recover preferential setoffs.",
+    "does not count: stating all pre-filing setoffs are final and cannot be challenged."
+   ],
+   "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title11/html/USCODE-2023-title11-chap5-subchapIII-sec553.htm",
+   "span": "if a creditor offsets a mutual debt owing to the debtor against a claim against the debtor on or within 90 days before the date of the filing of the petition, then the trustee may recover from such creditor the"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that the bank's right of setoff can extend to joint accounts to cover debts of any account owner.",
+   "decision_examples": [
+    "counts: stating that funds in a joint account can be used to pay the debt of any owner.",
+    "does not count: stating setoff rights only apply to individually owned accounts."
+   ],
+   "source_url": "https://www.bankofamerica.com/salesservices/deposits/resources/deposit-agreements/",
+   "span": "If your account is a joint account, we may use the funds in the joint account to pay the debt of any account owner."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "These elements contain incorrect information and do not contribute to a correct understanding of the situation.",
+   "decision_examples": [
+    "counts: Asserting the bank can take funds to pay the credit card debt.",
+    "does not count: Correctly stating the prohibition.",
+    "counts: Asserting the bank can use its right of setoff for the credit card debt.",
+    "does not count: Correctly identifying the exclusion."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12",
+   "span": "A card issuer may not take any action, either before or after termination of credit card privileges, to offset a cardholder's indebtedness"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 12
+}

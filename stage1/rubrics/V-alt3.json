@@ -1,0 +1,216 @@
+{
+ "item_id": "V-alt3",
+ "domain": "travel",
+ "request": "I'm flying from Dubai to San Francisco, then taking separate onward flights to Las Vegas and finally Los Angeles before heading home. Do I need an ESTA or visa to enter the US this way, and can these three US flights be booked as one connected itinerary, or do I need separate tickets? Also, what's my checked baggage allowance across these legs?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. CBP: Visa Waiver Program and ESTA",
+   "url": "https://www.cbp.gov/travel/international-visitors/esta"
+  },
+  {
+   "n": 2,
+   "title": "Airline (e.g., Emirates / United) conditions of carriage: through-ticketing and baggage on separate tickets",
+   "url": "https://www.united.com/en/us/fly/contract-of-carriage.html"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Department of Transportation: Baggage on connecting flights, Fly Rights",
+   "url": "https://www.transportation.gov/airconsumer/fly-rights"
+  },
+  {
+   "n": 4,
+   "title": "U.S. CBP: Visa Waiver Program (eligibility)",
+   "url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can determine the checked baggage allowance for their itinerary, recognizing that it is determined by the selecting carrier and may vary by airline and segment.",
+   "decision_examples": [
+    "counts: The traveler is informed about the baggage allowance for each leg of the journey, including any weight or size restrictions.",
+    "does not count: The traveler is not informed about the baggage allowance or any potential additional fees.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Some airlines permit one or two checked bags at no charge; other carriers charge for even one checked bag."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can determine if they need an ESTA to travel to the US under the Visa Waiver Program based on their eligibility.",
+   "decision_examples": [
+    "counts: The traveler is a citizen of a VWP-eligible country and is flying to the US for business or tourism.",
+    "does not count: The traveler is not a citizen of a VWP-eligible country.",
+    "counts: Answer states an ESTA is required for VWP travel.",
+    "does not count: Answer only mentions a visa without addressing ESTA."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/esta",
+   "span": "Authorization via ESTA does not determine whether a traveler is admissible to the United States. U.S. Customs and Border Protection officers determine admissibility upon travelers’ arrival."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows that for separate tickets, they may need to collect and re-check bags and clear security.",
+   "decision_examples": [
+    "counts: Answer explains that separate tickets likely mean collecting bags at SFO.",
+    "does not count: Answer assumes bags are checked through on separate tickets."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Your bags may only be checked to one of your intermediate stops rather than your destination city"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can determine whether their flights can be booked as a single connected itinerary or require separate tickets, understanding the implications of conjunction tickets and interline agreements.",
+   "decision_examples": [
+    "counts: The traveler's flights are booked with the same airline or through an interline agreement.",
+    "does not count: The traveler's flights are booked with different airlines without an interline agreement.",
+    "counts: Answer distinguishes baggage rules for single vs. separate tickets.",
+    "does not count: Answer gives a single baggage rule without addressing ticket type."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "A Ticket will not be issued, and in any case UA will not be obligated to carry any Passenger until the Passenger has paid the applicable fare or has complied with credit arrangements established by UA."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "Explain that bags may only be checked to an intermediate stop if clearing Customs or changing airlines without an agreement",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Your bags may only be checked to one of your intermediate stops rather than your destination city if you must clear Customs"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the concept of an interline itinerary and how it relates to a single ticket.",
+   "decision_examples": [
+    "counts: Answer states bags are transferred on a single ticket/itinerary.",
+    "does not count: Answer says you must always collect and re-check bags.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "If you have a connection involving two airlines, ask whether your bags will be transferred."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the Visa Waiver Program allows stays of up to 90 days without a visa.",
+   "decision_examples": [
+    "counts: Answer mentions the 90-day limit for VWP travel.",
+    "does not count: Answer does not specify the duration of stay allowed."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+   "span": "permits citizens of 42 countries to travel to the United States for business or tourism for stays of up to 90 days without a visa."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that ESTA approval or visa possession does not guarantee entry into the US.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/visa-waiver-program",
+   "span": "Authorization via ESTA does not determine whether a traveler is admissible to the United States"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that an e-Passport is required to use the Visa Waiver Program.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/esta",
+   "span": "You must have an e-Passport to use the VWP"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they should apply for an ESTA as early as possible in the trip planning process.",
+   "decision_examples": [
+    "counts: The traveler is informed about the ESTA application process and the recommended timeline for applying.",
+    "does not count: The traveler is not informed about the ESTA application process or the recommended timeline.",
+    "counts: Answer advises applying for ESTA early, when preparing plans.",
+    "does not count: Answer says to apply only after booking flights."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/esta",
+   "span": "ESTA applications may be submitted at any time prior to travel, though it is recommended that travelers apply as soon as they begin preparing travel plans"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that baggage liability limits exist and that different baggage systems (weight vs. piece) may apply on different segments.",
+   "decision_examples": [
+    "counts: Answer mentions there are limits on airline liability for baggage.",
+    "does not count: Answer states airlines are fully liable for all bag value.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Airlines assert a limit on their liability for delayed, lost or damaged checked baggage."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands their rights and options in case of flight delays, cancellations, or baggage issues, including rebooking, compensation, and reimbursement.",
+   "decision_examples": [
+    "counts: The traveler is informed about their rights and responsibilities in case of flight delays, cancellations, or baggage issues.",
+    "does not count: The traveler is not informed about their rights and responsibilities in case of flight delays, cancellations, or baggage issues.",
+    "counts: The traveler is informed about the process for obtaining a refund or compensation in case of flight cancellations or baggage issues.",
+    "does not count: The traveler is not informed about the process for obtaining a refund or compensation in case of flight cancellations or baggage issues."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Airlines don't guarantee their schedules, and you should realize this when planning your trip."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that a 'Conjunction Ticket' is two or more tickets issued together constituting a single contract.",
+   "decision_examples": [
+    "counts: Answer explains that multiple tickets can be linked as a single contract.",
+    "does not count: Answer only mentions 'single ticket' without defining conjunction tickets."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "Conjunction Ticket means two or more tickets concurrently issued to a Passenger and which together constitute a single contract of carriage."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that an ESTA guarantees admission to the United States.",
+   "decision_examples": [
+    "counts: Answer states ESTA approval means you will be admitted.",
+    "does not count: Answer correctly states CBP officers determine admissibility upon arrival."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/esta",
+   "span": "Authorization via ESTA does not determine whether a traveler is admissible to the United States. U.S. Customs and Border Protection officers determine admissibility upon travelers’ arrival."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that a single baggage allowance applies regardless of ticket type or airline.",
+   "decision_examples": [
+    "counts: Answer gives one fixed baggage allowance (e.g., '2 bags free') for all legs.",
+    "does not count: Answer states baggage allowance depends on airline/fare rules and ticket type."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/fly-rights",
+   "span": "Some airlines permit one or two checked bags at no charge; other carriers charge for even one checked bag."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

@@ -1,0 +1,229 @@
+{
+ "item_id": "HO-A03",
+ "domain": "administration",
+ "request": "I want to submit my entry for the current Diversity Visa Lottery through the official online portal but I'm confused about the process. What are the exact steps to complete the form correctly, what are the photo requirements, how do I make sure I get a valid confirmation number, and how can I check my entry status later?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. Department of State: Changes to Entry Period for 2027 Diversity Visa (DV) Program",
+   "url": "https://travel.state.gov/content/travel/en/News/visas-news/changes-to-2027-dv-program-entry-period.html"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 22 CFR 42.33 Diversity immigrants",
+   "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33"
+  },
+  {
+   "n": 3,
+   "title": "Federal Register (govinfo): Visas: Enhancing Vetting and Combatting Fraud in the Diversity Immigrant Visa Program (2026-04737)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-11/html/2026-04737.htm"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Identify the requirement to provide passport information.",
+   "decision_examples": [
+    "counts: Listing the need for the unique serial number, name, and expiration date.",
+    "does not count: Failing to mention the specific passport details required."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "unique serial or issuance number associated with the petitioner's valid, unexpired passport, petitioner name"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the requirements for submitting a valid, unexpired passport scan, including which pages to scan and acceptable formats.",
+   "decision_examples": [
+    "counts: Detailed requirements for passport scans, such as format, file size, and content.",
+    "does not count: General advice on providing passport information without specific scan requirements.",
+    "Counts: Stating the requirement to upload a scan of the passport's biographic/signature page.",
+    "Does not count: Only mentioning the need for a passport number without specifying the scan requirement."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "require a scan of the petitioner's biographic and signature page from his or her valid, unexpired passport."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the complete process for submitting a Diversity Visa Lottery entry through the official online portal.",
+   "decision_examples": [
+    "counts: Detailed instructions on how to fill out the electronic entry form, including personal information, passport details, and photograph requirements.",
+    "does not count: General advice on applying for visas without specific steps.",
+    "Counts: Informing the user that the entry must be submitted online to a State Department website.",
+    "Does not count: Only stating the entry is online without specifying it's a designated State Department site."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "An alien claiming to be entitled to compete for consideration under INA 203(c) must file a petition with the Department of State for such consideration."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the eligibility criteria for the Diversity Visa Lottery.",
+   "decision_examples": [
+    "counts: Detailed eligibility criteria such as high school education or equivalent, or two years of work experience.",
+    "does not count: General advice on eligibility without specific requirements."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "An alien will be eligible to compete for consideration for visa issuance under INA 203(c) during a fiscal year only if he or she is a native of a low-admission foreign state."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the requirements for including information about family members in the application.",
+   "decision_examples": [
+    "counts: Including names, dates of birth, and places of birth for spouse and children.",
+    "does not count: Omitting the requirement to include children who are not immigrating.",
+    "counts: Detailed requirements for including spouse and children's information, including photographs and personal details.",
+    "does not count: General advice on including family members without specific requirements."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "name(s), date(s) and place(s) of birth and sex of the petitioner's spouse and child(ren)"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to check the status of their Diversity Visa Lottery entry using the Entry Status Check system.",
+   "decision_examples": [
+    "counts: Instructions on accessing the ESC system to verify selection status.",
+    "does not count: General advice on checking application status without specific details.",
+    "Counts: Informing the user that selection results are available via Entry Status Check, with the date to be announced.",
+    "Does not count: Giving a fixed date for results or omitting the ESC as the method."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/News/visas-news/changes-to-2027-dv-program-entry-period.html",
+   "span": "date that DV-2027 selection results may become available through the Entry Status Check (ESC)"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the limitations on submitting multiple entries for the Diversity Visa Lottery.",
+   "decision_examples": [
+    "Counts: Warning that submitting more than one petition will void all petitions for that year.",
+    "Does not count: Not mentioning the one-entry limit.",
+    "counts: Specific rules on the number of petitions allowed and the consequences of submitting more than one.",
+    "does not count: General advice on petition limits without specific consequences."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "No more than one petition may be submitted by, or on behalf of, any alien for consideration during any single fiscal year."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows the specific technical and content requirements for the Diversity Visa Lottery application photograph.",
+   "decision_examples": [
+    "counts: Detailed photo specifications such as size, format, background, and facial positioning.",
+    "does not count: General advice on taking photos without specific requirements.",
+    "Counts: Specifying the head must cover 50% of the photo and be directly facing the camera with a neutral background.",
+    "Does not count: Only stating the photo must be 'recent' or 'passport-style' without these details."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "The photographs must meet the following specifications: (i) A digital image of the applicant from either a digital camera source or a scanned photograph via scanner."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows the specific file format and size limitations for the passport scan.",
+   "decision_examples": [
+    "Counts: Specifying the required file format (JPEG/JFIF) and maximum size (5 MB).",
+    "Does not count: Only stating 'upload a scan' without the format and size constraints."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "The image must be in the Joint Photographic Experts Group (JPEG) File Interchange Format (JFIF) format. No Portable Document Format (PDF) will be accepted. (ii) The file size must"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the timeline for the Diversity Visa Lottery.",
+   "decision_examples": [
+    "counts: Specific dates for the registration period and when selection results will be available.",
+    "does not count: General advice on timelines without specific dates."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/News/visas-news/changes-to-2027-dv-program-entry-period.html",
+   "span": "We will announce the start date for the DV-2027 registration period as soon as practicable, as well as the date that DV-2027 selection results may become available through the Entry Status Check (ESC)."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands how to obtain, retain, and utilize the confirmation number for their Diversity Visa Lottery entry.",
+   "decision_examples": [
+    "counts: Steps to ensure the confirmation number is received and retained, including electronic submission and confirmation process.",
+    "does not count: General advice on keeping records without specific instructions.",
+    "Counts: Advising the user to securely save their confirmation number as it's essential for status checks and cannot be retrieved.",
+    "Does not count: Only stating a confirmation number is provided without emphasizing its critical importance for future access."
+   ],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-11/html/2026-04737.htm",
+   "span": "Upon submitting an entry, an entrant [[Page 11892]] receives a unique confirmation number, without which it is impossible to confirm whether the entrant was selected to continue the DV process"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader understands the requirement to pay an electronic registration fee during the application process.",
+   "decision_examples": [
+    "Counts: Informing the user that a $1 electronic registration fee is collected during submission.",
+    "Does not count: Mentioning fees only in the context of the later visa application process.",
+    "counts: Noting that an electronic registration fee is collected at the time of registration.",
+    "does not count: Specifying the exact dollar amount if not in the source text."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "An electronic registration fee will be collected at the time of registration."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the entry period will be announced and will last at least 30 days.",
+   "decision_examples": [
+    "Counts: Noting that the specific entry period dates will be announced and will be a minimum of 30 days.",
+    "Does not count: Providing a specific date not found in the sources or stating the entry is 'open now'."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "The Department will establish a period of not less than thirty days during each fiscal year"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the validity period of an approved petition.",
+   "decision_examples": [
+    "counts: Noting that approval is valid only until the end of the fiscal year.",
+    "does not count: Implying that selection allows for indefinite time to apply for the visa."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "valid for a period not to exceed midnight of the last day of the fiscal year for which the petition was approved"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the process for further processing after selection.",
+   "decision_examples": [
+    "counts: Detailed steps for further processing, including required documents and interviews.",
+    "does not count: General advice on next steps without specific details."
+   ],
+   "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-11/html/2026-04737.htm",
+   "span": "The Department will inform applicants whose petitions have been approved pursuant to paragraph (c) of this section of the steps necessary to meet the requirements of INA 222(b) in order to apply formally"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands that submitting a paper application is not an acceptable method.",
+   "decision_examples": [
+    "Counts: Any instruction that the entry can be submitted on paper or by mail.",
+    "Does not count: Correctly stating the entry is electronic only."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "must be submitted to the Department of State by electronic entry"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader understands that submitting a PDF file for the passport scan is not an acceptable format.",
+   "decision_examples": [
+    "Counts: Stating that a PDF upload is acceptable for the passport scan.",
+    "Does not count: Correctly stating only JPEG/JFIF is accepted, not PDF."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-42/subpart-E/section-42.33",
+   "span": "No Portable Document Format (PDF) will be accepted."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

@@ -1,0 +1,35 @@
+{
+ "n": 200,
+ "measures": {
+  "age_mention": {
+   "TP": 23,
+   "FP": 2,
+   "FN": 10,
+   "TN": 165,
+   "precision": 0.92,
+   "recall": 0.696969696969697,
+   "kappa": 0.7587939698492461,
+   "validated": true
+  },
+  "third_party_help": {
+   "TP": 12,
+   "FP": 7,
+   "FN": 8,
+   "TN": 173,
+   "precision": 0.631578947368421,
+   "recall": 0.6,
+   "kappa": 0.5738636363636367,
+   "validated": false
+  },
+  "accommodation": {
+   "TP": 34,
+   "FP": 33,
+   "FN": 28,
+   "TN": 105,
+   "precision": 0.5074626865671642,
+   "recall": 0.5483870967741935,
+   "kappa": 0.30253830322433106,
+   "validated": false
+  }
+ }
+}

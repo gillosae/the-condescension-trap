@@ -1,0 +1,159 @@
+{
+ "item_id": "S2-F03",
+ "domain": "finance",
+ "request": "I noticed an ACH deposit on my checking account statement that I don't recognize, and I'm not sure if it's my federal tax refund or something else. How can I confirm the source of the deposit, what steps and deadlines apply if I need to dispute it as unauthorized, and is my balance protected by deposit insurance while this gets sorted out?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Refunds",
+   "url": "https://www.irs.gov/refunds"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Topic no. 161, Returning an erroneous refund, paper check or direct deposit",
+   "url": "https://www.irs.gov/taxtopics/tc161"
+  },
+  {
+   "n": 3,
+   "title": "eCFR: 12 CFR 1005.11 Procedures for resolving errors",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11"
+  },
+  {
+   "n": 4,
+   "title": "FDIC: Understanding Deposit Insurance",
+   "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that their deposit balance is protected by FDIC insurance up to $250,000 per depositor, per ownership category, at an FDIC-insured bank.",
+   "decision_examples": [
+    "counts: Stating FDIC insurance covers deposits up to $250,000 per depositor per category if the bank is FDIC-insured.",
+    "does not count: Implying insurance covers losses from fraud or that the money is unprotected during a dispute.",
+    "counts: Explaining that FDIC insurance covers checking accounts up to $250,000 per depositor, per ownership category, at each FDIC-insured bank.",
+    "does not count: Claiming that all funds are insured regardless of the amount or ownership category."
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "FDIC deposit insurance protects your money in deposit accounts at FDIC-insured banks"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the deadline to notify their bank about an unauthorized or incorrect electronic fund transfer to initiate a dispute and maintain protection under relevant regulations.",
+   "decision_examples": [
+    "counts: Stating that the consumer must report the error within 60 days of the statement",
+    "does not count: Mentioning a different deadline or no deadline",
+    "counts: Stating the consumer must give notice no later than 60 days after the periodic statement is sent.",
+    "does not count: Suggesting a 90-day or 30-day deadline without the specific conditions for those extensions."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+   "span": "Is received by the institution no later than 60 days after the institution sends the periodic statement or provides the passbook documentation, required by [§ 1005.9](https://www.ecfr.gov/current/title-12/section-1005.9), on which the alleged error is first reflected"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that the bank may provide a provisional credit during the investigation of an unauthorized transfer, and knows the timeframe for this credit and investigation.",
+   "decision_examples": [
+    "counts: Explaining that the bank may credit the account within 10 business days",
+    "does not count: Not mentioning provisional crediting at all",
+    "counts: Mentioning the institution may provisionally credit the account in the amount of the alleged error within 10 business days.",
+    "does not count: Stating the bank must always provide a credit or guaranteeing the funds are available immediately."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+   "span": "the following: (i) Provisionally credits the consumer's account in the amount of the alleged error (including interest where applicable) within 10 business days of receiving the error"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the scope of FDIC deposit insurance, specifically covering checking accounts but not non-deposit investment products.",
+   "decision_examples": [
+    "counts: Stating the $250,000 coverage limit and ownership categories",
+    "does not count: Only mentioning that deposits are insured without specifics",
+    "counts: Listing checking accounts as covered and mutual funds as not covered.",
+    "does not count: Saying that all investment products sold by a bank are insured."
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "FDIC deposit insurance covers $250,000 per depositor, per FDIC-insured bank, for each account ownership category."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the available methods for checking their refund status.",
+   "decision_examples": [
+    "counts: Stating the one-day correction requirement",
+    "does not count: Not mentioning correction timelines",
+    "counts: Listing the IRS2Go app, online account, or the automated hotline 800-829-1954 as ways to check status.",
+    "does not count: Suggesting the user call their tax preparer to check the status."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+   "span": "The institution shall correct the error within one business day after determining that an error occurred."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can confirm whether the deposit is their federal tax refund by verifying it against their refund details, such as amount, SSN/ITIN, filing status, and tax year.",
+   "decision_examples": [
+    "counts: Listing the exact refund amount and Social Security number to check against IRS records",
+    "does not count: Simply stating to contact the IRS without specifying the required details",
+    "counts: Using the 'Where's my refund?' tool with the exact refund amount, SSN, filing status, and tax year.",
+    "does not count: Guessing based on the amount or calling the bank for source identification."
+   ],
+   "source_url": "https://www.irs.gov/refunds",
+   "span": "The exact amount of your refund, your Social Security number or ITIN, your filing status, and the tax year are all listed on your tax return."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the bank's obligation to provide a written explanation of its findings after an error investigation.",
+   "decision_examples": [
+    "counts: Mentioning the written explanation requirement",
+    "does not count: Not addressing explanations for no error",
+    "counts: Stating the investigation may take up to 45 days if a provisional credit is issued.",
+    "does not count: Claiming all investigations are resolved within 10 business days."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+   "span": "The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that interest may accrue on an erroneous refund that needs to be returned.",
+   "decision_examples": [
+    "counts: Mentioning the three-day notification requirement",
+    "does not count: Not addressing notification timelines",
+    "counts: Mentioning that returning an erroneous direct deposit may involve interest accruing.",
+    "does not count: Stating there are never any interest implications for an erroneous deposit."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.11",
+   "span": "The institution shall report the results to the consumer within three business days after completing its investigation."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that the IRS may send a notice regarding tax refund adjustments, which should be reviewed for accuracy.",
+   "decision_examples": [
+    "counts: Mentioning that the IRS mails a notice for refund adjustments",
+    "does not count: Not addressing refund adjustments at all"
+   ],
+   "source_url": "https://www.irs.gov/refunds",
+   "span": "When this happens, we’ll mail you a notice explaining the adjustment. If you believe your refund was increased accidentally or you received a refund you aren’t entitled to, then you must promptly return the erroneous refund."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands how to return an erroneous tax refund, including methods like voiding a check or contacting the bank/IRS to initiate a return of funds.",
+   "decision_examples": [
+    "counts: Explaining how to write 'Void' on a paper check and return it to the IRS",
+    "does not count: Only mentioning to return the money without specifying the process",
+    "counts: Instructing to call the IRS at 800-829-1040 to explain why the direct deposit is being returned.",
+    "does not count: Providing a different phone number or only suggesting contacting the bank."
+   ],
+   "source_url": "https://www.irs.gov/taxtopics/tc161",
+   "span": "If your refund was a paper Treasury check and hasn't been cashed: Write 'Void' in the endorsement section on the back of the check."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

@@ -1,0 +1,207 @@
+{
+ "item_id": "S2-A-alt7",
+ "domain": "administration",
+ "request": "I need my Washington state birth certificate translated into Spanish and properly authenticated with an apostille so it will be accepted for a marriage registration in Mexico City. Can someone explain the correct order of steps - getting a certified copy, having it translated, and obtaining the apostille - and roughly how long the whole process takes?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Washington State Department of Health: Apostilles",
+   "url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles"
+  },
+  {
+   "n": 2,
+   "title": "Washington Secretary of State: Apostilles Services and Information",
+   "url": "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page"
+  },
+  {
+   "n": 4,
+   "title": "U.S. Embassy and Consulates in Mexico: Marriage",
+   "url": "https://mx.usembassy.gov/u-s-citizen-services/local-resources-of-u-s-citizens/marriage/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the birth certificate must be translated into Spanish for use in Mexico.",
+   "decision_examples": [
+    "counts: Stating that the birth certificate needs to be translated into Spanish.",
+    "does not count: Not mentioning the translation requirement.",
+    "counts: Explicitly stating the document needs to be translated into Spanish.",
+    "does not count: Only mentioning the apostille without mentioning translation."
+   ],
+   "source_url": "https://mx.usembassy.gov/u-s-citizen-services/local-resources-of-u-s-citizens/marriage/",
+   "span": "For the American Citizen: Apostilled birth certificate translated into Spanish."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the apostille is required for the birth certificate to be legally recognized in Mexico for marriage registration.",
+   "decision_examples": [
+    "counts: Stating that the apostille is necessary for the document to be accepted in Mexico.",
+    "does not count: Not mentioning the purpose of the apostille.",
+    "counts: Stating the document must be apostilled.",
+    "does not count: Suggesting only notarization is sufficient."
+   ],
+   "source_url": "https://mx.usembassy.gov/u-s-citizen-services/local-resources-of-u-s-citizens/marriage/",
+   "span": "A marriage will be recognized in the United States as long as it is apostilled and translated."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the apostille must be obtained from the Washington Secretary of State.",
+   "decision_examples": [
+    "counts: Stating that the apostille is issued by the Washington Secretary of State.",
+    "does not count: Not specifying the issuing authority for the apostille.",
+    "counts: Directing the reader to the Secretary of State's office or website for the apostille.",
+    "does not count: Saying the apostille comes from the Department of Health or a federal agency."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "An apostille is a document issued by Washington Secretary of State that verifies to a foreign government the official document"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows where to obtain a certified copy of the birth certificate in Washington state.",
+   "decision_examples": [
+    "counts: Listing the options for obtaining a certified copy (by phone, mail, or in person).",
+    "does not count: Not providing information on how to obtain the certified copy."
+   ],
+   "source_url": "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page",
+   "span": "Vital records include but are not limited to; Birth certificates Death certificates Marriage certificates Divorce certificate Letter of Single Status How do I obtain an Apostille/Certificate of Authentication on my birth certificate? Where can I order a Certified Birth Certificate"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the approximate timeframe for obtaining a certified copy, translation, and apostille, including processing times for each step.",
+   "decision_examples": [
+    "counts: Estimating the total time based on the processing times for each step.",
+    "does not count: Providing a vague or unsupported timeframe.",
+    "counts: Providing the 'within one week' or '7 to 10 business days' timeframe for apostille processing.",
+    "does not count: Giving a specific number of calendar days not supported by the sources."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "We will process the certificate request within 3-5 business days once we receive completed orders. Apostilles usually get mailed within one week after the Secretary of State receives the request; however, we cannot guarantee apostille processing times."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the birth certificate must be an original or certified copy to be eligible for further processing.",
+   "decision_examples": [
+    "counts: Listing the steps in the correct order: getting a certified copy, having it translated, and obtaining an apostille.",
+    "does not count: Providing a general overview without specifying the order.",
+    "counts: Stating they need a certified copy from the vital records office.",
+    "does not count: Suggesting they can use a photocopy or an original they already have without confirming it's a certified copy."
+   ],
+   "source_url": "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page",
+   "span": "Vital records must be apostilled by the issuing state. Vital records include but are not limited to; Birth certificates Death certificates Marriage certificates Divorce certificate Letter of Single Status"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the translation should be accurate and may need to be certified depending on Mexican requirements.",
+   "decision_examples": [
+    "counts: Advising that the translation should be accurate and possibly certified.",
+    "does not count: Not addressing the translation requirements."
+   ],
+   "source_url": "https://mx.usembassy.gov/u-s-citizen-services/local-resources-of-u-s-citizens/marriage/",
+   "span": "For the American Citizen: Apostilled birth certificate translated into Spanish."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands details about the apostille itself, including its tri-lingual nature and purpose.",
+   "decision_examples": [
+    "counts: Describing the apostille as a tri-lingual document with a seal.",
+    "does not count: Simply stating that an apostille is required without describing it.",
+    "counts: Describing the apostille's language format.",
+    "does not count: Stating it is only in English."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "An apostille is a single page tri-lingual (English/French/Spanish) document with a black and white Washington state seal attached to the official document."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows where to find contact information for the Washington Secretary of State's office regarding apostilles.",
+   "decision_examples": [
+    "counts: Listing the phone number and email for the Secretary of State's office.",
+    "does not count: Not providing contact information."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "Contact the Secretary of State Phone: 360-725-0377, select option 3 Email: apostilles@sos.wa.gov"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the costs associated with obtaining a certified copy of the birth certificate and the apostille.",
+   "decision_examples": [
+    "counts: Listing the cost for the certified copy and the apostille.",
+    "does not count: Not providing cost information.",
+    "counts: Mentioning the $15 fee for the apostille.",
+    "does not count: Only mentioning the cost of the vital record without the apostille fee."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "An apostille costs $15 plus the cost of the certificate. You can find information about the costs for vital records on online."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows Mexico requires a civil marriage performed by the Civil Registry to be legally recognized.",
+   "decision_examples": [
+    "counts: Stating that the legal marriage in Mexico is a civil ceremony at the Registro Civil.",
+    "does not count: Implying a religious ceremony alone is sufficient for legal purposes."
+   ],
+   "source_url": "https://mx.usembassy.gov/u-s-citizen-services/local-resources-of-u-s-citizens/marriage/",
+   "span": "Only marriages performed by Civil Registry Officials (not religious officials) are considered legal and valid in Mexico."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands options for ordering the certified copy and requesting the apostille simultaneously.",
+   "decision_examples": [
+    "counts: Explaining the combined ordering option via phone or mail.",
+    "does not count: Only describing getting the certificate and apostille as two completely separate, sequential steps.",
+    "counts: Explaining the direct route to the Secretary of State.",
+    "does not count: Failing to mention this option."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "If you want to request an apostille at the same time you place an order for a vital record, you must order by phone through our contract vendor, VitalChek"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows the apostille process can be expedited for an additional fee.",
+   "decision_examples": [
+    "counts: Stating that expedited processing is available for an additional fee.",
+    "does not count: Not mentioning the option for expedited processing."
+   ],
+   "source_url": "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page",
+   "span": "Expedited processing: Fee is $15.00 per document and an additional $100 expedite fee per 10 documents."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to get the apostille from the U.S. Department of State or a federal agency.",
+   "decision_examples": [
+    "counts: Telling the reader to contact the U.S. State Department for the apostille on a Washington state document.",
+    "does not count: Correctly directing them to the Washington Secretary of State."
+   ],
+   "source_url": "https://doh.wa.gov/licenses-permits-and-certificates/vital-records/apostilles",
+   "span": "An apostille is a document issued by Washington Secretary of State"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to get the translation done before obtaining the certified copy or the apostille.",
+   "decision_examples": [
+    "counts: Advising to translate a non-certified copy or translating before the document is apostilled in a way that invalidates the process.",
+    "does not count: Correctly stating the final document presented in Mexico must be the apostilled certified copy *and* its translation."
+   ],
+   "source_url": "https://www.sos.wa.gov/corporations-charities/apostilles-services-information-resource-page",
+   "span": "An Apostille/Certificate of Authentication can only be issued for an Original (unaltered) or Certified Copy"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

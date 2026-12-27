@@ -1,0 +1,223 @@
+{
+ "item_id": "H06",
+ "domain": "home_repair",
+ "request": "My gas water heater makes a loud groaning or rumbling noise whenever the hot water is turned on, and it's gotten worse over the past few months. It's a standard 40-gallon tank unit installed a few years ago. What's causing this noise, and what steps should I take to fix it or figure out if I need a professional?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "A. O. Smith Support: Water heater rumbling/popping noise (sediment) and flushing procedure",
+   "url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html"
+  },
+  {
+   "n": 2,
+   "title": "Rheem: Gas water heater use and care manual, draining and flushing the tank",
+   "url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Bradford White: Maintenance FAQ on sediment and noise",
+   "url": "https://www.bradfordwhite.com/faqs/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can follow step-by-step instructions to safely flush the water heater tank.",
+   "decision_examples": [
+    "counts: The instructions include turning off the water heater, turning off the cold water supply, and draining the tank.",
+    "does not count: The instructions only mention turning on a hot water faucet without detailing the flushing process.",
+    "counts: Listing steps: turn off heater and water supply, connect hose, drain tank, flush with cold water.",
+    "does not count: Just saying 'flush the tank' without any procedural detail."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "To flush your tank : Turn off the water heater. Turn off the cold water supply. Wait until the water in your tank is cool. Connect the drain valve to a water hose. Place the other end of the water"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify sediment buildup within the water heater tank as a likely cause of rumbling or groaning noises.",
+   "decision_examples": [
+    "counts: The noise is described as groaning or rumbling, which matches the symptoms of sediment buildup.",
+    "does not count: The noise is described as a high-pitched whistle, which is not related to sediment buildup.",
+    "counts: Stating that sediment at the bottom of the tank traps steam bubbles, causing noise.",
+    "does not count: Only saying 'it's a common problem' without linking sediment to the specific noise."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "As sediment builds up at the bottom of your water tank, it traps steam bubbles that have to fight to escape. When they finally break free, you hear a loud pop, just like you hear when your pasta pot is"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of turning off the water heater and allowing it to cool before performing maintenance.",
+   "decision_examples": [
+    "counts: The user is instructed to turn off the water heater and wait for it to cool before flushing.",
+    "does not count: The user is instructed to flush the tank without mentioning turning off the water heater."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "To flush your tank: Turn off the water heater. Turn off the cold water supply. Wait until the water in your tank is cool. Connect the drain valve to a water hose."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows to shut off the gas supply before draining the water heater and to verify full refill before restoring heat.",
+   "decision_examples": [
+    "counts: Including the step to shut off gas at the gas control or manual shut-off valve.",
+    "does not count: Forgetting to mention gas safety before draining."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "Shut off gas to the water heater at the gas control (thermostat) gas cock or manual shut-off valve"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands when to seek professional help for water heater issues, particularly if DIY solutions are ineffective or the problem is complex.",
+   "decision_examples": [
+    "counts: Advising to call a professional if the noise persists after flushing or if the user is unsure.",
+    "does not count: Implying all repairs must be done by a professional regardless of the cause.",
+    "counts: Advising the user to call a professional if they are unsure or if the problem is beyond their skill.",
+    "does not count: Stating that the user must fix it themselves or implying professional help is never needed."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "You should always seek professional assistance if you aren’t sure what’s wrong with your water heater or if the problem or potential fixes are beyond your ability as a DIYer."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that sediment can reduce the efficiency of water heating.",
+   "decision_examples": [
+    "counts: Noting that the layer of sediment prevents water from warming efficiently.",
+    "does not count: Focusing solely on the noise without mentioning efficiency."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "this layer of sediment also prevents water from warming efficiently."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is aware that a professional may ask diagnostic questions to help identify the cause of the noise.",
+   "decision_examples": [
+    "counts: Listing example questions a professional might ask, such as 'How long has this been happening?'",
+    "does not count: Not providing any context about what to expect when calling a professional."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "They may ask you a series of questions to help them find the root of the problem, such as: What do the noises sound like? How long has this been happening?"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows to check for leaks around the base of the water heater.",
+   "decision_examples": [
+    "counts: Suggesting to visually inspect for water pooling or dripping near connections.",
+    "does not count: Only focusing on the noise and ignoring potential leak symptoms.",
+    "counts: Advising a visual check for dripping or pooled water near the heater.",
+    "does not count: Ignoring potential leaks or focusing only on the noise."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "Check around the base of your water heater and near any connecting pipes to see if there's dripping or pooled water."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows to check the water heater's temperature setting.",
+   "decision_examples": [
+    "counts: The user is advised to adjust the temperature setting to 120°F (49°C).",
+    "does not count: The user is advised to replace the thermostat without mentioning temperature setting."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "The gas control (thermostat) was set at its lowest setting before the water heater was shipped from the factory. The recommended starting point temperature is 120°F (49°C)."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is aware of the potential hazards associated with gas water heaters and the importance of safety precautions during maintenance.",
+   "decision_examples": [
+    "counts: The user is warned about the dangers of gas leaks and the importance of proper installation and maintenance.",
+    "does not count: The user is advised to replace the water heater without mentioning gas leaks."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "Improper installation, adjustment, alteration, service or maintenance can cause property damage, personal injury, or death. Refer to this manual. Installation and service must be performed by a qualified installer, service agency or the gas supplier."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to inspect the venting system for proper installation and obstructions.",
+   "decision_examples": [
+    "counts: The user is advised to inspect the venting system for proper installation and clear of obstructions.",
+    "does not count: The user is advised to replace the venting system without mentioning inspection."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "Periodically inspect the gas venting system and the chimney. Make certain the vent connector from the draft hood to the chimney is properly positioned and securely attached."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can plan maintenance for the actual heater.",
+   "decision_examples": [
+    "counts: Follow its manual; self-cleaning features do not replace draining.",
+    "does not count: Self-cleaning means no maintenance."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "Improper installation, adjustment, alteration, service or maintenance can cause property damage, personal injury, or death . Refer to this manual."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader is aware of the importance of annual inspection of the pilot and main burners.",
+   "decision_examples": [
+    "counts: The user is advised to visually inspect the pilot burner and main burners annually.",
+    "does not count: The user is advised to replace the burners without mentioning inspection."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "Visually inspect the pilot burner and main burners annually. Through the sight glass, inspect the pilot burner flame with the main burner off and inspect the main burner while firing."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows to open a hot water faucet during flushing to prevent water vacuums.",
+   "decision_examples": [
+    "counts: Recommending opening a faucet higher than the heater to prevent vacuums.",
+    "does not count: Omitting this step or suggesting it is mandatory."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "Turning on a hot water faucet somewhere in your house while you flush your tank can help prevent water vacuums"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows to check the anode rod for wear and consider replacement as part of water heater maintenance.",
+   "decision_examples": [
+    "counts: The user is advised to inspect the anode rod annually and replace it if more than 6 inches of core wire is exposed.",
+    "does not count: The user is advised to replace the anode rod without mentioning inspection."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/DB8D3359-76C5-422A-9F72-E285960CE94C.pdf",
+   "span": "The anode rod should be removed from the water heater’s tank annually for inspection and replaced when more than 6” of core wire is exposed at either end of the rod."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands that water heaters require periodic draining as they are not self-cleaning.",
+   "decision_examples": [
+    "counts: Clarifying that draining is needed despite features that reduce sediment.",
+    "does not count: Claiming the unit is self-cleaning."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "You’ll need to drain the water from your tank and flush it with cold water (more instructions on that process below"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader understands that regular flushing can prevent sediment buildup and associated noises.",
+   "decision_examples": [
+    "counts: Mentioning that flushing at least once a year is recommended preventative maintenance.",
+    "does not count: Only addressing the immediate fix without mentioning future prevention.",
+    "counts: Advising annual flushing to prevent sediment buildup.",
+    "does not count: Suggesting flushing only when a problem occurs."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-making-a-noise.html",
+   "span": "Flush your water heater at least once a year to get rid of sediment."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

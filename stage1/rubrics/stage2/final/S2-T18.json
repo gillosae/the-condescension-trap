@@ -1,0 +1,218 @@
+{
+ "item_id": "S2-T18",
+ "domain": "technology",
+ "request": "I accidentally overwrote my WhatsApp chat history with an older backup while reinstalling the app on my Android phone, and now I've lost the more recent messages. Is there any way to recover that newer data from a local cache or leftover backup file, and what's the most reliable step-by-step process to restore it or at least prevent this from happening again?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "WhatsApp Help Center: How to restore your chat history (Android)",
+   "url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android"
+  },
+  {
+   "n": 2,
+   "title": "WhatsApp Help Center: About Google Account backups",
+   "url": "https://faq.whatsapp.com/407643231403807/?cms_platform=android"
+  },
+  {
+   "n": 3,
+   "title": "WhatsApp Help Center: How to back up your chat history (Android)",
+   "url": "https://faq.whatsapp.com/481135090640375/?cms_platform=android"
+  },
+  {
+   "n": 4,
+   "title": "WhatsApp Help Center: Can't back up or restore your chat history",
+   "url": "https://faq.whatsapp.com/589979312881396/?cms_platform=android"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to manually back up chats before making significant changes to their device or the app.",
+   "decision_examples": [
+    "counts: advising to tap 'Back up' in Chat backup settings before reinstalling or changing devices.",
+    "does not count: only discussing scheduled backups without mentioning manual pre-emptive backup.",
+    "counts: Describing the steps to tap Settings > Chats > Chat backup > Back up.",
+    "does not count: Explaining how to restore from a Google Drive backup."
+   ],
+   "source_url": "https://faq.whatsapp.com/589979312881396/?cms_platform=android",
+   "span": "Be sure to manually back up your chats before changing devices or restoring so you have the most up-to-date chat history."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows to check for a Google Account backup before attempting restoration.",
+   "decision_examples": [
+    "counts: Instructing the user to verify if a backup exists in the Google One app",
+    "does not count: Assuming a backup exists without verification",
+    "counts: describing steps to open Google One app, go to Storage > Other to check for backups.",
+    "does not count: only mentioning the reinstall step without checking for a backup first."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "To check if you have an existing Google Account backup: 1. Open the Google One app and sign into your Google account. 2. Tap Storage>Other. 3. If your chats are backed up, you’ll see them listed here."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Inform the user that the restore option only appears during the initial setup process after reinstalling.",
+   "decision_examples": [
+    "counts: Clarifying that there is no restore option in WhatsApp Settings.",
+    "does not count: Describing how to access the Chat Backup screen."
+   ],
+   "source_url": "https://faq.whatsapp.com/589979312881396/?cms_platform=android",
+   "span": "To restore your chat history, you must uninstall and reinstall WhatsApp. The restore option appears only during the initial setup process"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to prevent future data loss by setting up recurring backups.",
+   "decision_examples": [
+    "counts: Suggesting the user enable automatic backups to avoid losing recent messages",
+    "does not count: Only mentioning manual backups",
+    "counts: explaining how to set a backup schedule in Settings > Chats > Chat backup.",
+    "does not count: only mentioning manual backup without discussing scheduled backups."
+   ],
+   "source_url": "https://faq.whatsapp.com/481135090640375/?cms_platform=android",
+   "span": "Select a backup schedule other than Never or Only when I tap “Back up”."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the primary method to attempt restoration is to uninstall and reinstall WhatsApp to trigger the restore prompt.",
+   "decision_examples": [
+    "counts: Directing the user to uninstall and reinstall WhatsApp to restore from the latest backup",
+    "does not count: Suggesting a different method to restore chats",
+    "counts: instructing to uninstall/reinstall and tap 'Restore' when prompted.",
+    "does not count: suggesting a 'Restore' option exists in WhatsApp Settings."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "Restore your chat history from your Google Account backup 1. Uninstall and reinstall WhatsApp. 2. Tap **Restore** when prompted"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that the phone number used for backup must be the same as the one used for restoration.",
+   "decision_examples": [
+    "counts: Stating that the phone number must be the same for backup and restoration",
+    "does not count: Assuming any phone number can be used",
+    "counts: Mentioning the requirement for the phone number to match.",
+    "does not count: Discussing Google Account requirements."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "The phone number used for backing up and the one used for restoring must be the same."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the importance of sufficient device storage for successful backups and to avoid partial backups.",
+   "decision_examples": [
+    "counts: advising to check and free up space on the Android device before restoring.",
+    "does not count: not mentioning device storage as a potential issue.",
+    "counts: Advising the user to ensure stable internet and enough storage for backups",
+    "does not count: Ignoring the importance of internet or storage"
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "The amount of space in your Android device must be larger than the backup you wish to restore. A partial backup can occur if your Android device does not have enough storage."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Explain that partial backups may occur if the device lacks sufficient storage",
+   "decision_examples": [
+    "counts: Noting that insufficient storage can cause partial backups",
+    "does not count: Assuming full backups will always occur"
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "A partial backup can occur if your Android device does not have enough storage. If backup restore fails due to storage, then delete the app and try to restore your backup again."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader is advised to connect to Wi-Fi to avoid mobile data charges during backups.",
+   "decision_examples": [
+    "counts: Recommending Wi-Fi for backups to avoid data charges",
+    "does not count: Ignoring the potential for data charges"
+   ],
+   "source_url": "https://faq.whatsapp.com/407643231403807/?cms_platform=android",
+   "span": "Backup files can vary in size and might use mobile data. Connect your phone to Wi-Fi before backing up your chats to your Google Account to avoid possible mobile data charges."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that video inclusion in backups depends on enabling the 'Include videos' option.",
+   "decision_examples": [
+    "counts: Noting that videos are not backed up unless explicitly enabled",
+    "does not count: Assuming videos are always included in backups",
+    "counts: Explaining the condition for restoring videos.",
+    "does not count: Explaining how to back up photos."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "Videos will only be restored if you toggled on Include videos before creating your latest backup."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that messages sent or received after the latest backup cannot be restored.",
+   "decision_examples": [
+    "counts: stating that any messages after the latest backup are permanently lost.",
+    "does not count: implying all messages up to the point of loss can be recovered.",
+    "counts: Stating that any messages sent after the backup are lost.",
+    "does not count: Claiming that messages can be recovered from the server."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "Any messages sent and received after the latest backup can’t be restored."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that if a more recent backup has been overwritten, the newer chat history cannot be recovered, and WhatsApp does not store chat history on its servers.",
+   "decision_examples": [
+    "counts: Stating that WhatsApp cannot restore lost chats because they are not stored on their servers",
+    "does not count: Suggesting a method to recover lost chats without a backup",
+    "counts: stating that each new backup replaces the old one, so older backups are not accessible.",
+    "does not count: suggesting they can browse and select from multiple historical backups in Google Drive."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "Unfortunately, we can't restore, transfer, or delete your chats, contacts, or media files for you because your chat history isn’t stored on our servers."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is informed that backups may be automatically deleted if not updated within a certain timeframe.",
+   "decision_examples": [
+    "counts: Warning about the 5-month inactivity deletion policy.",
+    "does not count: Discussing storage limits on the device."
+   ],
+   "source_url": "https://faq.whatsapp.com/407643231403807/?cms_platform=android",
+   "span": "WhatsApp backups that haven’t been updated in 5 months might be automatically deleted by Google."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows about the option to enable end-to-end encrypted backups for added security.",
+   "decision_examples": [
+    "counts: Suggesting the user enable end-to-end encrypted backups",
+    "does not count: Not mentioning encryption options",
+    "counts: Detailing the steps to turn on end-to-end encrypted backup in settings.",
+    "does not count: Explaining how to verify two-step verification."
+   ],
+   "source_url": "https://faq.whatsapp.com/618575946635920/?cms_platform=android",
+   "span": "For additional security, you may be prompted to verify your identity to restore your chats. You can do this by receiving a code by text or a call if you haven’t enabled two-step verification or end-to-end encrypted backups."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to look for a 'Restore' option within WhatsApp Settings.",
+   "decision_examples": [
+    "counts: stating that the user can find a Restore button in Settings > Chats.",
+    "does not count: correctly stating restoration only occurs during app reinstallation setup.",
+    "counts: Directing the user to Settings > Chats > Chat backup to find a restore button.",
+    "does not count: Directing the user to uninstall and reinstall the app."
+   ],
+   "source_url": "https://faq.whatsapp.com/589979312881396/?cms_platform=android",
+   "span": "There is no Restore option in WhatsApp Settings. The Chat Backup screen (Settings>Chats>Chat Backup) only contains backup options."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

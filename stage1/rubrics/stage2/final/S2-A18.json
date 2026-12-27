@@ -1,0 +1,147 @@
+{
+ "item_id": "S2-A18",
+ "domain": "administration",
+ "request": "I'm renewing my British passport and need someone to countersign my application, but my GP says they no longer do this and isn't on the current acceptable list of professions. Who is actually eligible to countersign a passport application now, what requirements must that person meet, and what exactly do they need to write or sign on the form?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GOV.UK: Countersigning passport applications and photos",
+   "url": "https://www.gov.uk/countersigning-passport-applications"
+  },
+  {
+   "n": 2,
+   "title": "GOV.UK: Renew or replace your adult passport",
+   "url": "https://www.gov.uk/renew-adult-passport"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the specific circumstances under which a passport application requires a countersignature.",
+   "decision_examples": [
+    "counts: Mentioning that a countersignature is required for a 'renewal of a passport if your appearance has changed and you cannot be recognised from your existing passport'",
+    "does not count: Adding scenarios not listed in the sources",
+    "counts: Listing scenarios such as first adult passport, first child passport, or renewal for a child aged 11 or under.",
+    "does not count: Stating that countersignatures are required for all renewals."
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "You must get your paper form and one of your 2 print photos signed if you’re applying for a: first adult passport first child passport replacement for a lost, stolen or damaged passport renewal of a passport for a child"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify eligible individuals to countersign a passport application based on their profession and relationship to the applicant.",
+   "decision_examples": [
+    "counts: Listing professions like 'a person of good standing in their community' or 'work in (or be retired from) a recognised profession'",
+    "does not count: Mentioning specific professions not listed in the sources",
+    "counts: stating the person must have known the applicant personally for at least 2 years",
+    "does not count: stating any professional can sign if they are on a list"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "Your countersignatory must: have known you (or the adult who signed the form if the passport is for a child under 16) for at least 2 years be able to identify you, for example they’re a friend, neighbour or colleague"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Explain that the countersignatory must confirm the applicant's identity and the accuracy of the form details by signing it.",
+   "decision_examples": [
+    "counts: Stating that the countersignatory must confirm the applicant's identity and form details",
+    "does not count: Adding additional confirmation steps not mentioned in the sources"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "By signing it they are confirming that: they’ve known you for more than 2 years you’re who you claim to be as far as they know, all the information you’ve put on the form is true"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the passport requirements for the countersignatory, including providing their passport number and potentially a photocopy.",
+   "decision_examples": [
+    "counts: Stating that a photocopy of a non-British or non-Irish passport must be included",
+    "does not count: Adding specific passport types not mentioned in the sources",
+    "counts: stating they need to provide their passport number",
+    "does not count: saying they only need to sign"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "If they have a US, Commonwealth, or non-British or non-Irish EU passport, you must include with your application a colour photocopy of the page with their photograph on it. Your application will be processed faster if they have a British"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can specify the nationality and residency requirements for a countersignatory based on the location of the passport application.",
+   "decision_examples": [
+    "counts: Explaining that for UK applications the countersignatory must live in the UK and have a British or Irish passport.",
+    "does not count: Stating the countersignatory must be British without mentioning the residency requirement or the allowance for Irish passports.",
+    "counts: stating they must live in the UK and have a current British or Irish passport",
+    "does not count: stating any passport is acceptable"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "If you’re applying in the UK Your countersignatory must: live in the UK have a current British or Irish passport"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows exactly what the countersignatory must write, sign, and date on the passport application form and photo.",
+   "decision_examples": [
+    "counts: Instructing the countersignatory to write 'I certify that this is a true likeness of [title and full name of adult or child who is getting the passport].' on the photo",
+    "does not count: Adding additional instructions not found in the sources",
+    "counts: providing the exact certification statement to be written",
+    "does not count: saying they just need to sign the photo"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "Your countersignatory should write the following on the back of one photo: ‘I certify that this is a true likeness of [title and full name of adult or child who is getting the passport].’ They must add their signature and"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can determine the requirements a countersignatory must meet, including their standing in the community, personal relationships, and disqualifying factors.",
+   "decision_examples": [
+    "counts: Stating the countersignatory must have known the applicant for at least 2 years",
+    "does not count: Adding requirements not mentioned in the sources",
+    "counts: stating the person must be 'a person of good standing in their community' or work in/be retired from a recognised profession",
+    "does not count: providing a specific list of professions"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "Your countersignatory must: have known you (or the adult who signed the form if the passport is for a child under 16) for at least 2 years be able to identify you, for example they’re a friend, neighbour or colleague"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the countersignatory's role in verifying the accuracy of the application details.",
+   "decision_examples": [
+    "counts: stating they must check the details are correct and confirm they are true",
+    "does not count: saying they only need to witness the signature"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "your countersignatory must check the details are correct and sign it. By signing it they are confirming that: they’ve known you for more than 2 years you’re who you claim to be"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the applicant is not required to sign or date the photos themselves.",
+   "decision_examples": [
+    "counts: Stating that the applicant does not need to sign or date the photos",
+    "does not count: Adding additional instructions about the photos not mentioned in the sources",
+    "counts: stating only the countersignatory signs and dates the photo",
+    "does not count: saying the applicant must also sign the photo"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "You do not have to sign or date the photos yourself."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader is aware that the countersignatory may be contacted by HM Passport Office for further information.",
+   "decision_examples": [
+    "counts: Mentioning the possibility of the countersignatory being contacted by HM Passport Office",
+    "does not count: Adding details about the delay process not mentioned in the sources",
+    "counts: stating they may be contacted for more information",
+    "does not count: stating the process is automatic and no contact will occur"
+   ],
+   "source_url": "https://www.gov.uk/countersigning-passport-applications",
+   "span": "Your countersignatory may be contacted by HM Passport Office for more information. Your application may be delayed if they’re not available, for example they’re on holiday."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

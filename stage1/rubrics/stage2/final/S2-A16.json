@@ -1,0 +1,307 @@
+{
+ "item_id": "S2-A16",
+ "domain": "administration",
+ "request": "I'm starting to do freelance work for a company and they asked me to fill out a W-9. I have an EIN for my business but also have an SSN. Can I just put my EIN on the form instead of my SSN, or does it depend on how my business is set up? What's the correct way to fill this out?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Form W-9 Request for Taxpayer Identification Number and Certification (with instructions)",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Single member limited liability companies",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Backup withholding",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the importance of providing a correct address on lines 5 and 6 of the W-9 form.",
+   "decision_examples": [
+    "counts: Entering the correct address on lines 5 and 6.",
+    "does not count: Entering an incorrect address."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "5 Address (number, street, and apt. or suite no.). See instructions. 6 City, state, and ZIP code"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the distinction between using an EIN for income tax versus employment tax reporting for a single-member LLC.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+   "span": "For federal income tax purposes, a single-member LLC classified as a disregarded entity generally must use the owner's social security number (SSN) or employer identification number (EIN)"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the certification requirements under penalties of perjury included in Part II of the W-9 form.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Under penalties of perjury, I certify that: 1. The number shown on this form is my correct taxpayer identification number"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that for other entities, the TIN is the employer identification number.",
+   "decision_examples": [
+    "counts: Explaining that a corporation or partnership would use its EIN.",
+    "does not count: Failing to clarify the distinction for different entity types."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "For other entities, it is your employer identification number (EIN)."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands how to identify the correct Taxpayer Identification Number (TIN) – either an SSN or EIN – to use on the W-9 form based on their business structure.",
+   "decision_examples": [
+    "counts: Entering the EIN for a single-member LLC that is a disregarded entity if the owner has one.",
+    "does not count: Entering a TIN that does not match the name on line 1.",
+    "counts: Stating a sole proprietor with an EIN can choose to use either their SSN or EIN on the W-9.",
+    "does not count: Stating a sole proprietor must use their SSN."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Enter your TIN in the appropriate box. The TIN provided must match the name given on line 1 to avoid backup withholding. For individuals, this is generally your social security number (SSN). However, for a resident alien, sole proprietor, or"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that for individuals, the TIN is generally their social security number.",
+   "decision_examples": [
+    "counts: Noting that for individuals, the TIN is usually the SSN.",
+    "does not count: Stating that individuals must always use an EIN."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "For individuals, this is generally your social security number (SSN)."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that the TIN provided on the W-9 must match the name on line 1 to avoid issues like backup withholding.",
+   "decision_examples": [
+    "counts: Explaining that the SSN or EIN provided must correspond to the name given on line 1.",
+    "does not count: Stating you can use any number without linking it to the name.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "The TIN provided must match the name given on line 1 to avoid backup withholding."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows that a single-member LLC classified as a disregarded entity should check the box for the tax classification of its owner on line 3a.",
+   "decision_examples": [
+    "counts: Stating a disregarded entity LLC owned by an individual should check 'Individual/sole proprietor'.",
+    "does not count: Stating a single-member LLC should always check the 'LLC' box."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "A disregarded entity should check the appropriate box for the tax classification of its owner."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands how to determine the correct name to enter on line 1 based on the business structure.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "For a sole proprietor or disregarded entity, enter the owner’s name on line 1"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the specific rules for single-member LLCs treated as disregarded entities, including using the owner's SSN or EIN rather than the LLC's EIN.",
+   "decision_examples": [
+    "counts: Using the owner's SSN for a single-member LLC that is a disregarded entity.",
+    "does not count: Using the LLC's EIN for a single-member LLC that is a disregarded entity if the owner is an individual.",
+    "counts: Explaining that a disregarded entity LLC owned by an individual should use the owner's SSN/EIN, not the LLC's EIN, on the W-9.",
+    "does not count: Stating a single-member LLC must always use its own EIN."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+   "span": "For federal income tax purposes, a single-member LLC classified as a disregarded entity generally must use the owner's social security number (SSN) or employer identification number (EIN) for all information returns and reporting related to income tax."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands how to complete line 2 of the W-9 form, including entering a business name or disregarded entity name if applicable.",
+   "decision_examples": [
+    "counts: Entering the business name on line 2 for a sole proprietorship.",
+    "does not count: Leaving line 2 blank if the business name is different.",
+    "counts: Explaining line 1 is the individual owner's name and line 2 is for a DBA.",
+    "does not count: Stating a sole proprietor should only put the business name on line 1."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "2 Business name/disregarded entity name, if different from above."
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader understands how to determine and check the appropriate federal tax classification box on line 3a of the W-9 form.",
+   "decision_examples": [
+    "counts: Checking the 'Individual/sole proprietor' box for a single-member LLC that is a disregarded entity.",
+    "does not count: Leaving line 3a blank.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Check the appropriate box for federal tax classification of the entity/individual whose name is entered on line 1."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the types of payments that require Form W-9.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Examples of information returns include, but are not limited to, the following. • Form 1099"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands how to apply for a TIN if they do not currently have one.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Use Form W-7, Application for IRS Individual Taxpayer Identification Number, to apply for an ITIN, or Form SS-4, Application for Employer"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands how to enter applicable exempt payee or FATCA exemption codes on line 4 of the W-9 form.",
+   "decision_examples": [
+    "counts: Entering code 5 for a corporation on line 4.",
+    "does not count: Entering a code that does not apply to the entity."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "4 Exemptions (codes apply only to certain entities, not individuals; see instructions on page 3): Exempt payee code (if any) Exemption from Foreign Account Tax Compliance Act (FATCA) reporting code (if any) (Applies to accounts maintained outside the United States.)"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands how to provide the requester's information in the optional section of the W-9 form.",
+   "decision_examples": [
+    "counts: Entering the requester's name and address if requested.",
+    "does not count: Leaving the requester's name and address section blank if not required."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Requester’s name and address (optional)"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands how to list account numbers on line 7 of the W-9 form if required.",
+   "decision_examples": [
+    "counts: Listing the account number on line 7 if requested.",
+    "does not count: Leaving line 7 blank if no account number is required."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "7 List account number(s) here (optional)"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands how to indicate foreign ownership on line 3b of the W-9 form.",
+   "decision_examples": [
+    "counts: Checking the box on line 3b for a partnership with foreign partners.",
+    "does not count: Leaving line 3b unchecked if the entity has no foreign partners."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "3b If on line 3a you checked “Partnership” or “Trust/estate,” or checked “LLC” and entered “P” as its tax classification, and you are providing this form to a partnership, trust, or estate in which you have an ownership interest, check"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the consequences of providing an incorrect TIN, including potential backup withholding.",
+   "decision_examples": [
+    "counts: Signing the certification under penalties of perjury.",
+    "does not count: Failing to sign the certification.",
+    "counts: Mentioning that an incorrect TIN can trigger a 24% backup withholding.",
+    "does not count: Stating there are no consequences for an incorrect TIN."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "Under penalties of perjury, I certify that: 1. The number shown on this form is my correct taxpayer identification number (or I am waiting for a number to be issued to me); and 2. I am not subject to backup"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands how to cross out item 2 in the certification if subject to backup withholding.",
+   "decision_examples": [
+    "counts: Crossing out item 2 if notified by the IRS.",
+    "does not count: Not crossing out item 2 if not notified by the IRS."
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "You must cross out item 2 above if you have been notified by the IRS that you are currently subject to backup withholding because you have failed to report all interest and dividends on your tax return."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is warned against incorrectly using an LLC's EIN instead of the owner's SSN or EIN for a single-member LLC that is a disregarded entity.",
+   "decision_examples": [
+    "counts: Entering the LLC's EIN for a single-member LLC that is a disregarded entity owned by an individual.",
+    "does not count: Entering the owner's SSN for a single-member LLC that is a disregarded entity.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+   "span": "For federal income tax purposes, a single-member LLC classified as a disregarded entity generally must use the owner's social security number (SSN) or employer identification number (EIN) for all information returns and reporting related to income tax."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is warned against failing to provide a correct TIN.",
+   "decision_examples": [
+    "counts: Not providing a TIN on the W-9 form.",
+    "does not count: Providing a correct TIN.",
+    "counts: Claiming the LLC's EIN is required for income tax reporting on a W-9.",
+    "does not count: Correctly stating the LLC's EIN is used for employment/excise taxes but the owner's SSN/EIN is for the W-9."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding",
+   "span": "Under the BWH-B program because you failed to provide a correct taxpayer identification number (TIN) to the payer for reporting on the required information return."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is warned against incorrectly entering the business name on line 1 as a sole proprietor or disregarded entity.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "span": "For a sole proprietor or disregarded entity, enter the owner’s name on line 1"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 32
+}

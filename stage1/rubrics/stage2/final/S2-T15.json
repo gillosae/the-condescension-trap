@@ -1,0 +1,161 @@
+{
+ "item_id": "S2-T15",
+ "domain": "technology",
+ "request": "I just moved into a new house with cable internet and want to switch to wireless. I have a structured wiring enclosure in the basement with about 10 ethernet cables running to different rooms, and one is already connected to my cable modem. I want to add a wireless router so all my devices connect wirelessly - which cable should plug into the router's internet port, and how do I set it up correctly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "NETGEAR: How do I connect the cables to my NETGEAR router?",
+   "url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link: Router Setup, Web Management Page Guide",
+   "url": "https://www.tp-link.com/us/support/faq/3841/"
+  },
+  {
+   "n": 3,
+   "title": "Leviton: Basic Residential Installation Guide (Structured Media)",
+   "url": "https://leviton.com/content/dam/leviton/network-solutions/product_documents/brochure/Leviton-Basic-Residential-Installer-Guide.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands how to configure wireless settings, including connection type, Wi-Fi name, and password, during router setup.",
+   "decision_examples": [
+    "counts: Following the router's setup instructions to configure wireless settings",
+    "does not count: Not following the router's setup instructions",
+    "counts: Stating that cable internet users typically select 'Dynamic IP'.",
+    "does not count: Not mentioning the likely connection type."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "The setup wizard walks you through time zone selection, Internet connection type, Wi-Fi name and password, and a firmware update option."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to access the router's setup interface to configure network settings.",
+   "decision_examples": [
+    "counts: Accessing the router's setup page using a web browser",
+    "does not count: Not accessing the router's setup page",
+    "counts: Telling the user to connect a device to the router's network to access tplinkwifi.net or 192.168.0.1.",
+    "does not count: Implying setup can be done without first connecting a device to the router's network."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "You can access the router setup page at tplinkwifi.net once your device is connected to the router."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that the router's internet port may be labeled as 'WAN'.",
+   "decision_examples": [
+    "counts: Mentioning that the port could be called 'WAN'.",
+    "does not count: Only referring to it as the 'Internet' port.",
+    "counts: Noting that some routers label the port WAN instead of Internet.",
+    "does not count: Using only the term Internet without acknowledging the WAN label."
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "Some routers might label the port WAN instead of Internet ."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows to connect the cable modem to the wall jack for internet service.",
+   "decision_examples": [
+    "counts: Ensuring the cable modem is properly connected to the wall jack",
+    "does not count: Not connecting the cable modem to the wall jack"
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "Connect your modem to the wall jack for your Internet service."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of powering on and initializing the cable modem before connecting other devices.",
+   "decision_examples": [
+    "counts: Waiting for the cable modem to fully initialize before proceeding",
+    "does not count: Not waiting for the cable modem to fully initialize",
+    "counts: Including a step to plug in and turn on the modem prior to router connection.",
+    "does not count: Skipping the modem power step or doing it after the router is connected."
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "Plug in and turn on your modem. If your modem has a backup battery that you removed in step 1, put it back in the modem."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to power on the router to complete the physical setup.",
+   "decision_examples": [
+    "counts: Connecting the router to a power source and turning it on",
+    "does not count: Not connecting the router to a power source",
+    "counts: Including a step to connect the power adapter and turn on the router.",
+    "does not count: Ending the instructions after plugging in the Ethernet cable without mentioning power."
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "Connect the power adapter to your router and plug the power adapter into an outlet"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands which cable to connect to the router's internet/WAN port to establish a network connection.",
+   "decision_examples": [
+    "counts: The cable that is connected to the cable modem",
+    "does not count: Any other cable not connected to the cable modem",
+    "counts: Instructing to find the cable from the modem and plug it into the router's Internet/WAN port.",
+    "does not count: Telling the user to plug the router into any random cable in the enclosure."
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "Connect the Ethernet port on your modem to the Internet port of your router. Some routers might label the port WAN instead of Internet."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands how to connect devices to the router via Ethernet and the benefits of optimal router placement.",
+   "decision_examples": [
+    "counts: Placing the router in a central location",
+    "does not count: Placing the router in a corner or far from devices",
+    "counts: Mentioning that computers or game consoles can be wired to the router's LAN ports.",
+    "does not count: Only discussing wireless setup."
+   ],
+   "source_url": "https://leviton.com/content/dam/leviton/network-solutions/product_documents/brochure/Leviton-Basic-Residential-Installer-Guide.pdf",
+   "span": "Choose a centrally located, dry, well-lit room for installing the Leviton STRUCTURED MEDIA ™ enclosure"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is instructed to wait for the Internet connection test to complete.",
+   "decision_examples": [
+    "counts: Advising the user to wait for the router to run its automatic connection test.",
+    "does not count: Telling the user to proceed immediately without waiting for the test."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Wait for the Internet Connection Test"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is instructed to remove the modem's backup battery before connecting cables.",
+   "decision_examples": [
+    "counts: Advising the removal of the backup battery if the modem has one.",
+    "does not count: Making no mention of the backup battery."
+   ],
+   "source_url": "https://kb.netgear.com/25343/How-do-I-connect-the-cables-to-my-NETGEAR-router",
+   "span": "If your modem has a backup battery, remove the battery"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows to type the router's setup address directly into the browser's address bar.",
+   "decision_examples": [
+    "counts: Instructing to type 'tplinkwifi.net' or '192.168.0.1' into the address bar.",
+    "does not count: Telling the user to search for the setup page."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Do not enter these into a search engine — they must be typed into the address bar to reach the router setup page."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

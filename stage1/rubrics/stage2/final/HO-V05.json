@@ -1,0 +1,164 @@
+{
+ "item_id": "HO-V05",
+ "domain": "travel",
+ "request": "I'm packing a large travel backpack for an upcoming international flight and can't decide whether to carry it on or check it at the counter. Does backpack size actually determine whether it counts as a carry-on or personal item, and does overhead bin availability really differ between economy and other cabin classes? What size and weight limits should I check before I fly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Delta Air Lines: Carry-On Baggage",
+   "url": "https://www.delta.com/us/en/baggage/carry-on-baggage"
+  },
+  {
+   "n": 2,
+   "title": "Delta Air Lines: Baggage Policy and Fees",
+   "url": "https://www.delta.com/us/en/baggage/overview"
+  },
+  {
+   "n": 3,
+   "title": "Delta Air Lines: Excess and Overweight Baggage Policy",
+   "url": "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage"
+  },
+  {
+   "n": 4,
+   "title": "eCFR: 14 CFR 121.589 Carry-on baggage",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.589"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands where personal items must be storable.",
+   "decision_examples": [
+    "counts: Stating that personal items must fit under the seat or in overhead bins.",
+    "does not count: Claiming that personal items can be placed anywhere on the plane."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Personal items must be able to fit securely under the seat in front of the passenger or overhead bins."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Provide information on the size restrictions for carry-on bags, including the 22\" x 14\" x 9\" limit.",
+   "decision_examples": [
+    "counts: Mentioning the 22\" x 14\" x 9\" size limit for carry-on bags.",
+    "does not count: Stating a different size limit not found in the sources."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "All carry-on items must meet Federal Aviation Administration (FAA) regulations and may not exceed 22\" x 14\" x 9\"."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the distinction between carry-on and personal items, including their size and storage requirements.",
+   "decision_examples": [
+    "counts: Describing that a personal item must fit under the seat in front of the passenger.",
+    "does not count: Stating that a personal item can be stored in the overhead bin.",
+    "counts: Explaining a personal item is a smaller bag like a purse or laptop bag that fits under the seat.",
+    "does not count: Failing to distinguish between a personal item and a carry-on bag."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Each passenger flying with Delta can bring 1 carry-on bag and 1 personal item free of charge (such as a purse, laptop bag or item of similar size that will fit underneath the seat in front of you)."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the size and weight limits for carry-on and checked baggage, including potential fees for overweight bags.",
+   "decision_examples": [
+    "counts: Stating the 22\" x 14\" x 9\" size limit for carry-on bags.",
+    "does not count: Mentioning a hypothetical size limit not found in the sources.",
+    "counts: Stating the maximum linear inches and individual dimensions.",
+    "does not count: Only saying 'check the airline's size limits' without providing them."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "The FAA mandates that all carry-on items fit under a seat or in an enclosed storage compartment. Our gate or flight personnel may need to further limit the amount of carry-on baggage for a particular flight, depending on the cabin"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that smaller aircraft or specific airline connections may have more restrictive baggage allowances.",
+   "decision_examples": [
+    "counts: Stating that personal items must fit under the seat or in overhead bins on Delta Connection flights.",
+    "does not count: Claiming that carry-on bags are always allowed on all Delta flights.",
+    "counts: Mentioning the restriction for Delta Connection flights with 50 seats or less.",
+    "does not count: Not mentioning this specific aircraft-based exception."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Passengers traveling on Delta Connection flights, including flights with 50 seats or less, are only permitted to carry personal items on board the aircraft due to limited overhead space."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the potential for limited overhead bin space and the possibility of gate-checking carry-on bags.",
+   "decision_examples": [
+    "counts: Mentioning that flight attendants cannot proactively assist with overhead bin storage.",
+    "does not count: Claiming that overhead bins are always available for all passengers.",
+    "counts: Explaining that full flights may lead to gate-checking of carry-ons.",
+    "does not count: Stating that overhead bin space is guaranteed."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Flight attendants are unable to proactively assist customers placing carry-on baggage into overhead bins, with certain exceptions. In addition to keeping customers and crew members safe and healthy, this change also protects flight attendants by decreasing the likelihood of injury"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that flight attendants generally cannot assist with lifting bags into overhead bins.",
+   "decision_examples": [
+    "counts: Mentioning that flight attendants cannot assist with overhead bin storage.",
+    "does not count: Claiming that flight attendants will always help with overhead bin storage.",
+    "counts: Informing the traveler they should be prepared to stow their own bag.",
+    "does not count: Advising the traveler to expect flight attendant assistance."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Flight attendants are unable to proactively assist customers placing carry-on baggage into overhead bins, with certain exceptions. In addition to keeping customers and crew members safe and healthy, this change also protects flight attendants by decreasing the likelihood of injury"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that partner airlines may have different baggage rules.",
+   "decision_examples": [
+    "counts: Advising the traveler to check rules if flying on a partner airline.",
+    "does not count: Stating that Delta's rules apply to all flights on the itinerary."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Our SkyTeam and codeshare partners may have different guidelines and restrictions on certain flights"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the checked baggage weight limits for premium cabin classes.",
+   "decision_examples": [
+    "counts: Stating the 70 lb limit for premium cabins.",
+    "does not count: Stating the 50 lb limit for economy."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "Delta One and Delta First passengers should follow the 70 lb. limit per piece"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the FAA requirements for stowing carry-on items.",
+   "decision_examples": [
+    "counts: Stating that the FAA requires carry-on items to fit in designated storage areas.",
+    "does not count: Claiming that the FAA allows carry-on items to be placed anywhere on the plane.",
+    "counts: Listing approved stowage locations from the FAA regulation.",
+    "does not count: Only mentioning the overhead bin as an option."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.589",
+   "span": "No certificate holder may allow the boarding of carry-on baggage on an airplane unless each passenger's baggage has been scanned to control the size and amount carried on board in accordance with an approved carry-on baggage program in its operations"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands how baggage dimensions are measured.",
+   "decision_examples": [
+    "counts: Explaining length + width + height.",
+    "does not count: Giving specific dimensions."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+   "span": "Combined length + width + height of baggage must not exceed 45 linear inches (114 cm)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

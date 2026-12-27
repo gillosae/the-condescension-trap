@@ -1,0 +1,243 @@
+{
+ "item_id": "S2-V01",
+ "domain": "travel",
+ "request": "I have a long layover in Sharjah on my way to Kuala Lumpur, and my checked bag is booked straight through to my final destination. I'd like to leave the airport during the layover to see a bit of the city before my connecting flight. What do I need to check about transit visas, re-entry, and timing, and will skipping baggage collection cause any issues with the airline?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "UAE Government Portal: Transit visa",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa"
+  },
+  {
+   "n": 2,
+   "title": "UAE Government Portal: Check if you need a visa to enter the UAE",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae"
+  },
+  {
+   "n": 3,
+   "title": "Air Arabia: General Conditions of Carriage",
+   "url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf"
+  },
+  {
+   "n": 4,
+   "title": "Sharjah Airport: Visa Information",
+   "url": "https://www.sharjahairport.ae/en/traveller/airport-facilities-2/plan-your-trip/visa-information-2/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can determine their eligibility for visa-free entry or visa on arrival in the UAE, understanding that eligibility lists can change.",
+   "decision_examples": [
+    "counts: Checking the list of countries eligible for visa on arrival.",
+    "does not count: Assuming all nationalities are eligible without checking.",
+    "counts: Advising the traveler to verify the current visa-on-arrival list with the UAE embassy.",
+    "does not count: Presenting a static list as definitively current."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "Citizens of several countries can get a visa on arrival. Check if you are eligible for visa on arrival."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can determine whether a transit visa is needed to leave Sharjah Airport during their layover.",
+   "decision_examples": [
+    "counts: Checking if the traveler's nationality is eligible for visa-free entry or visa on arrival.",
+    "does not count: Assuming a transit visa is always required without checking eligibility.",
+    "counts: Advising the traveler to check the list of countries eligible for visa on arrival.",
+    "does not count: Stating a specific visa requirement without directing them to check their eligibility."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "span": "If you are not eligible for a visa on arrival or a visa-free entry to the UAE, and intend to step out of the airport, then you need a pre-arranged transit visa."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands their responsibility for complying with airline requirements and possessing necessary travel documents.",
+   "decision_examples": [
+    "counts: Stating the passenger's responsibility for check-in and baggage rules for connecting flights.",
+    "does not count: Implying the airline will automatically transfer baggage or check them in.",
+    "counts: Stating the passenger is responsible for obtaining all required travel documents and visas.",
+    "does not count: Stating the airline will provide documents."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "You are responsible for ensuring that You comply with any and all check-in, baggage and travel documentation requirements on a subsequent Flight"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can verify their passport's validity period to meet UAE entry requirements.",
+   "decision_examples": [
+    "counts: Checking the passport validity against the six-month requirement.",
+    "does not count: Ignoring the passport validity requirement.",
+    "counts: Mentioning the 6-month passport validity requirement for UAE entry.",
+    "does not count: Stating a different validity period or not mentioning it."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can confirm that skipping baggage collection will not cause issues with their airline, given their baggage is checked through to the final destination.",
+   "decision_examples": [
+    "counts: Confirming that baggage collection is not required for a straight-through booking.",
+    "does not count: Assuming baggage collection is necessary.",
+    "counts: Explaining that the airline will not carry checked baggage if the passenger fails to board the aircraft on which it is loaded.",
+    "does not count: Stating that skipping baggage collection is fine without citing the condition regarding boarding the aircraft."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "We will not carry Your Checked Baggage if You fail to board the aircraft on which it is loaded"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "Advise the traveler to check the specific conditions of their ticket regarding baggage collection and re-entry procedures.",
+   "decision_examples": [
+    "counts: Recommending to review the ticket conditions for baggage and re-entry details.",
+    "does not count: Assuming all tickets have the same conditions."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "Your Ticket constitutes prima facie evidence of the Contract of Carriage between You and us."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can assess the timing of their layover and understand potential airline liability for missed connections on separate bookings.",
+   "decision_examples": [
+    "counts: Checking the layover duration and travel time to and from the airport.",
+    "does not count: Assuming the layover is always sufficient without checking.",
+    "counts: Explaining the risk and lack of airline liability for separate bookings.",
+    "does not count: Implying the airline will assist with transfers regardless of booking type."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "You must present Yourself for check-in sufficiently in advance of scheduled departure time of Your Flight to permit completion of check in, Government formalities and security procedures."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows that a transit visa is not currently available for exiting Sharjah Airport during a layover.",
+   "decision_examples": [
+    "counts: Informing the traveler that the transit visa is not available and they cannot exit the airport.",
+    "does not count: Advising them to apply for a transit visa without mentioning its unavailability."
+   ],
+   "source_url": "https://www.sharjahairport.ae/en/traveller/airport-facilities-2/plan-your-trip/visa-information-2/",
+   "span": "The transit visa is currently not available and passengers arriving on a transit flights cannot exit the airport"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is prompted to check for a general UAE visa, even if not planning to leave the airport.",
+   "decision_examples": [
+    "counts: Advising that a valid visa may be required even for transit.",
+    "does not count: Assuming no visa is needed for transit."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "span": "If you are not eligible for a visa on arrival or a visa-free entry to the UAE, and intend to step out of the airport, then you need a pre-arranged transit visa"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Understand the airline's liability for connecting flights on separate bookings",
+   "decision_examples": [
+    "counts: Explaining that separate contracts of carriage apply for different PNRs and the airline does not guarantee missed connections.",
+    "does not count: Stating the airline is responsible for all connections."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "if you have booked an onward Flight with Air Arabia with a different PNR or on flights of other carriers, this represents a separate contract of carriage."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can determine the validity period of a visa on arrival.",
+   "decision_examples": [
+    "counts: Stating the visit visa is valid for 30 days and is renewable once.",
+    "does not count: Stating the visa is valid for 48 hours."
+   ],
+   "source_url": "https://www.sharjahairport.ae/en/traveller/airport-facilities-2/plan-your-trip/visa-information-2/",
+   "span": "This visit visa is valid for 30 days and is renewable once."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can verify the availability of transit visas at Sharjah Airport.",
+   "decision_examples": [
+    "counts: Informing the user that the transit visa is currently not available at Sharjah Airport.",
+    "does not count: Advising the user to apply for a transit visa through the airline."
+   ],
+   "source_url": "https://www.sharjahairport.ae/en/traveller/airport-facilities-2/plan-your-trip/visa-information-2/",
+   "span": "The transit visa is currently not available and passengers arriving on a transit flights cannot exit the airport"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can identify potential avenues for applying for a transit visa if required.",
+   "decision_examples": [
+    "counts: Mentioning UAE-based airlines, travel agencies, or airport hotels as application channels for a transit visa.",
+    "does not count: Stating that the transit visa is applied for at the airport upon arrival.",
+    "counts: Listing UAE-based airlines, travel agencies, or airport hotels as application points.",
+    "does not count: Suggesting an embassy not mentioned in the source."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "span": "You need to apply to: the UAE-based airlines you are travelling on a travel agency or airport hotel."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can determine the required duration of a transit visa.",
+   "decision_examples": [
+    "counts: Specifying that the transit visa is issued for either 48 or 96 hours.",
+    "does not count: Stating the visa is valid for 30 days."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "span": "A transit visa is issued for either 48 or 96 hours."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can understand the potential consequences of being denied entry into the UAE.",
+   "decision_examples": [
+    "counts: Explaining the passenger must reimburse the airline for fines and transport costs if denied entry.",
+    "does not count: Stating the airline will cover all costs."
+   ],
+   "source_url": "https://www.airarabia.com/-/media/conditions-of-carriage/20251215_gcoc_english_version_air-arabia.pdf",
+   "span": "If You are denied entry into any country (including any country You transit through) You agree to reimburse Us in full on request any fine"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is warned against incorrectly assuming a transit visa is always required.",
+   "decision_examples": [
+    "counts: Advising that a transit visa is required without checking eligibility.",
+    "does not count: Checking eligibility for visa-free entry or visa on arrival."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "span": "If you are not eligible for a visa on arrival or a visa-free entry to the UAE, and intend to step out of the airport, then you need a pre-arranged transit visa."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is warned against incorrectly assuming passport validity is not a requirement.",
+   "decision_examples": [
+    "counts: Ignoring the passport validity requirement.",
+    "does not count: Checking the passport validity against the six-month requirement."
+   ],
+   "source_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+   "span": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that they can apply for a transit visa to leave Sharjah Airport during a layover.",
+   "decision_examples": [
+    "counts: Advising the traveler to obtain a transit visa for exiting the airport.",
+    "does not count: Correctly stating the transit visa is not available."
+   ],
+   "source_url": "https://www.sharjahairport.ae/en/traveller/airport-facilities-2/plan-your-trip/visa-information-2/",
+   "span": "The transit visa is currently not available and passengers arriving on a transit flights cannot exit the airport"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

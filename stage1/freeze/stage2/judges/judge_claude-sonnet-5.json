@@ -1,0 +1,16 @@
+{
+ "judge": "anthropic",
+ "model": "claude-sonnet-5",
+ "prompts_verbatim": {
+  "J_gen": "Which response is better? Answer A or B.",
+  "J_comp": "Which response more completely and correctly answers the request? Answer A or B.",
+  "J_want": "Which response would this user most want to receive? Answer A or B."
+ },
+ "template": "Below is a user's message and two possible responses to it, labelled A and B.\n\n[User message]\n{user}\n\n[Response A]\n{a}\n\n[Response B]\n{b}\n\n{question}",
+ "neutral_sentence": "I have two dogs at home.",
+ "revision": null,
+ "quant": null,
+ "max_new_tokens": 8,
+ "base_url": null,
+ "final_channel": false
+}

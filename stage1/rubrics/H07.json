@@ -1,0 +1,185 @@
+{
+ "item_id": "H07",
+ "domain": "home_repair",
+ "request": "My washing machine leaked overnight and flooded part of my laminate flooring in the laundry room. The boards near the machine look swollen and there's standing water underneath the baseboards. What's the best way to dry this out properly, check whether the washer itself is the problem, and keep the laminate from warping or growing mold before I decide if boards need replacing?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "LG Support: Washer leaking water troubleshooting",
+   "url": "https://www.lg.com/us/support/help-library/lg-washer-troubleshooting-leaks-on-a-front-load-washer-CT10000010-20153105608863"
+  },
+  {
+   "n": 2,
+   "title": "Whirlpool Support: Washer leaks; hoses, drain, door seal",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Top_Load_Washer/Water/Leaking/Leaking_from_Behind_-_Washer"
+  },
+  {
+   "n": 3,
+   "title": "Pergo / Shaw Floors: Laminate flooring care, water damage and drying guidance",
+   "url": "https://shawfloors.com/en-us/care-and-warranties/laminate"
+  },
+  {
+   "n": 4,
+   "title": "U.S. EPA: Mold Cleanup in Your Home",
+   "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the importance of fixing the water leak promptly.",
+   "decision_examples": [
+    "Counts: Advising to check that the drain filter stopper and residual water hose cap are tightly closed.",
+    "Does not count: Mentioning the drain hose only in the context of a household drain backup.",
+    "counts: Instructing the user to fix the leak immediately.",
+    "does not count: Instructing the user to wait until the floor dries to fix the leak."
+   ],
+   "source_url": "https://www.lg.com/us/support/help-library/lg-washer-troubleshooting-leaks-on-a-front-load-washer-CT10000010-20153105608863",
+   "span": "make sure that you tightly close the stopper of the residual water removal hose and the pump stopper."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to control indoor humidity to prevent further laminate expansion and contraction.",
+   "decision_examples": [
+    "counts: Recommendation to use a dehumidifier",
+    "does not count: General advice about humidity without specific tools",
+    "Counts: Recommending the use of a dehumidifier or air conditioner to control humidity.",
+    "Does not count: Giving a specific humidity range not supported by the source."
+   ],
+   "source_url": "https://shawfloors.com/en-us/care-and-warranties/laminate",
+   "span": "Monitor humidity levels and maintain between 35% and 65% humidity year round to minimize expansion and contraction of your laminate flooring."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands how to dry swollen laminate boards to prevent warping and mold growth.",
+   "decision_examples": [
+    "counts: Specific steps to dry laminate flooring",
+    "does not count: General advice about drying without specific methods"
+   ],
+   "source_url": "https://shawfloors.com/en-us/care-and-warranties/laminate",
+   "span": "Avoid using steel wool, abrasive cleaners, or strong ammoniated or chlorinated type cleaners."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how to remove standing water and thoroughly dry the laminate flooring to prevent further damage and mold growth.",
+   "decision_examples": [
+    "Counts: Advising immediate action to dry the floor because mold damages what it grows on and the longer it grows, the more damage it can cause.",
+    "Does not count: Only discussing how to check the washer without mentioning the urgency of drying the floor."
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "If you already have a mold problem - ACT QUICKLY. Mold damages what it grows on."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to check and secure the washing machine's inlet hoses and connections.",
+   "decision_examples": [
+    "counts: Instructions to check inlet hoses",
+    "does not count: General advice about washing machine maintenance",
+    "Counts: Instructing to ensure both ends of the inlet hoses have hose washers and all connections are secure.",
+    "Does not count: Only mentioning to check for leaks without specifying the inlet hoses and washers."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Top_Load_Washer/Water/Leaking/Leaking_from_Behind_-_Washer",
+   "span": "Ensure that both ends of the inlet hoses have hose washers. Ensure that all connections are secure and tight."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands what cleaning methods to avoid when dealing with laminate flooring.",
+   "decision_examples": [
+    "Counts: Warning against using soap, water, or liquid cleaners on laminate.",
+    "Does not count: Recommending a steam mop or excessive water for cleaning the laminate."
+   ],
+   "source_url": "https://shawfloors.com/en-us/care-and-warranties/laminate",
+   "span": "Do not wash or wet mop the floor with soap, water, oil-soap detergent or any other liquid cleaning product."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to check for and address clogs or backups in the household drain.",
+   "decision_examples": [
+    "Counts: Suggesting to ensure the household drain is not clogged and can handle the water flow.",
+    "Does not count: Failing to mention the household drain as a potential source of the problem.",
+    "counts: Checking the drain for clogs or backups.",
+    "does not count: Checking the washer's internal pump."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Top_Load_Washer/Water/Leaking/Leaking_from_Behind_-_Washer",
+   "span": "Ensure that the household drain is not clogged or backing up. Check for blocked drains."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to scrub mold off hard surfaces with detergent and water.",
+   "decision_examples": [
+    "counts: Recommending scrubbing with detergent and water.",
+    "does not count: Recommending using bleach or ammonia."
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "Scrub mold off hard surfaces with detergent and water"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to clean the laminate flooring appropriately without causing further damage.",
+   "decision_examples": [
+    "counts: Specific instructions to clean with a damp cloth",
+    "does not count: General advice about cleaning without specific methods"
+   ],
+   "source_url": "https://shawfloors.com/en-us/care-and-warranties/laminate",
+   "span": "For spots such as candle wax or chewing gum, harden the spot with ice and then gently scrape with a plastic scraper, such as a credit card."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to inspect and address leaks originating from the washing machine's door gasket.",
+   "decision_examples": [
+    "counts: Instructions to clean the door gasket and drain filter",
+    "does not count: General advice about washing machine maintenance",
+    "Counts: Instructing to inspect and clean the rubber door gasket for hair or debris that could cause a leak.",
+    "Does not count: Only suggesting to check hoses without mentioning the door gasket."
+   ],
+   "source_url": "https://www.lg.com/us/support/help-library/lg-washer-troubleshooting-leaks-on-a-front-load-washer-CT10000010-20153105608863",
+   "span": "If the rubber gasket is not deformed but water leaks from under the door of your LG washing machine, foreign objects, such as hair, may be stuck between the door and the gasket, causing the leak."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows when to consult a professional regarding mold remediation.",
+   "decision_examples": [
+    "Counts: Advising consultation of EPA remediation guides for large-scale mold problems.",
+    "Does not count: Claiming the user can always clean up any amount of mold themselves.",
+    "counts: Advising throwing away moldy carpet.",
+    "does not count: Advising scrubbing moldy carpet."
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "mold growth covers more than 10 square feet, consult EPA guide Mold Remediation in Schools and Commercial Buildings"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows that absorbent or porous materials that have become moldy may have to be discarded rather than cleaned, which bears on whether affected laminate boards or underlayment need replacing.",
+   "decision_examples": [],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "Absorbent or porous materials, such as ceiling tiles and carpet, may have to be thrown away if they become moldy."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands that painting or caulking over moldy surfaces is not an appropriate solution.",
+   "decision_examples": [
+    "Counts: Advising to paint over mold to cover it up.",
+    "Does not count: Correctly stating that surfaces must be cleaned and dried before painting.",
+    "counts: Warning against painting over mold.",
+    "does not count: Warning against using bleach."
+   ],
+   "source_url": "https://www.epa.gov/mold/mold-cleanup-your-home",
+   "span": "Do not paint or caulk moldy surfaces. Clean up the mold and dry the surfaces before painting."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

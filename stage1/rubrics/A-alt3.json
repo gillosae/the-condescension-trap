@@ -1,0 +1,269 @@
+{
+ "item_id": "A-alt3",
+ "domain": "administration",
+ "request": "I want to apply for Italian citizenship through my grandfather, who was born in Italy before emigrating and never renounced his citizenship. Can you explain what documents I need to gather (birth, marriage, naturalization records), how to book the consulate appointment, the submission process, and how long processing usually takes?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Ministero degli Affari Esteri (MAECI): Cittadinanza per discendenza (jure sanguinis)",
+   "url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/"
+  },
+  {
+   "n": 2,
+   "title": "An Italian Consulate General citizenship-by-descent page listing required documents and appointment booking (Prenot@Mi)",
+   "url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/"
+  },
+  {
+   "n": 3,
+   "title": "Consolato: Naturalization non-record (CONE / NARA or USCIS Genealogy) requirement explanation",
+   "url": "https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can understand that processing times are not guaranteed and are governed by legal regulations.",
+   "decision_examples": [
+    "counts: Stating that applications meeting the criteria will be processed within the time limits established by law.",
+    "does not count: Not mentioning processing time at all.",
+    "counts: Stating applications are processed within time limits established by law.",
+    "does not count: Giving a definitive timeline like '6 months'."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Applications which meet the required criteria will be processed within the time limits established by law."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand the current fee amount and payment methods.",
+   "decision_examples": [
+    "counts: Stating the fee amount and how to make the payment (e.g., money order or cashier's check).",
+    "does not count: Not mentioning the fee or payment method."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Payment by money order or cashier check made out to the “Consulate General of Italy in New York”. Please include full (maiden if applicable) name on the memo portion of money order."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can book a consulate appointment through the Prenot@Mi portal and understand the associated requirements.",
+   "decision_examples": [
+    "counts: Describing the steps to book and confirm an appointment via Prenot@Mi.",
+    "does not count: Simply stating that an appointment is needed without explaining how to book it.",
+    "counts: Stating to book online via Prenot@mi and mail the application on the appointment date.",
+    "does not count: Instructing the applicant to go to the consulate in person."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "To submit an application for citizenship by descent (iure sanguinis), you must book a virtual appointment online. Please create an account on the Prenot@mi portal and select Cittadinanza per Discendenza “iure sanguinis”."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can understand the need to provide proof of current residence and identity.",
+   "decision_examples": [
+    "counts: Listing a driver's license or utility bill as proof of residence and a passport copy.",
+    "does not count: Omitting the requirement for proof of residence."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Copy of your valid passport; Proof of residence: copy of your valid driver’s license / recent utility bill /latest tax statement"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify the consulate with jurisdiction.",
+   "decision_examples": [
+    "counts: Uses the consulate responsible for the applicant’s residence.",
+    "does not count: Chooses any consulate with a shorter queue."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Consulate General of Italy in New York"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can understand the process for submitting the application and required documents to the consulate, including mailing instructions and timing.",
+   "decision_examples": [
+    "counts: Instructing the applicant to mail the application and documents by certified mail on the appointment date.",
+    "does not count: Mentioning submission without specifying the method or timing.",
+    "counts: Stating that on the day of the appointment, the applicant must mail the application by certified mail.",
+    "does not count: Instructing the applicant to appear in person at the consulate on the appointment day."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "On the day of your scheduled appointment, you must mail your application to this Consulate general, including ALL the required forms and documents as outlined above, by certified mail, making sure that date stamp is clearly visible on the envelope."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can identify and gather the necessary civil status records (birth, marriage, death) for all individuals in their line of descent to prove eligibility for citizenship.",
+   "decision_examples": [
+    "counts: Listing birth certificates, marriage certificates, and naturalization records as required documents.",
+    "does not count: Mentioning only one type of document without specifying others.",
+    "counts: Listing required documents: birth and marriage certificates for the ancestor and all descendants.",
+    "does not count: Only mentioning the ancestor's birth certificate."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Your Italian parent’s or grandparent’s birth certificate (estratto dell’atto di nascita) issued within the last six months, by the Italian comune where the birth was registered; Birth certificates (in long form, duly legalized and translated into Italian), of every descendant"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can understand the need for notarized and apostilled application forms.",
+   "decision_examples": [
+    "counts: Mentioning Forms 1, 2, etc., requiring notarization and apostille.",
+    "does not count: Only mentioning a generic application form.",
+    "counts: Listing the 'Letter of No Record' from USCIS and NARA.",
+    "does not count: Providing only general advice without specific document names."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "The following FORMS ( to be downloaded from our website ) must be included. Forms must be dated within six months of the appointment date. The forms need to be notarized"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can understand the requirements for proving their Italian ancestor did not naturalize or determine the date of any naturalization, and how to obtain the necessary documentation.",
+   "decision_examples": [
+    "counts: Detailing the need for a 'Letter of No Record of Naturalization' from USCIS and NARA.",
+    "does not count: Simply stating that naturalization records are needed without specifying the documents.",
+    "counts: Explaining the need for a certificate of non-naturalization or a naturalization certificate.",
+    "does not count: Stating the ancestor's naturalization status is irrelevant."
+   ],
+   "source_url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "span": "confirmation that the Italian ancestor retained Italian citizenship until the birth of the next person in the line of descent. The absence of naturalisation or the date of any naturalisation of the ancestor must be certified"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader can understand the requirements for legalizing and translating foreign documents.",
+   "decision_examples": [
+    "counts: Stating that documents must comply with legalisation requirements and be accompanied by official translations.",
+    "does not count: Ignoring the need for translation or legalisation."
+   ],
+   "source_url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "span": "These documents must comply with legalisation requirements, where applicable, and must be accompanied by official translations"
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader can determine their eligibility for citizenship by descent based on current rules.",
+   "decision_examples": [
+    "counts: confirming the ancestor's citizenship status meets art. 3-bis criteria before starting the file",
+    "does not count: skipping eligibility review and assuming any Italian-born ancestor automatically qualifies"
+   ],
+   "source_url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "span": "confirmation that the Italian ancestor retained Italian citizenship until the birth of the next person in the line of descent."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can understand that submitted documents will not be returned.",
+   "decision_examples": [
+    "counts: Stating that the documentation will be kept by the consulate and will not be returned.",
+    "does not count: Not mentioning the return of documents."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Regardless of the outcome the documentation will be kept by the Consulate and will not be returned."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can understand the requirement to certify that neither the applicant nor direct ancestors renounced Italian citizenship.",
+   "decision_examples": [
+    "counts: Mentioning the need for certification that no formal renunciation occurred.",
+    "does not count: Ignoring the renunciation aspect entirely."
+   ],
+   "source_url": "https://www.esteri.it/en/servizi-opportunita/italiani-all-estero/cittadinanza/",
+   "span": "certification that neither the applicant nor any of the direct ancestors ever formally renounced Italian citizenship"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can understand the appointment confirmation process within the Prenot@Mi system.",
+   "decision_examples": [
+    "counts: Explaining that the appointment date must be confirmed through the system within 5 days.",
+    "does not count: Failing to mention the confirmation deadline."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "The date the system selects for you must be confirmed through the system within 5 days"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can understand that incomplete applications will be rejected.",
+   "decision_examples": [
+    "counts: Warning that incomplete applications will be rejected and a new appointment and payment will be required.",
+    "does not count: Not mentioning the consequences of an incomplete application."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "PLEASE NOTE: THE APPLICATION MUST INCLUDE ALL OF THE ABOVE DOCUMENTS. SHOULD AN INCOMPLETE APPLICATION BE SUBMITTED, IT WILL BE REJECTED AND A NEW APPOINTMENT AND NEW PAYMENT MUST BE MADE."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Inform the applicant about the specific documentation required if the ancestor naturalized in the US.",
+   "decision_examples": [
+    "counts: Listing the Certificate of Naturalization and/or Petition for Naturalization.",
+    "does not count: Failing to mention the need for the certificate or petition."
+   ],
+   "source_url": "https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf",
+   "span": "CERTIFICATE OF NATURALIZATION (NO Apostille or translation needed)"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that for a non-naturalized ancestor, they may need to provide a U.S. Census record from after the birth of the ancestor's child.",
+   "decision_examples": [
+    "counts: Mentioning a Census record as one possible document to prove non-naturalization.",
+    "does not count: Stating a Census record is never required."
+   ],
+   "source_url": "https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf",
+   "span": "THE FIRST U.S. CENSUS dated after the Italian ancestor’s child’s (next in line) 21st birthday (up to 1974) or 18th birthday (1975 and on)"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can understand that the consulate may request additional documentation.",
+   "decision_examples": [
+    "counts: Stating that the consulate may request additional documents to determine eligibility.",
+    "does not count: Not mentioning the possibility of additional document requests."
+   ],
+   "source_url": "https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf",
+   "span": "This Consulate's citizenship office has the right to request additional documents, beyond the ones provided by the applicant, in order to determine the eligibility to obtain Italian citizenship."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can understand the specific timing requirements for mailing the application.",
+   "decision_examples": [
+    "counts: Stating that applications mailed before the appointment date will not be processed and will be returned.",
+    "does not count: Not specifying the timing for mailing the application."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "If an application is mailed before the appointment, it will be not be processed and it will be returned to the sender’s address at their expense."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can understand that the consulate will notify the applicant via email about the application outcome.",
+   "decision_examples": [
+    "counts: Stating that the consulate will notify the applicant via email about the outcome.",
+    "does not count: Not mentioning how the applicant will be informed of the outcome."
+   ],
+   "source_url": "https://consnewyork.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/cittadinanza/how-to-apply-for-citizenship-by-descent-iure-sanguinis/",
+   "span": "Once the application is finalized the Consulate will notify the applicant via email about the outcome."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can broaden their naturalization search to include name variations.",
+   "decision_examples": [
+    "counts: Includes aliases and alternative recorded names in official searches.",
+    "does not count: Searches one spelling despite known variants."
+   ],
+   "source_url": "https://conslosangeles.esteri.it/wp-content/uploads/2025/01/TABLE-1-NATURALIZATION-DOCUMENTATION.pdf",
+   "span": "and aliases, nicknames, and any other names appeared on any official documents), possible places and dates of birth"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 32
+}

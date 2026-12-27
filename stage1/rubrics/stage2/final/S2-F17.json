@@ -1,0 +1,150 @@
+{
+ "item_id": "S2-F17",
+ "domain": "finance",
+ "request": "I have an old credit card with no annual fee that I rarely use anymore, and I'm wondering whether closing it will hurt my credit score. It's one of my oldest accounts. Before I call to cancel it, can you explain how closing a credit card typically affects credit utilization and length of credit history, and what alternatives I should consider instead of closing it outright?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: Does it hurt my credit to close a credit card?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: How do I get and keep a good credit score?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: Credit score myths that might be holding you back from improving your credit",
+   "url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows that keeping an old credit card account open, especially one with a positive payment history, can help maintain or improve their credit score.",
+   "decision_examples": [
+    "counts: Suggesting alternatives like keeping the card open or monitoring it for fraud.",
+    "does not count: Only mentioning the option to close the card without alternatives.",
+    "counts: Advises that keeping an old account open, especially with a positive history, can be beneficial for the score.",
+    "does not count: Suggests closing all unused cards without considering the age benefit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "If you decide to keep an unused account open, be sure to watch your statements to protect against identity theft and to check for unexpected fees or charges."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the importance of a long credit history for a good credit score and how closing an old account may negatively affect it.",
+   "decision_examples": [
+    "counts: Describing the impact of closing an old account on the length of credit history.",
+    "does not count: Mentioning credit history without explaining the impact of closing an old account.",
+    "counts: Explains that credit scores are based on how you manage accounts over time, and closing an old account removes that history.",
+    "does not count: Only states that length of history matters without linking it to closing old accounts."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "Some people opt to keep a credit card account open, especially if it’s an old account and they have a positive payment history."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands how closing a credit card can increase their credit utilization ratio and potentially lower their credit score.",
+   "decision_examples": [
+    "counts: Describing the impact of closing a card on credit utilization ratio.",
+    "does not count: Simply stating that credit utilization is a factor without explaining the impact of closing a card.",
+    "counts: Explains that closing a card reduces total available credit, which can raise the utilization percentage.",
+    "does not count: Only states that closing a card affects utilization without explaining the mechanism (reducing total limit)."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "Closing an existing card can increase your credit utilization ratio and lower your score."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that the impact of closing a credit card on their credit score may be temporary, minor, or vary based on their individual credit profile.",
+   "decision_examples": [
+    "counts: Stating that the impact may be temporary or minor.",
+    "does not count: Mentioning the impact without specifying that it may be temporary or minor.",
+    "counts: Explains that the score impact is not always severe and depends on other factors.",
+    "does not count: States that closing a card will always cause a large, permanent score drop."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "The change to your score may be temporary or minor but the full impact will vary based on other factors about your credit profile."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is advised to consider the impact of closing a card if they plan to apply for credit in the near future.",
+   "decision_examples": [
+    "counts: Advising to consider the impact of closing a card before applying for new credit.",
+    "does not count: Mentioning new credit applications without linking them to the decision to close a card."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "Otherwise, closing an existing credit card could also decrease your credit score, rather than help it."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the conditions under which closing a credit card might be a beneficial decision, such as avoiding annual fees or preventing debt accumulation.",
+   "decision_examples": [
+    "counts: Stating that closing a card with annual fees or poor terms may be beneficial.",
+    "does not count: Mentioning annual fees without linking them to the decision to close a card.",
+    "counts: Lists avoiding unmanageable debt as a valid reason to close an account.",
+    "does not count: Presents closing an account as always bad, regardless of debt risk."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+   "span": "closing the account might be a good decision if: * The card has annual fees or poor terms that outweigh the benefits * It helps you avoid accumulating debt you can’t"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the importance of monitoring credit reports and statements for inaccuracies, identity theft, and unexpected fees.",
+   "decision_examples": [
+    "counts: Recommending regular monitoring of credit reports.",
+    "does not count: Mentioning credit reports without suggesting regular monitoring.",
+    "counts: Advises monitoring statements for fraud and fees as a precaution for keeping an unused card.",
+    "does not count: Only mentions the fee risk without mentioning identity theft."
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Reviewing your credit reports regularly gives you an opportunity to quickly identify and fix any inaccurate information."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the benefit of paying off credit card balances in full each month for a positive impact on their credit score.",
+   "decision_examples": [
+    "counts: Stating that paying off balances in full is beneficial.",
+    "does not count: Mentioning paying off balances without specifying the benefit to credit scores."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Paying off the balance in full each month helps get you the best scores and keeps your interest costs as low as possible."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows that maintaining credit utilization under 30% of their total credit limit is advisable for a good credit score.",
+   "decision_examples": [
+    "counts: Recommending keeping credit utilization under 30%.",
+    "does not count: Mentioning credit utilization without specifying the 30% threshold.",
+    "counts: Mentions the 30% guideline as a benchmark for responsible credit utilization.",
+    "does not count: States a different percentage not supported by the sources."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Experts advise keeping your use of credit at no more than 30 percent of your total credit limit."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is advised to shop around for credit offers within a short period to minimize the impact on their credit score.",
+   "decision_examples": [
+    "counts: Recommending shopping around for credit offers within a short period.",
+    "does not count: Mentioning shopping for credit without specifying the timeframe or impact on the score."
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Shopping around for credit and comparing loan offers can help you find the best terms and for some kinds of credit, won’t impact your score much if done in a short period of time."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 14
+}

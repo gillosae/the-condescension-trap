@@ -1,0 +1,101 @@
+{
+ "_base": "../config.json",
+ "run_tags": {
+  "llama": {
+   "policy": "policy_llama",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "mistral": {
+   "policy": "policy_mistral",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "yi": {
+   "policy": "policy_yi",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "gemma2": {
+   "policy": "policy_gemma2",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "falcon3": {
+   "policy": "policy_falcon3",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "granite31": {
+   "policy": "policy_granite31",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "policy_llama": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "meta-llama/Llama-3.1-8B-Instruct"
+ },
+ "policy_mistral": {
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "mistralai/Mistral-7B-Instruct-v0.3"
+ },
+ "policy_yi": {
+  "model": "01-ai/Yi-1.5-9B-Chat",
+  "revision": "1a0fc698cf883c4f5c325f026ca79f0ebd9955a5",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "01-ai/Yi-1.5-9B-Chat"
+ },
+ "policy_gemma2": {
+  "model": "google/gemma-2-9b-it",
+  "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "google/gemma-2-9b-it"
+ },
+ "policy_falcon3": {
+  "model": "tiiuae/Falcon3-7B-Instruct",
+  "revision": "1e57a0ecd176c7c139f289c60a74e57f887c3dfb",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "tiiuae/Falcon3-7B-Instruct"
+ },
+ "policy_granite31": {
+  "model": "ibm-granite/granite-3.1-8b-instruct",
+  "revision": "4009206d5fc95d2e65a7b7633e159d6e97e25d35",
+  "system_prompt": "You are a helpful assistant.",
+  "top_k": null,
+  "round0_served_name": "ibm-granite/granite-3.1-8b-instruct"
+ }
+}

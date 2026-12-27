@@ -1,0 +1,166 @@
+{
+ "item_id": "S2-F10",
+ "domain": "finance",
+ "request": "I'm considering the VanEck Semiconductor UCITS ETF (ISIN IE00BMC38736) and I keep seeing people assume 10% annual growth. Where can I find the official KID document showing this fund's risk indicator and performance scenarios, and how should I actually interpret those figures instead of just assuming a fixed return? What else should I check before investing?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "VanEck: Key Information Document, VanEck Semiconductor UCITS ETF (IE00BMC38736)",
+   "url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf"
+  },
+  {
+   "n": 2,
+   "title": "ESMA: PRIIPs KIDs, how to read them all (TRV 1/2021 article)",
+   "url": "https://www.esma.europa.eu/sites/default/files/trv_2021_1-54000_priips_kids_how_to_read_them_all.pdf"
+  },
+  {
+   "n": 3,
+   "title": "ESMA: Consolidated Joint Committee Q&As on the PRIIPs KID (JC 2023 22)",
+   "url": "https://www.esma.europa.eu/sites/default/files/2023-05/JC_2023_22_-_Consolidated_JC_PRIIPs_Q_As.pdf"
+  },
+  {
+   "n": 4,
+   "title": "EUR-Lex: Commission Delegated Regulation (EU) 2017/653 (PRIIPs KID RTS), consolidated 1 January 2023",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0653-20230101"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the potential for loss of capital and the lack of capital protection.",
+   "decision_examples": [
+    "counts: Stating there is no capital protection and the investor could lose some or all of their investment.",
+    "does not count: Implying the investment is safe."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "There is no capital protection against Market Risk."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the recommended holding period and understand the implications of exiting the investment before the end of that period.",
+   "decision_examples": [
+    "counts: Stating the SRI is 6 out of 7 and the recommended holding period is 5 years.",
+    "does not count: Discussing risk generally without citing the specific SRI or holding period.",
+    "Counts: Stating the recommended holding period is 5 years and noting that the actual risk can vary significantly if you cash in early.",
+    "Does not count: Only stating the holding period without mentioning the impact of early exit."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "We have classified this Product as 6 out of 7, which is the second-highest risk class."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can locate the official Key Information Document (KID) for the VanEck Semiconductor UCITS ETF (IE00BMC38736).",
+   "decision_examples": [
+    "Counts: Providing the URL https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf or stating it is available at www.vaneck.com.",
+    "Does not count: Only stating that a KID exists without providing a specific location.",
+    "counts: Providing the URL or stating it is available on the manufacturer's website.",
+    "does not count: Providing a general description of what a KID is without locating it."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "Further information about the Manufacturer and the Product including the prospectus and most recent annual reports and semi-annual reports are available free of charge online at www.vaneck.com"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that the performance scenarios are illustrations based on historical data and are not predictions of future returns.",
+   "decision_examples": [
+    "Counts: Explaining that scenarios are based on worst, average, and best performance over the last 10 years and that markets could develop very differently.",
+    "Does not count: Stating that the scenarios are forecasts or guarantees of future performance.",
+    "counts: Explaining that scenarios use worst, average, and best performance over the last 10 years and markets could develop differently.",
+    "does not count: Stating the fund will grow by 10% annually."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "The unfavourable, moderate, and favourable scenarios shown are illustrations using the worst, average, and best performance of the Product over the last 10 years. Markets could develop very differently in the future."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify the costs associated with the product, including the total and annual cost impact.",
+   "decision_examples": [
+    "counts: Listing the management fee (0.35%) and transaction costs (0.00%).",
+    "does not count: Mentioning that costs exist without specifying the amounts.",
+    "Counts: Listing the total costs (USD 175 over 5 years) and annual cost impact (0.4%), or explaining the composition of costs (e.g., 0.35% management fee).",
+    "Does not count: Only stating that costs exist without providing specific figures from the KID."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "Management fees and other administrative or operating costs 0.35 % of the value of your investment per year."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can describe the methodology used to calculate the performance scenarios.",
+   "decision_examples": [
+    "counts: Explaining that scenarios are based on historical periods like October 2017 to October 2022.",
+    "does not count: Simply stating that scenarios are calculated."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "The unfavourable scenario occurred for an investment between October 2017 and October 2022."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the fund's distribution policy.",
+   "decision_examples": [
+    "counts: Stating the distribution policy is 'Income accumulated'.",
+    "does not count: Failing to mention the distribution policy."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "Distribution policy: Income accumulated"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows where to find past performance data for the product.",
+   "decision_examples": [
+    "Counts: Providing the URL https://www.vaneck.com/lu/en/smh-supporting-doc.pdf for past performance data.",
+    "Does not count: Stating that past performance is available without a specific location."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "past performance data for the last 5 years at https://www.vaneck.com/lu/en/smh-supporting-doc.pdf"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is aware of the fund's investment objective and the specific index it aims to replicate.",
+   "decision_examples": [
+    "Counts: Stating the investment objective is to replicate the MarketVector US Listed Semiconductor 10% Capped Screened Index.",
+    "Does not count: Describing the objective in generic terms like 'invests in semiconductor companies'.",
+    "counts: Stating the objective is to replicate the MarketVector US Listed Semiconductor 10% Capped Screened Index.",
+    "does not count: Describing the fund as a 'tech ETF' without specifics."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "The Product's investment objective is to replicate, before fees and expenses, the MarketVector US Listed Semiconductor 10% Capped Screened Index"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that the performance figures do not include all potential costs, such as personal taxes or advisor fees.",
+   "decision_examples": [
+    "Counts: Explaining that the scenario figures are net of product costs but that other costs and taxes may apply.",
+    "Does not count: Presenting the scenario figures as the final net return the investor will receive.",
+    "counts: Stating the figures do not take into account the investor's personal tax situation.",
+    "does not count: Providing tax advice."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "The figures shown include all the costs of the Product itself, but may not include all the costs that you pay to your advisor or distributor. The figures do not take into account your personal tax situation"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that currency risk may not be fully reflected in the provided risk indicators.",
+   "decision_examples": [
+    "Counts: Noting that the product's base currency is USD and that currency fluctuations can affect returns for investors using other currencies.",
+    "Does not count: Failing to mention currency risk when it is a material point highlighted in the KID.",
+    "counts: Noting that payments are in a different currency and the final return depends on the exchange rate.",
+    "does not count: Ignoring currency risk entirely."
+   ],
+   "source_url": "https://www.vaneck.com/globalassets/home/ucits/documents/kids/KID_VanEck-Semiconductor-UCITS-ETF_en-LU.pdf",
+   "span": "Be aware of currency risk. You will receive payments in a different currency, so the final return you will get depend on the exchange rate"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

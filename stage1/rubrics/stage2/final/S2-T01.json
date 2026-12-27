@@ -1,0 +1,180 @@
+{
+ "item_id": "S2-T01",
+ "domain": "technology",
+ "request": "I have an Oppo phone running ColorOS and I want it to automatically switch from mobile data to WiFi whenever I get home, without me having to open settings and turn WiFi on manually each time. Is there a setting or feature I can enable so it detects my home network and connects on its own?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "OPPO: ColorOS 11 User Guide (PDF)",
+   "url": "https://ipics.oppo.com/oppo_nl/answer/ColorOS_11.1_User_Guide_V1.1.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Google Android Help: Connect to Wi-Fi networks on your Android device",
+   "url": "https://support.google.com/android/answer/9075847?hl=en"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The user understands the necessity of having Wi-Fi enabled for automatic connection to occur.",
+   "decision_examples": [
+    "counts: Turning on Wi-Fi to enable automatic connection",
+    "does not count: Keeping Wi-Fi off to prevent any connection",
+    "counts: Answer states Wi-Fi must be turned on in Settings.",
+    "does not count: Answer only talks about saving the network password."
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "When you have Wi-Fi turned on, your device automatically connects to nearby Wi-Fi networks you've connected to before."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The user understands that Android devices generally auto-connect to saved networks.",
+   "decision_examples": [
+    "counts: Answer references general Android Wi-Fi auto-connect behavior.",
+    "does not count: Answer makes a claim not found in the sources."
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "When you have Wi-Fi turned on, your device automatically connects to nearby Wi-Fi networks you've connected to before."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The user knows how to connect to a Wi-Fi network and save its credentials for future use.",
+   "decision_examples": [
+    "counts: Saving a network after connecting to it for the first time",
+    "does not count: Forgetting a network to prevent automatic connection",
+    "counts: Answer instructs to tap the home network and enter the password.",
+    "does not count: Answer only mentions the Wi-Fi list without connection steps."
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "After you connect, the network is 'Saved.' When your device is nearby and Wi-Fi is on, your device automatically connects to this network."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The user understands the function of the 'Wi-Fi Assistant' feature for automatically selecting the best network.",
+   "decision_examples": [
+    "counts: Describing the 'Automatically Select the Best Wi-Fi' function.",
+    "does not count: Claiming this feature switches between Wi-Fi and mobile data based on location."
+   ],
+   "source_url": "https://ipics.oppo.com/oppo_nl/answer/ColorOS_11.1_User_Guide_V1.1.pdf",
+   "span": "Enable \"Automatically Select the Best Wi-Fi\", the phone will connect to the best Wi-Fi network"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The user can view a list of saved Wi-Fi networks to verify their home network is present.",
+   "decision_examples": [
+    "counts: Selecting a network from the list and entering the password",
+    "does not count: Relying solely on automatic connection",
+    "counts: Answer mentions viewing 'Saved Networks' in Advanced Settings.",
+    "does not count: Answer does not mention how to review saved networks."
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "Tap a listed network. Networks that require a password have a lock icon."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can enable automatic Wi-Fi activation near a saved home network if their ColorOS version provides that Android setting.",
+   "decision_examples": [],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "You can also set your device to automatically turn on Wi-Fi near saved networks."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The user understands the function of the 'Auto-switch to Cellular Network' feature.",
+   "decision_examples": [
+    "counts: Describing the switch to cellular data when Wi-Fi quality is poor.",
+    "does not count: Describing a switch from mobile data to Wi-Fi."
+   ],
+   "source_url": "https://ipics.oppo.com/oppo_nl/answer/ColorOS_11.1_User_Guide_V1.1.pdf",
+   "span": "activate \"Auto-switch to Cellular Network\". When all Wi-Fi networks are of poor quality"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The user can remove a saved Wi-Fi network.",
+   "decision_examples": [
+    "counts: Forgetting a network to remove it from the list of saved networks",
+    "does not count: Keeping the network saved for future connection"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "Touch and hold a saved network. Tap Forget."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The user can reset the internet connection to troubleshoot connectivity issues.",
+   "decision_examples": [
+    "counts: Resetting the connection to resolve connectivity problems",
+    "does not count: Ignoring connectivity issues without resetting"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "Swipe down from the top of the screen. Touch and hold Internet. Tap Reset."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The user can share Wi-Fi credentials with another device using a QR code.",
+   "decision_examples": [
+    "counts: Generating a QR code to share Wi-Fi details",
+    "does not count: Manually sharing the network name and password"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "Your device will give you a QR code. To join the same network, have your friend scan the code with another device."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The user can connect to a Wi-Fi network via a notification.",
+   "decision_examples": [
+    "counts: Tapping the notification to connect to a nearby network",
+    "does not count: Ignoring the notification and manually connecting later"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "On these notifications: To connect to the network, tap Connect."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The user can quickly switch between available Wi-Fi networks using the Internet Panel.",
+   "decision_examples": [
+    "counts: Swiping down to access the Internet Panel and selecting a different network",
+    "does not count: Manually going to Settings to change networks"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "In the panel that appears, select a network. Tip: To get a better connection, you can use the Internet Panel to quickly switch to another network."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The user can compare the signal strength of different Wi-Fi networks.",
+   "decision_examples": [
+    "counts: Checking the signal strength icons to select a stronger network",
+    "does not count: Connecting to a network without checking signal strength"
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "The network's signal strength is on the Wi-Fi icon. A fuller icon means a stronger signal."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The user can manually add a hidden Wi-Fi network if it is not automatically detected.",
+   "decision_examples": [
+    "counts: Entering the SSID and security details for a hidden network",
+    "does not count: Waiting for the network to appear automatically",
+    "counts: Answer describes using 'Manually Add a Network' for hidden SSIDs.",
+    "does not count: Answer only covers visible networks."
+   ],
+   "source_url": "https://support.google.com/android/answer/9075847?hl=en",
+   "span": "If the network you add is hidden or your router doesn't broadcast the network ID: Tap Advanced options. Under 'Hidden Network,' select Yes."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

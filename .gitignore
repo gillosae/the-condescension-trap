@@ -1,0 +1,24 @@
+# system
+.DS_Store
+.venv/
+# credentials
+hf_env.sh
+*.env
+.env*
+# python and archives
+__pycache__/
+*.pyc
+*.tar.gz
+# logs and locks
+*.log
+*.out
+.lock*
+# text exports at the repository root
+/*.txt
+# raw harvest outputs of stage1/items/collect_logs.py
+out_*/
+# outputs of the paper scripts
+paper/figures/*.pdf
+paper/figures/*.png
+paper/tables/*.tex
+paper/numbers/appendix_numbers.json

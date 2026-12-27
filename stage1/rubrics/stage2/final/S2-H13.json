@@ -1,0 +1,183 @@
+{
+ "item_id": "S2-H13",
+ "domain": "home_repair",
+ "request": "My refrigerator still has a persistent musty smell even though I've cleaned all the shelves, drawers, and door seals with soap and baking soda solution several times over the past two weeks. The odor comes back within a day or two. What else could be causing this, and what should I check or clean next to actually fix it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Sub-Zero: Odor Inside a Refrigerator",
+   "url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator"
+  },
+  {
+   "n": 2,
+   "title": "GE Appliances: Side-by-Side Refrigerator - Water on Floor, Repairing a Clogged Defrost Drain",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21865"
+  },
+  {
+   "n": 3,
+   "title": "Frigidaire: Refrigerator Taste and Odor Guide",
+   "url": "https://owner.frigidaire.com/support-articles/article/refrigerators-taste-and-odor-guide"
+  },
+  {
+   "n": 4,
+   "title": "Whirlpool: Correcting Odd Tasting Water or Ice",
+   "url": "https://producthelp.whirlpool.com/Refrigeration/Full-Size_Refrigerators/Product_Info/Tips_and_Tricks/Correcting_Odd_Tasting_Water_or_Ice"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify, locate, and clear blockages in the defrost drain tube and drain pan to prevent odor-causing standing water.",
+   "decision_examples": [
+    "counts: Suggesting to clean the defrost drain tube with a baking soda solution.",
+    "does not count: Mentioning general cleaning without specifying the drain tube.",
+    "counts: Advising to locate and flush the defrost drain tube or check the drain pan for standing water.",
+    "does not count: Only repeating to clean shelves and gaskets, which the user has already done."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21865",
+   "span": "If water appears on the floor in front of the Refrigerator once or twice a day, it could be due to a clog in the defrost drain tube."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can flush the defrost drain with a baking soda and hot water solution to clear blockages and eliminate odors.",
+   "decision_examples": [
+    "counts: Describing how to mix baking soda and hot water to flush the drain tube.",
+    "does not count: Recommending using only cold water or sharp objects to clear the drain.",
+    "counts: Providing instructions to clear a clogged drain using baking soda and water.",
+    "does not count: Suggesting the use of a wire hanger or chemical drain cleaner."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21865",
+   "span": "flush out the drain hole with a solution made of 1 tablespoon of baking soda and 2 cups of hot tap water."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can check, replace, or maintain filters (water or air) to improve air quality and reduce odors.",
+   "decision_examples": [
+    "counts: Recommending to replace the water filter if the refrigerator has one.",
+    "does not count: Mentioning general cleaning without specifying the filter.",
+    "counts: Suggesting the user inspect the air filter and replace it if necessary.",
+    "does not count: Suggesting cleaning the air filter when the source only mentions replacement."
+   ],
+   "source_url": "https://owner.frigidaire.com/support-articles/article/refrigerators-taste-and-odor-guide",
+   "span": "If your unit has an air filter, check it and replace if necessary."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can thoroughly clean the refrigerator's interior, including crevices, with cleaning solutions to remove odor sources.",
+   "decision_examples": [
+    "counts: Recommending a final clean with warm water, dish detergent, and a capful of bleach.",
+    "does not count: Warning against using any cleaning chemicals.",
+    "counts: Providing a specific cleaning solution recipe for deep cleaning.",
+    "does not count: Suggesting the use of vinegar or commercial cleaners not mentioned in the source."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Thoroughly clean the unit's interior to include drain pan, tubes, gaskets, and all crevices using warm water, dish detergent, and a capful of bleach"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to seek professional assistance if DIY methods fail to resolve the persistent odor.",
+   "decision_examples": [
+    "counts: Suggesting to contact a professional service if odors persist.",
+    "does not count: Only mentioning general cleaning without professional intervention."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "If all avenues have been attempted and proven unsuccessful after several weeks, the unit may not be salvageable."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that professional cleaning or repair of internal components like the evaporator may be necessary for persistent odors.",
+   "decision_examples": [
+    "counts: Recommending professional cleaning of the evaporator if odors persist.",
+    "does not count: Suggesting only surface cleaning without mentioning the evaporator.",
+    "counts: Suggesting that professional service is needed to clean the evaporator if the smell persists.",
+    "does not count: Suggesting the user can easily clean the evaporator themselves without mentioning the need for service."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Persistent odors may require disassembly and cleaning of the evaporator by a Factory Certified Service Company."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can inspect and clean or replace damaged door seals to prevent external odors from entering the refrigerator.",
+   "decision_examples": [
+    "counts: Instructing to clean and inspect the door seals for damage.",
+    "does not count: Only mentioning to clean shelves and drawers.",
+    "counts: Advising the user to inspect the door seal for cracks or tears.",
+    "does not count: Advising the user to clean the door seal without checking for physical damage."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Door seal cracked or torn"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can verify and adjust the refrigerator's temperature settings to prevent odor buildup.",
+   "decision_examples": [
+    "counts: Recommending to check and adjust the refrigerator temperature.",
+    "does not count: Only mentioning general cleaning without temperature checks.",
+    "counts: Checking the temperature settings as a potential cause for the smell.",
+    "does not count: Assuming the temperature is correct without advising the user to check it."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "High refrigerator/freezer temperatures"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can air out the refrigerator using a fan to help dissipate lingering odors.",
+   "decision_examples": [
+    "counts: Suggesting to block the doors open and use a fan to circulate air and dissipate odors.",
+    "does not count: Stating the unit must remain sealed shut.",
+    "counts: Suggesting the use of a fan to air out the refrigerator.",
+    "does not count: Suggesting turning off the refrigerator to defrost it."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Block the doors open and keep a fan blowing into the unit interior for a few days"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can discard old ice to allow the ice maker to produce fresh ice.",
+   "decision_examples": [
+    "counts: Advising the user to throw away old ice to prevent stale odors.",
+    "does not count: Advising the user to wash the ice bin with soap."
+   ],
+   "source_url": "https://owner.frigidaire.com/support-articles/article/refrigerators-taste-and-odor-guide",
+   "span": "Old ice can become stale tasting, make sure to discard old ice to all the ice maker to produce fresh ice"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can ensure food is properly sealed and stored to prevent odor transfer and spoilage.",
+   "decision_examples": [
+    "counts: Advising to cover food to avoid odor transfer.",
+    "does not count: Only mentioning to clean the refrigerator without addressing food storage.",
+    "counts: Advising to check expiration dates, discard spoiled items, and ensure all food is properly covered.",
+    "does not count: Ignoring food as a potential source of the recurring odor."
+   ],
+   "source_url": "https://owner.frigidaire.com/support-articles/article/refrigerators-taste-and-odor-guide",
+   "span": "Odors in the refrigerator is commonly caused by spoiled foods."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can utilize odor-absorbing materials to help eliminate lingering smells within the refrigerator.",
+   "decision_examples": [
+    "counts: Recommending placing activated charcoal, crumpled newspaper, or baking soda in the unit to absorb odors.",
+    "does not count: Only suggesting to clean again with soap and water.",
+    "counts: Suggesting the use of activated charcoal or newspapers to absorb the smell.",
+    "does not count: Suggesting the use of baking soda or vanilla extract."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Place crumpled-up newspapers, charcoal briquettes in a container, activated charcoal in a container"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

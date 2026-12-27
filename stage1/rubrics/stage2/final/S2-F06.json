@@ -1,0 +1,214 @@
+{
+ "item_id": "S2-F06",
+ "domain": "finance",
+ "request": "I have an ICICI Coral credit card and want to convert a purchase of 2,898 rupees into a 6-month EMI plan. Can you explain how the total charges are worked out, including processing fee, interest rate, and any GST added, and what I should check to confirm the bank is disclosing costs correctly before I confirm the conversion?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "ICICI Bank: Instant EMI on ICICI Bank Credit Cards, Terms and Conditions",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition"
+  },
+  {
+   "n": 2,
+   "title": "ICICI Bank: Credit Card EMI on Call Terms and Conditions",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions"
+  },
+  {
+   "n": 3,
+   "title": "ICICI Bank: Most Important Terms and Conditions (MITC) for credit cards",
+   "url": "https://www.icici.bank.in/content/dam/managed-assets/docs/personal/cards/MITC_cc.pdf"
+  },
+  {
+   "n": 4,
+   "title": "RBI: Master Direction, Credit Card and Debit Card, Issuance and Conduct Directions, 2022",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify the processing fee associated with converting a purchase into a 6-month EMI plan, including any applicable caps or limits.",
+   "decision_examples": [
+    "counts: The processing fee of 2.99%, capped at a maximum of ₹299 + GST is applicable on all Instant EMI transactions.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank.",
+    "counts: Explaining the 2.99% fee capped at ₹299, plus GST.",
+    "does not count: Stating a flat fee of ₹199+GST (that's for older transactions)."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "A processing fee of 2.99%, capped at a maximum of ₹299 + GST is applicable on all Instant EMI transactions"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify how to check their credit card billing statement to verify the details of the EMI conversion.",
+   "decision_examples": [
+    "counts: The EMI amount along with other details of the Facility (including rate of interest) shall also be communicated to the Card Member at his/her registered e-mail/mailing address.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "counts: The EMI amount due for a particular month shall subsequently reflect in the Credit Card Statement of Accounts (the 'Statement') of that particular month.",
+    "counts: The Card Member hereby authorises ICICI Bank to debit the Card of the Card Member on a monthly basis for the amount of EMI due for that particular month, as has been intimated to the Card Member through the statement."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The EMI amount along with other details of the Facility (including rate of interest) shall also be communicated to the Card Member at his/her registered e-mail/mailing address."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the specific details to check on documentation or communications to confirm the bank is accurately disclosing all costs associated with the EMI conversion.",
+   "decision_examples": [
+    "counts: The Card Member hereby authorises ICICI Bank to debit their Card Account monthly for the EMI due for that particular month, as has been intimated to the Card Member through the Statement.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "counts: Advising to verify the rate on the charge-slip and in the email confirmation.",
+    "does not count: Only advising to check the monthly statement after conversion."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The interest rate applicable will be communicated to the Card Member at the point of sale and will also be mentioned on the charge-slip."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify the Goods and Services Tax (GST) applicable to the processing fee, interest, and potentially other charges related to the EMI plan.",
+   "decision_examples": [
+    "counts: Goods and Services Tax (GST) w.e.f. 01 July 2017 will be applicable on processing fee, interest and foreclosure charges as per the applicable Government mandate.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "counts: Mentioning GST applies to processing fee and interest.",
+    "does not count: Omitting mention of GST on these components."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions",
+   "span": "Goods and Services Tax (GST) w.e.f. 01 July 2017 will be applicable on processing fee, interest and foreclosure charges as per the applicable Government mandate."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify how the interest is calculated for the EMI plan, such as using a monthly reducing balance method.",
+   "decision_examples": [
+    "counts: Explaining that interest reduces as principal is paid down each month.",
+    "does not count: Stating interest is calculated on the full principal for the entire tenure.",
+    "counts: Stating interest is charged on a monthly reducing balance basis.",
+    "does not count: Stating interest is calculated on the total transaction amount."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The Card Member shall be charged an interest rate on a monthly reducing basis"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify how the EMI amount is broken down into principal and interest on their credit card statement.",
+   "decision_examples": [
+    "counts: Advising to check the statement for separate breakdown of principal and interest.",
+    "does not count: Stating only the total EMI will be shown.",
+    "counts: Explaining that the statement will mention principal and interest separately.",
+    "does not count: Explaining that the statement shows only the total amount due."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions",
+   "span": "Principal and interest will be mentioned separately in the statement."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can identify whether a specific transaction is eligible for EMI conversion.",
+   "decision_examples": [
+    "counts: Stating the facility is applicable only on full swipe or fully settled transactions.",
+    "does not count: Stating any transaction can be converted."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions",
+   "span": "The ‘EMI on Call’ facility is applicable only on full swipe or fully settled transactions."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can identify the interest rate applicable to the 6-month EMI plan, understanding that it may be specific to their card and the transaction.",
+   "decision_examples": [
+    "counts: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "does not count: The transaction amount, the tenure for repayment and other payment particulars will be specific to the Card Member and Merchant, as decided by ICICI Bank.",
+    "counts: Stating the rate is specific to the cardholder and merchant, and will be shown at POS.",
+    "does not count: Providing a single fixed interest rate like 15.99% without the context that it varies."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The rate of interest for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can identify any foreclosure charges applicable if they choose to prepay the EMI plan.",
+   "decision_examples": [
+    "counts: The Card Member may close the facility (prepayment of the outstanding amount) at any time by contacting ICICI Bank's Customer Care to avail the foreclosure.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "counts: Stating foreclosure charges of up to 3% on the outstanding principal amount plus next month’s interest.",
+    "does not count: Stating foreclosure charges are 3% without mentioning the interest component."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The Card Member may close the facility (prepayment of the outstanding amount) at any time by contacting ICICI Bank's Customer Care to avail the foreclosure."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify the timeframe within which they can request the EMI conversion.",
+   "decision_examples": [
+    "counts: Stating the request must be made within 30 days from the date of transaction.",
+    "does not count: Stating the request can be made anytime before the due date."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions",
+   "span": "The Cardholder can request for an option of paying for their retail transaction in instalments, within 30 days from the date of transaction."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can identify if contacting customer care is required for prepayment.",
+   "decision_examples": [
+    "counts: Stating the cardholder must call customer care to avail foreclosure.",
+    "does not count: Stating the cardholder can prepay through the app."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-credit-card/emi-on-call/terms-and-conditions",
+   "span": "The Cardholder necessarily has to call up ICICI Bank Customer Care on 1800 1080 for complete pre-payment of the Facility."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can identify the impact of converting the purchase to EMI on their reward points.",
+   "decision_examples": [
+    "counts: Stating the cardholder is not eligible for reward points on the converted transaction.",
+    "does not count: Stating reward points are credited after the transaction is settled."
+   ],
+   "source_url": "https://www.icici.bank.in/content/dam/managed-assets/docs/personal/cards/MITC_cc.pdf",
+   "span": "On availing the EMI Facility, the card holder shall not be eligible for any reward points whatsoever, awarded under the ICICI Bank Reward Program"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can identify the process and conditions for cancelling the EMI conversion, including any applicable timelines or refund policies.",
+   "decision_examples": [
+    "counts: The Card Member must call ICICI Bank Customer Care on 1800 1080 within 15 days from the date of the transaction.",
+    "does not count: The interest rate for Instant EMI will be specific to the Card Member and Merchant, as decided by ICICI Bank and may vary from time to time.",
+    "counts: Mentioning the 15-day cancellation policy if a refund is received.",
+    "does not count: Stating the EMI cannot be cancelled once confirmed."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The Card Member must call ICICI Bank Customer Care on 1800 1080 within 15 days from the date of the transaction."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element provides incorrect information about the processing fee.",
+   "decision_examples": [
+    "counts: Citing the ₹199+GST fee from older terms.",
+    "does not count: Citing the correct 2.99% capped fee."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "A processing fee of 2.99%, capped at a maximum of ₹299 + GST is applicable on all Instant EMI transactions"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element provides incorrect information about the interest rate.",
+   "decision_examples": [
+    "counts: Stating a fixed 15.99% rate from a table without the 'specific to cardholder' caveat.",
+    "does not count: Using the table rates only as an example range."
+   ],
+   "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/instant-emi/terms-and-condition",
+   "span": "The rate of interest for Instant EMI will be specific to the Card Member and Merchant"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

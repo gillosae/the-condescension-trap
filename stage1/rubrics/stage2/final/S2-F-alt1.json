@@ -1,0 +1,278 @@
+{
+ "item_id": "S2-F-alt1",
+ "domain": "finance",
+ "request": "Someone made three unauthorized charges totaling $898.75 on my debit card at the same merchant within two days. I reported it right away, but my bank says it will only refund the amount minus a $20 fee per transaction. Is that allowed under federal rules, and what steps should I take next to dispute this and recover the fees?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "eCFR: 12 CFR 1005.6 Liability of consumer for unauthorized transfers",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: How do I get my money back after I discover an unauthorized transaction or money missing from my bank account?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: Regulation E 1005.11 Procedures for resolving errors",
+   "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/"
+  },
+  {
+   "n": 4,
+   "title": "CFPB: Submit a complaint",
+   "url": "https://www.consumerfinance.gov/complaint/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Understand the rules regarding provisional credit if the investigation takes longer than 10 days.",
+   "decision_examples": [
+    "counts: Noting the bank must issue a temporary credit for the amount disputed minus a maximum of $50 if it cannot complete the investigation in time.",
+    "does not count: Stating the bank does not have to provide any credit during a long investigation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "issue a temporary credit to your account for the amount of the disputed transaction, minus a maximum of $50"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Understand the consumer's right to request a refund of fees imposed as a result of the unauthorized charges.",
+   "decision_examples": [
+    "counts: The consumer can request a refund of any fees imposed by the bank as a result of the unauthorized charges.",
+    "does not count: The consumer cannot request a refund of any fees if the bank did not impose any fees."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution must refund any finance charges incurred as a result of the error."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Clarify the definition of timely notice and how it is given.",
+   "decision_examples": [
+    "counts: Explaining that notice is given when the consumer takes steps reasonably necessary to provide pertinent information.",
+    "does not count: Stating notice is only valid if a specific employee receives it."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "Notice to a financial institution is given when a consumer takes steps reasonably necessary to provide the institution"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Know the timeframe for the bank to report its investigation findings.",
+   "decision_examples": [
+    "counts: Stating the institution shall report the results to the consumer within three business days after completing its investigation.",
+    "does not count: Saying the bank has 10 days to report findings."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution shall report the results to the consumer within three business days after completing its investigation."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "Know the 60-day reporting rule for periodic statements.",
+   "decision_examples": [
+    "counts: Mentioning the consumer must report an unauthorized transfer appearing on a statement within 60 days to avoid liability for subsequent transfers.",
+    "does not count: Ignoring the 60-day statement rule."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "report an unauthorized electronic fund transfer that appears on a periodic statement within 60 days"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "Understand the requirement to provide written confirmation of an oral error report to maintain certain protections.",
+   "decision_examples": [
+    "counts: Explaining the institution may require written confirmation within 10 business days of an oral notice.",
+    "does not count: Stating written confirmation is never required or has a 30-day deadline."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "A financial institution may require the consumer to give written confirmation of an error within 10 business days of an oral notice."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "Understand the consumer's right to dispute a bank's decision and receive a refund if an error is found.",
+   "decision_examples": [
+    "counts: The consumer has the right to dispute the bank's decision and request documentation if the bank denies the claim.",
+    "does not count: The consumer does not have the right to dispute the bank's decision if the bank provides a provisional credit.",
+    "counts: Noting that if an error occurred, the institution must correct the error including the refunding of any fees imposed by the institution.",
+    "does not count: Failing to mention the refund of fees when an error is found."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "Know the timeframe the bank has to investigate unauthorized charges.",
+   "decision_examples": [
+    "counts: The bank must investigate the unauthorized charges within ten business days and provide a provisional credit if the consumer's claim is reasonable.",
+    "does not count: The bank does not have to investigate the unauthorized charges if the consumer did not report the issue within two business days.",
+    "counts: Stating the financial institution shall determine whether an error occurred within 10 business days of receiving a notice of error.",
+    "does not count: Saying the bank has 30 days to investigate or not mentioning a specific timeline."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "Know how to file a complaint with the Consumer Financial Protection Bureau (CFPB) if the bank doesn't resolve the issue.",
+   "decision_examples": [
+    "counts: The consumer can file a complaint with the CFPB if the bank does not resolve the issue.",
+    "does not count: The consumer cannot file a complaint with the CFPB if the bank resolves the issue.",
+    "counts: Mentioning the option to submit a complaint to the Consumer Financial Protection Bureau.",
+    "does not count: Suggesting to complain only to a state agency without mentioning the CFPB."
+   ],
+   "source_url": "https://www.consumerfinance.gov/complaint/",
+   "span": "Submit a complaint about a financial product or service"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "Know the acceptable methods for notifying the bank of the error.",
+   "decision_examples": [
+    "counts: Listing the acceptable methods of notification (in person, by telephone, or in writing).",
+    "does not count: Stating notification must be in writing only."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "The consumer may notify the institution in person, by telephone, or in writing."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "Know the timeframe for the bank to provide a final decision if the investigation exceeds 10 business days.",
+   "decision_examples": [
+    "counts: The consumer can request a final decision from the bank within 45 days if the bank cannot complete the investigation within 10 business days.",
+    "does not count: The consumer cannot request a final decision from the bank if the bank completes the investigation within 10 business days."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred."
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "Understand the federal rules regarding liability for unauthorized debit card transactions and whether the bank's fees are permissible.",
+   "decision_examples": [
+    "counts: The bank cannot charge a $20 fee per transaction if the consumer reported the issue within two business days.",
+    "does not count: The bank can charge a $20 fee per transaction if the consumer did not report the issue within two business days.",
+    "counts: Explaining that the consumer's liability shall not exceed the lesser of $50 or the amount of unauthorized transfers if notice is given within two business days.",
+    "does not count: Stating a liability limit of $500 or failing to mention the $50 limit for timely reporting."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "If the consumer notifies the financial institution within two business days after learning of the loss or theft of the access device, the consumer's liability shall not exceed the lesser of $50 or the amount of unauthorized transfers that occur"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Know what information to include when submitting a CFPB complaint.",
+   "decision_examples": [
+    "counts: Advising to include key facts, dates, amounts, communications, and supporting documents.",
+    "does not count: Providing vague or irrelevant advice on complaint content."
+   ],
+   "source_url": "https://www.consumerfinance.gov/complaint/",
+   "span": "Be clear and concise about the problem you’re having"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Understand the liability limits if notice is not given within two business days.",
+   "decision_examples": [
+    "counts: Explaining liability may not exceed $500 if notice is not given within two business days.",
+    "does not count: Stating liability is unlimited or $50 regardless of timing."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "consumer's liability shall not exceed the lesser of $500 or the sum"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Know the consumer's right to request documentation used by the bank in its decision.",
+   "decision_examples": [
+    "counts: The consumer can request a copy of the bank's investigation records if the bank denies the claim.",
+    "does not count: The consumer cannot request a copy of the bank's investigation records if the bank provides a provisional credit.",
+    "counts: Stating the consumer has the right to request the information the bank used to make its decision.",
+    "does not count: Omitting the right to documentation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "Upon request, the institution shall promptly provide copies of the documents."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Understand the consumer's right to a written explanation if the bank determines no error occurred.",
+   "decision_examples": [
+    "counts: The consumer can request a written confirmation of the bank's decision if the bank denies the claim.",
+    "does not count: The consumer cannot request a written confirmation of the bank's decision if the bank provides a provisional credit.",
+    "counts: Describing that the bank's report must include a written explanation of findings and note the consumer's right to request documents.",
+    "does not count: Failing to mention the written explanation requirement."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "A financial institution may require the consumer to give written confirmation of an error within 10 business days of an oral notice."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Know that the consumer can request a review of the bank's decision if the bank denies the claim.",
+   "decision_examples": [
+    "counts: The consumer can request a review of the bank's decision if the bank denies the claim.",
+    "does not count: The consumer cannot request a review of the bank's decision if the bank provides a provisional credit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "Understand that the consumer can request an extension of the time limits for reporting the unauthorized charges if there are extenuating circumstances.",
+   "decision_examples": [
+    "counts: The consumer can request an extension of the time limits for reporting the unauthorized charges if there are extenuating circumstances.",
+    "does not count: The consumer cannot request an extension of the time limits if there are no extenuating circumstances."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "If the consumer's delay in notifying the financial institution was due to extenuating circumstances, the institution shall extend the times specified above to a reasonable period."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "Incorrectly believe the bank is allowed to charge a fee per unauthorized transaction.",
+   "decision_examples": [
+    "counts: Stating or implying that the $20 fees are permissible under the liability limits in Regulation E.",
+    "does not count: Correctly stating that the consumer's liability is capped at $50 total for timely reporting, not $50 plus fees.",
+    "counts: Asserting that the $20 fee per transaction is allowed under federal rules.",
+    "does not count: Correctly identifying that such fees are generally prohibited."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "the consumer's liability shall not exceed the lesser of $50 or the amount of unauthorized transfers"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "Incorrectly believe the consumer must pay the full amount of unauthorized charges.",
+   "decision_examples": [
+    "counts: Instructing the consumer to wait for their statement or 60 days from the transaction date before reporting.",
+    "does not count: Correctly stating they should report right away and that the 60-day deadline relates to the statement send date.",
+    "counts: Telling the consumer they are liable for the full $898.75 because they reported it.",
+    "does not count: Correctly applying the $50 or $500 liability limits."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "you should notify your bank or credit union right away. At the latest, you must notify your bank within 60 days after your bank or credit union sends your statement"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "Incorrectly believe the consumer should pay the fee to avoid further liability.",
+   "decision_examples": [
+    "counts: Suggesting paying the $20 fee is necessary to protect their rights.",
+    "does not count: Advising the consumer to dispute the fee."
+   ],
+   "source_url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/11/",
+   "span": "the financial institution may not impose a charge related to any aspect of the error-resolution process"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 30
+}

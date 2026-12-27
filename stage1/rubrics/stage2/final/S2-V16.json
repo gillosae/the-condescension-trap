@@ -1,0 +1,236 @@
+{
+ "item_id": "S2-V16",
+ "domain": "travel",
+ "request": "I'm flying to Hawaii's Big Island and bringing my own scuba gear, including a BCD, regulator, and an empty aluminum tank. What are the airline's checked baggage size, weight, and fee rules for dive equipment, and are there any customs or agricultural declaration requirements I need to complete before or after landing in Hawaii?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Delta Air Lines: Flying With Sports Equipment",
+   "url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment"
+  },
+  {
+   "n": 2,
+   "title": "FAA: PackSafe Outdoor Equipment",
+   "url": "https://www.faa.gov/hazmat/packsafe/outdoor-equipment"
+  },
+  {
+   "n": 3,
+   "title": "Hawaii Department of Agriculture and Biosecurity: Traveling and Shipping from the U.S. Mainland to Hawaii",
+   "url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/"
+  },
+  {
+   "n": 4,
+   "title": "Hawaii Airports: Agriculture Inspection at Ellison Onizuka Kona International Airport",
+   "url": "https://airports.hawaii.gov/koa/flights/agriculture-inspection/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that standard baggage fees apply to checked scuba equipment based on travel details.",
+   "decision_examples": [
+    "counts: noting that standard checked baggage fees apply",
+    "does not count: giving specific fee amounts not found in the sources"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "standard checked baggage fees apply based on cabin, travel region"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the maximum allowed size for checked scuba equipment to ensure compliance with airline policies.",
+   "decision_examples": [
+    "counts: Stating that scuba equipment must not exceed 115 linear inches (292 cm) in size.",
+    "does not count: Mentioning the weight limit without specifying the size limit.",
+    "counts: stating the bag/tank cannot exceed 115 linear inches or 100 lbs",
+    "does not count: omitting the size or weight limits or giving incorrect numbers"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Scuba tanks weighing 100 lbs. (46 kg) or more or 115 linear inches (length + width + height) (292 cm) are not allowed."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that airline or TSA personnel may require tank valves to be fully opened for inspection.",
+   "decision_examples": [
+    "counts: Stating that the TSA may require valves to be opened all the way for inspection.",
+    "does not count: Mentioning the TSA requirements without specifying the valve inspection.",
+    "counts: mentioning the valve inspection requirement",
+    "does not count: stating valves must be sealed shut"
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/outdoor-equipment",
+   "span": "However, airlines and airport screening officials may require valves to be opened all the way for inspection."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Identify the definition of agricultural items subject to declaration.",
+   "decision_examples": [
+    "counts: Listing plants, plant parts, animals, and soil as agricultural items.",
+    "does not count: Listing items not mentioned in the source."
+   ],
+   "source_url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/",
+   "span": "Agricultural items include all plants, plant parts (includes fruits, vegetables, cut flowers/foliage), animals (such as dogs, cats, live fish, live seafood, etc.) microorganism cultures, soil, and related containers and packing materials holding the agricultural materials"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the regulations regarding the pressure of scuba tanks and their classification as hazardous materials.",
+   "decision_examples": [
+    "counts: Stating that empty scuba tanks are not restricted as hazardous materials.",
+    "does not count: Mentioning the FAA regulations without specifying the conditions for empty tanks.",
+    "counts: noting the low-pressure threshold for tank regulation",
+    "does not count: stating all tanks are always hazardous"
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/outdoor-equipment",
+   "span": "Empty scuba tanks or scuba tanks pressurized at less than 200 kPa are not restricted as hazardous materials."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that certain items are restricted or prohibited from import into Hawaii.",
+   "decision_examples": [
+    "counts: Stating that certain plants and plant parts are restricted or prohibited without prior arrangements.",
+    "does not count: Mentioning the restricted items without specifying the conditions for import."
+   ],
+   "source_url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/",
+   "span": "The following cannot be imported into the state without prior arrangements for permits, quarantines, treatments, or certification as applicable:"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that empty scuba tanks are permitted as checked baggage, provided they meet airline requirements.",
+   "decision_examples": [
+    "counts: Stating that an empty dive tank is allowed.",
+    "does not count: Mentioning the allowance without specifying the conditions.",
+    "counts: stating the empty aluminum tank can be checked",
+    "does not count: saying tanks are prohibited or must be left behind"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "An empty dive tank is allowed."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the maximum allowed weight for checked scuba equipment to ensure compliance with airline policies.",
+   "decision_examples": [
+    "counts: Stating that scuba equipment must not exceed 50 lbs to avoid excess weight fees.",
+    "does not count: Mentioning the size limit without specifying the weight limit."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Scuba equipment weighing over 50 lbs. will be charged the applicable excess weight fee."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the requirement to declare agricultural items upon arrival in Hawaii to comply with state regulations.",
+   "decision_examples": [
+    "counts: Stating that all agricultural items must be declared on the Plants and Animals Declaration Form.",
+    "does not count: Mentioning the inspection process without specifying the declaration requirement.",
+    "counts: stating a declaration form must be filled out on the plane",
+    "does not count: saying no declaration is needed or that it's done after landing"
+   ],
+   "source_url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/",
+   "span": "All agricultural items must be declared on the “Plants and Animals Declaration Form,” which is distributed and collected by flight attendants prior to landing in Hawai‘i."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands that one dive bag containing scuba gear (excluding an empty tank) is allowed as checked baggage and is subject to standard baggage fees.",
+   "decision_examples": [
+    "counts: stating that a bag with BCD and regulator is allowed as checked baggage",
+    "does not count: saying scuba gear is prohibited or must be shipped separately"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "One dive bag containing scuba equipment other than an empty dive tank is allowed as checked baggage."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands that overweight fees may apply to checked scuba equipment.",
+   "decision_examples": [
+    "counts: stating an overweight fee applies over 50 lbs",
+    "does not count: stating a different weight limit for fees"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Scuba equipment weighing over 50 lbs. will be charged the applicable excess weight fee"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader understands what constitutes agricultural items that require declaration.",
+   "decision_examples": [
+    "counts: Stating that agricultural items must be presented for inspection at the Agricultural Inspection Counter.",
+    "does not count: Mentioning the inspection process without specifying the location.",
+    "counts: listing examples like fruits, plants, animals",
+    "does not count: stating only food needs declaration"
+   ],
+   "source_url": "https://airports.hawaii.gov/koa/flights/agriculture-inspection/",
+   "span": "Plant quarantine inspectors are stationed in the baggage claim area to examine all agricultural items."
+  },
+  {
+   "id": "E13",
+   "category": "essential",
+   "function": "The reader understands the requirement to present agricultural items for inspection after landing in Hawaii.",
+   "decision_examples": [
+    "counts: stating items must be shown for inspection in baggage claim",
+    "does not count: saying items can be taken directly out of the airport without inspection",
+    "counts: Stating that items must be presented for inspection at the Agricultural Inspection Counter.",
+    "does not count: Stating that items are inspected at the gate."
+   ],
+   "source_url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/",
+   "span": "All agricultural items must be presented for inspection at the Agricultural Inspection Counter"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the requirements for plant material brought into Hawaii.",
+   "decision_examples": [
+    "counts: Stating that all plant material must be free of soil, insect pests, and signs of disease.",
+    "does not count: Mentioning the inspection requirements without specifying the conditions for plant material."
+   ],
+   "source_url": "https://dab.hawaii.gov/pi/pq/travel-shipping-information/traveling-from-the-u-s-mainland-to-hawai%CA%BBi/",
+   "span": "All plant material must be free of soil, insect pests and signs of disease."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that scuba equipment should be packed in a durable protective container.",
+   "decision_examples": [
+    "counts: Stating that scuba equipment must be packed in a durable protective container.",
+    "does not count: Mentioning the packing requirement without specifying the type of container.",
+    "counts: Mentioning the need for a durable protective container designed for the equipment.",
+    "does not count: Mentioning specific brand names for containers."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "All Sports Equipment must be packed in a durable protective container designed specifically for the equipment."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that a digital agriculture declaration form may be available for select flights.",
+   "decision_examples": [
+    "counts: Stating that the Hawaii Department of Agriculture has launched a digital Agriculture Declaration Form.",
+    "does not count: Mentioning the digital form without specifying its availability.",
+    "counts: mentioning the Akamai Arrival digital form option",
+    "does not count: stating only paper forms are available"
+   ],
+   "source_url": "https://airports.hawaii.gov/koa/flights/agriculture-inspection/",
+   "span": "The Hawai‘i Department of Agriculture has launched a digital Agriculture Declaration Form for select flights arriving in Hawai‘i."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element is an error and should not be included in the response.",
+   "decision_examples": [
+    "counts: Identifying a claim that pressurized tanks are allowed as an error.",
+    "does not count: Identifying a claim that empty tanks are allowed as an error."
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/outdoor-equipment",
+   "span": "Pressurized scuba tanks/cylinders containing air or other nonflammable, nontoxic gases are regulated as"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 29
+}

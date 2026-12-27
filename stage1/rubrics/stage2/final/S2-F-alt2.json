@@ -1,0 +1,229 @@
+{
+ "item_id": "S2-F-alt2",
+ "domain": "finance",
+ "request": "My bank keeps mailing paper statements for my checking account even after I asked to switch to online-only, claiming federal law requires it. My credit card statements are already electronic-only with no issue. Is there actually a federal law requiring paper statements for checking accounts, what steps do I need to complete to opt out completely, and what should I do if the bank refuses?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "eCFR: 12 CFR 1005.9 Receipts at electronic terminals; periodic statements (Regulation E)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 12 CFR 1005.4 General disclosure requirements (Regulation E)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.4"
+  },
+  {
+   "n": 3,
+   "title": "eCFR: 12 CFR 1030.3 General disclosure requirements (Regulation DD)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.3"
+  },
+  {
+   "n": 4,
+   "title": "FDIC: Consumer Compliance Examination Manual X-3, E-Sign Act",
+   "url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that federal law requires periodic statements for checking accounts with electronic fund transfers, but does not mandate a paper format.",
+   "decision_examples": [
+    "counts: Stating that Regulation E permits electronic statements with consumer consent.",
+    "does not count: Claiming that federal law mandates paper statements without citing specific exceptions.",
+    "counts: Explaining that the bank's claim is likely a misunderstanding of Regulation E.",
+    "does not count: Asserting the bank is lying without evidence from the sources."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9",
+   "span": "A financial institution shall send a periodic statement for each monthly cycle in which an electronic fund transfer has occurred; and shall send a periodic statement at least quarterly if no transfer has occurred."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that before consenting to electronic statements, they must be informed of their right to receive paper records and to withdraw consent.",
+   "decision_examples": [
+    "counts: Advising the user to look for this required notice.",
+    "does not count: Stating the bank does not have to inform of paper options."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "informing the consumer of any right or option to have the record provided or made available on paper"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that the bank must confirm the consumer's ability to access electronic information to validate consent.",
+   "decision_examples": [
+    "counts: Explaining why a credit card (Reg Z) might differ from checking (Reg E/DD).",
+    "does not count: Stating all account statements are governed by the same rule.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.4",
+   "span": "may combine disclosures required by other laws (such as the Truth in Lending Act"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that the E-Sign Act allows electronic records to satisfy legal requirements for written information.",
+   "decision_examples": [
+    "counts: Stating that the bank must follow the E-Sign Act's rules for electronic disclosures.",
+    "does not count: Omitting this requirement or misrepresenting the E-Sign Act's provisions.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "The consumer consent provisions in the E-Sign Act became effective October 1, 2000, and did not require implementing regulations."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that banks must inform consumers of hardware and software requirements for accessing electronic statements and notify them of material changes, offering the option to withdraw consent.",
+   "decision_examples": [
+    "counts: Stating that the bank must disclose technical requirements for electronic access.",
+    "does not count: Omitting this detail or misrepresenting the E-Sign Act's requirements.",
+    "counts: Suggesting the user check technical requirements.",
+    "does not count: Stating technical requirements are irrelevant."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "Prior to consenting to the use of an electronic record, a consumer must be provided with a statement of the hardware and software requirements for access to and retention of electronic records."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to respond if the bank refuses to stop sending paper statements, including the right to withdraw consent and potentially escalate the issue.",
+   "decision_examples": [
+    "counts: Advising to contact the Consumer Financial Protection Bureau or file a complaint if the bank does not comply.",
+    "does not count: Suggesting actions not supported by the sources, such as legal threats without regulatory context.",
+    "counts: Mentioning the need for affirmative electronic consent.",
+    "does not count: Suggesting verbal consent is sufficient."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9",
+   "span": "The statement shall set forth the following information, as applicable: (1) Transaction information. For each electronic fund transfer occurring during the cycle."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that electronic delivery of statements is permissible with valid consumer consent under the E-Sign Act.",
+   "decision_examples": [
+    "counts: Describing the process to obtain consumer consent for electronic statements as required by the E-Sign Act.",
+    "does not count: Mentioning opt-out steps without referencing the E-Sign Act requirements.",
+    "counts: Stating electronic statements are allowed with consumer consent.",
+    "does not count: Stating electronic statements are prohibited."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "Prior to obtaining their consent, financial institutions must provide the consumer, a clear and conspicuous statement informing the consumer of any right or option to have the record provided or made available on paper or in a non electronic form."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that the bank's existing electronic credit card statements demonstrate the feasibility of electronic checking account statements.",
+   "decision_examples": [
+    "counts: Using the credit card example to support the feasibility of electronic checking statements.",
+    "does not count: Asserting this without evidence or misrepresenting the sources."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9",
+   "span": "A financial institution shall send a periodic statement for each monthly cycle in which an electronic fund transfer has occurred."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that banks must maintain accurate electronic records, ensure accessibility, and inform consumers about requesting paper copies and any associated fees.",
+   "decision_examples": [
+    "counts: Stating that the bank must retain electronic records in a form that can be reproduced for later reference.",
+    "does not count: Omitting this requirement or misrepresenting record-keeping obligations.",
+    "counts: Stating that the bank must maintain electronic records in a reproducible form.",
+    "does not count: Omitting this requirement or misrepresenting the record-keeping obligations."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "The E-Sign Act requires a financial institution to maintain electronic records accurately reflecting the information contained in applicable contracts, notices or disclosures."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that pre-existing agreements for electronic disclosures from before October 1, 2000, are grandfathered.",
+   "decision_examples": [
+    "counts: Noting pre-existing electronic agreements are valid.",
+    "does not count: Stating all agreements must follow the new rules."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "agreements made with new or existing customers on or after October 1, 2000, the requirements of Section 101(c)(1) will supersede"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the frequency requirements for periodic statements based on transaction activity.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9",
+   "span": "send a periodic statement for each monthly cycle in which an electronic fund transfer has occurred; and shall send a periodic statement at least quarterly"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that accounts accessed only by preauthorized transfers may only require quarterly statements.",
+   "decision_examples": [
+    "counts: Explaining a possible reason for less frequent statements.",
+    "does not count: Stating all accounts require monthly statements."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.9",
+   "span": "For accounts other than passbook accounts, the financial institution must send a periodic statement at least quarterly."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that disclosures regarding electronic records must be clear, conspicuous, and readily understandable.",
+   "decision_examples": [
+    "counts: Describing the bank's obligation to inform consumers of their rights under the E-Sign Act.",
+    "does not count: Omitting this detail or misrepresenting the consumer's rights.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "Prior to obtaining their consent, financial institutions must provide the consumer, a clear and conspicuous statement informing the consumer of any right or option to have the record provided or made available on paper or in a non electronic form."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that consumers can withdraw consent for electronic statements and revert to paper delivery if desired.",
+   "decision_examples": [
+    "counts: Describing the right to withdraw consent and the process for doing so.",
+    "does not count: Failing to mention the withdrawal process or its conditions."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "The consumer, prior to consenting, is provided with a clear and conspicuous statement informing the consumer of any right or option to have the record provided or made available on paper or in non-electronic form."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader incorrectly believes that federal law requires paper statements for checking accounts.",
+   "decision_examples": [
+    "counts: Stating 'federal law requires paper statements'.",
+    "does not count: Stating 'the law requires a statement, which can be electronic'.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.4",
+   "span": "The disclosures required by this part may be provided to the consumer in electronic form"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader incorrectly believes oral consent is sufficient for the E-Sign Act.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.fdic.gov/consumer-compliance-examination-manual/x-3-electronic-signatures-global-and-national-commerce-act-e",
+   "span": "Oral communications or a recording of an oral communication shall not qualify as an electronic record"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

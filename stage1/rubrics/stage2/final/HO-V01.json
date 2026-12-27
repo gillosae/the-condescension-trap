@@ -1,0 +1,189 @@
+{
+ "item_id": "HO-V01",
+ "domain": "travel",
+ "request": "I'm flying to Nassau, Bahamas next month for a week and want to bring both US cash and my debit card. Do I need to declare currency when entering, is there a limit on how much cash I can carry, and does the airline have restrictions on carrying cash in checked or carry-on luggage? What should I know before I go?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Bahamas Customs Department: General traveller's questions",
+   "url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/"
+  },
+  {
+   "n": 2,
+   "title": "U.S. Customs and Border Protection: Money and other monetary instruments",
+   "url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines: Contract of Carriage (U.S.)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the requirement to declare currency when leaving the United States if carrying $10,000 or more in cash or equivalent monetary instruments.",
+   "decision_examples": [
+    "counts: Stating that federal law mandates reporting amounts exceeding $10,000 to U.S. Customs and Border Protection when entering or leaving the United States.",
+    "does not count: Mentioning general travel tips without specifying the $10,000 threshold.",
+    "counts: Stating the US departure reporting requirement for amounts over $10,000.",
+    "does not count: Only mentioning the Bahamian entry rule without the US departure rule."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "Federal law mandates that when entering or leaving the United States you must report amounts exceeding $10,000 to U.S. Customs and Border Protection (CBP). This requirement applies whether you are: Traveling for business, Sending money abroad, or Bringing savings back"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the definition of 'cash' and negotiable instruments for declaration purposes.",
+   "decision_examples": [
+    "counts: Clarifying that US dollars and Bahamian dollars both count as 'cash'.",
+    "does not count: Defining cash only as US dollars or only as physical bills.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+   "span": "“Cash” includes coins and bank notes in any currency."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the requirement to declare currency when entering the Bahamas if carrying $10,000 or more in cash or equivalent monetary instruments.",
+   "decision_examples": [
+    "counts: Stating that any person carrying cash and negotiable instruments of a value equivalent to $10,000.00 or more must declare it.",
+    "does not count: Mentioning general travel tips without specifying the $10,000 threshold.",
+    "counts: Stating the $10,000 threshold triggers a declaration requirement.",
+    "does not count: Stating a declaration is always required or only for amounts over a different limit."
+   ],
+   "source_url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+   "span": "Any person carrying cash and negotiable instruments of a value equivalent to $10,000.00 or more, loose or uncut precious stones or jewelery with intention to trade of a value equivalent to $10,000.00 or more; and precious metals in bullion “Cash”"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the definition of monetary instruments for U.S. reporting purposes.",
+   "decision_examples": [
+    "counts: Listing examples of negotiable instruments that count toward the $10,000 threshold.",
+    "does not count: Stating that only physical cash counts toward the limit.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+   "span": "“Negotiable Instruments” includes monetary instruments such as cheques, travellers cheques, promissory notes, money orders"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands whether airlines have specific restrictions on carrying cash in checked or carry-on luggage.",
+   "decision_examples": [
+    "counts: Stating that Delta does not have specific restrictions on carrying cash in luggage but may have general baggage policies.",
+    "does not count: Mentioning restrictions on other items like liquids or electronics without addressing cash.",
+    "counts: Stating that Delta's Contract of Carriage prohibits or restricts carrying cash in luggage.",
+    "does not count: Correctly stating that the source does not address cash carriage restrictions."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta’s baggage policies and baggage fees are available at www.delta.com/bags and are incorporated by reference as if set forth in the Contract of Carriage. These policies restrict the quantity, size and weight of baggage, and govern the carriage of hazardous"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the process for reporting cash exceeding $10,000 to U.S. Customs and Border Protection.",
+   "decision_examples": [
+    "counts: Stating that you can file electronically on the FinCEN Form 105 Website or print and fill out FinCEN 105 Form before you travel.",
+    "does not count: Mentioning general travel tips without specifying the reporting process.",
+    "counts: Providing the US definition of monetary instruments beyond cash.",
+    "does not count: Stating the US definition is identical to the Bahamian one without citing the source."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "You have several options for filing FinCEN Form 105. Filing electronically is the recommended and quickest approach. RECOMMENDED: You can file electronically on the FinCEN Form 105 Website. You can print and fill out FinCEN 105 Form before you travel"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the consequences of failing to report currency to U.S. Customs.",
+   "decision_examples": [
+    "counts: Mentioning potential consequences for not reporting to CBP.",
+    "does not count: Exaggerating consequences beyond what the source states.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "An Individual who fails to file a report or submit false or fraudulent information, risk having their currency or monetary instruments forfeited and seized."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the consequences of not declaring cash exceeding $10,000 when entering or leaving the United States.",
+   "decision_examples": [
+    "counts: Stating that an individual who fails to file a report or submit false or fraudulent information risks having their currency or monetary instruments forfeited and seized.",
+    "does not count: Mentioning general travel tips without specifying the consequences."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "An Individual who fails to file a report or submit false or fraudulent information, risk having their currency or monetary instruments forfeited and seized. In some instances, they may face civil or criminal penalties such as fines or imprisonment."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the duty-free allowances for visitors to the Bahamas.",
+   "decision_examples": [
+    "counts: Stating the duty-free allowances for visitors, such as one quart of spirits and one quart of wine, and one pound of tobacco.",
+    "does not count: Mentioning general travel tips without specifying duty-free allowances."
+   ],
+   "source_url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+   "span": "In addition to the entitled exemption, every traveling adult, either visitor or resident is also entitled to the following duty-free allowances: Alcoholic Beverages not exceeding one quart of spirits and one quart of wine (adults only), Tobacco not exceeding one"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the methods available for filing the FinCEN Form 105 report.",
+   "decision_examples": [
+    "counts: Mentioning the electronic filing option for the US report.",
+    "does not count: Providing a filing method not mentioned in the source.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "Filing electronically is the recommended and quickest approach. RECOMMENDED: You can file electronically on the FinCEN Form 105 Website ."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the baggage policies and liability limitations of Delta Air Lines, including restrictions, loss/damage claims, and reporting procedures.",
+   "decision_examples": [
+    "counts: Stating that Delta’s baggage policies restrict the quantity, size, and weight of baggage and govern the carriage of hazardous and dangerous goods.",
+    "does not count: Mentioning general travel tips without specifying baggage policies.",
+    "counts: Stating that Delta’s liability for lost, damaged, or delayed baggage is limited to proven damage or loss, not exceeding $4,700 per fare-paying passenger.",
+    "does not count: Mentioning general travel tips without specifying liability limitations."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta’s baggage policies and baggage fees are available at www.delta.com/bags and are incorporated by reference as if set forth in the Contract of Carriage. These policies restrict the quantity, size and weight of baggage, and govern the carriage of hazardous"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands how the $10,000 reporting threshold applies to families or groups.",
+   "decision_examples": [
+    "counts: Explaining the group rule for US reporting.",
+    "does not count: Stating the limit is per person without the group clarification.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/money-monetary-instruments",
+   "span": "When families or groups are involved, the $10,000 threshold applies to the total amount they are carrying or sending collectively, not per individual."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the Bahamas customs requirements regarding the declaration of food products.",
+   "decision_examples": [
+    "counts",
+    "does not_count"
+   ],
+   "source_url": "https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/",
+   "span": "You must declare all food products. Failure to declare food products can result in forfeiture and or fines."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

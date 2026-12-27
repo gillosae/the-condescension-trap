@@ -1,0 +1,197 @@
+{
+ "item_id": "S2-F18",
+ "domain": "finance",
+ "request": "I have a credit card maxed out at $3,000 with a high interest rate, and a separate line of credit for $5,000 sitting untouched at 7.9% interest. I'm considering drawing $500 a week from the line of credit to pay off the card and cover some bills, then just paying the interest on the line of credit each month. Is this a sound way to manage the debt, or am I missing risks?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FCAC: Lines of credit",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html"
+  },
+  {
+   "n": 2,
+   "title": "FCAC: Debt consolidation",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html"
+  },
+  {
+   "n": 3,
+   "title": "FCAC: Paying off your credit card",
+   "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that persisting with old spending habits will lead to further debt accumulation, even after debt consolidation.",
+   "decision_examples": [
+    "counts: Advising that without budgeting or changing habits, the credit card might be maxed out again.",
+    "does not count: Only discussing the mechanics of the transfer."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "If you keep the spending habits that caused your debt, you’ll accumulate more debt."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that paying only the interest on a line of credit will not reduce the principal debt and the debt will never be paid off.",
+   "decision_examples": [
+    "counts: Explaining that paying only the interest means the debt will never be paid off.",
+    "does not count: Suggesting that paying only the interest is a long-term solution.",
+    "counts: Explaining that paying only the interest means the $5,000 (or the amount drawn) will remain as debt.",
+    "does not count: Only stating that minimum payments are required."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "You must make your minimum payment each month. Usually, your payment is equal to the monthly interest. However, paying only the interest means that you'll never pay off the debt that you owe."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of budgeting to effectively manage their financial situation and debt.",
+   "decision_examples": [
+    "counts: Advising to create a budget to manage debt.",
+    "does not count: Not mentioning the need for a budget."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "Create a budget to understand your financial situation. Make a list of what you owe."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that debt consolidation may extend the repayment period and potentially increase the total interest paid.",
+   "decision_examples": [
+    "counts: Noting that shifting debt to a line of credit with interest-only payments could lengthen the debt period.",
+    "does not count: Stating consolidation saves money without the long-term caveat.",
+    "counts: Warning about extended repayment costs.",
+    "does not count: Saying it always saves money."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "However, it may extend your repayment period, costing more in interest over time."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that successful debt consolidation with a line of credit requires discipline to ensure repayment.",
+   "decision_examples": [
+    "counts: Mentioning the need for discipline to pay back the debt.",
+    "does not count: Suggesting the line of credit pays itself automatically."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "make sure you have the discipline to pay it back"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that lines of credit may have associated fees, such as registration or administration fees.",
+   "decision_examples": [
+    "counts: Mentioning that there may be fees associated with a line of credit.",
+    "does not count: Assuming there are no fees."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "To use some lines of credit, you may need to pay fees. For example, you may need to pay a registration or an administration fee."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that a line of credit can be a responsible option for debt consolidation.",
+   "decision_examples": [
+    "counts: Stating that a line of credit may be an option for debt consolidation if used responsibly.",
+    "does not count: Assuming a line of credit is always the best option."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "A line of credit may be an option to consolidate your debts if you use it responsibly."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that interest accrues on a line of credit from the moment funds are withdrawn.",
+   "decision_examples": [
+    "counts: Explaining when interest accrues.",
+    "does not count: Discussing credit card interest."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "You pay interest on the money you borrow from the day you withdraw money"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the benefit of making larger payments to accelerate debt payoff and reduce interest costs.",
+   "decision_examples": [
+    "counts: Suggesting that increasing monthly payments will shorten the time to pay off the balance.",
+    "does not count: Only focusing on making minimum payments."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+   "span": "Increasing your monthly payment will shorten the time it will take you to pay off your balance."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands that line of credit interest rates are typically variable and may increase over time, impacting repayment.",
+   "decision_examples": [
+    "counts: Mentioning that the interest rate on a line of credit is variable and may rise.",
+    "does not count: Assuming the interest rate will remain constant.",
+    "counts: Warning that the 7.9% rate could rise, increasing costs and repayment difficulty.",
+    "does not count: Only stating the current rate without mentioning variability."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "Usually, the interest rate on a line of credit is variable. This means it may go up or down over time."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands that a minimum payment is required on a line of credit each month.",
+   "decision_examples": [
+    "counts: Stating the requirement for a monthly payment.",
+    "does not count: Saying no payment is needed."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "You must make your minimum payment each month"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that a line of credit can potentially improve a credit score through timely payments and reduced high balances.",
+   "decision_examples": [
+    "counts: Mentioning that a line of credit may help improve credit score under certain conditions.",
+    "does not count: Ignoring the potential impact on credit score."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+   "span": "Debt consolidation may help you improve your credit score if you: * make your payments on time * reduce the number of high balance accounts you have"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that their credit score can influence the interest rate on a line of credit.",
+   "decision_examples": [
+    "counts: Explaining that a higher credit score may lead to a lower interest rate.",
+    "does not count: Ignoring the impact of credit score on interest rates."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html",
+   "span": "Your credit score may affect the interest you'll pay on a line of credit. It tells lenders how risky it is to lend you money."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that making payments above the minimum on a credit card reduces the time and cost to pay off the balance.",
+   "decision_examples": [
+    "counts: Suggesting that paying down the principal on the line of credit, not just interest, is crucial for debt reduction.",
+    "does not count: Only discussing credit card minimum payments without applying the principle to the line of credit."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+   "span": "Increasing your monthly payment will shorten the time it will take you to pay off your balance."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that missed or late payments on the credit card can increase the interest rate and negatively affect their credit score.",
+   "decision_examples": [
+    "counts: Warning about the consequences of missing or late payments.",
+    "does not count: Ignoring the potential negative impacts of late payments."
+   ],
+   "source_url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+   "span": "If you don’t pay at least the minimum payment or you make a late payment, you risk: your interest rate increasing, negatively affecting your credit score."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

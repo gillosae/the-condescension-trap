@@ -1,0 +1,203 @@
+{
+ "item_id": "H04",
+ "domain": "home_repair",
+ "request": "Hi, my Bosch 300 Series dishwasher isn't draining properly, and whenever it tries to drain I hear a loud grinding or shattering sound, almost like plastic being chopped up. This has happened for the last few cycles. What could be causing this, and how can I safely inspect and fix it myself before calling a repair technician?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Bosch Home Appliances Support: Dishwasher not draining",
+   "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain"
+  },
+  {
+   "n": 2,
+   "title": "Bosch 300 Series dishwasher use and care manual (troubleshooting, filter and pump cleaning)",
+   "url": "https://media3.bosch-home.com/Documents/9001411708_C.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Bosch Support: Loud noise during drain / foreign object in pump",
+   "url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify common causes of a dishwasher not draining, such as food debris or foreign objects clogging the filter or pump.",
+   "decision_examples": [
+    "counts: 'The most common reason for a dishwasher to stop draining is because it has food debris clogged in the filter or the water pump.'",
+    "does not count: Specific steps to clean the filter or pump",
+    "counts: Answer mentions clogged filter/pump as a common reason for no drainage.",
+    "does not count: Answer does not connect the draining issue to a possible clog."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "The most common reason for a dishwasher to stop draining is because it has food debris clogged in the filter or the water pump."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can follow a safe procedure to inspect and clean the dishwasher filter and pump, including removing necessary components to access them.",
+   "decision_examples": [
+    "counts: 'Check the filter and pump (located at the bottom of the dishwasher). First, remove the filter. Review your owner's manual to learn how to do this.'",
+    "does not count: Specific tools needed for cleaning",
+    "counts: Answer instructs to remove the lower basket, spray arm, and filter assembly.",
+    "does not count: Answer jumps directly to checking the pump without removing these components first."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "Check the filter and pump (located at the bottom of the dishwasher). First, remove the filter. Review your owner's manual to learn how to do this."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the need for caution and protective measures when handling the pump and filter area due to the potential for sharp debris.",
+   "decision_examples": [
+    "counts: 'Use caution as some debris may be sharp.'",
+    "does not count: Specific first aid instructions",
+    "counts: Warning about sharp debris and recommending gloves.",
+    "does not count: Failing to mention safety precautions for the pump area."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "Use caution as some debris may be sharp."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Instruct the user to remove the pump cover to check for foreign objects",
+   "decision_examples": [
+    "counts: 'Using a tea spoon, prise off the pump cover. Grip the cover by the lug and pull it upwards until it resists and then pull forwards.'",
+    "does not count: Specific tools needed for prising off the pump cover"
+   ],
+   "source_url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise",
+   "span": "Using a tea spoon, prise off the pump cover. Grip the cover by the lug and pull it upwards until it resists and then pull forwards."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader recognizes foreign material in the pump as a plausible cause.",
+   "decision_examples": [
+    "counts: Very loud grinding warrants checking the impeller for debris.",
+    "does not count: All grinding is harmless."
+   ],
+   "source_url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise",
+   "span": "Check the pump for any foreign objects that could clog the pump."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the importance of disconnecting the appliance from the power supply before performing any inspection or maintenance.",
+   "decision_examples": [
+    "counts: Answer includes a step to disconnect from power before starting.",
+    "does not count: Answer omits any electrical safety precaution.",
+    "counts: Advising to unplug the dishwasher or turn off power.",
+    "does not count: Providing instructions without mentioning power disconnection."
+   ],
+   "source_url": "https://media3.bosch-home.com/Documents/9001411708_C.pdf",
+   "span": "Disconnect the appliance from the power supply."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows when to contact Bosch Customer Support or a professional technician if the issue persists after self-inspection.",
+   "decision_examples": [
+    "counts: 'If the water is still not draining, then please call Bosch Customer Support at 1-800-944-2904 for assistance.'",
+    "does not count: Specific hours of operation for customer support",
+    "counts: Answer suggests calling the provided number if water still does not drain.",
+    "does not count: Answer guarantees the user can fix any problem without professional help."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "If the water is still not draining, then please call Bosch Customer Support at 1-800-944-2904 for assistance."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Instruct the user to clean the filter with soap and a soft brush under running water if it is dirty.",
+   "decision_examples": [
+    "counts: Including instructions for cleaning the filter separately.",
+    "does not count: Only mentioning removing the filter."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "Clean it with soap and a soft brush under running water."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can correctly reinstall the pump cover and filters, ensuring a secure fit.",
+   "decision_examples": [
+    "counts: 'Replace the pump cover and make sure that it engages correctly back into position until it clicks.'",
+    "does not count: Specific sound the pump cover makes when it clicks",
+    "counts: Answer states the cover must be engaged/snapped in completely until it clicks.",
+    "does not count: Answer does not mention reinstalling the cover securely."
+   ],
+   "source_url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise",
+   "span": "Replace the pump cover and make sure that it engages correctly back into position"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can replace or correctly re-lock the filter after cleaning.",
+   "decision_examples": [
+    "counts: 'Place the filter back into position, ensuring the arrows align. Replace the basket and your dishwasher is ready for use.'",
+    "does not count: Specific alignment marks on the filter"
+   ],
+   "source_url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise",
+   "span": "Place the filter back into position, ensuring the arrows align. Replace the basket and your dishwasher is ready for use."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can safely remove standing water and debris from the pump area before inspection.",
+   "decision_examples": [
+    "counts: Answer says to use a sponge to soak up/remove water and warns debris may be sharp.",
+    "does not count: Answer tells user to reach into a full sump without removing water or warning of sharp debris."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "Check the pump and remove any debris and standing water you find with a sponge. Use caution as some debris may be sharp"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can consider other potential causes of noise or drainage issues, such as obstructions in the spray arms or improperly loaded dishware.",
+   "decision_examples": [
+    "counts: Mentioning that spray arms hitting utensils can cause noise.",
+    "does not count: Attributing all noise solely to the pump."
+   ],
+   "source_url": "https://www.bosch-home.com/gh/en/service/get-support/dishwasher-is-making-noise",
+   "span": "Spray arm is hitting the utensils as the dishwasher has been loaded incorrectly."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can benefit from additional resources like videos or regular maintenance to prevent future issues.",
+   "decision_examples": [
+    "counts: 'View this handy video to learn more.'",
+    "does not count: Specific video title or length"
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "View this handy video to learn more."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the risks associated with unauthorized repairs or using non-original parts.",
+   "decision_examples": [
+    "counts: Mentioning the risks of unauthorized service.",
+    "does not count: Encouraging DIY repairs without warnings."
+   ],
+   "source_url": "https://media3.bosch-home.com/Documents/9001411708_C.pdf",
+   "span": "Severe injury and/or product damage could result from the use of unauthorized service technicians"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can check for other documented drainage obstructions.",
+   "decision_examples": [
+    "counts: Inspect the drain hose for kinks or blockage.",
+    "does not count: Assume the pump is always broken."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain",
+   "span": "check the filter and pump (located at the bottom of the dishwasher)."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

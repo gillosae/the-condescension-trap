@@ -1,0 +1,196 @@
+{
+ "item_id": "HO-X06",
+ "domain": "home_repair",
+ "request": "I have several cast iron pans, pots, and griddles that I use for camping trips a few times a year. Between trips they keep developing rust spots, and I end up stripping and re-seasoning them every time before I can cook with them again. What's the best way to clean, dry, and season cast iron cookware after each trip so it stays rust-free and ready for next season?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Lodge Cast Iron: How to Clean",
+   "url": "https://www.lodgecastiron.com/pages/how-to-clean"
+  },
+  {
+   "n": 2,
+   "title": "Lodge Cast Iron: How to Season",
+   "url": "https://www.lodgecastiron.com/pages/how-to-season"
+  },
+  {
+   "n": 3,
+   "title": "Lodge Cast Iron: How to Fix Common Cast Iron Concerns",
+   "url": "https://www.lodgecastiron.com/pages/cleaning-and-care-cast-iron-troubleshooting"
+  },
+  {
+   "n": 4,
+   "title": "Lodge Cast Iron: Cleaning & Care of your Camp Dutch Oven",
+   "url": "https://www.lodgecastiron.com/pages/cleaning-care-camp-dutch-oven"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands how to apply a thin layer of oil to the cast iron cookware surface to protect it.",
+   "decision_examples": [
+    "counts: Applying a thin layer of oil with a paper towel to the entire surface.",
+    "does not count: Using too much oil that drips or runs when the cookware is tilted.",
+    "counts: Instructing to add a thin layer of oil after drying.",
+    "does not count: Omitting the oiling step or suggesting to use a thick, dripping layer."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "Step 3 Oil Add a thin layer of oil, using a paper towel to distribute it over the entire surface."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to wash cast iron cookware with warm, soapy water and a scrubbing tool after each use.",
+   "decision_examples": [
+    "counts: Using warm, soapy water and a stiff-bristled brush to clean the cookware.",
+    "does not count: Using a dishwasher or soaking the cookware in water.",
+    "counts: Telling the user to soak the pan.",
+    "does not count: Warning against soaking."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "Clean your Lodge Cast Iron Cookware in three simple steps. Step 1 Wash Start with warm, soapy water and scrub with a stiff-bristled brush or scrubbing pad."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands how to completely dry cast iron cookware with a towel after washing.",
+   "decision_examples": [
+    "counts: Drying the cookware thoroughly with a paper towel or lint-free cloth.",
+    "does not count: Leaving the cookware to air dry or allowing it to sit in a damp environment.",
+    "counts: Recommending the dishwasher for cleaning.",
+    "does not count: Stating to wash by hand."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "Step 2 Dry Dry completely with a paper towel or lint-free cloth."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to remove rust from cast iron cookware using a rust eraser or steel wool.",
+   "decision_examples": [
+    "counts: Using a Rust Eraser or steel wool to scrub off rust.",
+    "does not count: Ignoring rust and not addressing it."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "If you have a Rust Eraser, start with a cool, dry skillet and scour off the rust. Then wash and dry your cookware."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands how to store cast iron cookware with the lid slightly ajar to prevent moisture buildup.",
+   "decision_examples": [
+    "counts: Storing the cookware with the lid open to allow air circulation.",
+    "does not count: Storing the cookware with the lid completely closed.",
+    "counts: Advising to store with the lid slightly open.",
+    "does not count: Not mentioning storage technique."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/cleaning-care-camp-dutch-oven",
+   "span": "Store with the lid ajar to keep moisture from collecting inside."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands why soaking or using a dishwasher on cast iron cookware causes rust and removes seasoning.",
+   "decision_examples": [
+    "counts: Stating that soaking cast iron in water is a recipe for rust.",
+    "does not count: Stating that soaking is acceptable if done briefly.",
+    "counts: Warning that a dishwasher will remove the seasoning and likely cause rust.",
+    "does not count: Suggesting that a dishwasher is safe for cast iron."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "Soaking cast iron in water is a recipe for rust."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that variations in seasoning color are normal.",
+   "decision_examples": [
+    "counts: Stating that variations in seasoning coverage are totally normal.",
+    "does not count: Claiming that uneven color indicates a defect."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/cleaning-and-care-cast-iron-troubleshooting",
+   "span": "Cast iron can have variations in seasoning coverage, which can make certain areas look darker than others. This is totally normal"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that using too much oil can make the cookware sticky.",
+   "decision_examples": [
+    "counts: Warning that excess oil causes stickiness.",
+    "does not count: Not cautioning about the amount of oil.",
+    "counts: Warning that using too much oil can cause your cookware to become sticky.",
+    "does not count: Suggesting that a thick layer of oil is better."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/cleaning-and-care-cast-iron-troubleshooting",
+   "span": "Using too much oil at this step can cause your cookware to become sticky."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that cooking with oil contributes to building seasoning layers.",
+   "decision_examples": [
+    "counts: Explaining that each time you cook with oil or fat, you're adding another layer of seasoning.",
+    "does not count: Claiming that seasoning only comes from oven baking."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-season",
+   "span": "Each time you cook with oil or fat, you're adding another layer of seasoning to the pan."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that air drying cast iron cookware can cause rust.",
+   "decision_examples": [
+    "counts: Explaining that air drying leads to rust.",
+    "does not count: Not mentioning the rust risk of air drying.",
+    "counts: Noting that if cast iron is allowed to air dry, it might rust.",
+    "does not count: Suggesting air drying as a safe method."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "allowed to air dry, or left in moisture-prone environments, it might rust."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that dark residue on a towel during drying is normal.",
+   "decision_examples": [
+    "counts: Confirming that dark residue on a towel is perfectly normal and safe.",
+    "does not count: Suggesting that residue indicates the pan is dirty."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-season",
+   "span": "Yes, this is perfectly normal and safe. Occasionally, when your seasoning works a little too hard with acidic foods or really high heat, dark"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that using a nylon brush or scraper helps remove stuck-on food.",
+   "decision_examples": [
+    "counts: Suggesting a nylon scrubbing brush or a pan scraper for stuck-on food.",
+    "does not count: Suggesting soaking to remove stuck-on food."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-clean",
+   "span": "For stuck-on food, use a nylon scrubbing brush or a pan scraper and rinse under warm water."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows how to reseason cast iron cookware in the oven if the seasoning is damaged.",
+   "decision_examples": [
+    "counts: Preheating the oven to 450-500°F and baking the cookware upside down for one hour.",
+    "does not count: Skipping the reseasoning step when it is necessary."
+   ],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-season",
+   "span": "Preheat your oven to 450–500°F. Place aluminum foil on the bottom rack of the oven to catch any excess oil. Put your cookware upside down on the center rack. This helps prevent oil from pooling on the cooking surface. Bake"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can choose vegetable oil, melted shortening, or canola oil for seasoning cast iron.",
+   "decision_examples": [],
+   "source_url": "https://www.lodgecastiron.com/pages/how-to-season",
+   "span": "In the Lodge Test Kitchen, we like vegetable oil, melted shortening, or canola oil, like our Seasoning Spray."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

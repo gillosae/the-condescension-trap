@@ -1,0 +1,282 @@
+{
+ "item_id": "S2-F02",
+ "domain": "finance",
+ "request": "I'm a U.S. tax resident with several bank accounts and an index fund investment held in Spain, together worth just over 100,000 USD. I need to figure out which tax forms I must file this year to report these foreign accounts and investments correctly. What forms are required, and what are the general reporting thresholds I should know about?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Comparison of Form 8938 and FBAR requirements",
+   "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Instructions for Form 8938",
+   "url": "https://www.irs.gov/instructions/i8938"
+  },
+  {
+   "n": 3,
+   "title": "FinCEN: Report Foreign Bank and Financial Accounts",
+   "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts"
+  },
+  {
+   "n": 4,
+   "title": "IRS: Instructions for Form 8621",
+   "url": "https://www.irs.gov/instructions/i8621"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows that a U.S. tax resident is a specified individual who may be required to file Form 8938 if the threshold is met.",
+   "decision_examples": [
+    "counts: Answer identifies a U.S. tax resident as a specified individual subject to Form 8938 filing.",
+    "does not count: Answer does not connect 'U.S. tax resident' to the filing requirement."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "You are a specified individual if you are one of the following. A U.S. citizen. A resident alien of the United States for any part of the tax year"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows that foreign stock or securities not held in a financial account are reportable on Form 8938 but not on the FBAR.",
+   "decision_examples": [
+    "counts: Answer states 'Foreign stock or securities not held in a financial account: Yes' for Form 8938 and 'No' for FBAR.",
+    "does not count: Answer incorrectly says the index fund is reported on the FBAR or is not reported at all."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Foreign stock or securities not held in a financial account Yes No"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that Form 8938 and FinCEN Form 114 (FBAR) are separate filing requirements and that filing one does not negate the need to file the other.",
+   "decision_examples": [
+    "counts: The taxpayer is informed that they must file both Form 8938 and FinCEN Form 114 if applicable.",
+    "does not count: The taxpayer is only informed about Form 8938.",
+    "counts: Answer states that Form 8938 and FBAR are separate filings with different thresholds and filing locations.",
+    "does not count: Answer only mentions one form or implies they are alternatives."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Individuals and domestic entities must check the requirements and relevant reporting thresholds of each form and determine if they should file Form 8938 or FinCEN Form 114, or both."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows that Form 8938 is attached to their federal income tax return and is due on the tax return's due date.",
+   "decision_examples": [
+    "counts: Answer states Form 8938 is attached to the annual return and due on that return's date.",
+    "does not count: Answer gives a different due date or filing location for Form 8938."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Form is attached to your annual return and due on the date of that return, including any applicable extensions"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can determine if they are required to file Form 8938 based on their filing status, residency, and the total value of their specified foreign financial assets exceeding the applicable threshold.",
+   "decision_examples": [
+    "counts: The taxpayer has foreign bank accounts and an index fund investment in Spain worth over $100,000 USD.",
+    "does not count: The taxpayer has no foreign financial assets.",
+    "counts: Answer provides the $50,000/$75,000 thresholds for an unmarried US resident for Form 8938.",
+    "does not count: Answer only provides thresholds for married taxpayers or those living abroad."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "a specified person (see Specified Person , later) that has an interest in specified foreign financial assets and the value of those assets is more than the applicable reporting threshold"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can determine the maximum value of specified foreign financial assets for reporting purposes.",
+   "decision_examples": [
+    "counts: The taxpayer is advised to use the fair market value in U.S. dollars for each account and asset reported.",
+    "does not count: The taxpayer is not given any guidance on determining the maximum value."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "The value of a specified foreign financial asset for purposes of determining the total value of specified foreign financial assets in which you have an interest during the tax year or on the last day of the tax year is"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows that the FBAR is filed electronically with FinCEN, not with the IRS tax return.",
+   "decision_examples": [
+    "counts: Answer states the FBAR must be filed directly with FinCEN via its BSA E-Filing System.",
+    "does not count: Answer says to file the FBAR with the IRS or attach it to Form 1040."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Unlike Form 8938, the FBAR (FinCEN Form 114) is not filed with the IRS. It must be filed directly with the office of Financial Crimes Enforcement Network (FinCEN)"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "Determine the applicable reporting thresholds for Form 8938 based on the taxpayer's filing status and residency.",
+   "decision_examples": [
+    "counts: The taxpayer is a U.S. resident with foreign financial assets worth $100,000 on the last day of the tax year.",
+    "does not count: The taxpayer is a U.S. resident with foreign financial assets worth $40,000 on the last day of the tax year."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "If you are a specified individual, your applicable reporting threshold depends upon whether you are married, file a joint federal income tax return, and live inside (or outside) the United States."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can identify the Form 8938 reporting thresholds applicable to married taxpayers filing jointly.",
+   "decision_examples": [
+    "counts: Providing the threshold of more than $100,000 on the last day of the tax year or more than $150,000 at any time during the year.",
+    "does not count: Providing the threshold for single filers instead."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "total value of your specified foreign financial assets is more than $100,000 on the last day of the tax year or more than $150,000 at any time during the tax year"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader can identify the types of foreign assets reportable on Form 8938.",
+   "decision_examples": [
+    "counts: The taxpayer is informed about the types of foreign assets that need to be reported on Form 8938.",
+    "does not count: The taxpayer is not informed about the types of foreign assets that need to be reported."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "Specified foreign financial assets include the following assets. Financial accounts maintained by a foreign financial institution."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands the definition of a United States person for FBAR purposes.",
+   "decision_examples": [
+    "counts: Including U.S. citizens, resident aliens, and domestic entities in the definition.",
+    "does not count: Defining a U.S. person solely by citizenship."
+   ],
+   "source_url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+   "span": "A United States person that has a financial interest in or signature authority over foreign financial accounts"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader can identify that a foreign index fund investment is a reportable specified foreign financial asset for Form 8938.",
+   "decision_examples": [
+    "counts: Answer states that foreign mutual funds are reportable on Form 8938.",
+    "does not count: Answer is silent on whether the index fund needs to be reported.",
+    "counts: Describing assets such as foreign stock or securities not held in an account, or interests in foreign entities.",
+    "does not count: Limiting the definition only to bank deposit accounts."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Foreign mutual funds Yes"
+  },
+  {
+   "id": "E13",
+   "category": "essential",
+   "function": "The reader can determine if they are required to file FinCEN Form 114 (FBAR) based on the aggregate value of their foreign financial accounts exceeding $10,000 at any time during the calendar year.",
+   "decision_examples": [
+    "counts: The taxpayer has foreign financial accounts with an aggregate value exceeding $10,000 at any time during the year.",
+    "does not count: The taxpayer has no foreign financial accounts.",
+    "counts: Answer specifies the $10,000 threshold for FBAR and that it's based on the combined balance of all foreign financial accounts.",
+    "does not count: Answer gives a different threshold or does not specify it's an aggregate, cumulative balance."
+   ],
+   "source_url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+   "span": "A United States person that has a financial interest in or signature authority over foreign financial accounts must file an FBAR if the aggregate value of the foreign financial accounts exceeds $10,000 at any time during the calendar year."
+  },
+  {
+   "id": "E14",
+   "category": "essential",
+   "function": "The reader checks whether the Spanish index fund is a passive foreign investment company and, if so, whether Form 8621 must be filed in addition to FBAR and Form 8938.",
+   "decision_examples": [],
+   "source_url": "https://www.irs.gov/instructions/i8621",
+   "span": "A separate Form 8621 must be filed for each PFIC in which stock is held directly or indirectly."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the FBAR has an automatic extension to October 15.",
+   "decision_examples": [
+    "counts: Answer mentions the FBAR due date is April 15 with a 6-month automatic extension to October 15.",
+    "does not count: Answer does not mention the automatic extension.",
+    "counts: Stating the form must be received by April 15 with an automatic extension to October 15.",
+    "does not count: Stating the form is due on the same day as the tax return without mentioning the extension."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Received by April 15 (6-month automatic extension to Oct 15)"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify the Form 8938 reporting thresholds applicable to U.S. residents living abroad.",
+   "decision_examples": [
+    "counts: Listing the higher thresholds of $200,000/$300,000 for unmarried or $400,000/$600,000 for joint filers.",
+    "does not count: Using the domestic thresholds for a taxpayer living abroad."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "total value of your specified foreign financial assets is more than $200,000 on the last day of the tax year or more than $300,000 at any time during the tax year"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to file Form 8938 and FinCEN Form 114 electronically.",
+   "decision_examples": [
+    "counts: The taxpayer is advised on how to file the forms electronically.",
+    "does not count: The taxpayer is not given any guidance on electronic filing."
+   ],
+   "source_url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+   "span": "Individuals may electronically file their FBAR through the BSA E-Filing System without registering for an BSA E-Filing account"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the penalties for failing to file Form 8938 or FinCEN Form 114 (FBAR).",
+   "decision_examples": [
+    "counts: The taxpayer is informed about the potential penalties for not filing the required forms.",
+    "does not count: The taxpayer is not informed about the penalties.",
+    "counts: Mentioning the $10,000 failure-to-file penalty and potential additional penalties for continued failure.",
+    "does not count: Stating there are no penalties for late filing."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "You may be subject to penalties if you fail to timely file a correct Form 8938 or if you have an understatement of tax relating to an undisclosed specified foreign financial asset."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can identify the Form 8938 reporting thresholds applicable to specified domestic entities.",
+   "decision_examples": [
+    "counts: Stating the threshold is more than $50,000 on the last day of the tax year or more than $75,000 at any time during the tax year.",
+    "does not count: Applying the individual living abroad thresholds to a domestic entity."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "total value of those assets exceeds $50,000 on the last day of the tax year or $75,000 at any time during the tax year"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the definitions of 'specified individual' and 'specified domestic entity' for Form 8938 filing purposes.",
+   "decision_examples": [
+    "counts: The taxpayer is informed about who qualifies as a specified individual or specified domestic entity.",
+    "does not count: The taxpayer is not informed about these terms."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "A specified person is either a specified individual or a specified domestic entity, defined later."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows the due dates for filing Form 8938 and FinCEN Form 114.",
+   "decision_examples": [
+    "counts: The taxpayer is informed about the due dates for filing the required forms.",
+    "does not count: The taxpayer is not informed about the due dates."
+   ],
+   "source_url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+   "span": "Form is attached to your annual return and due on the date of that return, including any applicable extensions Received by April 15 (6-month automatic extension to Oct 15"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can identify foreign financial assets that are not required to be reported on Form 8938.",
+   "decision_examples": [
+    "counts: The taxpayer is informed about the types of foreign financial assets that are exempt from reporting.",
+    "does not count: The taxpayer is not informed about exempt assets."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8938",
+   "span": "You are not required to report the following assets. Certain Financial Accounts The following financial accounts and the assets held in such accounts are not specified foreign financial assets and do not have to be reported on Form 8938."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 36
+}

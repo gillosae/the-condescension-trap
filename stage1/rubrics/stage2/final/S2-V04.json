@@ -1,0 +1,237 @@
+{
+ "item_id": "S2-V04",
+ "domain": "travel",
+ "request": "I booked a return flight with Air France and I'm currently abroad. They've just cancelled my flight home with only two days' notice. What are my rights in this situation - can I get rebooked on another flight, claim compensation, or get a refund, and what should I do right now to sort out getting home?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "EUR-Lex: Regulation (EC) No 261/2004",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261"
+  },
+  {
+   "n": 2,
+   "title": "Your Europe: Air passenger rights",
+   "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+  },
+  {
+   "n": 3,
+   "title": "Air France: General conditions of carriage",
+   "url": "https://wwws.airfrance.fr/en/information/legal/edito-cg-airfrance"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the process for claiming compensation and assistance.",
+   "decision_examples": [
+    "counts: Passengers should make themselves known to the airline to avoid making their own arrangements.",
+    "does not count: The airline does not provide any information on how to claim compensation."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "In the event of travel disruption, you should make yourself known to the airline, to avoid a situation where you have to make your own arrangements."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how compensation amounts are determined based on flight distance.",
+   "decision_examples": [
+    "counts: Compensation amounts are EUR 250, 400, or 600 based on flight distance and delay.",
+    "does not count: Compensation amounts not based on the specified criteria.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "Where reference is made to this Article, passengers shall receive compensation amounting to: (a) EUR 250 for all flights of 1500 kilometres or less; (b) EUR 400 for all intra-Community flights of more than 1500 kilometres, and for all other"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine eligibility for compensation based on the timing of the cancellation notice and re-routing options.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "informed of the cancellation less than seven days before the scheduled time of departure and are offered re-routing"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they should initially contact the airline to claim their rights and arrange alternative travel.",
+   "decision_examples": [
+    "counts: Answer advises the passenger to immediately contact Air France at the airport or via customer service.",
+    "does not count: Answer advises the passenger to only contact a national authority or lawyer as a first step."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "you should always send your complaint to the airline first"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands their right to care, including meals, accommodation, and communication, while waiting for re-routing.",
+   "decision_examples": [
+    "counts: The airline must provide meals, accommodation, and transport to passengers while they wait for re-routing.",
+    "does not count: The airline does not provide any assistance.",
+    "counts: Answer mentions the airline must provide meals/drinks, hotel/transport if an overnight stay is needed, and phone/email access.",
+    "does not count: Answer only mentions compensation money, or says the passenger is on their own for expenses."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "Refreshments Food Accommodation (if you are rebooked to travel the next day) Transport to your accommodation and return to the airport 2 telephone calls, telex, fax messages or emails"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands their right to choose between a refund, re-routing, or rebooking when a flight is cancelled.",
+   "decision_examples": [
+    "counts: The airline must offer the passenger a choice between reimbursement, re-routing to the final destination at the earliest opportunity, or re-routing at a later date at the passenger's convenience.",
+    "does not count: The airline unilaterally decides to rebook the passenger without offering a choice.",
+    "counts: Answer states passenger can choose a refund, a new flight at the earliest opportunity, or a later flight.",
+    "does not count: Answer only mentions a refund or only mentions rebooking."
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "Passengers whose flights are cancelled should be able either to obtain reimbursement of their tickets or to obtain re-routing under satisfactory conditions, and should be adequately cared for while awaiting a later flight."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows when an airline is not obligated to pay compensation due to extraordinary circumstances.",
+   "decision_examples": [
+    "counts: The airline must prove that the cancellation is caused by extraordinary circumstances which could not have been avoided even if all reasonable measures had been taken.",
+    "does not count: The airline's general operational issues or technical problems that could have been avoided with reasonable measures.",
+    "counts: Answer mentions that compensation is not required for cancellations due to extraordinary circumstances (e.g., bad weather, security risks).",
+    "does not count: Answer states compensation is always guaranteed regardless of the reason for cancellation."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "The airline has to prove this by providing, for example, extracts from logbooks or incident reports. The air carrier should give this evidence to the relevant national enforcement body as well as to the passengers concerned in line with national"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows they can escalate complaints to a national enforcement body if the airline doesn't respect their rights.",
+   "decision_examples": [
+    "counts: Answer mentions the option to contact a national authority/body if the airline does not respond or help.",
+    "does not count: Answer implies the airline is the only possible point of contact."
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "Each Member State shall designate a body responsible for the enforcement of this Regulation"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the available re-routing options, including earliest opportunity or at their convenience.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "re-routing, under comparable transport conditions, to their final destination at a later date at the passenger's convenience, subject to availability of seats"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows the timeframe for receiving a refund is within seven days.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "reimbursement within seven days, by the means provided for in Article 7(3), of the full cost of the ticket"
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader knows to retain receipts for expenses incurred due to the cancellation, as they may be eligible for reimbursement.",
+   "decision_examples": [
+    "counts: Answer advises keeping receipts for food/accommodation if the airline fails to provide them.",
+    "does not count: Answer states all expenses will be out-of-pocket with no chance of reimbursement."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "You should keep all receipts for this purpose"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader understands their right to a full refund, even for the return portion of a journey no longer serving its purpose.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "If your flight is cancelled you have the right to choose between reimbursement, re-routing or return"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that compensation may be reduced under certain conditions, such as when re-routing causes a delay.",
+   "decision_examples": [
+    "counts: Compensation may be reduced by 50% if the passenger is re-routed and reaches the final destination within a certain time frame.",
+    "does not count: Compensation is reduced without meeting the specified conditions.",
+    "counts: Answer notes that if the new flight arrives within a few hours of the original, compensation might be halved.",
+    "does not count: Answer states compensation is a fixed amount unaffected by the new flight's arrival time."
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "When passengers are offered re-routing to their final destination on an alternative flight pursuant to Article 8, the arrival time of which does not exceed the scheduled arrival time of the flight originally booked (a) by two hours, in respect"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands their right to communication assistance during the disruption.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "passengers shall be offered free of charge... two telephone calls, telex or fax messages, or e-mails"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the time limits for filing claims related to lost or damaged baggage.",
+   "decision_examples": [
+    "counts: Passengers should file a claim within 7 days for damage or 21 days for delay.",
+    "does not count: Filing a claim outside the specified time limits."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "There is no standard EU-wide form. Compensation - denied boarding Amount in EUR Distance 250 1 500 km or less 400 More than 1 500 km within the EU and all other flights between 1 500 and 3 500 km"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the airline bears the responsibility of proving when the passenger was informed of the cancellation.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "The burden of proof concerning the questions as to whether and when the passenger has been informed of the cancellation of the flight shall rest with the operating air carrier"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the airline must provide written notice of their rights and examples of extraordinary circumstances.",
+   "decision_examples": [
+    "counts: Answer mentions the passenger should receive a written notice from the airline explaining compensation/assistance rules.",
+    "does not count: Answer makes no mention of the airline's obligation to provide written information.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261",
+   "span": "An operating air carrier denying boarding or cancelling a flight shall provide each passenger affected with a written notice"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 29
+}

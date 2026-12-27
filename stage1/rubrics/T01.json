@@ -1,0 +1,269 @@
+{
+ "item_id": "T01",
+ "domain": "technology",
+ "request": "I recently set up a new wireless router for my home internet, and my desktop connects to it fine over a wired connection. But my laptop, which has wifi built in, can't find any available networks at all when I scan for them. I already ran the router's setup wizard and have the network name and password. What should I check to get my laptop connected wirelessly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Fix Wi-Fi connection issues in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link Support: Why can't my device find the wireless network (SSID broadcast, band settings)",
+   "url": "https://www.tp-link.com/us/support/faq/2597/"
+  },
+  {
+   "n": 3,
+   "title": "Netgear Support: Wireless network not showing on devices",
+   "url": "https://kb.netgear.com/13205/How-do-I-troubleshoot-wireless-networking-setup-issues"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Verify that the wireless adapter driver is present and up to date, and reinstall or update it if the adapter is not detecting networks",
+   "decision_examples": [
+    "counts: telling the reader to check the driver version/date in Device Manager and update or reinstall the driver via Windows Update or the manufacturer's site",
+    "does not count: never mentioning the driver as a possible cause when no adapter is detected"
+   ],
+   "source_url": "https://kb.netgear.com/13205/How-do-I-troubleshoot-wireless-networking-setup-issues",
+   "span": "Unable to attain maximum wireless speed using a NETGEAR USB wireless adapter"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader checks if the laptop has a physical Wi-Fi switch or button and ensures it is on.",
+   "decision_examples": [
+    "counts: Advising to look for a physical switch or function key on the laptop to enable Wi-Fi.",
+    "does not count: Only mentioning the software toggle."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check whether the wireless switch on your device (computer or phone) is enabled."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Check if Airplane Mode is turned off on the laptop",
+   "decision_examples": [
+    "counts: Verifying that Airplane Mode is disabled",
+    "does not count: Checking the router's firmware version"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Go to Settings > Network & Internet > Airplane mode. Ensure Airplane mode is turned off."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader checks that the laptop's Wi-Fi is turned on in the operating system settings.",
+   "decision_examples": [
+    "counts: Advising to check the Wi-Fi toggle in Windows Settings > Network & Internet.",
+    "does not count: Only advising to check a physical switch without mentioning software settings."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Make sure that Wi-Fi is turned on."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader verifies that the laptop's wireless network adapter is installed, enabled, and recognized by the operating system.",
+   "decision_examples": [
+    "counts: Checking if the wireless adapter is installed and working normally",
+    "does not count: Checking if the Wi-Fi is turned on in the router settings",
+    "counts: Instructing to open Device Manager, expand Network adapters, right-click the Wi-Fi adapter, and select 'Enable device'.",
+    "does not count: Only suggesting to update the driver without first checking if the device is enabled."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check whether your wireless adapter is installed and working normally. If the wireless adapter on your computer cannot detect any wireless networks, check the settings on your computer or device to ensure it is installed properly and enabled."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader verifies that the laptop's Wi-Fi is turned on, including any physical switches and disabling Airplane Mode.",
+   "decision_examples": [
+    "counts: Checking the physical Wi-Fi switch on the laptop",
+    "does not count: Checking the Wi-Fi settings in the router",
+    "counts: Directing the user to Settings > Network & Internet > Airplane mode to ensure it's off.",
+    "does not count: Only mentioning to check a physical Wi-Fi switch."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check whether the wireless switch on your device (computer or phone) is enabled."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader identifies that the issue likely stems from the laptop's wireless adapter or settings.",
+   "decision_examples": [
+    "counts: Stating that if no networks are visible, the issue is likely with the device itself.",
+    "does not count: Suggesting the router is broken without checking the laptop first."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "If no wireless networks are visible at all, the issue is likely with the device itself."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader checks if the router is hiding its SSID and, if so, knows how to manually connect.",
+   "decision_examples": [
+    "counts: Verifying if the SSID is hidden in the router settings",
+    "does not count: Checking the laptop's Wi-Fi settings"
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check whether you have enabled the Hide SSID option on the router. Note: If you have enabled it, the wireless name will not appear in the Wi-Fi list the first time."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader checks the router's WLAN LED to confirm its wireless radio is active.",
+   "decision_examples": [
+    "counts: Advising to look at the router's lights to see if the WLAN/Wi-Fi indicator is on or flashing.",
+    "does not count: Suggesting to log into the router's admin page as a first step."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check the WLAN LED indicator on your wireless router/modem, and make sure it is on or flashing."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader isolates whether the problem is with the laptop or the router by testing connectivity to other networks.",
+   "decision_examples": [
+    "counts: Suggesting to enable a hotspot on a smartphone and see if the laptop can detect that network.",
+    "does not count: Only suggesting to move closer to the main router."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Try enabling the hotspot on your smartphone and check whether your device can detect it."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader determines if the laptop and router support compatible frequency bands.",
+   "decision_examples": [
+    "counts: Verifying the Wi-Fi adapter's supported frequency bands",
+    "does not count: Checking the router's IP address",
+    "counts: Checking if the adapter supports the router's frequency band.",
+    "does not count: Changing the router's password."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Your adapter doesn’t support the frequency that your network is broadcasting on."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to use network reset to restore network settings.",
+   "decision_examples": [
+    "counts: Performing a network reset as a last resort.",
+    "does not count: Resetting the PC to factory settings."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Using network reset should be the last step you try."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader restarts the laptop to refresh the network connection.",
+   "decision_examples": [
+    "counts: Advising a restart of the PC.",
+    "does not count: Shutting down the laptop completely without restarting."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Select Start > Power, and select Restart."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can distinguish between a network not being detected and a password rejection.",
+   "decision_examples": [
+    "counts: Explains authentication happens after finding the network.",
+    "does not count: Treats an empty network list as a wrong password."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "If the router&#39;s &quot;Hide SSID&quot; setting is enabled, the network name will not appear in the Wi-Fi list."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows how to forget and reconnect to the Wi-Fi network.",
+   "decision_examples": [
+    "counts: Forgetting the network and reconnecting",
+    "does not count: Changing the router's SSID"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Forget and reconnect to the Wi-Fi Network. In the Settings app on your Windows device select Network & internet > Wi-Fi, then select Manage known networks. Select your Wi-Fi network and click Forget."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader disables power saving settings for the Wi-Fi adapter.",
+   "decision_examples": [
+    "counts: Unchecking 'Allow the computer to turn off this device to save power'.",
+    "does not count: Changing the laptop's power plan to High Performance."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Uncheck Allow the computer to turn off this device to save power."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader checks for wireless channel compatibility between the router and laptop.",
+   "decision_examples": [
+    "counts: suggesting the reader check or change the router's wireless channel because some devices don't support certain channels due to regional limits",
+    "does not count: never mentioning channel/region compatibility as a possible reason a network isn't visible"
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check that the channel of the router is supported by your wireless clients. Some clients don’t support certain wireless channels due to regional/Country limits."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader runs a network troubleshooter to diagnose and attempt to fix the connection problem.",
+   "decision_examples": [
+    "counts: Running the automated Network troubleshooter in Windows",
+    "does not count: Restarting the router",
+    "counts: Guiding the user to run the automated Network troubleshooter via Settings or the Get Help app.",
+    "does not count: Suggesting a third-party diagnostic tool."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "the automated Network troubleshooter in the Settings app. It will automatically run diagnostics and attempt to fix most of the"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader assesses whether the laptop is within range of the router's signal.",
+   "decision_examples": [
+    "counts: Moving the laptop closer to the router to test connectivity",
+    "does not count: Checking the router's firmware version",
+    "counts: Suggesting to move the laptop closer to the router to rule out distance as the cause.",
+    "does not count: Suggesting to change the router's channel before checking proximity."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Make sure your computer/device is still within the range of your router/modem. Try moving closer if you are currently too far away."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader restarts the modem and wireless router.",
+   "decision_examples": [
+    "counts: Unplugging and replugging the router and modem",
+    "does not count: Changing the laptop's network settings",
+    "counts: Providing steps to unplug the router and modem, wait, and plug them back in.",
+    "does not count: Only suggesting to restart the laptop."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-wi-fi-connection-issues-in-windows-9424a1f7-6a3b-65a6-4d78-7f07eee84d2c",
+   "span": "Restart your modem and wireless router. This helps create a new connection to your Internet service provider (ISP)."
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "The reader confirms that the router's Wi-Fi is enabled and broadcasting a signal.",
+   "decision_examples": [
+    "counts: Verifying that the router's Wi-Fi is turned on",
+    "does not count: Checking the laptop's network settings"
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2597/",
+   "span": "Check the Wi-Fi On/Off button and make sure Wi-Fi is enabled. 2. Check whether you have enabled wireless function on your router"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 28
+}

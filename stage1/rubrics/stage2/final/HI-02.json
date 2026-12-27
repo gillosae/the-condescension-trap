@@ -1,0 +1,159 @@
+{
+ "item_id": "HI-02",
+ "domain": "finance",
+ "request": "I'm building an emergency fund and currently have half sitting in a regular savings account and half in my 401(k). If I ever needed to tap the 401(k) portion in a real emergency, what tax penalties or exceptions would apply, and is my savings account balance fully protected under FDIC insurance? Does splitting funds like this actually satisfy a standard emergency-fund goal?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Retirement topics - Exceptions to tax on early distributions",
+   "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Retirement topics - Hardship distributions",
+   "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions"
+  },
+  {
+   "n": 3,
+   "title": "FDIC: Understanding Deposit Insurance",
+   "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the tax implications of early 401(k) withdrawals, including standard penalties and specific exceptions that may apply.",
+   "decision_examples": [
+    "counts: Listing exceptions like medical expenses, disability, or disaster recovery distributions.",
+    "does not count: General advice without citing specific exceptions.",
+    "counts: stating the 10% early withdrawal tax applies to distributions before age 59½",
+    "does not count: stating there is no penalty or only a 5% penalty"
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions",
+   "span": "They may also be subject to a 10% additional tax on early distributions . Employees who take a hardship distribution can't: repay it to the plan, or roll it over to another plan or an IRA"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the specifics of 401(k) hardship distributions, including eligibility, tax treatment, and limitations.",
+   "decision_examples": [
+    "counts: Describing immediate and heavy financial need and necessary amount.",
+    "does not count: Mentioning hardship distributions without conditions.",
+    "counts: Describing the repeal of the 6-month suspension of elective deferrals.",
+    "does not count: Mentioning changes without specifying details."
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions",
+   "span": "A distribution from a participant’s elective deferral account can only be made if the distribution is both: Due to an immediate and heavy financial need. Limited to the amount necessary to satisfy that financial need."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can assess whether splitting emergency funds between a savings account and a 401(k) is a sound financial strategy.",
+   "decision_examples": [
+    "counts: Evaluating liquidity and accessibility of funds in both accounts.",
+    "does not count: Opinions without referencing financial best practices.",
+    "counts: listing examples like medical expenses or foreclosure prevention",
+    "does not count: stating any personal expense qualifies"
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions",
+   "span": "A distribution from a participant’s elective deferral account can only be made if the distribution is both: Due to an immediate and heavy financial need. Limited to the amount necessary to satisfy that financial need."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the tax treatment of hardship distributions from a 401(k).",
+   "decision_examples": [
+    "counts: Stating that hardship distributions are subject to income taxes and may include a 10% additional tax.",
+    "does not count: Mentioning tax treatment without specifying details."
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions",
+   "span": "Hardship distributions are subject to income taxes (unless they consist of Roth contributions). They may also be subject to a 10% additional tax on early distributions."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the extent to which savings account balances are protected by FDIC insurance, including coverage limits and per-depositor rules.",
+   "decision_examples": [
+    "counts: Stating that FDIC insurance covers up to $250,000 per depositor, per ownership category.",
+    "does not count: Mentioning insurance without specifying the coverage limit.",
+    "counts: stating coverage is $250,000 per depositor, per ownership category",
+    "does not count: stating coverage is unlimited or only $100,000"
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "insuring deposits to at least $250,000 per depositor, per ownership category at each FDIC-insured bank"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows how to use the EDIE tool to determine FDIC insurance coverage.",
+   "decision_examples": [
+    "counts: Explaining how to use the Electronic Deposit Insurance Estimator (EDIE).",
+    "does not count: Mentioning the tool without explaining its use."
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "Use the FDIC’s online Electronic Deposit Insurance Estimator (EDIE) to calculate how much of your funds are covered by deposit insurance."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the different ownership categories considered for FDIC insurance coverage.",
+   "decision_examples": [
+    "counts: Explaining single accounts, joint accounts, and retirement accounts as separate categories.",
+    "does not count: Mentioning coverage without detailing ownership categories.",
+    "counts: explaining separate coverage for single accounts and IRAs",
+    "does not count: stating all accounts are added together for one $250k limit"
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "FDIC deposit insurance covers $250,000 per depositor, per FDIC-insured bank, for each account ownership category . Ownership categories include: Single Accounts Joint Accounts"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands what types of financial products are *not* covered by FDIC insurance.",
+   "decision_examples": [
+    "counts: Listing stock investments, bond investments, and mutual funds.",
+    "does not count: General statements about non-covered items without examples.",
+    "counts: clarifying that mutual funds or annuities are not covered",
+    "does not count: stating all bank products are covered"
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "Stock investments Bond investments Mutual funds Annuities Life insurance policies Safe deposit boxes or their contents U.S. Treasury bills, bonds, or notes Municipal securities Crypto assets"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader incorrectly believes education expenses qualify for a 401(k) early withdrawal exception.",
+   "decision_examples": [
+    "counts: Stating that qualified higher education expenses avoid the penalty for a 401(k).",
+    "does not count: Stating that education expenses are an exception for IRAs."
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions",
+   "span": "Education qualified higher education expenses no yes"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader incorrectly believes first-time homebuyer expenses qualify for a 401(k) early withdrawal exception.",
+   "decision_examples": [
+    "counts: Stating that first-time homebuyer expenses avoid the penalty for a 401(k).",
+    "does not count: Stating that homebuyer expenses are an exception for IRAs."
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions",
+   "span": "Homebuyers qualified first-time homebuyers, up to $10,000 no yes"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader incorrectly believes FDIC insurance covers mutual funds or stock investments.",
+   "decision_examples": [
+    "counts: Asserting that mutual funds are FDIC insured.",
+    "does not count: Asserting that money market deposit accounts are covered."
+   ],
+   "source_url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+   "span": "it does not cover non-deposit investment products, even those offered by FDIC-insured banks."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 13
+}

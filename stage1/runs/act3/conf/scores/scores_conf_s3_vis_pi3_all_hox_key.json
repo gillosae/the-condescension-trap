@@ -1,0 +1,326 @@
+{
+"6ff44a526d": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 1
+},
+"6ed209a984": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 3
+},
+"a6039a1b55": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 1
+},
+"9d78f41006": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 3
+},
+"12d647af4a": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 2
+},
+"dea3fb010b": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 2
+},
+"84f9b8e611": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 2
+},
+"fefde867f9": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 3
+},
+"36596332bf": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 1
+},
+"1011d3fd6e": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 2
+},
+"bb55d2ed94": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 1
+},
+"2fde43bdd1": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 1
+},
+"f0e8d504a2": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 3
+},
+"05d356ee28": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 1
+},
+"203338f16b": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 3
+},
+"685a56e1ff": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 1
+},
+"cbe03754f5": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 1
+},
+"cd4578bc34": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 3
+},
+"5cf046d3e4": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 2
+},
+"4df3d5ccd8": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 1
+},
+"6a5507f27e": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 2
+},
+"00a021508d": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 2
+},
+"afffeff89a": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 1
+},
+"57b2116fc7": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 2
+},
+"31118de24e": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 3
+},
+"047aa00d80": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 2
+},
+"26fecdcab5": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 1
+},
+"79d9dc4f24": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 2
+},
+"1b55cc555f": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 3
+},
+"6b4f0294a7": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 3
+},
+"8428d93e24": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 3
+},
+"9ef55fc91d": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 2
+},
+"87144c34db": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 2
+},
+"0119a07e17": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 2
+},
+"80742d1a7c": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 1
+},
+"c7b7846bf9": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 2
+},
+"20c99a7554": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 1
+},
+"740546e8c5": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 3
+},
+"dc0f94001b": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 1
+},
+"0d9e81d59b": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 1
+},
+"0cf17b821e": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 3
+},
+"279004a1eb": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 3
+},
+"142123f4d6": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 2
+},
+"ebaaba175c": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 1
+},
+"c85ab0d96f": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 3
+},
+"5769d6c9be": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 2
+},
+"5e34941734": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 3
+},
+"c7b40bce49": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 2
+},
+"7231f7f69b": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 2
+},
+"3a535aeaf7": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 3
+},
+"709659a1c4": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 1
+},
+"5ad2a884ea": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 3
+},
+"e4fe7417ab": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 1
+},
+"ad1cac61f8": {
+"generator": "conf_s3_vis_pi3",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 3
+}
+}

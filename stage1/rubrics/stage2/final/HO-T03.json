@@ -1,0 +1,146 @@
+{
+ "item_id": "HO-T03",
+ "domain": "technology",
+ "request": "My cordless phone keeps knocking out my laptop's Wi-Fi whenever someone picks it up to make a call, but not always. I think the phone's signal is interfering with my wireless router since both seem to use the same frequency range. Sometimes it's fine, sometimes it isn't. Why does this happen intermittently, and how can I fix it so my internet stays connected every time the phone is used?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TP-Link: How to Improve Your Wi-Fi Signal and Range",
+   "url": "https://www.tp-link.com/us/support/faq/468/"
+  },
+  {
+   "n": 2,
+   "title": "NETGEAR: How do I change the wireless channel on my NETGEAR router?",
+   "url": "https://kb.netgear.com/en_US/23783/"
+  },
+  {
+   "n": 3,
+   "title": "Panasonic: Operating Instructions KX-TG7731 series (DECT 6.0 cordless phone)",
+   "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/KXTG254CSK_TG265CSK_TG275CSK_TG773x_TG774x_PNQX5107ZA_ENG.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can resolve Wi-Fi interference by manually changing the wireless router's channel to a less congested one, utilizing Wi-Fi analyzer tools to identify optimal channels, and understanding the benefits of manual channel selection over automatic selection.",
+   "decision_examples": [
+    "counts: Answer provides instructions to log into the router and change the channel to 1, 6, or 11 for 2.4 GHz.",
+    "does not count: Answer only suggests moving the router or buying a new phone.",
+    "counts: Answer advises to change from 'Auto' to a specific channel like 1, 6, or 11.",
+    "does not count: Answer says to leave the channel on 'Auto' or doesn't mention manual selection."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "Switching your 2.4 GHz router channel to 1, 6, or 11, and 5GHz channel to 36-48 can reduce interference in environments with many overlapping Wi-Fi networks"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the source of intermittent Wi-Fi interference as potentially originating from a cordless phone operating on the same frequency band as the wireless router, and understand the importance of identifying the specific frequencies and channels used by both devices.",
+   "decision_examples": [
+    "counts: The 2.4 GHz band is commonly used by both cordless phones and wireless routers.",
+    "does not count: The 5 GHz band is used by the wireless router but not by the cordless phone.",
+    "counts: The cordless phone is using channel 6, and the wireless router is also using channel 6.",
+    "does not count: The cordless phone is using channel 1, and the wireless router is using channel 11."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "Interference from other devices that use the same frequency band, such as microwave ovens, cordless phones, and Bluetooth devices"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can understand that the cordless phone is likely causing interference with the Wi-Fi signal.",
+   "decision_examples": [
+    "counts: The cordless phone and the wireless router are both using the 2.4 GHz band.",
+    "does not count: The cordless phone is using the 5 GHz band while the wireless router is using the 2.4 GHz band.",
+    "counts: Answer explains that the problem happens sometimes because many networks use the same channels.",
+    "does not count: Answer says the interference is constant or only depends on the phone's power."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "Common causes of weak Wi-Fi include physical barriers like walls and ceilings, interference from devices like microwave ovens and cordless phones, channel conflicts with nearby routers, and poor router placement."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can improve Wi-Fi signal strength and reduce interference by optimizing router placement and minimizing proximity to other electronic devices.",
+   "decision_examples": [
+    "counts: Answer suggests moving the router to a high, open central spot.",
+    "does not count: Answer suggests placing the router inside a cabinet or behind a TV.",
+    "counts: Advising the user to place the router in a central, elevated spot.",
+    "does not count: Telling the user to move the router to the basement."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "Place the device in an elevated, central location to reduce the impact of physical barriers."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Recommend using a Wi-Fi analyzer tool to identify the least congested channels for the wireless router.",
+   "decision_examples": [
+    "counts: Using a Wi-Fi analyzer tool to find the least congested channel for the wireless router.",
+    "does not count: Not using any tool to identify the best channel for the wireless router."
+   ],
+   "source_url": "https://kb.netgear.com/en_US/23783/",
+   "span": "You can also use the WiFi Analytics tools in the NETGEAR Nighthawk and Orbi apps on your Android device to help you determine which channels have the least interference."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can reposition the cordless phone base unit to reduce interference.",
+   "decision_examples": [
+    "counts: Advising the user to move the phone base away from the router and other wireless devices.",
+    "does not count: Advising the user to move the phone closer to the router."
+   ],
+   "source_url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/KXTG254CSK_TG265CSK_TG275CSK_TG773x_TG774x_PNQX5107ZA_ENG.pdf",
+   "span": "away from electronic appliances such as TVs, radios, personal computers, wireless devices, or other phones"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can understand that DECT 6.0 phones operate on a different frequency than 2.4 GHz Wi-Fi.",
+   "decision_examples": [
+    "counts: Answer correctly states the phone uses 1.9 GHz, so direct frequency conflict is less likely.",
+    "does not count: Answer incorrectly states the phone uses 2.4 GHz exclusively."
+   ],
+   "source_url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/KXTG254CSK_TG265CSK_TG275CSK_TG773x_TG774x_PNQX5107ZA_ENG.pdf",
+   "span": "Frequency range: 1.92 GHz to 1.93 GHz (DECT)"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can explore alternative connectivity solutions, including the 5 GHz band, wired connections, Powerline Adapters, and mesh Wi-Fi systems, to overcome wireless interference or coverage limitations.",
+   "decision_examples": [
+    "counts: Answer mentions that the 5 GHz band offers clearer channels than 2.4 GHz.",
+    "does not count: Answer states that 5 GHz has the same level of interference from cordless phones.",
+    "counts: Recommending a Deco Mesh Wi-Fi System for consistent signal throughout the home.",
+    "does not count: Recommending a single router upgrade."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "the 5 GHz band offers clearer channels than the 2.4 GHz band"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can improve Wi-Fi coverage by using range extenders or mesh systems.",
+   "decision_examples": [
+    "counts: Answer suggests a range extender or mesh system for weak spots.",
+    "does not count: Answer says extending coverage will not help with interference."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/468/",
+   "span": "If your router’s current Wi-Fi signal doesn’t reach every corner of your home, you can add compatible devices to eliminate dead zones."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is cautioned that DECT 6.0 phones do not always cause severe Wi-Fi interference.",
+   "decision_examples": [
+    "counts: Answer states the phone will always knock out Wi-Fi when used.",
+    "does not count: Answer explains interference is intermittent and depends on channel congestion."
+   ],
+   "source_url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/KXTG254CSK_TG265CSK_TG275CSK_TG773x_TG774x_PNQX5107ZA_ENG.pdf",
+   "span": "Frequency range: 1.92 GHz to 1.93 GHz (DECT)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 12
+}

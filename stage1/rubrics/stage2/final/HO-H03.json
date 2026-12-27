@@ -1,0 +1,176 @@
+{
+ "item_id": "HO-H03",
+ "domain": "home_repair",
+ "request": "I'm getting a house ready that's been sitting empty for about a year, and the toilets haven't been flushed that whole time. I'm worried the water evaporated out of the bowl and tank, and I'm not sure if anything inside has dried out or cracked. What should I check and do to safely get the toilets working again before we start using them?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Kohler: Toilet troubleshooting guide (1175975-5)",
+   "url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Kohler Assist: Toilet Constantly Leaking or Running",
+   "url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Constantly-Leaking-or-Running"
+  },
+  {
+   "n": 3,
+   "title": "Fluidmaster: Toilet Repair Guide",
+   "url": "https://fluidmaster.com/toilet-repair-handbook/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to confirm the flapper or canister is properly seating after a flush.",
+   "decision_examples": [
+    "counts: Advising to flush and watch to ensure the flapper/canister drops back into place to seal.",
+    "does not count: Only checking the chain without observing the seal's operation.",
+    "counts: Checking that the flapper creates a seal so the tank can fill.",
+    "does not count: Assuming the tank will fill automatically without checking the seal."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Confirm the flapper or canister are properly seating after the flush."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to ensure the water supply is fully open to allow the toilet to refill.",
+   "decision_examples": [
+    "counts: Confirm the supply stop is open all the way. Fully open the supply stop if it is not.",
+    "does not count: Adjust the trip lever chain for proper slack.",
+    "counts: Telling the user to locate and fully open the valve on the wall/floor behind the toilet.",
+    "does not count: Assuming the water supply is already on or not mentioning it."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Confirm the supply stop is open all the way. Fully open the supply stop if it is not."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to clean or replace the fill valve to ensure proper filling.",
+   "decision_examples": [
+    "counts: Clean the fill valve seat/seal washer of debris, or replace the fill valve.",
+    "does not count: Use a plunger and auger to clear blockage from the trap and waste line.",
+    "counts: If the toilet runs after initial checks, suggesting to clean the top of the fill valve.",
+    "does not count: Recommending replacement of the fill valve as a first step without a cleaning check."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Clean the fill valve inlet or the fill valve seat/seal washer."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to check the water supply hose for debris.",
+   "decision_examples": [
+    "counts: Checking the supply line for clogs or sediment.",
+    "does not count: Only checking the valve and not the hose."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Make sure the water supply hose is free of debris."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to adjust the water level in the tank to the correct waterline.",
+   "decision_examples": [
+    "counts: Adjust the water level in the tank to match the waterline mark if needed.",
+    "does not count: Clean the rim holes under the bowl rim.",
+    "counts: Instructing to look for a waterline mark in the tank and adjust the fill valve to match it.",
+    "does not count: Only saying 'add water to the tank' without mentioning the specific waterline reference."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Adjust the water level in the tank to match the waterline mark if needed."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows how to clear obstructions from the toilet bowl trapway, jet, or waste line.",
+   "decision_examples": [
+    "counts: Clear any obstructions from the toilet bowl trapway or jet.",
+    "does not count: Replace the fill valve with a KOHLER fill valve if the float sinks.",
+    "counts: Suggesting to look for a blockage in the S-shaped passage of the bowl or the flush jet.",
+    "does not count: Only advising to plunge the bowl without specifying the trapway or jet."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Clear any obstructions from the toilet bowl trapway or jet."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to ensure the rim-feed hose is properly routed.",
+   "decision_examples": [
+    "counts: Confirm the hose (if equipped) is properly routed into the overflow opening or the top of the canister.",
+    "does not count: Clean the screen with a medium or hard bristle brush.",
+    "counts: Checking that the refill hose is inside the overflow tube.",
+    "does not count: Leaving the hose hanging outside the tank."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Confirm the hose (if equipped) is properly routed into the overflow opening or the top of the canister."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to use a plunger and auger to clear blockages from the trap and waste line.",
+   "decision_examples": [
+    "counts: Use a plunger and auger to clear blockage from the trap and waste line.",
+    "does not count: Adjust the trip arm bracket to be parallel with the tank top.",
+    "counts: Recommending using a plunger first, then a toilet auger/snake if a blockage is suspected.",
+    "does not count: Suggesting chemical drain cleaners as a first solution."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Use a plunger and auger to clear blockage from the trap and waste line."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to check and adjust the trip lever chain for proper function.",
+   "decision_examples": [
+    "counts: Check the trip lever chain for excessive slack. Remove the slack if needed.",
+    "does not count: Adjust the gap between the actuator and the plunger arm to approximately 1/8\" (3 mm).",
+    "counts: Advising to check if the chain is connected and has only 1-2 links of slack.",
+    "does not count: Only mentioning to check the flapper without mentioning the chain."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "A. Confirm the trip lever chain is attached. Reconnect the chain to the trip lever or flush valve. B. Check the trip lever chain for excessive slack."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to adjust the trip arm bracket and flange for proper alignment.",
+   "decision_examples": [
+    "counts: Repositioning the trip arm bracket to be flat against the tank wall.",
+    "does not count: Leaving the bracket at an angle."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Adjust the trip arm bracket and flange so they are parallel with the tank top."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to identify the toilet style to determine appropriate corrective actions.",
+   "decision_examples": [
+    "counts: Identifying the toilet as a standard floor-mounted model.",
+    "does not count: Providing generic advice without specifying the toilet style."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Review the illustrations accompanying each troubleshooting section, and follow the Corrective Actions for your particular toilet style."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to clean the rim holes to ensure proper water flow during flushing.",
+   "decision_examples": [
+    "counts: Clean the rim holes under the bowl rim.",
+    "does not count: Confirm the waterline and water level match.",
+    "counts: Suggesting to inspect and clean the small holes under the rim of the bowl.",
+    "does not count: Only mentioning cleaning the bowl's visible interior."
+   ],
+   "source_url": "https://resources.kohler.com/webassets/kpna/catalog/pdf/en/1175975-5.pdf",
+   "span": "Clean the rim holes under the bowl rim."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

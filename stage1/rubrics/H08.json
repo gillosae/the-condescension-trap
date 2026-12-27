@@ -1,0 +1,198 @@
+{
+ "item_id": "H08",
+ "domain": "home_repair",
+ "request": "My electric dryer keeps shutting off partway through a cycle instead of finishing the drying time. I already checked the exterior vent hose and it's clear, not clogged. The lint trap is clean too. What else typically causes a dryer to stop mid-cycle like this, and how do I check those parts myself before calling for a repair?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Whirlpool Support: Dryer stops mid-cycle",
+   "url": "https://producthelp.whirlpool.com/Laundry/Dryers/Dryer/Operation/Cycle_Concerns/Dryer_Stops_Mid-Cycle"
+  },
+  {
+   "n": 2,
+   "title": "GE Appliances Support: Dryer shuts off before cycle ends (thermal fuse, thermostat, venting)",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896"
+  },
+  {
+   "n": 3,
+   "title": "Samsung Support: Dryer stops during cycle",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can determine when the issue requires professional repair service.",
+   "decision_examples": [
+    "counts: Advising to stop DIY checks and call an electrician if burn marks are found.",
+    "does not count: Encouraging the user to rewire a damaged outlet themselves."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/",
+   "span": "Stop troubleshooting and contact an electrician if : You see any burn marks or damage"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify overheating as a potential cause of the dryer shutting off and understand the importance of airflow.",
+   "decision_examples": [
+    "counts: Mentioning thermal fuse or thermostat as potential issues.",
+    "does not count: Only listing general overheating without specific parts.",
+    "counts: Mentioning that blocked front airflow can cause overheating.",
+    "does not count: Suggesting internal thermostat replacement."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "Make sure the front of the dryer is not blocked causing it to overheat. When dryers are put in the automatic cycle the timer will advance sporadically."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can understand how automatic cycles operate and recognize that they may stop based on dryness levels or sensor detection, potentially appearing to pause or advance sporadically.",
+   "decision_examples": [
+    "counts: Mentioning automatic cycles and their behavior.",
+    "does not count: Only listing non-automatic cycles.",
+    "counts: Explaining that sporadic timer advance on automatic cycles is normal.",
+    "does not count: Claiming a stopped timer always indicates a faulty part."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Dryers/Dryer/Operation/Cycle_Concerns/Dryer_Stops_Mid-Cycle",
+   "span": "If the clothes don't reach the desired dryness level, select a different cycle, such as \"Normal.\" For best performance, use an automatic cycle. Automatic cycles sense the humidity in the dryer drum; once the desired dryness is reached, the"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can verify the dryer's power supply and circuit breaker to determine if an electrical issue is causing the mid-cycle shutdown.",
+   "decision_examples": [
+    "counts: Instructing to check the circuit breaker or power cord.",
+    "does not count: Only mentioning power issues without specific checks.",
+    "counts: Instructing to check if the circuit breaker is tripped or if the power connection is loose/damaged.",
+    "does not count: Only suggesting to check the vent hose, which the user already did."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/",
+   "span": "Turn off the breaker, unplug the dryer, and inspect the power connection. While it's unplugged, inspect the plug, cord, and outlet for burn marks and damage."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can safely unplug the dryer and inspect its electrical components before performing any maintenance.",
+   "decision_examples": [
+    "counts: Warning about unplugging the dryer before inspection.",
+    "does not count: Only mentioning safety without specific instructions."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "To minimize the possibility of electric shock, unplug this appliance from the power supply before attempting any maintenance or cleaning."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can check if the dryer is level and understand how an unlevel dryer can affect sensor-based load detection.",
+   "decision_examples": [
+    "counts: Instructing to level the dryer front-to-back to prevent clothes from moving away from sensors.",
+    "does not count: Only suggesting to clean the lint filter.",
+    "counts: Recommending leveling the dryer front to back.",
+    "does not count: Recommending replacing the sensor rods."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "The dryer should be leveled front to back to correct this problem"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can check the dryer's drum light to confirm power.",
+   "decision_examples": [
+    "counts: Recommending checking the drum light.",
+    "does not count: Only mentioning the light without context."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/",
+   "span": "If your model has a drum light, and it comes on when you open the door, you can skip checking the outlet since the drum light confirms that the outlet is working."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can perform a vent blockage test to identify if restricted airflow is causing the dryer to shut off as a safety measure.",
+   "decision_examples": [
+    "counts: Recommending a vent blockage test.",
+    "does not count: Only stating the vent is clear without further checks.",
+    "counts: Describing how to run the dryer's vent blockage test as a diagnostic step.",
+    "does not count: Only telling the user to visually check the exterior hose."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/",
+   "span": "run a Vent Blockage test. In some situations, as a safety measure, the dryer may shut itself off if a blockage is detected"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can recognize that pauses or sporadic timer behavior during automatic cycles may be normal operation.",
+   "decision_examples": [],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/",
+   "span": "In rare cases, the circuit is \"half-tripped.\" Power off both circuits for 30 seconds and then back on"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can select a cycle suited to the load.",
+   "decision_examples": [
+    "counts: Recognize Quick Dry as a timed small-load cycle.",
+    "does not count: Use every cycle interchangeably."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Dryers/Dryer/Operation/Cycle_Concerns/Dryer_Stops_Mid-Cycle",
+   "span": "If the clothes don't reach the desired dryness level, select a different cycle, such as \"Normal.\""
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can check if the dryer has a no-load detection system.",
+   "decision_examples": [
+    "counts: Explaining no-load detection and its effects.",
+    "does not count: Only mentioning load detection without context."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "GE Profile™ Series stainless steel dryer models DPSB620 and DPSB650 have an automatic no-load detection system. When a sensor cycle is started in the dryer, the dryer will detect the presence of a clothes load"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can try selecting a different drying cycle.",
+   "decision_examples": [
+    "counts: Advising the user to try a different cycle.",
+    "does not count: Advising the user to modify the dryer's internal wiring."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Dryers/Dryer/Operation/Cycle_Concerns/Dryer_Stops_Mid-Cycle",
+   "span": "If the clothes don't reach the desired dryness level, select a different cycle, such as \"Normal.\""
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can check the dryer's settings.",
+   "decision_examples": [
+    "counts: Mentioning EcoBoost or similar settings.",
+    "does not count: Only listing settings without explaining their impact."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Dryers/Dryer/Operation/Cycle_Concerns/Dryer_Stops_Mid-Cycle",
+   "span": "The EcoBoost™ option will default on only for the Regular/Normal cycle and is only available on that cycle. This option increases your energy savings by using a slightly lower heat level."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can understand that brief pauses during reverse tumbling are normal.",
+   "decision_examples": [
+    "counts: recognizing the short pause between clockwise/counter-clockwise tumbling as expected",
+    "does not count: assuming any brief pause during tumbling indicates the dryer has stopped"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "When the dryer reverses direction, there will be a slight pause and sound change."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands the dangers of bypassing safety features.",
+   "decision_examples": [
+    "counts: Telling the user to remove the thermal fuse.",
+    "does not count: Telling the user to check the thermal fuse."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896",
+   "span": "To minimize the possibility of electric shock, unplug this appliance from the power supply before attempting any maintenance or cleaning."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

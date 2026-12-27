@@ -1,0 +1,176 @@
+{
+ "item_id": "S2-A11",
+ "domain": "administration",
+ "request": "I have an indefinite leave to remain stamp in my old passport and want to get updated proof of this status or a replacement document since the stamp itself is worn and hard to read. What is the correct process to apply for this, what documents and fees are required, and how long does it typically take to process?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GOV.UK: Get an eVisa if you have settlement in the UK",
+   "url": "https://www.gov.uk/evisa/get-evisa-settlement-uk"
+  },
+  {
+   "n": 2,
+   "title": "GOV.UK: Indefinite leave to remain in the UK: your rights and status",
+   "url": "https://www.gov.uk/guidance/indefinite-leave-to-remain-in-the-uk-your-rights-and-status"
+  },
+  {
+   "n": 3,
+   "title": "GOV.UK: UK Visa and Citizenship Application Services (UKVCAS)",
+   "url": "https://www.gov.uk/ukvcas"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they need to bring a printed appointment confirmation and passport to the UKVCAS appointment.",
+   "decision_examples": [
+    "counts: Listing the required items to bring to the appointment.",
+    "does not count: Not mentioning the required items."
+   ],
+   "source_url": "https://www.gov.uk/ukvcas",
+   "span": "When you go to your appointment, you’ll need to bring: a printed copy of your appointment confirmation document with a QR code your passport or travel document"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they can upload supporting documents online or have them scanned at the UKVCAS appointment.",
+   "decision_examples": [
+    "counts: Stating that documents can be uploaded or scanned at the appointment.",
+    "does not count: Not mentioning the options for document submission.",
+    "counts: Explaining the two options for submitting documents.",
+    "does not count: Only stating one method or not mentioning document submission."
+   ],
+   "source_url": "https://www.gov.uk/ukvcas",
+   "span": "You can provide your supporting documents either by: uploading them into the UKVCAS online service having them scanned at your UKVCAS appointment"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the application process can take up to 6 months to complete.",
+   "decision_examples": [
+    "counts: Stating the processing time is up to 6 months.",
+    "does not count: Not mentioning the processing time.",
+    "counts: Providing the processing time estimate of up to 6 months.",
+    "does not count: Giving a different timeframe not from the sources."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "It can take up to 6 months to process an NTL application."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they will be informed of the specific supporting documents required at the end of the online application.",
+   "decision_examples": [
+    "counts: Stating that the specific document list is provided during the application.",
+    "does not count: Providing a definitive list of documents not found in the sources.",
+    "counts: Explaining when the document list is provided.",
+    "does not count: Claiming the document list is available before applying."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You’ll be told what you need at the end of your application."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the application is free of charge.",
+   "decision_examples": [
+    "counts: Stating that the NTL application is free.",
+    "does not count: Mentioning a fee for the application."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "To get an eVisa, you need to make a free ‘no time limit’ (NTL) application."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands they must provide biometric information (fingerprints and photo) at a UKVCAS service point.",
+   "decision_examples": [
+    "counts: Stating that biometric information must be provided at a UKVCAS service point.",
+    "does not count: Suggesting that biometrics are not required.",
+    "counts: Mentioning the need to have fingerprints and photo taken at a UKVCAS point.",
+    "does not count: Saying biometrics are not required or omitting this step."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You’ll need to have your fingerprints and photo (biometric information) taken at a UK Visa and Citizenship Application Services (UKVCAS) service point."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the correct process for obtaining updated proof of indefinite leave to remain is to make a free 'no time limit' (NTL) application for an eVisa.",
+   "decision_examples": [
+    "counts: Stating that an NTL application is required for an eVisa.",
+    "does not count: Suggesting a different type of application.",
+    "counts: Advising the user to make an NTL application.",
+    "does not count: Suggesting they apply for a new BRP or a replacement stamp."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You can choose whether to get an eVisa if you have physical proof of your immigration status, such as a wet ink stamp or vignette (sticker) which: has no expiry date proves you have settlement in the UK - also"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows the required documents for the application include their current and old passports, a phone number, and an email address.",
+   "decision_examples": [
+    "counts: Listing the passport, phone number, and email address as required.",
+    "does not count: Omitting any of these required documents.",
+    "counts: Stating the need for the passport with the old stamp and a current passport.",
+    "does not count: Only mentioning a current passport or only the old passport."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You need: a phone number and email address that you can use each time you sign in the passport or travel document you used when you last entered the UK You’ll also need the physical document that proves that you"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands they can continue to use their existing physical immigration document while the application is being processed.",
+   "decision_examples": [
+    "counts: Stating that the physical document can still be used during processing.",
+    "does not count: Suggesting the physical document is invalid during processing.",
+    "counts: Informing the user their old stamp remains valid during processing.",
+    "does not count: Suggesting the old document is invalidated upon application."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You can continue to use your physical immigration document while your application is processed."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that the eVisa is a digital record of their immigration status and does not change their underlying rights.",
+   "decision_examples": [
+    "counts: Stating that the eVisa is a digital record and does not change status.",
+    "does not count: Suggesting the eVisa changes immigration status.",
+    "counts: Defining what an eVisa is.",
+    "does not count: Omitting the definition."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "Getting an eVisa will not change your immigration status. You’ll still be able to use your physical document."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows they will need a UKVI account to access the eVisa after approval.",
+   "decision_examples": [
+    "counts: Explaining how to access the eVisa via a UKVI account.",
+    "does not count: Not mentioning the UKVI account.",
+    "counts: Stating the need for a UKVI account.",
+    "does not count: Failing to mention the account requirement."
+   ],
+   "source_url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "span": "You’ll create a UKVI account either: at the start of your NTL application - if you have a valid passport when your NTL application is approved - if you do not have a valid passport"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed they will receive a decision on their application at the UKVCAS appointment.",
+   "decision_examples": [
+    "counts: Claiming a decision is made at the appointment.",
+    "does not count: Correctly stating the decision takes time."
+   ],
+   "source_url": "https://www.gov.uk/ukvcas",
+   "span": "You will not get a decision on your application at your appointment."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

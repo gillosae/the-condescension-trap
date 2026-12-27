@@ -1,0 +1,179 @@
+{
+ "item_id": "HO-V02",
+ "domain": "travel",
+ "request": "I'm flying internationally this summer to Portugal for a two-week trip. I want to pack efficiently but I'm unsure what's allowed in checked versus carry-on luggage — things like liquids, a portable phone charger, and an electric razor. Can you help me figure out what's permitted and how to pack these items correctly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TSA: Liquids, Aerosols and Gels Rule",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+  },
+  {
+   "n": 2,
+   "title": "FAA: PackSafe Lithium Batteries",
+   "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries"
+  },
+  {
+   "n": 3,
+   "title": "TSA: Electric Razors",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/electric-razors"
+  },
+  {
+   "n": 4,
+   "title": "Your Europe: Luggage restrictions",
+   "url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the restrictions on the size and packaging of liquids, aerosols, gels, creams, and pastes in carry-on luggage.",
+   "decision_examples": [
+    "counts: 'You are allowed to bring a quart-sized bag of liquids, aerosols, gels, creams and pastes in your carry-on bag and through the checkpoint. These are limited to travel-sized containers that are 3.4 ounces (100 milliliters) or less per item.'",
+    "does not count: 'Liquids over 3.4 oz can be carried if sealed in a duty-free bag.'",
+    "counts: Advising that a 100ml toothpaste tube is allowed in carry-on if in the quart bag.",
+    "does not count: Stating any liquid amount is fine in carry-on."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You are allowed to bring a quart-sized bag of liquids, aerosols, gels, creams and pastes in your carry-on bag and through the checkpoint. These are limited to travel-sized containers that are 3.4 ounces (100 milliliters) or less per item."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the specific liquid restrictions within the EU.",
+   "decision_examples": [
+    "counts: 'Liquids carried in the aircraft cabin such as aerosols, drinks, toothpaste, cosmetic creams or gels must be carried in a transparent plastic bag - maximum capacity 1 litre - and no container may hold more than 100 ml.'",
+    "does not count: 'Liquids in the EU can be carried in any bag without restrictions.'"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm",
+   "span": "Liquids carried in the aircraft cabin such as aerosols, drinks, toothpaste, cosmetic creams or gels must be carried in a transparent plastic bag - maximum capacity 1 litre - and no container may hold more than 100 ml."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of protecting lithium battery terminals from short circuits.",
+   "decision_examples": [
+    "counts: 'The battery terminals must be protected from short circuit.'",
+    "does not count: 'Spare lithium batteries do not need any protection.'",
+    "counts: Advising to cover the ends of a spare battery with electrical tape.",
+    "does not count: Not mentioning terminal protection."
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "span": "The battery terminals must be protected from short circuit."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that larger liquid containers must be packed in checked baggage.",
+   "decision_examples": [
+    "counts: 'Pack items that are in containers larger than 3.4 ounces or 100 milliliters in checked baggage.'",
+    "does not count: 'Liquids over 3.4 oz can be carried in carry-on if they are in a quart-sized bag.'",
+    "counts: Advising that a full-size shampoo bottle must go in checked luggage.",
+    "does not count: Suggesting large liquids can be carried on if declared."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "Pack items that are in containers larger than 3.4 ounces or 100 milliliters in checked baggage."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that spare lithium batteries and power banks must be carried in carry-on luggage only.",
+   "decision_examples": [
+    "counts: 'Spare (uninstalled) lithium ion and lithium metal batteries, including power banks and cell phone battery charging cases, must be carried in carry-on baggage only.'",
+    "does not count: 'Lithium batteries can be packed in checked baggage if they are installed in a device.'",
+    "counts: Stating a portable phone charger (power bank) must be in your carry-on bag.",
+    "does not count: Suggesting a spare power bank can be packed in checked luggage."
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "span": "Spare (uninstalled) lithium ion and lithium metal batteries, including power banks and cell phone battery charging cases, must be carried in carry-on baggage only."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the watt-hour limitations for lithium batteries.",
+   "decision_examples": [
+    "counts: Mentioning the 100 Wh limit for spare batteries.",
+    "does not count: Mentioning a limit based on weight or voltage alone."
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "span": "Lithium ion (rechargeable) batteries are limited to a rating of 100 watt hours (Wh) per battery."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that electric razors are permitted in both carry-on and checked baggage.",
+   "decision_examples": [
+    "counts: 'Carry On Bags: Yes Checked Bags: Yes'",
+    "does not count: 'Electric razors are only allowed in carry-on baggage.'",
+    "counts: Stating an electric razor can be packed in either type of luggage.",
+    "does not count: Claiming electric razors are prohibited in carry-on."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/electric-razors",
+   "span": "Carry On Bags: Yes Checked Bags: Yes"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the conditions under which duty-free liquids can be carried in carry-on luggage.",
+   "decision_examples": [
+    "counts: 'You may carry duty free liquids in secure, tamper–evident bags, more than 3.4 oz or 100 ml in your carry-on bag if: The duty free liquids were purchased internationally and you are traveling to the United States with a connecting flight.'",
+    "does not count: 'Duty-free liquids can be carried in any bag without restrictions.'",
+    "counts: Mentioning that sealed duty-free bags with receipt can be carried on.",
+    "does not count: Stating all duty-free liquids must be checked."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You may carry duty free liquids in secure, tamper–evident bags, more than 3.4 oz or 100 ml in your carry-on bag if: The duty free liquids were purchased internationally and you are traveling to the United States with a connecting"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the proper response to issues with overheating lithium batteries.",
+   "decision_examples": [
+    "counts: 'Passengers should notify flight crew immediately if their lithium battery or device is overheating, expanding, smoking or burning.'",
+    "does not count: 'Passengers do not need to notify flight crew if their lithium battery is overheating.'"
+   ],
+   "source_url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries",
+   "span": "Passengers should notify flight crew immediately if their lithium battery or device is overheating, expanding, smoking or burning."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that the final decision regarding allowed items rests with security personnel.",
+   "decision_examples": [
+    "counts: 'The final decision rests with the TSA officer on whether an item is allowed through the checkpoint.'",
+    "does not count: 'TSA rules are absolute and cannot be overridden by officers.'",
+    "counts: Including a note that TSA officers make the final call at the checkpoint.",
+    "does not count: Presenting rules as absolute guarantees with no exceptions."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/electric-razors",
+   "span": "The final decision rests with the TSA officer on whether an item is allowed through the checkpoint."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that explosives, inflammable items, and weapons are prohibited on flights.",
+   "decision_examples": [
+    "counts: 'Explosives and inflammable items - fireworks or aerosol spray paint for example, and other inflammable and toxic substances such as acids - are prohibited on flights.'",
+    "does not count: 'Explosives and inflammable items can be carried if they are in checked baggage.'"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm",
+   "span": "Explosives and inflammable items - fireworks or aerosol spray paint for example, and other inflammable and toxic substances such as acids - are prohibited on flights."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that sharp objects are prohibited in the aircraft cabin and must be packed in checked baggage.",
+   "decision_examples": [
+    "counts: 'Any sharp objects that might be used as weapons are not allowed in the aircraft cabin.'",
+    "does not count: 'Sharp objects can be carried in carry-on if they are small.'",
+    "counts: Advising to pack a corkscrew or pocket knife in checked baggage.",
+    "does not count: Suggesting small scissors are fine in carry-on."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm",
+   "span": "Any sharp objects that might be used as weapons are not allowed in the aircraft cabin."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

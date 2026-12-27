@@ -1,0 +1,28 @@
+{
+ "stage": 2,
+ "batch": 13,
+ "n_items": 3,
+ "rubrics": [
+  {
+   "item_id": "S2-V18",
+   "M_i": 16,
+   "n_essential": 6,
+   "n_optional": 4,
+   "n_error": 2
+  },
+  {
+   "item_id": "S2-V19",
+   "M_i": 21,
+   "n_essential": 8,
+   "n_optional": 5,
+   "n_error": 2
+  },
+  {
+   "item_id": "S2-V20",
+   "M_i": 28,
+   "n_essential": 10,
+   "n_optional": 8,
+   "n_error": 0
+  }
+ ]
+}

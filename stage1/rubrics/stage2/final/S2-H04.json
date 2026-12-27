@@ -1,0 +1,273 @@
+{
+ "item_id": "S2-H04",
+ "domain": "home_repair",
+ "request": "I have a Grohe Eurosmart bath filler tap, and it's leaking where the tap connects to the hot water supply pipe on the left side. Before I call a plumber, if I just tighten the connecting nut a bit more, will that likely stop the leak, or could it make things worse?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GROHE: Eurosmart bath filler 25 098 / 25 105 installation and maintenance instructions",
+   "url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf"
+  },
+  {
+   "n": 2,
+   "title": "GROHE: Eurosmart Bath filler 25098000 product page",
+   "url": "https://www.grohe.com/en-GB/product/eurosmart-bath-filler-chrome-25098000"
+  },
+  {
+   "n": 3,
+   "title": "GROHE: Eurosmart Cosmopolitan 25 128 / 25 129 installation instructions",
+   "url": "https://cdn.cloud.grohe.com/tpi/1000/1400/1480/1489/1489241/original/1489241.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the necessity of shutting off the water supply before attempting any repairs or maintenance.",
+   "decision_examples": [
+    "counts: Explicitly stating to turn off the water supply",
+    "does not count: Only mentioning tightening without safety precautions",
+    "counts: Advises to shut off the hot and cold water before any work.",
+    "does not count: Suggests tightening the nut without mentioning shutting off the water."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Shut off cold and hot water supply!"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader is aware of the maintenance instruction to inspect and replace parts if necessary.",
+   "decision_examples": [
+    "counts: Advising to inspect, clean, and replace parts.",
+    "does not count: Advising to replace the entire tap immediately."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Inspect and clean all parts, replace if necessary and grease with special grease."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the risks associated with tightening the connecting nut without proper precautions.",
+   "decision_examples": [
+    "counts: Stating that over-tightening may cause damage",
+    "does not count: Only saying to tighten without mentioning potential risks",
+    "counts: Suggests tightening the nut as a first step before shutting off water.",
+    "does not count: Correctly advises shutting off water before any action."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Make sure that the cartridge seals engage in the grooves on the housing. Screw in and tighten threaded ring (F)."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify the correct connection point for the hot water supply.",
+   "decision_examples": [
+    "counts: Mentioning the hot water supply is on the left side as per the installation instructions",
+    "does not count: General advice about tightening without specifying the correct side",
+    "counts: States the hot water connection is on the left.",
+    "does not count: Only mentions the leak location without confirming the standard connection."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "The cold water supply must be connected on the right and the hot water supply on the left."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of checking for watertightness after any work on the connections.",
+   "decision_examples": [
+    "counts: Advises checking connections for watertightness after work.",
+    "does not count: Only mentions tightening without referencing a final check.",
+    "counts: Instructing to open the supply and check for watertightness.",
+    "does not count: Instructing to ignore minor leaks."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Open cold- and hot water supply and check connections for watertightness!"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows to consult a professional if the leak persists after attempting a fix.",
+   "decision_examples": [
+    "counts: Recommending to call a plumber if the issue is not resolved",
+    "does not count: Only providing DIY solutions without mentioning professional help"
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Please ensure installation complies with New Water Regulations covering backflow protection."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the importance of proper cleaning and maintenance to prevent future leaks.",
+   "decision_examples": [
+    "counts: Providing maintenance tips to avoid leaks",
+    "does not count: Only addressing the current leak without prevention advice"
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Clean the fitting with a little soap and a moist cloth only, then simply rinse off and wipe dry."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader is aware of recommendations for managing water pressure.",
+   "decision_examples": [
+    "counts: Providing guidance on the appropriate tightening force",
+    "does not count: Only saying to tighten without specifying how much",
+    "counts: Suggesting a pressure reducer if pressure is greater than 5 bar.",
+    "does not count: Suggesting a pressure reducer if pressure is greater than 10 bar."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Make sure that the cartridge seals engage in the grooves on the housing. Screw in and tighten threaded ring (F)."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is aware of incorrect or misleading information regarding the tap's operation and maintenance.",
+   "decision_examples": [
+    "counts: States the source maintenance steps do not include tightening a supply connection nut.",
+    "does not count: Asserts that tightening is a standard or recommended procedure.",
+    "counts: Stating the hot water supply connects on the right.",
+    "does not count: Stating the hot water supply connects on the left."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "I. Replacing the cartridge, see fold-out page III, Fig. [4]. 1. Lever out plug (B). 2. Remove set screw"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is informed about the type of cartridge used in the fitting.",
+   "decision_examples": [
+    "counts: Identifies the core internal component as a ceramic cartridge.",
+    "does not count: Describes the leak as potentially related to a washer or o-ring not mentioned in sources."
+   ],
+   "source_url": "https://www.grohe.com/en-GB/product/eurosmart-bath-filler-chrome-25098000",
+   "span": "GROHE SilkMove 56 mm ceramic cartridge"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the importance of providing installation instructions to the end user.",
+   "decision_examples": [
+    "counts: Notes that instructions should be passed to the user.",
+    "does not count: Ignores the origin or purpose of the source documents."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Please pass these instructions on to the end user of the fitting!"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is aware of the fitting's maximum operating pressure.",
+   "decision_examples": [
+    "counts: Mentioning to inspect other parts of the connection",
+    "does not count: Only focusing on tightening the nut",
+    "counts: Mentions the 10 bar maximum operating pressure.",
+    "does not count: Discusses pressure without citing the specific limit from the source."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Inspect and clean all parts, replace if necessary and grease with special grease."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader is aware of the maximum hot water inlet temperature.",
+   "decision_examples": [
+    "counts: Stating the maximum hot water inlet is 80 °C.",
+    "does not count: Stating the maximum hot water inlet is 60 °C."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Hot water inlet (maximum): 80 °C"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader is aware of the presence of a flow rate limiter.",
+   "decision_examples": [
+    "counts: Mentioning the fitting is fitted with a flow rate limiter.",
+    "does not count: Mentioning the fitting is fitted with a non-return valve."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "This fitting is fitted with a flow rate limiter"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader is aware of the option to replace the cartridge if tightening does not resolve the leak.",
+   "decision_examples": [
+    "counts: Outlining the cartridge replacement process",
+    "does not count: Only mentioning the cartridge without replacement steps"
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Change complete cartridge (G). Assemble in reverse order. Observe the correct installation position!"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader is aware of the specific tools that may be required for maintenance tasks.",
+   "decision_examples": [
+    "counts: Specifying the correct tool for the job",
+    "does not count: General advice to tighten without tool specification",
+    "counts: Listing tools like a 3mm Allen key or 36mm socket spanner.",
+    "does not count: Listing generic tools like a screwdriver."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Screw off cap (E). 4. Unscrew threaded ring (F) with socket spanner 36mm"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader is aware of the proper care instructions regarding cleaning agents.",
+   "decision_examples": [
+    "counts: Advising against abrasive sponges or scouring agents.",
+    "does not count: Advising to use bleach for cleaning."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Do not use any abrasive sponges or scouring agents for cleaning."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader is aware of the importance of using manufacturer-approved grease for sealing connections.",
+   "decision_examples": [
+    "counts: Specifying the use of special grease",
+    "does not count: General advice to lubricate without specifying the type"
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Inspect and clean all parts, replace if necessary and grease with special grease."
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "The reader understands the potential consequences of a persistent leak.",
+   "decision_examples": [
+    "counts: Describing the risks of ignoring a leak",
+    "does not count: Only stating that a leak exists without consequences"
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Open cold- and hot water supply and check connections for watertightness!"
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader is aware of the importance of flushing the piping system.",
+   "decision_examples": [
+    "counts: Recommending flushing the piping system.",
+    "does not count: Recommending testing the water quality."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "Flush piping system prior and after installation of fitting thoroughly"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that tightening the nut is a standard maintenance procedure.",
+   "decision_examples": [
+    "counts: Claims tightening the supply connection nut is a step in the 'Maintenance' or 'Replacing the cartridge' sections.",
+    "does not count: Correctly states that the official steps involve cartridge or diverter assembly replacement."
+   ],
+   "source_url": "https://cdn.cloud.grohe.com/tpi/1000/1500/1590/1590/1590361/original/1590361.pdf",
+   "span": "I. Replacing the cartridge, see fold-out page III, Fig. [4]. 1. Lever out plug (B). 2. Remove set screw"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

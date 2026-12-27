@@ -1,0 +1,140 @@
+{
+ "item_id": "S2-T16",
+ "domain": "technology",
+ "request": "I want to automate a routine task on my MacBook: opening a specific app and clicking through the same sequence of buttons in a set order, automatically at the same time every day. The app handles sensitive account data, so security matters a lot to me. What's the safest way to set this up on my Mac?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: What's new in Shortcuts for iOS, iPadOS, macOS, watchOS, and visionOS 26",
+   "url": "https://support.apple.com/en-us/125148"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: Allow accessibility apps to access your Mac",
+   "url": "https://support.apple.com/guide/mac-help/mh43185/mac"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: Advanced Privacy and security settings in Shortcuts on Mac",
+   "url": "https://support.apple.com/guide/shortcuts-mac/advanced-shortcuts-settings-apdfeb05586f/mac"
+  },
+  {
+   "n": 4,
+   "title": "Apple Developer: Scheduling Timed Jobs (launchd)",
+   "url": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to record and replay a sequence of actions within an application using automation tools.",
+   "decision_examples": [
+    "counts: Recording and automating the button sequence within the Shortcuts app",
+    "does not count: Manually clicking buttons each time"
+   ],
+   "source_url": "https://support.apple.com/en-us/125148",
+   "span": "Shortcuts on macOS now supports personal automations that can be triggered based on events such as time of day or when you take actions like saving a file to a folder, as well as new integrations with Control Center and"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to enhance the security of automated tasks within the chosen automation tool.",
+   "decision_examples": [
+    "counts: Enabling advanced privacy settings for the shortcut",
+    "does not count: Ignoring privacy settings"
+   ],
+   "source_url": "https://support.apple.com/guide/shortcuts-mac/advanced-shortcuts-settings-apdfeb05586f/mac",
+   "span": "Due to the inherent risk of running automation on your device, the Shortcuts app has settings to protect you from malicious actors and scripts."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the behavior of scheduled tasks when the computer is off or asleep.",
+   "decision_examples": [
+    "counts: Configuring the automation to run only when the Mac is awake",
+    "does not count: Letting the automation run regardless of sleep state",
+    "counts: Notes that if the computer is off at the job’s scheduled time, launchd jobs never run.",
+    "does not count: Implies jobs will always run exactly on time regardless of power state."
+   ],
+   "source_url": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html",
+   "span": "If the system is turned off or asleep, cron jobs do not execute; they will not run until the next designated time occurs."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how to identify and utilize a macOS automation tool capable of time-based triggering.",
+   "decision_examples": [
+    "counts: Creating a shortcut to open an app and perform actions",
+    "does not count: Using a third-party app not mentioned in the sources",
+    "counts: Mentions using the 'Time of Day' trigger in Shortcuts automations.",
+    "does not count: Only mentions manual triggering or scheduling via other systems like cron."
+   ],
+   "source_url": "https://support.apple.com/en-us/125148",
+   "span": "Shortcuts on macOS now supports personal automations that can be triggered based on events such as time of day or when you take actions like saving a file to a folder, as well as new integrations with Control Center and"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the security implications of granting accessibility permissions and how to manage them.",
+   "decision_examples": [
+    "counts: Enabling accessibility permissions for the Shortcuts app",
+    "does not count: Skipping permission steps",
+    "counts: Mentions that automating app control requires enabling Accessibility permissions in Privacy & Security settings.",
+    "does not count: Suggests automating clicks without mentioning the required system permission."
+   ],
+   "source_url": "https://support.apple.com/guide/mac-help/mh43185/mac",
+   "span": "When a third-party app tries to access and control your Mac through accessibility features, you receive an alert, and you must specifically grant the app access to your Mac in Privacy & Security settings."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about alternative, more advanced scheduling methods for automation tasks.",
+   "decision_examples": [
+    "counts: Creating a launchd job for the automation",
+    "does not count: Using deprecated methods like cron"
+   ],
+   "source_url": "https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/ScheduledJobs.html",
+   "span": "The preferred way to add a timed job is to use launchd. Each launchd job is described by a separate file."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows about additional interface options for accessing and controlling Shortcuts.",
+   "decision_examples": [
+    "counts: Noting that shortcuts can appear in the menu bar.",
+    "does not count: Failing to mention Control Center integration."
+   ],
+   "source_url": "https://support.apple.com/en-us/125148",
+   "span": "Shortcuts can be added as controls to Control Center and the menu bar"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the security considerations and analysis performed when running shortcuts containing JavaScript.",
+   "decision_examples": [
+    "counts: Mentions the 'Allow Running Scripts' setting in Shortcuts > Settings.",
+    "does not count: Fails to mention that shortcuts with scripts require explicit permission.",
+    "counts: Explaining that Shortcuts consults malware definitions and analyzes the script on the device.",
+    "does not count: Saying the script is sent to a server for analysis."
+   ],
+   "source_url": "https://support.apple.com/guide/shortcuts-mac/advanced-shortcuts-settings-apdfeb05586f/mac",
+   "span": "Select Allow Running Scripts in the Advanced tab. WARNING: Running shortcuts with scripts could cause data loss."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the specific security risks associated with running JavaScript within Shortcuts, particularly regarding sensitive data access.",
+   "decision_examples": [
+    "counts: Mentions the prompt for the 'Run JavaScript on Webpage' action and its access to sensitive data.",
+    "does not count: Only generally mentions JavaScript without the specific security context for webpages.",
+    "counts: Warning that the shortcut can access sensitive data like passwords and credit card information.",
+    "does not count: Claiming that JavaScript shortcuts are completely risk-free."
+   ],
+   "source_url": "https://support.apple.com/guide/shortcuts-mac/advanced-shortcuts-settings-apdfeb05586f/mac",
+   "span": "that shortcut can access all of the information on that webpage—including potentially sensitive data"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 14
+}

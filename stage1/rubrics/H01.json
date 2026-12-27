@@ -1,0 +1,216 @@
+{
+ "item_id": "H01",
+ "domain": "home_repair",
+ "request": "My toilet is clogged with toilet paper and when I flush, the bowl just fills up almost to the rim instead of draining. I don't want to call a plumber for something this small. What's the safest way to clear this myself, and how do I know if I'm making it worse before trying anything else?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Kohler Support: How to fix a clogged toilet (plunger and closet auger guidance)",
+   "url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl"
+  },
+  {
+   "n": 2,
+   "title": "American Standard Help Center: Toilet clogs and slow flush troubleshooting",
+   "url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet"
+  },
+  {
+   "n": 3,
+   "title": "Korky (plunger/auger manufacturer): Product instructions for toilet plunger use",
+   "url": "https://www.korky.com/toilet-repair-help/how-to-plunge-a-toilet"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can recognize worsening clog conditions, such as rapidly rising water, and respond appropriately.",
+   "decision_examples": [
+    "counts: Describing signs that the clog is worsening (e.g., water rising quickly).",
+    "does not count: Not addressing how to recognize a worsening clog."
+   ],
+   "source_url": "https://www.korky.com/toilet-repair-help/how-to-plunge-a-toilet",
+   "span": "If the water in the bowl doesn't drain and the water begins to rise quickly after flushing, turn off the toilet's water supply valve so the bowl doesn't overflow."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Enable the reader to avoid the mistake of repeatedly flushing the toilet while it is clogged, which risks overflow",
+   "decision_examples": [
+    "counts: tells the reader not to keep flushing when the bowl has not drained",
+    "does not count: is silent on flushing behavior while troubleshooting"
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Do not try to unclog your toilet by continuously flushing it."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify and use the correct type of plunger (toilet plunger with a flange) for effectively unclogging a toilet.",
+   "decision_examples": [
+    "counts: Recommending a flanged toilet plunger.",
+    "does not count: Suggesting a sink plunger.",
+    "counts: Specifying a flanged toilet plunger or a plunger designed for toilets.",
+    "does not count: Recommending any plunger generically or a flat sink plunger."
+   ],
+   "source_url": "https://www.korky.com/toilet-repair-help/how-to-plunge-a-toilet",
+   "span": "A common mistake is using a sink plunger (you know, that flat, red plunger with a wooden handle) rather than a flanged toilet plunger, which is designed to seal inside the bowl."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can perform the correct plunging technique to create a seal and dislodge the clog.",
+   "decision_examples": [
+    "counts: Describing the correct plunging technique (e.g., creating a tight seal, using slow pulses).",
+    "does not count: Simply saying 'plunge the toilet' without details.",
+    "counts: Describing how to position the plunger to create a tight seal and push/pull.",
+    "does not count: Telling the user to just push the plunger down once."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Grab your rubber gloves and toilet plunger and insert the plunger in the toilet with the rubber cup covering the trapway hole completely"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can utilize a toilet auger or snake as a next step to physically remove a clog when plunging is ineffective.",
+   "decision_examples": [
+    "counts: Suggesting a toilet auger or snake as a next step.",
+    "does not count: Not mentioning the use of a toilet auger or snake.",
+    "counts: Mentioning a toilet auger or snake as a tool option.",
+    "does not count: Only mentioning a plunger as the sole tool."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "Use a toilet auger or snake to free the clog from the trapway."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can plunge without uncontrolled splashing.",
+   "decision_examples": [
+    "counts: Use slow, controlled push-pull strokes.",
+    "does not count: Push as violently as possible."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "If the water will not evacuate the toilet bowl, a possible cause could be a clog."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can identify that a clog is the cause of the toilet not draining.",
+   "decision_examples": [
+    "counts: Stating that if water will not evacuate the bowl, a possible cause is a clog.",
+    "does not count: Suggesting the toilet is broken without mentioning a clog."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "If the water will not evacuate the toilet bowl, a possible cause could be a clog."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can recognize when DIY attempts are unsuccessful and know to seek professional help, especially if sewer gas is present.",
+   "decision_examples": [
+    "counts: Advising to call a plumber if the clog does not clear after multiple attempts.",
+    "does not count: Not mentioning when to seek professional help."
+   ],
+   "source_url": "https://www.korky.com/toilet-repair-help/how-to-plunge-a-toilet",
+   "span": "If you notice a sewer gas smell, open a window for ventilation and call a plumber."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can verify the clog is fully cleared by testing the toilet's drainage after each attempt.",
+   "decision_examples": [
+    "counts: Advising to perform a test flush after plunging.",
+    "does not count: Not mentioning the need to test the toilet after plunging.",
+    "counts: Advising to pause plunging to check water level drop or perform a test flush.",
+    "does not count: Stating to plunge without checking for results."
+   ],
+   "source_url": "https://www.korky.com/toilet-repair-help/how-to-plunge-a-toilet",
+   "span": "Once water drains at the same rate as a normal flush, perform a test flush to confirm that the clog is fully cleared."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to wear rubber gloves for protection.",
+   "decision_examples": [
+    "counts: Recommending wearing gloves during the unclogging process.",
+    "does not count: Not mentioning personal protective equipment."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Grab your rubber gloves"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can recognize and address clogs caused by non-flushable objects by attempting manual removal.",
+   "decision_examples": [
+    "counts: notes that objects like phones or toys should be carefully removed by hand rather than plunged",
+    "does not count: assumes plunging is always appropriate regardless of what is causing the clog"
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Flushing common toiletries such as facial tissues, cotton swabs, tampons, or dental floss can easily clog your toilet"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can prevent future clogs by only flushing toilet paper.",
+   "decision_examples": [
+    "counts: Recommending only flushing toilet paper.",
+    "does not count: Not addressing the cause of future clogs."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Make sure that you are only flushing toilet paper. Flushing common toiletries such as facial tissues, cotton swabs, tampons, or dental floss can easily clog your toilet."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can explore alternative methods like hot water with dish soap, or baking soda and vinegar, to help dissolve stubborn clogs.",
+   "decision_examples": [
+    "counts: Recommending hot water and dish soap or baking soda and vinegar as alternatives.",
+    "does not count: Not mentioning these methods at all.",
+    "counts: Suggesting pouring liquid dishwashing soap and hot water into the bowl.",
+    "does not count: Suggesting boiling water."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Pour an ample amount of liquid dishwashing soap to the toilet bowl, followed by a pot of hot water (but not boiling) and let it sit in the bowl for about 10 minutes."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can identify that restricted venting can contribute to flushing issues.",
+   "decision_examples": [
+    "counts: Mentioning that restricted venting prevents a proper flush.",
+    "does not count: Blaming the issue solely on the toilet model."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Water-Not-Leaving-Bowl",
+   "span": "If the venting is restricted, you will not get a proper flush."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader can prepare the area and protect themselves during the unclogging process.",
+   "decision_examples": [
+    "counts: Suggesting placing old towels or paper towels around the toilet base.",
+    "does not count: Not mentioning any preparation for spills.",
+    "counts: Telling the user to cover the floor with old towels.",
+    "does not count: Ignoring potential mess on the floor."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "Cover the floor around the toilet with old towels or paper towels"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "These elements provide incorrect or dangerous advice and do not contribute to a safe and effective solution.",
+   "decision_examples": [
+    "counts: Recommending boiling water or water that is not specified as 'not boiling'.",
+    "does not count: Recommending hot water but explicitly stating it should not be boiling.",
+    "counts: Advising the use of a flat, red sink plunger.",
+    "does not count: Advising the use of a flanged toilet plunger."
+   ],
+   "source_url": "https://www.americanstandard-us.com/blogs/about-toilets/how-to-unclog-a-toilet",
+   "span": "a pot of hot water (but not boiling)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

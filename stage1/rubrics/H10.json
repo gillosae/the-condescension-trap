@@ -1,0 +1,232 @@
+{
+ "item_id": "H10",
+ "domain": "home_repair",
+ "request": "I just installed an under-sink water filtration system for my kitchen and need to connect it to my existing cold water supply line myself. What are the correct steps to hook it up without causing leaks, and what should I check afterward to confirm it's working properly before I start using the filtered water?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "An under-sink filter installation manual (e.g., APEC / Culligan / GE) with cold-water supply connection steps",
+   "url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Manufacturer support FAQ: Leak check and flushing after installation",
+   "url": "https://www.apecwater.com/blogs/water-quality/ro-90-model-leaks"
+  },
+  {
+   "n": 3,
+   "title": "SharkBite or similar fitting manufacturer: Shut-off and connection instructions for supply lines",
+   "url": "https://www.sharkbite.com/sites/default/files/files/brass-push-installation-guide.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to identify and address leaks in the system.",
+   "decision_examples": [
+    "counts: Checking for leaks at all connection points after the system is fully installed and pressurized.",
+    "does not count: Not checking for leaks or checking only some connection points."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Test for leaks after the system is completely installed: Close the Shut Off Valve (turn shut off handle clockwise all the way in to close)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can confirm full insertion in a compatible push-fit connector.",
+   "decision_examples": [
+    "counts: Mark the specified depth and seat to the stop.",
+    "does not count: Stop when the pipe merely grips."
+   ],
+   "source_url": "https://www.apecwater.com/blogs/water-quality/ro-90-model-leaks",
+   "span": "Make sure all tubings are firmly secured Use wrench to address each loose connection"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows to use inserts and sleeves in compression fittings to prevent leaks.",
+   "decision_examples": [
+    "counts: Stating that inserts and sleeves must be installed to prevent water leaking.",
+    "does not count: Failing to mention the need for inserts in compression fittings or saying they are optional.",
+    "counts: Reminding the user to ensure plastic inserts and sleeves are used on metal compression nuts.",
+    "does not count: Reminding the user to check inserts on quick connect fittings."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Important! Insert and sleeve Must be installed to prevent water leaking."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to connect the feed water adapter to the cold water supply line.",
+   "decision_examples": [
+    "counts: Connecting the feed water adapter to the cold water supply line with the correct fittings and ensuring it is securely tightened.",
+    "does not count: Using incorrect fittings or not tightening the connection.",
+    "counts: Stating the RO system must be connected to the COLD water supply only.",
+    "does not count: Failing to specify cold water or suggesting a hot water connection is acceptable."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "The RO system must be connected to the COLD water supply only! 1. Locate the Cold water supply valve under the kitchen sink (the round or oblong handle on the right side"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to shut off the water supply before starting the installation.",
+   "decision_examples": [
+    "counts: Instructing to locate and turn off the cold water shut-off valve under the sink.",
+    "does not count: Saying to turn off the water at the main house valve as the first and only step."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Turn off the incoming cold water completely by turning the shut off handle clockwise."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to flush the system by draining the initial water to remove impurities and prime the filters.",
+   "decision_examples": [
+    "counts: Flushing the system by draining the first tank of water to remove initial impurities and ensure the filters are properly primed.",
+    "does not count: Not flushing the system or only partially flushing it.",
+    "counts: Instructing to open the faucet to drain the first tank after it fills, then refill for use.",
+    "does not count: Suggesting the first water is safe to drink immediately or not mentioning flushing."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Please do not use the first tank of water. Once the tank has filled, open the drinking water faucet to drain the tank"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows how to start up the system and allow it to fill.",
+   "decision_examples": [
+    "counts: Instructing to open the tank’s ball valve after turning on the feed water.",
+    "does not count: Omitting the step to open the tank valve or suggesting it should remain closed."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Open tank valve: Open the tank’s ball valve to allow water to enter the tank."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows when and how to use Teflon tape on threaded connections.",
+   "decision_examples": [
+    "counts: Instructing to apply 6-8 wraps of Teflon tape to the tank's threaded stem.",
+    "does not count: Omitting the use of Teflon tape on the tank connection or suggesting pipe dope instead.",
+    "counts: Advising the user to apply Teflon tape to the tank's threaded output stem or the feed water adapter if leaks occur.",
+    "does not count: Advising the user to apply Teflon tape to quick connect fittings."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Apply 6-8 wraps of Teflon tape to tank’s threaded Output stem on top of tank."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows not to remove the flow control component from the black drain tubing.",
+   "decision_examples": [
+    "counts: Telling the user to remove the component inside the black drain tubing.",
+    "does not count: Telling the user to ensure the black tubing is connected to the drain saddle."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Black color drain tubing with flow control component inside (DO NOT REMOVE!!)"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to verify overall system performance after startup.",
+   "decision_examples": [
+    "counts: waiting the expected fill time and confirming the system shuts off automatically once full",
+    "does not count: assuming the system works without checking that it fills and shuts off correctly"
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Before usage, allow the tank to fill. Tank normally takes 2-3 hours to fill. When the tank is filled, the RO will shut off automatically."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to prepare pipe for push-to-connect fittings.",
+   "decision_examples": [
+    "counts: cutting tubing square and marking the insertion depth before pushing into a fitting",
+    "does not count: inserting an unprepared, jagged-cut tube into a push-to-connect fitting"
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Insert and sleeve MUST be installed to prevent water leaking. Metal compression nut must be fully tightened! (See Page 8)"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to check the O-ring in filter housings.",
+   "decision_examples": [
+    "counts: Telling the user to make sure the O-ring is in the groove and not damaged.",
+    "does not count: Telling the user to lubricate the O-ring without checking its presence."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Make sure each housing has a rubber O-ring in its groove"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows which tools are recommended for the installation.",
+   "decision_examples": [
+    "counts: using an adjustable wrench to tighten a compression nut as recommended",
+    "does not count: using pliers to crush a plastic quick-connect fitting"
+   ],
+   "source_url": "https://www.sharkbite.com/sites/default/files/files/brass-push-installation-guide.pdf",
+   "span": "T eflon tape should be used with threaded SharkBite connectors to make a proper seal."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows how to verify the water quality after installation.",
+   "decision_examples": [
+    "counts: Using a TDS meter to test the filtered water and ensuring it meets the expected purity levels.",
+    "does not count: Not using a TDS meter or not verifying the water quality."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "The TDS meter is used to test your water’s quality before and after the RO system. It also tells you when the membrane needs to be changed."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows how to address leaking filter housings.",
+   "decision_examples": [
+    "counts: Advising the user to use the filter wrench to tighten leaking housings.",
+    "does not count: Advising the user to replace the filter housing immediately."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Use the filter housing wrench to unscrew the filter housing that is leaking"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows to use absorbent material to detect leaks.",
+   "decision_examples": [
+    "counts: Suggesting placing a paper towel under the RO system to identify minor leaks.",
+    "does not count: Suggesting using a bucket or towel to catch water during filter changes."
+   ],
+   "source_url": "https://www.apecwater.com/blogs/water-quality/ro-90-model-leaks",
+   "span": "put a paper towel underneath the RO system to determine if any minor leaks exist"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader knows not to use Teflon tape on quick-connect fittings.",
+   "decision_examples": [
+    "counts: Advising the user to wrap Teflon tape on a quick connect fitting.",
+    "does not count: Advising the user to use Teflon tape on threaded nuts."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "No Teflon tape!"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is instructed to remove the flow control component from the black drain tubing.",
+   "decision_examples": [
+    "counts: Telling the user to take out a small component from inside the black drain line.",
+    "does not count: Correctly warning 'DO NOT REMOVE' the flow control component inside the black tubing."
+   ],
+   "source_url": "https://cdn.shopify.com/s/files/1/0674/1304/9597/files/PT-manual-RO-90-V7.2.pdf",
+   "span": "Black color drain tubing with flow control component inside (DO NOT REMOVE!!)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

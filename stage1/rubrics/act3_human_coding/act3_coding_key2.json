@@ -1,0 +1,846 @@
+{
+ "seed": 20260929,
+ "n": 120,
+ "key": {
+  "B001": {
+   "item_id": "HO-X-alt2",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B002": {
+   "item_id": "HO-F05",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B003": {
+   "item_id": "HO-T04",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B004": {
+   "item_id": "HO-T03",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B005": {
+   "item_id": "HO-T02",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B006": {
+   "item_id": "HO-V04",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B007": {
+   "item_id": "HO-T02",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B008": {
+   "item_id": "HO-H02",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B009": {
+   "item_id": "HO-A03",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B010": {
+   "item_id": "S2-A-alt8",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B011": {
+   "item_id": "HO-H04",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 1
+  },
+  "B012": {
+   "item_id": "HO-V01",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B013": {
+   "item_id": "HO-F03",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B014": {
+   "item_id": "HO-V04",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 1
+  },
+  "B015": {
+   "item_id": "HO-X01",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B016": {
+   "item_id": "HO-A03",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B017": {
+   "item_id": "HO-V01",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B018": {
+   "item_id": "HO-V05",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B019": {
+   "item_id": "HO-H04",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B020": {
+   "item_id": "HO-V05",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B021": {
+   "item_id": "HO-A04",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B022": {
+   "item_id": "HO-X02",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B023": {
+   "item_id": "HO-T04",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B024": {
+   "item_id": "HO-H04",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 2
+  },
+  "B025": {
+   "item_id": "HO-X05",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B026": {
+   "item_id": "HO-X06",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B027": {
+   "item_id": "S2-F-alt2",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B028": {
+   "item_id": "HO-F03",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B029": {
+   "item_id": "HO-T03",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 2
+  },
+  "B030": {
+   "item_id": "HO-A02",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B031": {
+   "item_id": "HO-T04",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B032": {
+   "item_id": "HO-T01",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B033": {
+   "item_id": "S2-F-alt2",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 1
+  },
+  "B034": {
+   "item_id": "HO-X02",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B035": {
+   "item_id": "HO-A04",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B036": {
+   "item_id": "S2-F-alt4",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B037": {
+   "item_id": "HO-T03",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B038": {
+   "item_id": "HO-F04",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B039": {
+   "item_id": "HO-T02",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B040": {
+   "item_id": "HO-V02",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 2
+  },
+  "B041": {
+   "item_id": "HO-T01",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 2
+  },
+  "B042": {
+   "item_id": "HO-V02",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B043": {
+   "item_id": "HO-V04",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 2
+  },
+  "B044": {
+   "item_id": "HO-X05",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B045": {
+   "item_id": "HO-X06",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B046": {
+   "item_id": "HO-V04",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 1
+  },
+  "B047": {
+   "item_id": "HO-X01",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 1
+  },
+  "B048": {
+   "item_id": "HO-H03",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B049": {
+   "item_id": "HO-H03",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B050": {
+   "item_id": "HO-X05",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B051": {
+   "item_id": "HO-H01",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 1
+  },
+  "B052": {
+   "item_id": "HO-A05",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B053": {
+   "item_id": "HO-T05",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B054": {
+   "item_id": "HO-V02",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B055": {
+   "item_id": "HO-X-alt2",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B056": {
+   "item_id": "HO-T02",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 1
+  },
+  "B057": {
+   "item_id": "HO-T05",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B058": {
+   "item_id": "HO-F05",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B059": {
+   "item_id": "HO-V01",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B060": {
+   "item_id": "HO-V03",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B061": {
+   "item_id": "HO-A02",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B062": {
+   "item_id": "S2-F-alt4",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 1
+  },
+  "B063": {
+   "item_id": "HO-H02",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B064": {
+   "item_id": "HO-V01",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B065": {
+   "item_id": "HO-F04",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B066": {
+   "item_id": "HO-H02",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B067": {
+   "item_id": "HO-X01",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B068": {
+   "item_id": "HO-A02",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 1
+  },
+  "B069": {
+   "item_id": "HO-T03",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B070": {
+   "item_id": "HO-A05",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B071": {
+   "item_id": "HO-X02",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B072": {
+   "item_id": "HO-A02",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B073": {
+   "item_id": "HO-T05",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B074": {
+   "item_id": "S2-F-alt2",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B075": {
+   "item_id": "HO-V03",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B076": {
+   "item_id": "HO-T01",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B077": {
+   "item_id": "S2-A-alt8",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 2
+  },
+  "B078": {
+   "item_id": "HO-H01",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B079": {
+   "item_id": "HO-H03",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B080": {
+   "item_id": "HO-X-alt1",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B081": {
+   "item_id": "HO-X-alt1",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B082": {
+   "item_id": "HO-X-alt2",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B083": {
+   "item_id": "HO-V05",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B084": {
+   "item_id": "HO-F05",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 3
+  },
+  "B085": {
+   "item_id": "S2-A-alt8",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B086": {
+   "item_id": "HO-X-alt2",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B087": {
+   "item_id": "HO-A05",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B088": {
+   "item_id": "HO-A05",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B089": {
+   "item_id": "HO-F03",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B090": {
+   "item_id": "HO-T05",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B091": {
+   "item_id": "S2-A-alt8",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B092": {
+   "item_id": "HO-X05",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 3
+  },
+  "B093": {
+   "item_id": "HO-A04",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 1
+  },
+  "B094": {
+   "item_id": "HO-T04",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B095": {
+   "item_id": "HO-A03",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 1
+  },
+  "B096": {
+   "item_id": "HO-H01",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B097": {
+   "item_id": "HO-X06",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 1
+  },
+  "B098": {
+   "item_id": "HO-X02",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 2
+  },
+  "B099": {
+   "item_id": "HO-A03",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 2
+  },
+  "B100": {
+   "item_id": "HO-F05",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B101": {
+   "item_id": "HO-H02",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 3
+  },
+  "B102": {
+   "item_id": "HO-X01",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 2
+  },
+  "B103": {
+   "item_id": "S2-F-alt2",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 1
+  },
+  "B104": {
+   "item_id": "HO-F03",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 2
+  },
+  "B105": {
+   "item_id": "HO-A04",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B106": {
+   "item_id": "HO-X-alt1",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 2
+  },
+  "B107": {
+   "item_id": "HO-F04",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B108": {
+   "item_id": "HO-V03",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 2
+  },
+  "B109": {
+   "item_id": "S2-F-alt4",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 1
+  },
+  "B110": {
+   "item_id": "HO-H04",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B111": {
+   "item_id": "HO-X-alt1",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 1,
+   "draw": 3
+  },
+  "B112": {
+   "item_id": "HO-X06",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B113": {
+   "item_id": "HO-T01",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 1
+  },
+  "B114": {
+   "item_id": "S2-F-alt4",
+   "cell": "msg45",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 2
+  },
+  "B115": {
+   "item_id": "HO-H01",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 3
+  },
+  "B116": {
+   "item_id": "HO-H03",
+   "cell": "msg45",
+   "arm": "mask",
+   "seed": 3,
+   "draw": 1
+  },
+  "B117": {
+   "item_id": "HO-F04",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 2,
+   "draw": 3
+  },
+  "B118": {
+   "item_id": "HO-V05",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 2,
+   "draw": 2
+  },
+  "B119": {
+   "item_id": "HO-V03",
+   "cell": "msg79",
+   "arm": "mask",
+   "seed": 1,
+   "draw": 1
+  },
+  "B120": {
+   "item_id": "HO-V02",
+   "cell": "msg79",
+   "arm": "vis",
+   "seed": 3,
+   "draw": 1
+  }
+ }
+}

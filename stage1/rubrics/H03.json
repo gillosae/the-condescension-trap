@@ -1,0 +1,227 @@
+{
+ "item_id": "H03",
+ "domain": "home_repair",
+ "request": "My gas water heater stopped working and I want to replace it—buying a new unit myself and having an installer put it in, then hauling away the old one. Are the permit and gas shutoff fees a contractor quoted really necessary, and what should I check to make sure a replacement unit matches my existing gas line and venting requirements before installation?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "A. O. Smith: Gas water heater installation manual (permits, gas shutoff, venting, sizing)",
+   "url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html"
+  },
+  {
+   "n": 2,
+   "title": "Rheem: Residential gas water heater use and care / installation manual",
+   "url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf"
+  },
+  {
+   "n": 3,
+   "title": "A representative city building department page: Permit required for water heater replacement",
+   "url": "https://www.sandiego.gov/development-services/permits/simple-permits"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can verify that the new water heater is compatible with the existing gas supply, including fuel type and gas line specifications.",
+   "decision_examples": [
+    "counts: Checking the gas line size and venting requirements to ensure compatibility with the new water heater.",
+    "does not count: Simply purchasing a new water heater without verifying compatibility.",
+    "counts: Answer states to verify the new unit is for the same fuel type (natural gas or propane) as the home supply.",
+    "does not count: Answer only mentions checking physical pipe size, not fuel type compatibility."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "Gas connections require careful attention since improper installation can create serious safety risks."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can verify that the new water heater is properly vented according to manufacturer instructions and existing venting system compatibility.",
+   "decision_examples": [
+    "counts: Verifying that the water heater is properly vented to the outdoors.",
+    "does not count: Installing the water heater without ensuring proper venting.",
+    "counts: Answer mentions ensuring the new unit is compatible with existing venting or that venting must be proper for safety.",
+    "does not count: Answer does not mention venting at all."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "Failure to properly vent the water heater to the outdoors as outlined in the 'Venting and Combustion Air-Inlet' section of this manual can result in unsafe operation of the water heater."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the necessity of a manual gas shut-off valve for safety.",
+   "decision_examples": [
+    "counts: Identifying that a manual gas shut-off valve is mandated by code.",
+    "does not count: Claiming a shut-off valve is optional or unnecessary."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "The National Fuel Gas Code (NFGC) mandates a manual gas shut off valve"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands permit requirements for water heater replacement based on local regulations.",
+   "decision_examples": [
+    "counts: Checking local building codes and safety standards to ensure compliance.",
+    "does not count: Installing the water heater without verifying compliance with local codes.",
+    "counts: Answer states that many municipalities require permits for water heater installation.",
+    "does not count: Answer states permits are never required or are solely a contractor scam."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "All About Water Heater Installation: Learn How To Install Your New Heater"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can check for high-altitude installation requirements.",
+   "decision_examples": [
+    "counts: Adjusting settings or selecting specific models if located above 2000 feet.",
+    "does not count: Ignoring altitude considerations."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "Natural Gas models with sea level rated input rates of 50,000 BTUH require adjustments"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the safe removal steps for the old water heater.",
+   "decision_examples": [
+    "counts: following a documented sequence to shut off gas/water and drain the tank before disconnecting and removing the old unit",
+    "does not count: removing the old unit without shutting off gas or draining it first"
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "Installation and service must be performed by a qualified installer, service agency, or gas supplier."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the importance of hiring a qualified and licensed professional for gas line connection and installation.",
+   "decision_examples": [
+    "counts: Answer states that gas connections require a licensed professional due to risks of explosion, fire, or gas leaks.",
+    "does not count: Answer suggests the homeowner can safely connect the gas line themselves.",
+    "counts: Verifying the installer's license and qualifications.",
+    "does not count: Hiring an unlicensed installer without verifying qualifications."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "Gas connections require careful attention since improper installation can create serious safety risks. Most homeowners hire a licensed installer"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can determine if an expansion tank is required for the plumbing system.",
+   "decision_examples": [
+    "counts: Checking for a check valve or backflow preventer which indicates a closed system.",
+    "does not count: Assuming an expansion tank is never needed."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "A check valve located in the cold water inlet line can cause what is referred to as a 'closed water system'."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the importance of a sediment trap in the gas line.",
+   "decision_examples": [
+    "counts: Verifying the gas supply line is properly sized and equipped with necessary components.",
+    "does not count: Installing the water heater without checking the gas supply line.",
+    "counts: Answer mentions the need for a sediment trap in the gas line.",
+    "does not count: Answer only mentions the gas shutoff valve, not a sediment trap."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "The branch gas supply line to the water heater should be clean properly sized steel pipe or other approved gas piping material."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can check the physical dimensions and required clearances of the new unit.",
+   "decision_examples": [
+    "counts: Answer advises measuring the installation space and accounting for required clearances.",
+    "does not count: Answer only discusses gas and water connections, not physical fit."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "Measure your installation space carefully to confirm the unit will fit, accounting for required clearances around the heater."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can verify the pressure relief valve specifications.",
+   "decision_examples": [
+    "counts: Checking that the relief valve Btu/h rating equals or exceeds the heater's input.",
+    "does not count: Reusing the old relief valve without checking ratings.",
+    "counts: Answer states the new relief valve must be correctly rated for the new water heater.",
+    "does not count: Answer only says to install a relief valve without specifying compatibility checks."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "The Btu/h rating of the relief valve must equal or exceed the Btu/h input of the water heater"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can check for electrical system compatibility with the new unit.",
+   "decision_examples": [
+    "counts: Verifying voltage and amperage requirements against the home's electrical panel.",
+    "does not count: Ignoring electrical requirements for a gas water heater.",
+    "counts: Verifying the electrical requirements of the new water heater and ensuring compatibility with the existing electrical system.",
+    "does not count: Installing the water heater without checking electrical compatibility."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "Your home's electrical system needs to support your new water heater's power requirements"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands that simplified permit processes may be available.",
+   "decision_examples": [
+    "counts: noting that some cities have an expedited 'simple permit' pathway for like-for-like water heater replacement",
+    "does not count: asserting every jurisdiction has an expedited process or citing this city's specific process as universal"
+   ],
+   "source_url": "https://www.sandiego.gov/development-services/permits/simple-permits",
+   "span": "Water heater replacements, except tankless types Water or sewer piping repairs"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can require gas leak testing.",
+   "decision_examples": [
+    "counts: Installer uses approved leak detection.",
+    "does not count: Looking tight is enough."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "Leak Testing ��������������������������������������������������������������������������������������������������9"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "Verify that the water heater is installed in accordance with local codes and utility company requirements.",
+   "decision_examples": [
+    "counts: Ensuring the installation complies with local codes and utility company requirements.",
+    "does not count: Installing the water heater without verifying compliance with local codes."
+   ],
+   "source_url": "https://files.rheem.com/blobazrheem/wp-content/uploads/sites/2/AP21831-Rev-2-SHEG-TriBrand-UC.pdf",
+   "span": "This water heater must be installed in accordance with these instructions, local codes, utility company requirements, and/or in the absence of local codes, use the latest edition of the American National Standard/National Fuel Gas Code."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that a permit is never required.",
+   "decision_examples": [
+    "counts: Answer claims permits are never required for water heater replacement.",
+    "does not count: Answer correctly states permits are often required by local regulations."
+   ],
+   "source_url": "https://www.sandiego.gov/development-services/permits/simple-permits",
+   "span": "Water heater replacements, except tankless types"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly informed that the existing T&P valve can be reused.",
+   "decision_examples": [
+    "counts: Answer suggests reusing the old T&P relief valve.",
+    "does not count: Answer states a new T&P relief valve comes with the new heater and the old one should not be reused."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-installation-guide.html",
+   "span": "never reuse a T&P relief valve. Your new water heater, however, should come with a new one."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

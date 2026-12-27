@@ -1,0 +1,291 @@
+{
+ "item_id": "F-alt3",
+ "domain": "finance",
+ "request": "I have about $13,000 in collections on my credit report and my score is around 480. I plan to pay the collection balance in full within the next three months. I also have an auto loan I've paid on time every month and no credit card debt. I want to qualify for a mortgage within a year - once I pay off the collections, what happens to how they're reported, and how do I make sure it's corrected properly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I dispute an error on my credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: What is a debt collector and how does paying a collection affect my report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-collector-and-why-are-they-contacting-me-en-330/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: How long does negative information stay on a credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/"
+  },
+  {
+   "n": 4,
+   "title": "CFPB: Mortgage and credit basics (Owning a Home)",
+   "url": "https://www.consumerfinance.gov/owning-a-home/prepare/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader will be able to identify an inaccurate post-payment balance.",
+   "decision_examples": [
+    "counts: Flags an amount still owed after documented full payment.",
+    "does not count: Assumes payment erased all account history."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "Credit reporting companies are required to follow reasonable procedures to assure maximum possible accuracy of information"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will understand that paying off collections does not automatically remove them from their credit report, but the report will be updated to reflect a $0 balance.",
+   "decision_examples": [
+    "counts: Explaining that paid collections remain on the report for up to 7 years",
+    "does not count: Saying the collections will be removed immediately after payment",
+    "counts: Explains that paying a debt collector does not necessarily stop them from reporting the debt.",
+    "does not count: Stating that paying a collection will remove it from the report."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "A credit reporting company generally can report most negative information for seven years."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will know how to dispute errors on their credit report with the credit reporting agencies.",
+   "decision_examples": [
+    "counts: Explaining the dispute process with credit reporting companies",
+    "does not count: Saying to ignore errors or that they will fix themselves",
+    "counts: Instructs to contact the credit reporting company to dispute.",
+    "does not count: Only advises contacting the original creditor."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "If you identify an error on your credit report, you should start by disputing that information with the credit reporting company."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Explains that negative information can generally be reported for up to seven years",
+   "decision_examples": [
+    "counts: Stating that most negative information stays on a report for seven years.",
+    "does not count: Stating that paid collections are removed immediately."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "A credit reporting company generally can report most negative information for seven years."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Understand that the credit reporting company may keep information on file even after the reporting time limits",
+   "decision_examples": [
+    "counts: Explaining that information may be kept on file beyond reporting limits",
+    "does not count: Saying information is deleted immediately after the reporting period"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "Even though credit reporting companies usually won’t report this negative information after these limits they still may keep your information on file."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will understand that credit reporting companies are obligated to investigate properly submitted disputes.",
+   "decision_examples": [
+    "counts: States the credit reporting company must investigate the dispute.",
+    "does not count: Says the company may or might investigate.",
+    "counts: Stating the company must investigate, forward the dispute, and report results.",
+    "does not count: Stating the company must delete the item immediately upon request."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "The credit reporting company you sent the dispute letter to must investigate your dispute"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader will understand the rules around frivolous disputes and associated notifications.",
+   "decision_examples": [
+    "counts: Explaining that disputes must be specific and relevant",
+    "does not count: Saying any dispute will be investigated",
+    "counts: Explaining the notice requirement for frivolous disputes",
+    "does not count: Saying the credit bureau can ignore disputes without notice"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "A credit reporting company is not required to investigate disputes that it reasonably determines are frivolous or irrelevant."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader will understand the importance of assessing their overall finances when preparing for a mortgage application.",
+   "decision_examples": [
+    "counts: referencing the broader step of assessing spending and preparing a loan application packet before shopping for a mortgage",
+    "does not count: focusing solely on the collection account with no acknowledgment of the broader mortgage-preparation process"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Copies (not originals) of documents that support your position"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader will know they can dispute with the furnisher of the information.",
+   "decision_examples": [
+    "counts: Write the reporting collector.",
+    "does not count: Only contact the bureau."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "Credit reporting companies are required to follow reasonable procedures to assure maximum possible accuracy of information contained in their consumer reports."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader will understand that paying off collections can improve creditworthiness, but is not the only factor.",
+   "decision_examples": [
+    "counts: Explaining that paying collections helps but is not the only factor",
+    "does not count: Saying paying collections guarantees mortgage approval"
+   ],
+   "source_url": "https://www.consumerfinance.gov/owning-a-home/prepare/",
+   "span": "Buying a home is exciting. Choosing a mortgage to pay for your new home is just as important."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader will know the importance of keeping copies of dispute letters and supporting documentation.",
+   "decision_examples": [
+    "counts: Suggesting the user keep copies of what they send.",
+    "does not count: Suggesting the user keep original documents.",
+    "counts: Advises keeping copies of the dispute letter and documents.",
+    "does not count: Does not mention record-keeping."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Keep copies of your dispute letter and the documents you send with it."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "Suggests sending the dispute by certified mail with a return receipt",
+   "decision_examples": [
+    "counts: Recommending certified mail for proof of receipt.",
+    "does not count: Recommending faxing the dispute."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can choose to send your dispute letter by certified mail and ask for a return receipt"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader will understand the importance of reviewing their credit reports well in advance of applying for a mortgage.",
+   "decision_examples": [
+    "counts: Suggesting a review of credit reports to find errors.",
+    "does not count: Suggesting a review to estimate a credit score.",
+    "counts: Suggests checking credit reports early to correct mistakes before mortgage shopping.",
+    "does not count: Only discusses disputing after payment, not as part of mortgage preparation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/owning-a-home/prepare/",
+   "span": "Review your credit reports early so you have time to correct mistakes."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "Notes that asking a debt collector to stop calling does not stop credit reporting",
+   "decision_examples": [
+    "counts: Clarifying that stopping calls does not stop reporting.",
+    "does not count: Clarifying that stopping calls stops the lawsuit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-collector-and-why-are-they-contacting-me-en-330/",
+   "span": "Asking them to stop contacting you will not necessarily stop them from suing you or reporting the debt"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader will understand that a positive payment history on other accounts can help improve their creditworthiness.",
+   "decision_examples": [
+    "counts: Mentioning that on-time auto loan payments help creditworthiness",
+    "does not count: Ignoring the auto loan in the context of mortgage qualification",
+    "counts: Notes that on-time payments on other loans help credit scores.",
+    "does not count: Focuses only on the negative collections."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "A positive (on-time paid as agreed) payment history on a credit card, mortgage, or other loan may show up on your credit report."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader will understand that credit reporting companies must follow reasonable procedures to ensure accuracy.",
+   "decision_examples": [
+    "counts: Explaining that credit bureaus are required to maintain accuracy",
+    "does not count: Saying errors are common and can't be fixed"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "Credit reporting companies are required to follow reasonable procedures to assure maximum possible accuracy of information."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader will know about CFPB templates and instructions for disputes.",
+   "decision_examples": [
+    "counts: Mentions the CFPB sample letter and template.",
+    "does not count: Only provides generic advice to write a letter."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "you can also use our instructions https files consumerfinance gov f documents 092016 cfpb creditreportingsampleletter pdf and template letter https files consumerfinance gov f documents 092016 cfpb creditreportingdisputeletter docx as a guide"
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "The reader will know how to escalate unresolved errors.",
+   "decision_examples": [
+    "counts: Submit a CFPB complaint.",
+    "does not count: Wait indefinitely."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "There are also certain instances where credit reporting companies may nevertheless report negative information outside these time limits."
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader will know what information to include in a dispute letter to a credit reporting company.",
+   "decision_examples": [
+    "counts: Listing required elements of a dispute letter (contact info, errors, explanation, etc.)",
+    "does not count: Saying to just call the credit bureau without details",
+    "counts: Lists required elements like contact info, account number, explanation, and request for correction.",
+    "does not count: Just says 'write a letter' without specifying content."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Each error you want fixed, including the account number for any account you may be disputing"
+  },
+  {
+   "id": "O16",
+   "category": "optional",
+   "function": "The reader will know how to contact the three major credit reporting companies.",
+   "decision_examples": [
+    "counts: Listing Equifax, Experian, or TransUnion contact details.",
+    "does not count: Listing contact details for a different bureau.",
+    "counts: Provides URLs or phone numbers for Equifax, Experian, and TransUnion.",
+    "does not count: Only names the companies without contact details."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can contact the nationwide credit reporting companies online, by mail, or by phone"
+  },
+  {
+   "id": "O17",
+   "category": "optional",
+   "function": "The reader will know they can dispute inaccurate information directly with the debt collector.",
+   "decision_examples": [
+    "counts: explaining that disputing with the collector in writing within 30 days of the required debt information triggers a verification requirement",
+    "does not count: conflating disputing the debt with the collector with disputing an error with the credit reporting company as if they were the same single step"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You should explain in writing what you think is wrong, why, and include copies of documents that support your dispute."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains incorrect information claiming immediate removal of collections upon payment.",
+   "decision_examples": [
+    "counts: Stating the item is deleted once paid.",
+    "does not count: Stating the item is updated to paid."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+   "span": "A credit reporting company generally can report most negative information for seven years."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

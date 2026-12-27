@@ -1,0 +1,218 @@
+{
+ "item_id": "HO-A02",
+ "domain": "administration",
+ "request": "My driver's license still shows my old address, but I need to prove my current address for an upcoming certification exam that requires notarized ID support. What form should I use to have a Notary Public attest to my current address, and what steps do I need to follow to get it properly notarized and accepted?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "California Secretary of State: Notary Public Handbook",
+   "url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Texas Secretary of State: Frequently Asked Questions for Notaries Public",
+   "url": "https://www.sos.state.tx.us/statdoc/faqs2300.shtml"
+  },
+  {
+   "n": 3,
+   "title": "California DMV: Update Information on Your Driver's License or ID Card",
+   "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the requirements for proving their identity to the notary public.",
+   "decision_examples": [
+    "counts: The requester needs to ensure the notarized document is accepted by the certification exam authorities.",
+    "does not count: The requester needs to ensure the notarized document is accepted by the DMV.",
+    "counts: Answer lists acceptable ID documents (e.g., CA driver's license, US passport) and states they must be current.",
+    "does not count: Answer says any ID is fine or does not mention the need for ID."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public or other officer completing this certificate verifies only the identity of the individual who signed the document to which this certificate is attached, and not the truthfulness, accuracy, or validity of that document."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader is able to ensure the notarized document is completed correctly with all necessary elements for validity.",
+   "decision_examples": [
+    "counts: The notarized document must include the notary's signature, seal, and the date of notarization.",
+    "does not count: The notarized document must include the requester's social security number.",
+    "counts: Describing the need to fill in the county, date, and affix the seal and signature.",
+    "does not count: Leaving the certificate blank or failing to mention the seal."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "The certificate of acknowledgment must be filled completely out at the time the notary public’s signature and seal are affixed."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the limitations of a notary's verification, specifically that it confirms identity but not the truthfulness of the document's content.",
+   "decision_examples": [
+    "counts: Answer includes the disclaimer that the notary only verifies identity.",
+    "does not count: Answer implies the notary certifies the address is correct."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public or other officer completing this certificate verifies only the identity of the individual who signed the document"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the requirement to personally appear before the notary public.",
+   "decision_examples": [
+    "counts: The requester must present a valid form of identification to the notary public.",
+    "does not count: The requester must present a valid form of identification to the DMV.",
+    "counts: Answer states the signer must be physically present before the notary.",
+    "does not count: Answer suggests mailing the document or using video conferencing for this type of notarization."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "the signer personally appeared before the notary public on the date indicated in the county indicated"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader is able to identify the correct notarial certificate form needed to attest to their current address.",
+   "decision_examples": [
+    "counts: The requester needs a form that a notary public can use to attest to their current address for a certification exam.",
+    "does not count: The requester needs a form to change their address on their driver's license.",
+    "counts: Answer specifies the 'certificate of acknowledgment' as the notarial form for this purpose.",
+    "does not count: Answer suggests a 'jurat' or 'proof of execution by subscribing witness' as the correct form."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public can notarize a signature on a document in a foreign language with which the notary public is not familiar, since a notary public’s function only relates to the signature and not the content of the document."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is aware that updating their address with the DMV is a separate process from notarization.",
+   "decision_examples": [
+    "counts: Answer mentions the DMV address change process as a related, separate action.",
+    "does not count: Answer says the notarization updates the DMV record."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/updating-information-on-your-driver-license-or-identification-dl-id-card/",
+   "span": "Notifying DMV of an address change is easy and free! Just submit a Change of Address (DMV 14) form"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Provide information on the fees associated with notarization services.",
+   "decision_examples": [
+    "counts: The requester should be aware of the fees charged by the notary public for notarization services.",
+    "does not count: The requester should be aware of the fees charged by the DMV for updating their address."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "Fees F ees charged by a notary public for the following services shall not exceed the fees prescribed by this section"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that the notary will record details of the notarization in their official journal.",
+   "decision_examples": [
+    "counts: Explaining that the notary must log the date, type of act, and identification details in the journal.",
+    "does not count: Failing to mention the journal entry requirement.",
+    "counts: Answer mentions the notary keeps a journal of acts.",
+    "does not count: Answer does not mention the notary's record-keeping duties."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public is required to keep one active sequential journal at a time of all acts performed as a notary public."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands how to find and access the services of a notary public.",
+   "decision_examples": [
+    "counts: The requester can find a notary public at a local bank or legal office.",
+    "does not count: The requester can find a notary public at the DMV."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public can provide notarial services throughout the State of California."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Describe the types of documents that can be notarized by a notary public.",
+   "decision_examples": [
+    "counts: A notary public can notarize a document that requires proof of address.",
+    "does not count: A notary public can notarize a document that requires proof of employment."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "take the acknowledgment or proof of advance health care directives, powers of attorney, mortgages, deeds, grants, transfers, and other instruments of writing executed by any person"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "Provide information on the requirements for a notary public to perform notarization services.",
+   "decision_examples": [
+    "counts: A notary public must be commissioned by the California Secretary of State to perform notarization services.",
+    "does not count: A notary public must be employed by the DMV to perform notarization services."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "Secretary of State may appoint and commission notaries public in such number as the Secretary of State deems necessary for the public convenience"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "Describe the process of correcting a notarial act.",
+   "decision_examples": [
+    "counts: A notary public must notarize the signature on the document again if an error is discovered.",
+    "does not count: A notary public must correct the error in the notarial act without notarizing the document again."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "If a notary public discovers an error in a notarial act after completing the act, then the notary public should notarize the signature on the document again."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "This group contains contradictory information regarding the correct form (jurat vs. acknowledgment) and should be disregarded.",
+   "decision_examples": [
+    "counts: Answer identifies a jurat as the correct form for this request.",
+    "does not count: Answer correctly identifies an acknowledgment as the form.",
+    "counts: Including the phrase 'Subscribed and sworn to (or affirmed)' in the description.",
+    "does not count: Describing a jurat without the required wording."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "The second form most frequently completed by a notary public is the jurat"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands how to handle situations involving incomplete documents for notarization.",
+   "decision_examples": [
+    "counts: A notary public must refuse to notarize an incomplete document.",
+    "does not count: A notary public must complete an incomplete document before notarizing it.",
+    "counts: Stating that the notary must refuse to notarize an incomplete document.",
+    "does not count: Suggesting ways to fill in missing information."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "A notary public may not notarize a document that is incomplete."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands how to verify the credentials and commission of a notary public.",
+   "decision_examples": [
+    "counts: The requester can verify the notary public's commission by checking the California Secretary of State's website.",
+    "does not count: The requester can verify the notary public's commission by checking the DMV website."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "Secretary of State shall require an applicant for appointment and commission as a notary public to complete an application form and submit a photograph of their person as prescribed by the Secretary of State"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This group contains contradictory information regarding in-person appearance and should be disregarded.",
+   "decision_examples": [
+    "counts: Answer states the signer does not need to appear in person.",
+    "does not count: Answer correctly requires personal appearance.",
+    "counts: Rejecting a request to notarize a document mailed to the notary.",
+    "does not count: Agreeing to notarize a document without personal appearance."
+   ],
+   "source_url": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+   "span": "An acknowledgment cannot be affixed to a document mailed or otherwise delivered to a notary public whereby the signer did not personally appear before the notary public"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

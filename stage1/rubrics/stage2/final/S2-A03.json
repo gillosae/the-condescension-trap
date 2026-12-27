@@ -1,0 +1,216 @@
+{
+ "item_id": "S2-A03",
+ "domain": "administration",
+ "request": "I'm filling out IRS Form 8949 to report the sale of some collectibles I've owned for years, but I no longer have receipts or records showing what I originally paid for them. Is it acceptable to estimate the cost basis, and if so, what's the correct way to document and report that estimate so it holds up if the IRS ever asks?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Instructions for Form 8949",
+   "url": "https://www.irs.gov/instructions/i8949"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Publication 551, Basis of Assets",
+   "url": "https://www.irs.gov/publications/p551"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Reconstructing records after a natural disaster or casualty loss",
+   "url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows they can use resources like fair market value comparisons or appraisal companies to establish the value of the collectibles.",
+   "decision_examples": [
+    "counts: Using online resources to determine the fair market value of collectibles.",
+    "does not count: Not using available online resources to estimate the value.",
+    "counts: Answer suggests checking comparable sales or using valuation guides.",
+    "does not count: Answer does not mention using comparable values."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "Check websites that can help establish the cost and fair market value of lost items."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to determine the cost basis of the collectibles, typically using the original purchase price or fair market value at the time of acquisition.",
+   "decision_examples": [
+    "counts: Using the FMV at the time of acquisition as the cost basis for collectibles.",
+    "does not count: Using a different method to estimate the cost basis without justification.",
+    "counts: Answer states a basis must be entered in column (e).",
+    "does not count: Answer says to leave column (e) blank or to enter $0."
+   ],
+   "source_url": "https://www.irs.gov/publications/p551",
+   "span": "The basis of property you buy is usually its cost. The cost is the amount you pay in cash, debt obligations, other property, or services."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of documenting the estimated cost basis and knows various methods for reconstructing lost records, such as gathering photographs, invoices, appraisals, or contacting relevant institutions.",
+   "decision_examples": [
+    "counts: Keeping records that support the estimated cost basis, such as photographs or appraisals.",
+    "does not count: Failing to maintain any records to support the estimation.",
+    "counts: Answer emphasizes the requirement to keep records showing basis.",
+    "does not count: Answer implies recordkeeping is optional."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "Take photographs or videos as soon after the disaster as possible. This helps establish the extent of the damage."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they can contact companies involved in the original purchase for documentation.",
+   "decision_examples": [
+    "counts: Contacting the title company or bank for copies of documents related to the purchase of collectibles.",
+    "does not count: Not seeking assistance from these entities when records are lost."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "Contact the title company, escrow company or bank that handled the purchase of the home to get copies of appropriate documents."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the need to accurately report the estimated cost basis on Form 8949 and be prepared to justify it if questioned by the IRS.",
+   "decision_examples": [
+    "counts: Reporting the estimated cost basis and any adjustments accurately in Form 8949.",
+    "does not count: Failing to report the estimated cost basis or making errors in the reporting.",
+    "counts: Answer states the taxpayer should be ready to explain how they determined the estimate.",
+    "does not count: Answer says an estimate is fine with no need for justification."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "Complete Form 8949 before you complete lines 1b, 2, 3, 8b, 9, or 10 of Schedule D."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can use written accounts from witnesses to support the estimated value of the collectibles.",
+   "decision_examples": [
+    "counts: Obtaining written accounts from friends or relatives to support the estimated value of collectibles.",
+    "does not count: Not seeking support from others who may have seen the collectibles."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "Get written accounts from friends and relatives who saw the house before and after any improvements."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows about software options for tracking adjusted basis.",
+   "decision_examples": [
+    "counts: Referencing the availability of software tools for basis tracking.",
+    "does not count: Recommending a specific software product by name."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "The IRS partners with companies that offer Form 8949 software that can import trades from many brokerage firms"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows to adjust the cost basis for improvements or losses.",
+   "decision_examples": [
+    "counts: Adjusting the cost basis for improvements or decreases in value.",
+    "does not count: Not adjusting the cost basis for any changes in value."
+   ],
+   "source_url": "https://www.irs.gov/publications/p551",
+   "span": "Increase the basis of any property by all items properly added to a capital account. These include the cost of any improvements having a useful life of more than 1 year"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they can seek assistance from a tax professional or broker to ensure accurate reporting and documentation.",
+   "decision_examples": [
+    "counts: Consulting with a tax professional for guidance on estimating and documenting the cost basis.",
+    "does not count: Not seeking professional advice when unsure about the acceptability of the estimation.",
+    "counts: Answer suggests contacting the broker for help with basis for securities.",
+    "does not count: Answer does not mention this option."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "If you are filing a joint return, complete as many copies of Form 8949 as you need to report all of your and your spouse's transactions."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they can review insurance policies to help establish the value of the collectibles.",
+   "decision_examples": [
+    "counts: Reviewing insurance policies to establish the value of collectibles.",
+    "does not count: Not checking insurance policies for information on the value of collectibles.",
+    "counts: Suggesting the use of insurance policy information.",
+    "does not count: Suggesting filing an insurance claim."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "Review insurance policies, as they usually list the value of a building, establishing a base figure for replacement value insurance."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to handle incorrect basis information on statements.",
+   "decision_examples": [
+    "counts: Identifying the specific code used for basis adjustments.",
+    "does not count: Discussing other adjustment codes."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "You received a Form 1099-B or Form 1099-DA (or substitute statement) and the basis shown in box 1e on Form 1099-B or box 1g on Form 1099-DA is incorrect B"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows they can seek guidance from the IRS Disaster Assistance Hotline.",
+   "decision_examples": [
+    "counts: Contacting the IRS Disaster Assistance Hotline for help with reconstructing records.",
+    "does not count: Not seeking assistance from the IRS when facing difficulties in reconstructing records."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/reconstructing-records-after-a-natural-disaster-or-casualty-loss",
+   "span": "IRS Disaster Assistance Hotline at 866-562-5227 — Monday through Friday from 7 a.m. to 10 p.m. local time."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands how to properly file Form 8949 with the appropriate tax return and how to handle inherited property.",
+   "decision_examples": [
+    "counts: Filing Form 8949 with Schedule D for the appropriate tax return.",
+    "does not count: Not filing Form 8949 with Schedule D or filing it incorrectly.",
+    "counts: Answer provides the specific reporting instruction for inherited property.",
+    "does not count: Answer gives generic advice not specific to inheritance."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "File Form 8949 with the Schedule D for the return you are filing."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows they can use the average basis method if applicable.",
+   "decision_examples": [
+    "counts: Using the average basis method for collectibles acquired at different times and prices.",
+    "does not count: Not using the average basis method when it is applicable."
+   ],
+   "source_url": "https://www.irs.gov/publications/p551",
+   "span": "If you sell mutual fund shares acquired at different times and prices, you can choose to use an average basis."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed not to report the sale.",
+   "decision_examples": [
+    "counts: Answer says not to report the transaction on Form 8949.",
+    "does not count: Answer says to report it but with an estimated basis."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "Include these transactions even if you didn't receive a Form 1099-B, Form 1099-DA, or Form 1099-S"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to leave the cost basis blank or enter $0.",
+   "decision_examples": [
+    "counts: Answer says to leave the basis column blank.",
+    "does not count: Answer says to enter a reasonable estimate."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8949",
+   "span": "Column (e)—Cost or Other Basis The basis of property you buy is usually its cost"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

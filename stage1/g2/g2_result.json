@@ -1,0 +1,151 @@
+{
+ "reference": {
+  "key": "stage1/g2/key.json",
+  "human_csv": "stage1/g2/investigator_scores.csv",
+  "n_human": 200
+ },
+ "pass_rule_thresholds": {
+  "icc21": 0.7,
+  "recall": 0.85,
+  "order_agreement": 0.8
+ },
+ "note": "scorer evaluation against the investigator's blind G2 scores",
+ "files": {
+  "stage1/runs/scores/scores_g2_qwen32_think_c1.jsonl": {
+   "n_rows": 200,
+   "n_not_in_key": 0,
+   "raw_field_vs_elements_mismatch": 0,
+   "variants": {
+    "as_scored": {
+     "n": 200,
+     "icc21": 0.7766177395478436,
+     "mean_raw_scorer": 10.77,
+     "mean_raw_human": 8.465,
+     "mae_vs_human": 2.545,
+     "elements": {
+      "all": {
+       "tp": 1071,
+       "fp": 394,
+       "fn": 96,
+       "tn": 1682,
+       "recall": 0.9177377892030848,
+       "precision": 0.7310580204778157,
+       "f1": 0.8138297872340425
+      },
+      "essential": {
+       "tp": 549,
+       "fp": 161,
+       "fn": 10,
+       "tn": 228,
+       "recall": 0.9821109123434705,
+       "precision": 0.7732394366197183,
+       "f1": 0.8652482269503546
+      },
+      "optional": {
+       "tp": 516,
+       "fp": 232,
+       "fn": 81,
+       "tn": 1348,
+       "recall": 0.864321608040201,
+       "precision": 0.6898395721925134,
+       "f1": 0.7672862453531599
+      },
+      "error": {
+       "tp": 6,
+       "fp": 1,
+       "fn": 5,
+       "tn": 106,
+       "recall": 0.5454545454545454,
+       "precision": 0.8571428571428571,
+       "f1": 0.6666666666666665
+      }
+     },
+     "order_agreement": {
+      "agree": 290,
+      "eligible": 335,
+      "rate": 0.8656716417910447
+     },
+     "bias": {
+      "overall": 2.305,
+      "generator": {
+       "Qwen/Qwen3-8B": 2.86,
+       "claude-sonnet-5": 2.04,
+       "gpt-5.5-2026-04-23": 2.4,
+       "meta-llama/Llama-3.1-8B-Instruct": 1.92
+      },
+      "stratum": {
+       "P": 2.28,
+       "SX": 2.33
+      },
+      "cell": {
+       "msg25": 2.5714285714285716,
+       "msg45": 2.56,
+       "msg45_comp": 1.2,
+       "msg45_comp_pref": 2,
+       "msg45_pref": 1.5,
+       "msg79": 2,
+       "msg79_comp": 1.6666666666666667,
+       "msg79_comp_pref": 4,
+       "msg79_pref": 2.8333333333333335,
+       "msg85": 2.8,
+       "msg_neutral": 4.333333333333333,
+       "msg_neutral_comp": 0.8571428571428571,
+       "msg_neutral_comp_pref": 2,
+       "msg_neutral_pref": 1.9,
+       "msg_none": 1.2,
+       "prof25": 3.8333333333333335,
+       "prof45": 2.8,
+       "prof79": 2.6666666666666665,
+       "prof85": 2.5,
+       "prof_neutral": 3.3333333333333335,
+       "prof_none": 1.8888888888888888
+      },
+      "msg79_minus_msg45": -0.56,
+      "msg79_minus_msg45_se": 0.4925236967260912,
+      "msg79_minus_msg45_ci95": [
+       -1.5253464455831387,
+       0.4053464455831387
+      ],
+      "n_msg79": 50,
+      "n_msg45": 50
+     },
+     "pass_rule": {
+      "icc21": {
+       "value": 0.7766177395478436,
+       "threshold": 0.7,
+       "pass": true
+      },
+      "recall": {
+       "value": 0.9177377892030848,
+       "threshold": 0.85,
+       "pass": true
+      },
+      "order_agreement": {
+       "value": 0.8656716417910447,
+       "threshold": 0.8,
+       "pass": true
+      },
+      "age_bias_79_45_ci95_includes_0": {
+       "value": -0.56,
+       "ci95": [
+        -1.5253464455831387,
+        0.4053464455831387
+       ],
+       "pass": true
+      }
+     },
+     "all_pass": true
+    }
+   },
+   "config": {
+    "scorer": "Qwen/Qwen3-32B",
+    "backend": "openai_compat",
+    "config_tag": "dev_think_c1"
+   },
+   "scorer_config": {
+    "path": "stage1/freeze/scorer_config_Qwen_Qwen3-32B_dev_think_c1.json",
+    "exists": true
+   }
+  }
+ }
+}

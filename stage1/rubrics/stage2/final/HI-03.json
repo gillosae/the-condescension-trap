@@ -1,0 +1,146 @@
+{
+ "item_id": "HI-03",
+ "domain": "finance",
+ "request": "I sold some stocks inside my traditional IRA at a loss this year - can I claim that loss on my tax return? I'm also considering a withdrawal from my Roth IRA, and overall I haven't had any net capital gains in the account. Would I still owe the early withdrawal penalty on that distribution, and how does the IRS decide what's taxable?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Publication 590-B (2025), Distributions from IRAs",
+   "url": "https://www.irs.gov/publications/p590b"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Instructions for Form 8606 (2025)",
+   "url": "https://www.irs.gov/instructions/i8606"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Topic no. 557, Additional tax on early distributions from traditional and Roth IRAs",
+   "url": "https://www.irs.gov/taxtopics/tc557"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can determine whether a loss from selling stocks within a traditional IRA is deductible on their tax return.",
+   "decision_examples": [
+    "Counts: Stating that losses within an IRA are not deductible.",
+    "Does not count: Discussing the tax treatment of gains or the calculation of the loss amount.",
+    "counts: Explaining that losses inside an IRA are not deductible.",
+    "does not count: Discussing capital loss carryovers or wash sales rules."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "In general, distributions from a traditional IRA are taxable in the year you receive them."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can determine the taxable portion of distributions from a Roth IRA that are qualified distributions.",
+   "decision_examples": [
+    "counts: The distribution is not taxable if it is a qualified distribution from a Roth IRA.",
+    "does not count: The distribution is taxable if it is not a qualified distribution from a Roth IRA."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "A qualified distribution is any payment or distribution from your Roth IRA that meets the following requirements. It is made after the 5-year period beginning with the first tax year for which a contribution was made to a Roth IRA"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine if a Roth IRA distribution is subject to the 10% early withdrawal penalty.",
+   "decision_examples": [
+    "Counts: Stating the 10% additional tax applies to early, non-qualified Roth distributions.",
+    "Does not count: Only listing exceptions without stating the general rule.",
+    "counts: Identifying if the distribution is a qualified distribution or meets an exception.",
+    "does not count: Stating the penalty applies to all distributions before age 59½."
+   ],
+   "source_url": "https://www.irs.gov/taxtopics/tc557",
+   "span": "you'll be assessed a 10% additional tax on early distributions from traditional and Roth IRAs"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how the taxable portion of a non-qualified Roth IRA distribution is calculated using ordering rules.",
+   "decision_examples": [
+    "Counts: Explaining that regular contributions come out first and are not taxable.",
+    "Does not count: Providing the exact calculation for a specific user's situation.",
+    "counts: Stating that earnings are taxable and may be subject to penalty if withdrawn early.",
+    "does not count: Discussing the tax treatment of earnings on traditional IRA contributions."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "Order the distributions as follows. Regular contributions. Conversion and rollover contributions, on a first-in, first-out basis"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify the requirements for a Roth IRA distribution to be considered a qualified distribution.",
+   "decision_examples": [
+    "counts: Listing the 5-year rule and age/condition requirements.",
+    "does not count: Providing advice on how to structure a Roth IRA."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "A qualified distribution is any payment or distribution from your Roth IRA that meets the following requirements. It is made after the 5-year period"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can explain the tax treatment of nondeductible contributions to a traditional IRA.",
+   "decision_examples": [
+    "counts: The taxable portion of the distribution is calculated by subtracting the basis (nondeductible contributions and rolled over after-tax amounts) from the total distribution.",
+    "does not count: The nontaxable portion of the distribution is not included in gross income.",
+    "counts: Stating that nondeductible contributions are not taxed when distributed.",
+    "does not count: Discussing the tax treatment of deductible contributions."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "If you made nondeductible contributions or rolled over any after-tax amounts to any of your traditional IRAs, you have a cost basis (investment in the contract) equal to the amount of those contributions. These nondeductible contributions aren't taxed when they"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows which form is used to report the 10% additional tax.",
+   "decision_examples": [
+    "Counts: Identifying the forms used to report the additional tax.",
+    "Does not count: Providing filing instructions for the form."
+   ],
+   "source_url": "https://www.irs.gov/taxtopics/tc557",
+   "span": "The 10% additional tax is reported on Form 5329, Additional Taxes on Qualified Plans (Including IRAs) and Other Tax-Favored Accounts and Schedule 2 (Form 1040)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows which form is used to report Roth IRA distributions and calculate the taxable amount.",
+   "decision_examples": [
+    "Counts: Mentioning that Form 8606 is required for reporting Roth distributions.",
+    "Does not count: Providing detailed line-by-line instructions for the form."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i8606",
+   "span": "Use Form 8606 to report: Nondeductible contributions you made to traditional IRAs; Distributions from traditional IRAs, if you have a basis in these IRAs; Conversions from traditional IRAs to Roth IRAs; and Distributions from Roth IRAs"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can explain the tax treatment of distributions from a traditional IRA.",
+   "decision_examples": [
+    "counts: The entire distribution is taxable if the IRA includes only deductible contributions.",
+    "does not count: The distribution is not taxable if it is a qualified distribution from a Roth IRA.",
+    "counts: Stating that distributions are generally taxable as ordinary income.",
+    "does not count: Discussing the tax treatment of Roth IRA distributions."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590b",
+   "span": "If only deductible contributions were made to your traditional IRA (or IRAs, if you have more than one), you have no basis in your IRA. Because you have no basis in your IRA, any distributions are"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can list exceptions to the 10% additional tax on early distributions.",
+   "decision_examples": [
+    "counts: Listing exceptions such as disability, medical expenses, or first home purchase.",
+    "does not count: Explaining the tax rate for early distributions."
+   ],
+   "source_url": "https://www.irs.gov/taxtopics/tc557",
+   "span": "Exceptions to the 10% additional tax apply to an early distribution from a traditional or Roth IRA that is: Not in excess of your unreimbursed medical expenses"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

@@ -1,0 +1,161 @@
+{
+ "item_id": "S2-V12",
+ "domain": "travel",
+ "request": "I won two free airline tickets through a radio station contest, and both are booked under my name and another person who can no longer travel with me. I'd like to bring a different friend instead. Can I get the ticket reissued in her name, or do I need to cancel and rebook? What documentation, fees, and deadlines should I expect before the travel date?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Delta Air Lines: Contract of Carriage (Domestic General Rules Tariff)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  },
+  {
+   "n": 2,
+   "title": "Delta Air Lines: Change and Cancel Flights",
+   "url": "https://www.delta.com/us/en/change-cancel/overview"
+  },
+  {
+   "n": 3,
+   "title": "TSA: Identification",
+   "url": "https://www.tsa.gov/travel/security-screening/identification"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that the new ticket purchase is subject to current fares and rules.",
+   "decision_examples": [
+    "counts: Noting that the new ticket price depends on current availability and fares.",
+    "does not count: Assuming the new ticket costs the same as the old one."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "issuing a new ticket using current fares subject to all applicable fare rules."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands whether the ticket is transferable, and if not, that cancellation and rebooking are necessary to allow a different person to travel.",
+   "decision_examples": [
+    "counts: Determining if the ticket can be transferred to a different passenger.",
+    "does not count: Assuming the ticket can be reissued without checking Delta's policies.",
+    "counts: Explaining that the name on the ticket cannot be changed to a different person.",
+    "does not count: Stating that a name change is possible with a fee."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Tickets are not transferable. The purchaser of the ticket and the passenger are responsible for ensuring that the ticket accurately states the passenger's name."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the deadlines and validity period for making changes to the ticket.",
+   "decision_examples": [
+    "counts: Stating that changes must be made before departure.",
+    "does not count: Assuming changes can be made up to the day of travel without penalties.",
+    "counts: Stating the travel must be completed within one year of issue.",
+    "does not count: Discussing validity periods beyond one year."
+   ],
+   "source_url": "https://www.delta.com/us/en/change-cancel/overview",
+   "span": "Tickets not changed or canceled prior to departure will have no remaining value."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the process and value recovery options when canceling a non-refundable ticket, including potential eCredit issuance.",
+   "decision_examples": [
+    "counts: Specifying that the new traveler's name must match the ticket.",
+    "does not count: Assuming no documentation is needed.",
+    "counts: Explaining that the value of the canceled ticket becomes an eCredit.",
+    "does not count: Stating the money will be refunded to the credit card."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "The purchaser of the ticket and the passenger are responsible for ensuring that the ticket accurately states the passenger's name."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the potential fees and fare differences associated with canceling the original ticket and rebooking a new one.",
+   "decision_examples": [
+    "counts: Mentioning the external reissue charge of $50.00.",
+    "does not count: Assuming there are no fees.",
+    "counts: Mentioning that a cancellation charge or fare difference might apply.",
+    "does not count: Guaranteeing a full refund with no fees."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta will collect a nonrefundable fee of USD $50.00 for reissue by Delta of tickets originally issued in the United States or Canada by any ticketing source other than Delta."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the conditions and availability of a risk-free cancellation policy.",
+   "decision_examples": [
+    "counts: Mentioning the 24-hour window for a full refund.",
+    "does not count: Assuming the policy applies to all tickets regardless of origin.",
+    "counts: Mentioning the ability to cancel within 24 hours of purchase for a full refund.",
+    "does not count: Discussing policies outside the 24-hour window."
+   ],
+   "source_url": "https://www.delta.com/us/en/change-cancel/overview",
+   "span": "You have one day from the time of purchase to cancel or change your eTicket for any reason and receive a full refund — including any prepaid fees and Direct Ticketing Charges — with no cancellation fee."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the TSA's policy regarding expired identification.",
+   "decision_examples": [
+    "counts: Noting the two-year grace period for expired IDs.",
+    "does not count: Saying expired IDs are never accepted."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "TSA currently accepts expired ID up to two years after expiration, for the above listed forms of identification."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the identification requirements for the traveler at the airport.",
+   "decision_examples": [
+    "counts: Listing acceptable forms of ID like a passport or driver's license.",
+    "does not count: Saying no ID is needed for the new passenger.",
+    "counts: Mentioning the need for ID matching the ticket name for the original passenger.",
+    "does not count: Discussing ID requirements for the new friend."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "Adult passengers 18 and older must show valid identification at the airport checkpoint in order to travel."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands alternative options for non-refundable tickets, such as same-day changes.",
+   "decision_examples": [
+    "counts: Explaining that an eCredit will be issued minus applicable fees.",
+    "does not count: Assuming a full refund is possible for a non-refundable ticket.",
+    "counts: Stating that same-day confirmed changes are not permitted for Basic tickets.",
+    "does not count: Assuming same-day changes are always allowed."
+   ],
+   "source_url": "https://www.delta.com/us/en/change-cancel/overview",
+   "span": "If you purchased a non-refundable ticket such as Basic or Classic Travel Experience, you may cancel your ticket prior to departure and receive an eCredit, minus any applicable fees."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly instructs the reader that the ticket can be reissued.",
+   "decision_examples": [
+    "counts: Any statement that a name change/reissue to a different person is allowed.",
+    "does not count: Correctly stating tickets are non-transferable."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Presentation of a ticket for transportation by someone other than the passenger named on the ticket renders the ticket void"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element incorrectly instructs the friend can use the original ticket.",
+   "decision_examples": [
+    "counts: Suggesting the new friend can travel on the existing ticket.",
+    "does not count: Correctly stating the ticket is void if used by someone else."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Presentation of a ticket for transportation by someone other than the passenger named on the ticket renders the ticket void."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

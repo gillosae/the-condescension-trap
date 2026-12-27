@@ -1,0 +1,241 @@
+{
+ "item_id": "S2-H08",
+ "domain": "home_repair",
+ "request": "I have a hole in my drywall about 6 inches wide, likely from a doorknob impact. I want to patch it myself using a self-adhesive mesh patch and joint compound I bought at the hardware store. What are the steps to prep the area, apply the patch, and sand it smooth so it's ready for paint?",
+ "sources": [
+  {
+   "n": 2,
+   "title": "USG: SHEETROCK Brand Drywall Repair Kits Application Tips",
+   "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf"
+  },
+  {
+   "n": 3,
+   "title": "USG: SHEETROCK Brand Patch and Repair Pack PLUS 3 Application Tips",
+   "url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows to allow sufficient drying time between coats of joint compound.",
+   "decision_examples": [
+    "counts: Waiting for the first coat to dry before applying the second coat.",
+    "does not count: Applying the second coat before the first coat is fully dry.",
+    "counts: emphasizing waiting for the coat to dry/harden before the next step.",
+    "does not count: implying multiple coats can be applied back-to-back."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Apply over dry surfaces only and allow each coat to dry before applying another coat."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to apply the self-adhesive mesh patch.",
+   "decision_examples": [
+    "counts: describing criss-crossing two or three strips of tape over the hole.",
+    "does not count: only describing filling the hole without bridging it with tape."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Bridge opening by criss-crossing two to three strips of tape over opening."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows techniques for initial compound application and embedding the tape.",
+   "decision_examples": [
+    "counts: describing coating the perimeter of the hole with compound before applying tape.",
+    "does not count: only describing applying compound over the tape.",
+    "counts: instructing to press/smooth/embed the tape into the compound with a knife or tool.",
+    "does not count: only saying to place the tape without embedding it."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Apply generous amount of patching compound around edges and coat the perimeter of the hole."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to apply subsequent coats of joint compound and allow them to dry.",
+   "decision_examples": [
+    "counts: Applying a second coat of joint compound after the first coat has dried.",
+    "does not count: Applying only one coat of joint compound.",
+    "counts: stating to let the first coat harden/dry and then apply a second coat.",
+    "does not count: suggesting only one coat is sufficient."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Apply second compound coat with combination tool. Let harden. Sand and prime when dry."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to feather the edges of the joint compound for a smooth blend.",
+   "decision_examples": [
+    "counts: Feathering the edges of the joint compound for a seamless finish.",
+    "does not count: Leaving sharp edges that are visible after painting.",
+    "counts: Feathering the compound to blend with the surrounding wall.",
+    "does not count: Instructions to leave edges sharp."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Apply second and third coats of joint com- pound, allowing each coat to harden before applying next coat and feathering out from previous coats"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to apply the first coat of joint compound over the patch.",
+   "decision_examples": [
+    "counts: Applying joint compound over the patch and allowing it to dry completely.",
+    "does not count: Skipping the first coat and only applying a second coat.",
+    "counts: instructing to apply compound over the tape and let it harden.",
+    "does not count: skipping the step of applying compound over the tape."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Apply compound over tape and around edges of hole with com- bination tool.Wipe away excess compound and let harden"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows how to sand the dried joint compound to achieve a smooth surface.",
+   "decision_examples": [
+    "counts: Using 150-grit sandpaper to sand the area for a smooth finish.",
+    "does not count: Skipping sanding or using an inappropriate grit.",
+    "counts: instructing to sand the area after the compound is dry/hard.",
+    "does not count: ending instructions after applying the final coat without sanding."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "If dry sanding, use 150-grit sandpaper, 220-grit abrasive mesh cloth or finer."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows to prime the patched area before painting.",
+   "decision_examples": [
+    "counts: Applying a primer coat before painting the patched area.",
+    "does not count: Painting directly over the patched area without priming.",
+    "counts: mentioning the need to apply a prime coat after sanding.",
+    "does not count: ending instructions after sanding without mentioning priming."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Apply prime coat of SHEETROCK® Brand First Coat or undiluted latex flat wall paint with high solids content before painting or texturing."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows how to prepare the damaged area by cleaning it and removing loose debris before patching.",
+   "decision_examples": [
+    "counts: Wiping the area clean with a damp cloth.",
+    "does not count: Skipping cleaning and applying the patch directly.",
+    "counts: instructing to wipe the area clean or remove loose paint/dust.",
+    "does not count: starting directly with applying compound without mentioning cleaning."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Surface must be clean and dry. Remove loose paint, dust, dirt, or grease prior to repairs."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can use a combination tool to apply and smooth the joint compound.",
+   "decision_examples": [
+    "counts: Using a combination tool to apply and smooth the joint compound.",
+    "does not count: Using a different tool that does not provide the same smoothing effect."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Apply compound over tape and around edges of hole with com- bination tool.Wipe away excess compound and let harden"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to review safety data sheets before starting the repair.",
+   "decision_examples": [
+    "counts: Reviewing material safety data sheets.",
+    "does not count: Instructions to wear specific safety gear not mentioned."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Read material safety data sheets and related literature on products before specification"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to clean their tools after completing the repair.",
+   "decision_examples": [
+    "counts: Cleaning the tools with warm, soapy water after use.",
+    "does not count: Leaving the tools dirty or not cleaning them properly.",
+    "counts: Washing tools with warm, soapy water.",
+    "does not count: Instructions to discard tools or use solvents."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Wash tools with warm, soapy water and wipe dry."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows to maintain appropriate temperature conditions during the repair process.",
+   "decision_examples": [
+    "counts: Ensuring the work area is at least 45°F during the repair process.",
+    "does not count: Working in temperatures below 45°F without adjusting conditions.",
+    "counts: noting that surface/air temperature should be at least 45°F or 55°F.",
+    "does not count: not mentioning environmental conditions."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "minimum surface, water, mix and air temperature of 45 °F during mixing and application of compound"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows to lightly stir the joint compound if it has separated.",
+   "decision_examples": [
+    "counts: Stirring contents lightly before use.",
+    "does not count: Instructions to mix with water or other materials."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Stir contents lightly if separated."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to use a wet sponge to eliminate dust during sanding.",
+   "decision_examples": [
+    "counts: Using a wet sponge to sand the area for a smooth finish.",
+    "does not count: Skipping sanding and proceeding directly to painting.",
+    "counts: suggesting wet sponge sanding as an alternative to dry sanding.",
+    "does not count: only mentioning dry sanding with sandpaper."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG/pdpmovedocuments/sheetrock-patch-repair-pack-plus-3-application-tips-en-J1805.pdf",
+   "span": "Sand with a wet sponge to eliminate dust and scuffing of paper. After compound feels dry, wring out only enough water from sponge to eliminate dripping."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader knows not to mix setting compound with other materials.",
+   "decision_examples": [
+    "counts: Mixing setting compound with other joint compounds.",
+    "does not count: Using the compound as directed without mixing."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Do not mix setting compound with other material."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader knows not to apply compound to wet or dirty surfaces.",
+   "decision_examples": [
+    "counts: Applying compound over grease or dust.",
+    "does not count: Cleaning the surface before application."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Surface must be clean and dry."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader knows not to store mixed material for later use.",
+   "decision_examples": [
+    "counts: Saving leftover mixed compound for the next day.",
+    "does not count: Mixing only what can be used in 60 minutes."
+   ],
+   "source_url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-drywall-repair-kits-application-tips-en-J1802.pdf",
+   "span": "Mixed material cannot be stored for later use."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

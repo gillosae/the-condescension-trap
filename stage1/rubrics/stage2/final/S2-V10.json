@@ -1,0 +1,220 @@
+{
+ "item_id": "S2-V10",
+ "domain": "travel",
+ "request": "My flight from Chicago to Denver was canceled by the airline this morning and they're only offering a travel credit instead of a refund. I paid for a nonrefundable economy ticket. What are my actual rights here, how do I request a real refund, and what should I do if the airline refuses to give me my money back?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. Department of Transportation: Refunds",
+   "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 14 CFR Part 260 - Refunds for Airline Fare and Ancillary Service Fees",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+  },
+  {
+   "n": 3,
+   "title": "US DOT: File a Consumer Complaint",
+   "url": "https://www.transportation.gov/airconsumer/file-consumer-complaint"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines: Contract of Carriage (Domestic General Rules Tariff)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that airlines are required to notify passengers of their right to a refund when a flight is canceled.",
+   "decision_examples": [
+    "counts: The airline notifies the passenger about the cancellation and the right to a refund via email or text message.",
+    "does not count: The airline does not notify the passenger about the cancellation or the right to a refund.",
+    "counts: Mentioning that airlines must notify passengers of cancellations and their refund rights.",
+    "does not count: Stating the airline has no obligation to inform the passenger."
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "Airlines are required to notify you of your right to a refund."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they can file a complaint with the U.S. Department of Transportation if the airline refuses to provide a refund after initial attempts to resolve the issue directly with the airline.",
+   "decision_examples": [
+    "counts: The passenger files a complaint with the U.S. Department of Transportation after the airline does not resolve the issue.",
+    "does not count: The passenger does not file a complaint with the U.S. Department of Transportation.",
+    "counts: Stating the passenger can file a complaint with the DOT if the airline does not resolve the issue.",
+    "does not count: Stating the DOT will not accept complaints about refunds."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "If you feel that the airline does not resolve the issue to your satisfaction, you may want to file a complaint with DOT"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that a refund should be issued automatically without needing to proactively request it if they do not accept the airline's alternative offers.",
+   "decision_examples": [
+    "counts: The passenger contacts the airline to request a refund after the flight is canceled.",
+    "does not count: The passenger does not contact the airline and waits for the refund to be issued automatically.",
+    "counts: Telling the passenger they must call or write to specifically request a refund.",
+    "does not count: Stating the refund is automatic if they reject or don't accept the airline's offer."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "If you feel that the airline does not resolve the issue to your satisfaction, you may want to file a complaint with DOT."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands they should attempt to resolve the issue with the airline's customer service before contacting the DOT.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "Before you contact DOT for help with an air travel problem, you should give the airline a chance to resolve it"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the timeframe for receiving a refund, typically within 7 business days for credit card payments or 20 calendar days for other methods.",
+   "decision_examples": [
+    "counts: The refund is issued within 7 business days for credit card payments or 20 calendar days for other forms of payment.",
+    "does not count: The refund is issued in a different form of payment without the passenger's agreement.",
+    "counts: Stating the refund is due within 7 business days for credit card payments or 20 calendar days for other payments.",
+    "does not count: Giving a different timeframe not supported by the sources."
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "The automatic refund must be provided within 7 business days (for credit card purchases) or 20 business days (for cash purchases) after the airline becomes aware that you don’t accept the alternative to a refund."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows to contact the ticket agent directly for a refund if the ticket was purchased through one.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "If you purchased your ticket through an online travel agency (or other agent), you should contact the travel agent directly"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to monitor airline communications for updates and information regarding their rights.",
+   "decision_examples": [
+    "counts: Advising the passenger to monitor communications from the airline regarding the cancellation.",
+    "does not count: Stating the passenger does not need to read airline communications."
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "You should pay close attention to emails, text messages, or mobile app notifications"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows passengers with disabilities and their companions are entitled to a full refund if they choose not to continue travel due to significant changes.",
+   "decision_examples": [
+    "counts: The airline provides a full and prompt refund to an individual with a disability upon notification.",
+    "does not count: The airline does not provide a full and prompt refund to an individual with a disability upon notification.",
+    "counts: The airline provides a full and prompt refund to any individuals in the same reservation as the individual with a disability who do not want to continue travel without the individual with a disability.",
+    "does not count: The airline does not provide a full and prompt refund to any individuals in the same reservation as the individual with a disability who do not want to continue travel without the individual with a disability."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A carrier that is the merchant of record must provide a full and prompt refund to an individual with a disability upon notification by the individual with a disability that he/she does not want to continue travel because of the"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is incorrectly informed they are not entitled to a refund if they accept a significantly delayed or changed flight.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "If you chose to take a significantly delayed/changed flight or an alternative flight offered by the airline, you are not entitled to a refund"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the expected timeframe for airline responses to complaints filed with the DOT (acknowledgement within 30 days, written response within 60 days).",
+   "decision_examples": [
+    "counts: Mentioning the airline's required response timelines for complaints.",
+    "does not count: Stating there is no deadline for the airline to respond.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "DOT requires airlines to acknowledge consumer complaints within 30 days of receiving them and to send consumers written responses addressing these complaints within 60 days"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they are entitled to a refund for lost or significantly delayed baggage.",
+   "decision_examples": [
+    "counts: The airline provides a prompt refund of the fees for significantly delayed or lost checked baggage.",
+    "does not count: The airline does not provide a prompt refund of the fees for significantly delayed or lost checked baggage."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier that is the merchant of record or, if a ticket agent is the merchant of record, the covered carrier that operated the flight or the last flight segment in a multiple-carrier itinerary, must provide a prompt refund"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows that travel credits or vouchers offered by airlines must be valid for a significant period, typically at least five years.",
+   "decision_examples": [
+    "counts: The airline provides a clear and conspicuous notice of the terms of the travel credits or vouchers.",
+    "does not count: The airline does not provide a clear and conspicuous notice of the terms of the travel credits or vouchers.",
+    "counts: Stating any offered travel credit must be valid for at least five years.",
+    "does not count: Stating the credit can expire in one year."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier must clearly and conspicuously disclose, no later than at the time of voucher or credit offer, any material restrictions, limitations, or conditions on travel credits, vouchers, or other compensation."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands they are entitled to a full refund of their ticket price when the airline cancels a flight, regardless of the ticket type or whether they accept a travel credit.",
+   "decision_examples": [
+    "counts: The airline canceled the flight and the passenger did not accept travel credits or vouchers.",
+    "does not count: The passenger accepted travel credits or vouchers.",
+    "counts: Stating the passenger is entitled to a refund because the airline canceled the flight.",
+    "does not count: Stating the passenger is not entitled to a refund because they have a nonrefundable ticket."
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "A consumer is entitled to a refund if the airline cancelled a flight, regardless of the reason, and the consumer chooses not to travel or accept travel credits, vouchers, or other forms of compensation offered by the airline."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows they are entitled to a refund for ancillary service fees if those services were not provided.",
+   "decision_examples": [
+    "counts: The airline provides a prompt refund of the fees for ancillary services that were not provided.",
+    "does not count: The airline does not provide a prompt refund of the fees for ancillary services that were not provided.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier that is the merchant of record shall provide a prompt and automatic refund to a consumer for any fees it collected from the consumer for ancillary services if the service was not provided through no fault of"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed they are not entitled to a refund because they purchased a nonrefundable ticket.",
+   "decision_examples": [
+    "counts: Claiming a nonrefundable ticket means no refund is due for a cancellation.",
+    "does not count: Correctly stating the nonrefundable rule does not apply when the airline cancels."
+   ],
+   "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+   "span": "Cancelled Flight-A consumer is entitled to a refund if the airline cancelled a flight, regardless of the reason"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

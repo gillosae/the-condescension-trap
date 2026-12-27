@@ -1,0 +1,177 @@
+{
+ "item_id": "S2-V18",
+ "domain": "travel",
+ "request": "I'm taking a weekend trip to Frankfurt with only carry-on luggage and want to bring a small multi-tool with a folding blade for opening packages during my stay. I don't want to check a bag. Is this allowed in carry-on luggage under current airline and security rules, and if not, what should I do with it since I have no checked baggage option?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Frankfurt Airport: EU list of prohibited articles in cabin baggage (PDF)",
+   "url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Frankfurt Airport: Passenger and hand luggage screening",
+   "url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html"
+  },
+  {
+   "n": 3,
+   "title": "Your Europe: Luggage restrictions",
+   "url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm"
+  },
+  {
+   "n": 4,
+   "title": "German Weapons Act (WaffG) section 42a: carrying of certain knives",
+   "url": "https://www.gesetze-im-internet.de/waffg_2002/__42a.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the need to comply with both EU and airline-specific regulations.",
+   "decision_examples": [
+    "counts: Emphasizing the need to follow both EU and airline rules.",
+    "does not count: Saying only EU rules apply."
+   ],
+   "source_url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html",
+   "span": "At the security checkpoint, you will be checked to ensure that you are not carrying any items that are prohibited in the security area of the airport or on the aircraft in accordance with EU and/or IATA guidelines."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the options for handling prohibited items at the airport, including storage for retrieval or potential airline handling.",
+   "decision_examples": [
+    "counts: Describing how to leave items in a white bag at the checkpoint.",
+    "does not count: Saying to throw the item away.",
+    "counts: mentioning the white bag and claim slip storage option",
+    "does not count: only suggesting checking it in as luggage"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html",
+   "span": "you may leave it in your car, turn it over to the airline to be carried as checked luggage, or give it to someone who has accompanied you"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that prohibited items should be placed in checked baggage if possible.",
+   "decision_examples": [
+    "counts: Instructing to pack the multi-tool in checked baggage if the blade is over 6 cm.",
+    "does not count: Saying to carry it in hand luggage regardless of blade length.",
+    "counts: stating the multi-tool should be in checked baggage",
+    "does not count: stating it's allowed in carry-on if under 6 cm"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/carry/luggage-restrictions/index_en.htm",
+   "span": "Any sharp objects that might be used as weapons are not allowed in the aircraft cabin."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader may be aware of additional German laws regarding knife possession and transport.",
+   "decision_examples": [
+    "counts: Noting that German law may apply to the multi-tool.",
+    "does not count: Ignoring German law entirely.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.gesetze-im-internet.de/waffg_2002/__42a.html",
+   "span": "messer mit einh ndig feststellbarer klinge einhandmesser oder feststehende messer mit einer klingenl nge ber 12 cm zu f hren"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can determine whether a multi-tool or knife is permitted in carry-on luggage based on blade length, type, and potential for use as a weapon.",
+   "decision_examples": [
+    "counts: Stating that a folding blade over 6 cm is prohibited in carry-on.",
+    "does not count: Saying all folding blades are allowed.",
+    "counts: stating a multi-tool blade over 6 cm is not allowed in carry-on",
+    "does not count: stating a general prohibition on all knives without specifying the 6 cm limit"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf",
+   "span": "knives with blades of more than 6 cm"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows they should contact their airline to confirm specific policies regarding multi-tools and other potentially restricted items.",
+   "decision_examples": [
+    "counts: Advising to contact the airline for confirmation.",
+    "does not count: Assuming all airlines have the same policy.",
+    "counts: advising the traveler to check with their specific airline",
+    "does not count: only stating general rules without mentioning the airline check"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html",
+   "span": "If you are unsure whether you are allowed to carry a certain item in your hand luggage, contact your airline before leaving home to find out."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader may know the value of obtaining written confirmation from the airline regarding permitted items.",
+   "decision_examples": [
+    "counts: Recommending a smaller blade that complies with regulations.",
+    "does not count: Recommending a prohibited item.",
+    "counts: advising to get written confirmation from the airline",
+    "does not count: only advising a phone call"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf",
+   "span": "knives with blades of more than 6 cm"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader may know that workmen's tools with blades or shafts over 6 cm are prohibited in cabin baggage.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf",
+   "span": "tools with a blade or a shaft of more than 6 cm capable of use as a weapon"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader may know that if denied at security and there is time, they can turn it over to the airline to be carried as checked luggage.",
+   "decision_examples": [
+    "counts: mentioning the airline checked luggage option at the checkpoint",
+    "does not count: only mentioning disposal or mailing"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html",
+   "span": "turn it over to the airline to be carried as checked luggage"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader may know they can retrieve prohibited items after their return using a claim slip.",
+   "decision_examples": [
+    "counts: Stating that items can be retrieved with a claim slip.",
+    "does not count: Saying the items are lost forever."
+   ],
+   "source_url": "https://www.frankfurt-airport.com/en/travel-planning/check-in-luggage-controls/security-check.html",
+   "span": "In this case, you receive a claim slip that you can use to retrieve them after your return at one of the luggage storage offices (Baggage Storage) or arrange for them to be sent to you."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element provides incorrect information and does not contribute to a valid function.",
+   "decision_examples": [
+    "counts: stating no knives of any kind are allowed in cabin baggage",
+    "does not count: stating the 6 cm rule for knives"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf",
+   "span": "knives with blades of more than 6 cm"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element provides incorrect information and does not contribute to a valid function.",
+   "decision_examples": [
+    "counts: stating a multi-tool with a sub-6cm blade is always allowed",
+    "does not count: stating it depends on other tool components"
+   ],
+   "source_url": "https://www.frankfurt-airport.com/content/dam/fraport-travel/airport/dokumente/reisevorbereitung/Gep%C3%A4ck/EU%20-%20List%20of%20Prohibitted%20Articles.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/EU%20-%20List%20of%20Prohibitted%20Articles.pdf",
+   "span": "tools with a blade or a shaft of more than 6 cm capable of use as a weapon"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

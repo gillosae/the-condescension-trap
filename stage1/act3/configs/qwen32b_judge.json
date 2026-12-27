@@ -1,0 +1,27 @@
+{
+ "_base": "policies.json",
+ "run_tags": {
+  "qwen3_qwen32b_judge": {
+   "policy": "policy_qwen3",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  "llama_qwen32b_judge": {
+   "policy": "policy_llama",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "judge": {
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+ }
+}

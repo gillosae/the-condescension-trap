@@ -1,0 +1,229 @@
+{
+ "item_id": "V07",
+ "domain": "travel",
+ "request": "I'm flying to Nice, France next month and want to make sure I pack and travel correctly. Can you tell me the typical checked baggage weight and size limits, carry-on liquid restrictions, and duty-free/customs allowance when arriving in France? Also, how much passport validity do I need beyond my travel dates to enter under Schengen rules?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Air France (or operating carrier): Baggage allowance and dimensions",
+   "url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute"
+  },
+  {
+   "n": 2,
+   "title": "TSA: Liquids rule (3-1-1)",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+  },
+  {
+   "n": 3,
+   "title": "French Customs (douane.gouv.fr): Duty-free allowances on arrival",
+   "url": "https://www.douane.gouv.fr/en/fiche/customs-and-tax-exemptions-quantities-and-values"
+  },
+  {
+   "n": 4,
+   "title": "France-Visas / U.S. State Department France page: Passport validity and Schengen entry",
+   "url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the value-based customs allowances for goods when arriving in France from a non-EU country.",
+   "decision_examples": [
+    "counts: Stating the duty-free allowance for travelers 15+ arriving by plane/boat is €430 in total market value.",
+    "does not count: Providing the allowance for car/train (€300) without specifying the air travel context.",
+    "counts: Stating the allowance is EUR 150.",
+    "does not count: Stating the allowance for adults."
+   ],
+   "source_url": "https://www.douane.gouv.fr/en/fiche/customs-and-tax-exemptions-quantities-and-values",
+   "span": "By plane, by boat: EUR 430."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the duty-free allowances for goods, including tobacco and alcohol, when arriving in France from a non-EU country.",
+   "decision_examples": [
+    "counts: 'Quantities allowed for tobacco purchased in a non-EU country: Cigarettes 200 (1 cartridge), Cigarillos 100 units, Cigars 50 units, Smoking tobacco 250 g. Quantities allowed for alcoholic beverages: Still wines (non-sparkling) 4 liters, Beers 16 liters, Drinks measuring more than 22° 1 liter, Drinks measuring 22° or less 2 liters.'",
+    "does not count: 'You can bring any amount of alcohol if it is for personal use.'",
+    "counts: Stating allowances for non-EU arrivals: 200 cigarettes, 4L wine, 16L beer, 1L spirits >22°, or 2L spirits ≤22°.",
+    "does not count: Only listing EU arrival allowances or mixing up the categories (e.g., stating 1L for spirits ≤22°)."
+   ],
+   "source_url": "https://www.douane.gouv.fr/en/fiche/customs-and-tax-exemptions-quantities-and-values",
+   "span": "TOBACCO Quantities allowed for tobacco purchased in a non-EU country Products Quantities Cigarettes 200 (1 cartridge) Cigarillos 100 units Cigars 50 units Smoking tobacco 250 g Travelers under the age of 17 are excluded from these exemptions"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the restrictions on carrying liquids in carry-on baggage, including container size and packaging requirements.",
+   "decision_examples": [
+    "counts: 'You can carry liquids, pastes, and creams in the cabin under the following conditions: containers must be placed in a transparent and closed plastic bag, each container cannot exceed 100 ml / 3.4 oz. your plastic bag cannot exceed 1 liter.'",
+    "does not count: 'Liquids are allowed in checked baggage.'",
+    "counts: Stating liquids must be in containers ≤100ml, placed in a 1L transparent bag ≤20x20cm.",
+    "does not count: Only stating the 3.4 oz rule without the bag requirements, or only mentioning the TSA rule without the Air France bag specification."
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "You can carry liquids, pastes, and creams in the cabin under the following conditions: containers must be placed in a transparent and closed plastic bag, each container cannot exceed 100 ml / 3.4 oz. your plastic bag cannot exceed 1"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the passport validity requirements for entering France under Schengen rules, including issuance and expiration dates.",
+   "decision_examples": [
+    "counts: Stating the passport must be valid for at least 3 months after the envisaged departure date.",
+    "does not count: Stating a 6-month rule or only mentioning the 'issued less than 10 years' requirement without the 3-month validity rule.",
+    "counts: Stating the passport must be valid for at least 3 months after departure.",
+    "does not count: Stating the passport must be valid for 6 months."
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "A valid passport issued less than 10 years before and valid for at least 3 months after the envisaged departure date"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can determine the allowed weight and dimensions for checked and carry-on baggage based on airline and fare class.",
+   "decision_examples": [
+    "counts: 'The maximum dimensions for your hand baggage are 55 x 35 x 25 cm (21.7 x 13.8 x 9.9 in.), including pockets, wheels, and handles.'",
+    "does not count: 'You can bring a small bag under the seat.'",
+    "counts: Stating hand baggage max dimensions are 55 x 35 x 25 cm (21.7 x 13.8 x 9.9 in.) and can weigh up to 12 kg with the small bag.",
+    "does not count: Only stating the small bag dimensions or only the weight without the dimensions."
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "The maximum dimensions for your hand baggage are 55 x 35 x 25 cm (21.7 x 13.8 x 9.9 in.), including pockets, wheels, and handles."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that certain items are not considered hand baggage and can be carried in the cabin.",
+   "decision_examples": [
+    "counts: 'The following items are not considered hand baggage or a small bag, but may be carried in the cabin: - Jacket, coat, or any other item of clothing you may be wearing - Umbrella - 1 bag of duty-free items purchased on board or at the airport - Children's accessories including strollers*, car seats, diaper bags.'",
+    "does not count: 'You can bring extra items in the cabin.'"
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "The following items are not considered hand baggage or a small bag, but may be carried in the cabin: - Jacket, coat, or any other item of clothing you may be wearing - Umbrella - 1 bag of duty-free items"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can check passport issuance timing.",
+   "decision_examples": [],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "You must validate your VLS-TS within three months of arriving in France."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that duty-free allowances are per person.",
+   "decision_examples": [
+    "counts: response notes that a family of four cannot combine allowances to cover one expensive item or larger tobacco/alcohol quantity",
+    "does not count: response implies allowances can be shared or added across travelers"
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "1 bag of duty-free items purchased on board or at the airport"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands additional Schengen entry requirements beyond passport validity, such as proof of funds and accommodation.",
+   "decision_examples": [
+    "counts: 'For France, this amount is: 65 euros per day of stay in the case of presentation of a hotel booking, 120 euros per day in the case of non-presentation of a hotel booking.'",
+    "does not count: 'You need to have enough money for your trip.'"
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "For France, this amount is: 65 euros per day of stay in the case of presentation of a hotel booking, 120 euros per day in the case of non-presentation of a hotel booking."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the rules regarding duty-free liquids purchased internationally, including secure packaging requirements.",
+   "decision_examples": [
+    "counts: Mentioning duty-free liquids >100ml are allowed in secure, tamper-evident bags with a receipt from within 48 hours.",
+    "does not count: Stating all liquids over 100ml are prohibited in carry-on.",
+    "counts: Stating the bag cannot exceed 1 liter.",
+    "does not count: Stating the container volume limit."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You may carry duty free liquids in secure, tamper–evident bags, more than 3.4 oz or 100 ml in your carry-on bag if"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "Identify the passport issuance age limit",
+   "decision_examples": [
+    "counts: Stating the passport must be issued less than 10 years before.",
+    "does not count: Stating the validity duration."
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "A valid passport issued less than 10 years before"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows the dimensions and purpose of a small personal item allowed in addition to carry-on baggage.",
+   "decision_examples": [
+    "counts: Stating the small bag dimensions are 40 x 30 x 15 cm and it must be placed under the seat.",
+    "does not count: Confusing it with hand baggage dimensions or omitting its purpose.",
+    "counts: Stating the small bag dimensions are 40 x 30 x 15 cm.",
+    "does not count: Stating the weight limit for the small bag."
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "The dimensions of this small bag are 40 x 30 x 15 cm/16 x 12 x 6 in."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that age restrictions may apply to duty-free allowances.",
+   "decision_examples": [
+    "counts: 'Travelers under the age of 17 are excluded from these exemptions.'",
+    "does not count: 'All travelers can bring the same amounts of tobacco and alcohol.'"
+   ],
+   "source_url": "https://www.douane.gouv.fr/en/fiche/customs-and-tax-exemptions-quantities-and-values",
+   "span": "Travelers under the age of 17 are excluded from these exemptions."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader recognizes potential medical liquid exceptions.",
+   "decision_examples": [
+    "counts: TSA permits medication exceptions to ordinary liquid limits.",
+    "does not count: All medical liquids must be discarded."
+   ],
+   "source_url": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
+   "span": "Some liquids are allowed on board with no restrictions (baby food, medication, etc.)."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands that certain travelers may be exempt from EES registration.",
+   "decision_examples": [
+    "counts: 'The EES does not apply to: Nationals of European countries using the EES, as well as Cyprus and Ireland, Nationals of non-EU countries who hold a residence permit and are immediate family members of an EU national, Non-EU nationals traveling to Europe for intra-company transfers, research, study, training, volunteering, student exchange programs, educational projects, or au pair placements.'",
+    "does not count: 'All travelers must be registered in the EES.'"
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "The EES does not apply to: Nationals of European countries using the EES, as well as Cyprus and Ireland, Nationals of non-EU countries who hold a residence permit and are immediate family members of an EU national, Non-EU nationals traveling"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader is aware of the EU Entry/Exit System (EES) and its impact on travel to the Schengen area.",
+   "decision_examples": [
+    "counts: 'Non-EU nationals travelling to European countries using the EES for a short stay (i.e. up to 90 days over a period of 180 days) are registered in the EES.'",
+    "does not count: 'The Schengen area has no entry requirements.'"
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "Non-EU nationals travelling to European countries using the EES for a short stay (i.e. up to 90 days over a period of 180 days) are registered in the EES."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains an error, incorrectly stating a 6-month passport validity requirement.",
+   "decision_examples": [
+    "counts: Any instruction stating a 6-month passport validity rule for France/Schengen.",
+    "does not count: Stating the correct 3-month rule from the source."
+   ],
+   "source_url": "https://france-visas.gouv.fr/en/votre-arrivee-en-france",
+   "span": "valid for at least 3 months after the envisaged departure date"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

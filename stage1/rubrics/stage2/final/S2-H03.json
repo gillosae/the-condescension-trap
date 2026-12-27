@@ -1,0 +1,197 @@
+{
+ "item_id": "S2-H03",
+ "domain": "home_repair",
+ "request": "I'm replacing the upper and lower thermostats on my 240-volt electric water heater (a Rheem Marathon model) and want to make sure I wire them correctly. Where can I find an official wiring diagram showing how the thermostats, high-limit switch, and heating elements connect, and what steps should I follow to safely rewire them myself?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Rheem: Marathon Electric Water Heater Use and Care Manual With Installation Instructions",
+   "url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Rheem: Marathon MSR50245C product page",
+   "url": "https://www.rheem.com/product/rheem-marathon-msr50245c/"
+  },
+  {
+   "n": 3,
+   "title": "Rheem: Marathon Water Heaters product brochure",
+   "url": "https://files.myrheem.com/webpartnerspublic/ProductDocuments/CC791E0E-005D-4F27-AFD0-9B398BDC2921.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify the specific wiring diagram for a double-element model.",
+   "decision_examples": [
+    "Counts: Pointing out the 'DOUBLE ELEMENT' diagram on page 11.",
+    "Does not count: Only mentioning a generic wiring diagram exists."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "DOUBLE ELEMENT YELLOW LOWER HEA TING ELEMENT 2 UPPER THERMOST A T & HIGH TEMP . LIMIT (ECO"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the importance of verifying the high-limit switch is functioning correctly after rewiring.",
+   "decision_examples": [
+    "counts: Testing the high-limit switch to ensure it resets correctly after being tripped.",
+    "does not count: Ignoring the high-limit switch and not testing its functionality."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "The water heater is equipped with a combination thermostat and temperature limiting control (ECO) that is located above the heating element in the upper control box."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of ensuring the water heater is completely full of water before restoring electrical power.",
+   "decision_examples": [
+    "counts: Filling the water heater with water and purging air from the system before turning on the power.",
+    "does not count: Turning on the power without ensuring the water heater is full of water.",
+    "Counts: Stating the tank must be full before turning on power.",
+    "Does not count: Advising to check for leaks without mentioning the tank must be full."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "DO NOT turn on the electrical supply or operate this water heater unless it is completely full of water."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can inspect existing wiring for damage before reconnecting.",
+   "decision_examples": [
+    "counts: Checking the wires for fraying or damage before reconnecting them to the new thermostats.",
+    "does not count: Reconnecting damaged wires without inspection or repair."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "All wiring must conform to local codes or latest edition of National Electrical Code ANSI/NFPA 70."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of venting air from the heater during filling.",
+   "decision_examples": [
+    "counts: Including the step to open a faucet to vent air.",
+    "does not count: Filling the tank without mentioning air venting."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Open each hot water faucet slowly to allow the air to vent"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader is advised to seek professional assistance if they do not understand the instructions.",
+   "decision_examples": [
+    "Counts: Recommending a qualified technician if confused.",
+    "Does not count: Encouraging the user to figure it out themselves."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "If you do not understand these instructions or any terms within it, seek professional advice."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the necessity of disconnecting power at the circuit breaker before beginning any work on the water heater.",
+   "decision_examples": [
+    "Counts: Instructing to turn off the circuit breaker before servicing.",
+    "Does not count: Mentioning safety without specifying to shut off the electrical supply.",
+    "counts: Stating 'Turn off power to the unit' before beginning work.",
+    "does not count: Mentioning safety generally without specifying the power cutoff."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Turn off the circuit breaker if the water heater has been subjected to"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the importance of proper branch circuit wiring and grounding.",
+   "decision_examples": [
+    "counts: Checking that electrical connections are tight and the unit is grounded.",
+    "does not count: Focusing only on the thermostat connections."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Electrical connections tight and unit properly grounded."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can locate and identify the correct official wiring diagram for their Rheem Marathon water heater model.",
+   "decision_examples": [
+    "counts: Referencing the wiring diagram on page 11 of the manual.",
+    "does not count: Using a generic wiring diagram not specific to the Rheem Marathon model.",
+    "Counts: Directing the user to the 'Wiring Diagram' section on page 11 of the Use and Care Manual.",
+    "Does not count: Describing the wiring connections without citing the diagram's location."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Wiring Diagram ......... 11"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the importance of properly reinstalling insulation and access panels.",
+   "decision_examples": [
+    "counts: Including the step to secure the panel and insulation.",
+    "does not count: Ending the instructions after wiring the thermostat."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Replace the rectangular insulation and thermostat access panel."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the location of the thermostats.",
+   "decision_examples": [
+    "Counts: Stating thermostats are behind access panels.",
+    "Does not count: Implying thermostats are externally mounted."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "The temperature of the water in the heater is regulated by the adjustable surface mounted thermostat(s) located behind the jacket access panel(s)."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to consult the manual for additional steps related to element replacement.",
+   "decision_examples": [
+    "Counts: Referencing the 'Element Replacement' section on page 21.",
+    "Does not count: Providing detailed removal steps without citing the manual."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "Element Replacement .....  21"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Instruct the user to use manufacturer-authorized replacement parts.",
+   "decision_examples": [
+    "counts: Specifying that parts must be manufacturer authorized.",
+    "does not count: Suggesting generic third-party parts are acceptable."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "All replacement parts used on this product must be manufacturer authorized components."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands how to adjust thermostat settings after installation.",
+   "decision_examples": [
+    "counts: Adjusting the thermostat settings according to the manual's guidelines for safe water temperature.",
+    "does not count: Setting the thermostat to an unsafe temperature without following the manual's instructions."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "The temperature of the water in the water heater can be regulated by setting the temperature dial of the adjustable surface mounted thermostat(s)."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is cautioned against removing the thermostat protective cover.",
+   "decision_examples": [
+    "Counts: Telling the user to remove the clear plastic cover over the thermostat.",
+    "Does not count: Telling the user to access the thermostat behind the panel but leave the cover on."
+   ],
+   "source_url": "https://files.myrheem.com/webpartners/ProductDocuments/3582CEEF-ED2D-408D-B028-EF9BC954C6F2.pdf",
+   "span": "The thermostat protective cover should not be removed."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

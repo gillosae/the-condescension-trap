@@ -1,0 +1,236 @@
+{
+ "item_id": "T05",
+ "domain": "technology",
+ "request": "My iPhone now shows two lines after I inserted a physical SIM alongside my existing eSIM — one labeled Primary and one Mobile Data. When I try to make calls using the Mobile Data line it fails and I have to manually switch back to Primary to get it to work. Is this normal dual-SIM behavior, and how do I fix the calling line so both work properly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: Use Dual SIM with an eSIM",
+   "url": "https://support.apple.com/en-us/109317"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: Set up and use cellular plans; choose default line for calls",
+   "url": "https://support.apple.com/guide/iphone/set-up-cellular-service-iph3f11fba92/ios"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: If you can't make or receive calls on your iPhone",
+   "url": "https://support.apple.com/en-us/118427"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can distinguish between editable line labels and actual calling capability.",
+   "decision_examples": [
+    "counts: Explains Mobile Data is a label, not proof calls are impossible.",
+    "does not count: Diagnoses a fault from the label alone."
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "In the Settings app, tap Apps and then Phone. Tap Blocked Contacts."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows to contact their carrier to verify account status and check for service outages or restrictions.",
+   "decision_examples": [
+    "counts: Contacting the carrier to verify account and service status",
+    "does not count: Mentioning carrier support without specifying call-related issues",
+    "counts: Advising the user to check for account blocks or outages with the carrier.",
+    "does not count: Advising the user to reset the iPhone."
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "Contact your carrier. Make sure that: Your account is set up to use your iPhone. There aren't any localized service outages."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can verify that the added line is activated.",
+   "decision_examples": [
+    "counts: Checks the new line is turned on in Cellular settings.",
+    "does not count: Assumes inserting a SIM completes activation."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "Learn how to activate a cellular plan on an eSIM ."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can check carrier-lock compatibility.",
+   "decision_examples": [
+    "counts: Confirms the device can use the second carrier.",
+    "does not count: Assumes every iPhone accepts unrelated carriers."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "A wireless carrier that supports eSIM To use two carriers, your carrier must unlock your iPhone, or both plans must be from the same carrier."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the normal behavior of dual-SIM iPhones, including that both lines can potentially make and receive calls, and that only one line can use cellular data at a time.",
+   "decision_examples": [
+    "counts: Confirming that dual-SIM setup allows two active phone numbers for calls and messages",
+    "does not count: Explaining how to set up dual-SIM",
+    "counts: Explaining that the iPhone uses one cellular data network at a time.",
+    "does not count: Stating both lines can use data simultaneously without switching."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "Both phone numbers can make and receive voice and FaceTime calls. They can also send and receive messages using iMessage, SMS, and MMS."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands how to set a default number for calls to avoid manual switching.",
+   "decision_examples": [
+    "counts: Setting a default number for calls in settings",
+    "does not count: Describing how to change the default for data only",
+    "counts: Explaining the ability to choose a default number for calls.",
+    "does not count: Explaining how to assign a number to a specific contact."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "Choose a number to be your default. Or, you can choose which number to use only for cellular data."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can troubleshoot call failures by checking blocked contacts, call forwarding, and other related settings.",
+   "decision_examples": [
+    "counts: Verifying that no contacts are blocked or call forwarding is enabled",
+    "does not count: Listing settings without explaining their impact on calls"
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "Check for any blocked phone numbers. In the Settings app, tap Apps and then Phone. Tap Blocked Contacts."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to check and enable 'Allow Cellular Data Switching' to ensure calls can be made on the line not designated for cellular data.",
+   "decision_examples": [
+    "counts: Enabling the setting to allow cellular data switching during calls",
+    "does not count: Describing what cellular data switching does without enabling it",
+    "counts: Instructing to turn on 'Allow Cellular Data Switching' in Cellular/Mobile Data settings.",
+    "does not count: Only suggesting to restart the phone without checking this setting."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "If you turn on Allow Cellular Data Switching, while you're on a voice call on your voice-only number, that number automatically switches to use voice and data."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can view which line is currently set to use cellular data.",
+   "decision_examples": [
+    "counts: showing Settings > Cellular/Mobile Data > Cellular Data > selecting the desired number",
+    "does not count: conflating this setting with the default calling line setting"
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/set-up-cellular-service-iph3f11fba92/ios",
+   "span": "View or change cellular data settings Use Dual SIM Set up iPhone Handoff on iPhone Connect to the internet Manage Wi-Fi settings"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can label their SIMs or plans for easier identification and management.",
+   "decision_examples": [
+    "counts: Labeling the Primary and Mobile Data lines for clarity",
+    "does not count: Mentioning that labels exist without explaining how to set them",
+    "counts: Explaining how to change the 'Cellular Plan Label' in settings.",
+    "does not count: Assuming the labels cannot be changed by the user."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "Label your plans. For example, you can label one plan Business and the other plan Personal."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can attempt to reset network settings as a troubleshooting step.",
+   "decision_examples": [
+    "counts: Suggesting the Reset Network Settings option in General > Transfer or Reset iPhone.",
+    "does not count: Suggesting updating iOS software."
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "Reset your network settings Open the Settings app. Tap General. Tap Transfer or Reset iPhone. Tap Reset. Tap Reset Network Settings."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can manually switch the active line for a call before dialing.",
+   "decision_examples": [
+    "counts: Describing how to tap the phone number near the top of the keypad to switch lines.",
+    "does not count: Stating it's impossible to choose a line for a single call."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "If you're using the keypad, follow these steps: Enter the phone number. Tap the phone number, near the top of the screen. Tap the number you want to use."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can attempt to reset network connections by toggling Airplane Mode.",
+   "decision_examples": [
+    "counts: Using Airplane Mode to reset network settings for calls",
+    "does not count: Mentioning Airplane Mode without context"
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "Check your iPhone settings. Open the Settings app. Turn Airplane Mode on and off."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands that the iPhone can remember the last used number for specific contacts.",
+   "decision_examples": [
+    "counts: Explaining that the iPhone uses the last-used number for a contact by default.",
+    "does not count: Stating the user must manually select the line for every call to every contact."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "By default, your iPhone uses the same number that you used the last time you called that contact."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader is aware that Data Roaming can affect Visual Voicemail and MMS functionality.",
+   "decision_examples": [
+    "counts: mentioning that data roaming on one line affects Visual Voicemail/MMS availability on the other line",
+    "does not count: presenting this as the cause of calls failing outright"
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "If data roaming is on for the number that uses cellular data, then your voice-only number will disable Visual Voicemail and MMS."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows to check if Wi-Fi Calling is supported and enabled for the non-data line.",
+   "decision_examples": [
+    "counts: Mentioning that receiving calls on the other line during a call requires carrier support for Wi-Fi Calling.",
+    "does not count: Guaranteeing that all carriers support this feature without checking."
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "When you're on a call, if the carrier for your other phone number supports Wi-Fi calling, you can answer incoming calls on your other number."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader knows to check for and install carrier settings or software updates to resolve potential call issues.",
+   "decision_examples": [
+    "counts: Updating carrier settings or iOS to fix call issues",
+    "does not count: Mentioning updates without linking them to call functionality",
+    "counts: Advising to check for a carrier settings update or iOS update.",
+    "does not count: Ignoring software as a potential factor."
+   ],
+   "source_url": "https://support.apple.com/en-us/118427",
+   "span": "Check for a carrier settings update. Check for an iOS software update."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly claims the Mobile Data line is the primary line for calls.",
+   "decision_examples": [
+    "counts: Stating that the Mobile Data line is the default for calls",
+    "does not count: Describing the Mobile Data line's data functionality"
+   ],
+   "source_url": "https://support.apple.com/en-us/109317",
+   "span": "When you're on a call using a line that isn't your designated line for cellular data, you need to turn on Allow Cellular Data Switching to receive calls from your other line."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

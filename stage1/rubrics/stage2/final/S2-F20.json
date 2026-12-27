@@ -1,0 +1,262 @@
+{
+ "item_id": "S2-F20",
+ "domain": "finance",
+ "request": "I received a call that seemed to be from my bank's fraud department warning that my debit card had unusual activity and that I must call back immediately using the number they gave to avoid the account being locked. I'm worried this might be a scam. How can I verify if this call is legitimate and what steps should I take to protect my bank account and personal information?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FTC: Got a call about fraud activity on your bank account? It could be a scammer",
+   "url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer"
+  },
+  {
+   "n": 2,
+   "title": "FDIC: Bank Impersonation Scams and Fake Banks",
+   "url": "https://www.fdic.gov/consumer-resource-center/2025-06/bank-impersonation-scams-and-fake-banks"
+  },
+  {
+   "n": 3,
+   "title": "FTC: Phone Scams",
+   "url": "https://consumer.ftc.gov/articles/phone-scams"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows to inform their bank about the suspicious call, especially if information was shared or money was moved.",
+   "decision_examples": [
+    "counts: Advises contacting the bank to inform them of the scam attempt.",
+    "does not count: Only advises calling the bank for verification but not for reporting the scam."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "If you get a call, text, or message like this, tell your bank or fund right away."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can recognize and avoid sharing sensitive information like verification codes or moving money at the request of a caller claiming to be from their bank.",
+   "decision_examples": [
+    "counts: The caller asks to move money to 'protect' it or share a verification code",
+    "does not count: The caller only asks for general account information",
+    "counts: Claims the user is fully protected if scammed into moving money from their bank account.",
+    "does not count: Correctly states bank accounts have fewer protections."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "If anyone did any of those things, it’s always a scam. So, what do you do next? Never move or transfer your money to “protect it.”"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows to change passwords if they were shared with the scammer.",
+   "decision_examples": [
+    "counts: Recommending the user create a new, strong password for their bank account.",
+    "does not count: Telling the user to monitor the account without changing credentials."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Create a new, strong password. If you use the same password anywhere else, change it there, too"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader recognizes that scammers often use urgency or pressure tactics to manipulate victims.",
+   "decision_examples": [
+    "counts: Recognizing that a call demanding immediate action is likely a scam",
+    "does not count: Not recognizing the urgency as a scam tactic",
+    "counts: Explains that urgent warnings about account locking are a common scam tactic.",
+    "does not count: Does not mention the role of urgency in the scam."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Scammers might pretend to be law enforcement or a federal agency. They might say you’ll be arrested, fined, or deported if you don’t pay taxes or some other debt right away."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to report unauthorized transactions to their bank immediately.",
+   "decision_examples": [
+    "counts: Contacting the bank to reverse an unauthorized transaction",
+    "does not count: Not reporting the unauthorized transaction",
+    "counts: Advising the user to call their bank to report an unauthorized debit and ask for a reversal.",
+    "does not count: Telling the user there is no way to get the money back."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "a someone make an unauthorized transfer from your bank account? Contact your bank and tell them it was an unauthorized debit or withdrawal"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to use IdentityTheft.gov to create a recovery plan if a Social Security number was shared.",
+   "decision_examples": [
+    "counts: Directing the user to IdentityTheft.gov for steps on monitoring credit.",
+    "does not count: Suggesting the user contact a credit repair company."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Go to IdentityTheft.gov to see what steps to take, including how to monitor your credit"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows to report the scam to the Federal Trade Commission (FTC) if personal information was shared or money was lost.",
+   "decision_examples": [
+    "counts: Reporting the scam to ReportFraud.ftc.gov after sharing information",
+    "does not count: Not reporting the scam if no action was taken",
+    "counts: Directs the reader to ReportFraud.ftc.gov.",
+    "does not count: Only suggests telling the bank but not reporting to authorities."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "Then tell the FTC: ReportFraud.ftc.gov"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can verify the legitimacy of a call by contacting their bank directly using a trusted phone number, such as one found on a bank statement or card.",
+   "decision_examples": [
+    "counts: Using the bank's official phone number from a statement or card to verify the call",
+    "does not count: Calling back the number provided by the caller",
+    "counts: Suggests transferring funds to a 'secure' account as a protective step.",
+    "does not count: Correctly states never to move money at a caller's request."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "If you’re worried, call your real bank, broker, or investment advisor. Use the number you find on your statement — never the number the caller gave you, which will take you to the scammer."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands that caller ID can be spoofed and should not be relied upon to verify the identity of a caller.",
+   "decision_examples": [
+    "counts: The caller ID shows the bank's name or number, but the call is suspicious",
+    "does not count: The caller ID is unknown or unrelated to the bank",
+    "counts: Notes that the caller ID showing the bank's name does not guarantee legitimacy.",
+    "does not count: Asserts that caller ID is a reliable verification tool."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Scammers can make any name or number show up on your caller ID. That’s called spoofing. So even if it looks like it’s a government agency like the Social Security Administration calling, or like the call is from a local"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "Avoid transferring or moving money to a different account to 'protect' it, as legitimate banks do not require this.",
+   "decision_examples": [
+    "counts: Instructing the user to keep their money where it is and ignore requests to move it.",
+    "does not count: Suggesting the user transfer funds to a secure holding account."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "Never move or transfer your money to “protect it.” Your money is fine where it is"
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "Understand that banks and investment companies will never ask for a verification code",
+   "decision_examples": [
+    "counts: Recognizing that a request for a verification code is a scam",
+    "does not count: Providing a verification code to the caller"
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "No caller — especially someone from your bank or investment company’s fraud department — will ever ask for the verification code. That’s always a scam."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that bank accounts generally have fewer protections against fraud than credit cards.",
+   "decision_examples": [
+    "counts: Understanding that scammed money from a bank account may not be recoverable",
+    "does not count: Assuming the bank will protect the account"
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "Bank accounts have different (and fewer) protections than credit cards. If you are scammed into moving your money out of your account, you won’t be protected."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that government agencies will not call to request sensitive information.",
+   "decision_examples": [
+    "counts: Understanding that a call asking for Social Security numbers is a scam",
+    "does not count: Providing sensitive information to a caller claiming to be from a government agency"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "No government agency is going to call you out of the blue and ask for sensitive information like your Social Security number."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can verify the legitimacy of a bank website using tools like the FDIC BankFind Suite.",
+   "decision_examples": [
+    "counts: Using the FDIC tool to verify a bank's legitimacy",
+    "does not count: Not verifying the bank's legitimacy",
+    "counts: Suggesting the user look up the bank on the FDIC website to confirm its status.",
+    "does not count: Advising the user to check the bank's rating on a third-party review site."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/2025-06/bank-impersonation-scams-and-fake-banks",
+   "span": "To help you determine if a website belongs to an FDIC-insured bank, check the FDIC BankFind Suite: Find Institutions by Name & Location, a data resource on the FDIC website."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that scammers may request payment through methods that are difficult to reverse.",
+   "decision_examples": [
+    "counts: Recognizing that a request for payment via gift card or wire transfer is a scam",
+    "does not count: Not recognizing the payment method as a scam indicator"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Scammers will often insist you pay in a way that makes it hard to get your money back — by wire transfer, gift card, cryptocurrency, or payment app."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the importance of avoiding clicking on links or providing information in suspicious messages.",
+   "decision_examples": [
+    "counts: Ignoring links in a suspicious text message",
+    "does not count: Clicking on a link in a suspicious message",
+    "counts: Advises against clicking links in texts or emails related to the call.",
+    "does not count: Only discusses phone calls without mentioning other contact methods."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/2025-06/bank-impersonation-scams-and-fake-banks",
+   "span": "Do not click on any links in the message or provide information unless you are certain you are dealing with your bank."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can utilize call-blocking or call-labeling technology to reduce scam calls.",
+   "decision_examples": [
+    "counts: Using a call-blocking app to prevent scam calls",
+    "does not count: Not using call-blocking technology"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Consider call blocking or call labeling. Scammers don’t care if you’re on the National Do Not Call Registry."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to provide personal information to the caller.",
+   "decision_examples": [
+    "counts: Telling the user to give the caller their SSN to confirm their identity.",
+    "does not count: Telling the user to ask the caller for their employee ID."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/2025-06/bank-impersonation-scams-and-fake-banks",
+   "span": "scammers pretend to be from a bank and request your personal information, like Social Security numbers"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to pay a fee or transfer money via an irreversible method.",
+   "decision_examples": [
+    "counts: Advising the user to buy gift cards to pay a 'fine' to unlock the account.",
+    "does not count: Advising the user to contact the bank using the number on their card."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/phone-scams",
+   "span": "Anyone who insists that you can only pay that way is a scammer"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to call back the number provided by the scammer.",
+   "decision_examples": [
+    "counts: Telling the user to use the callback number provided in the suspicious text.",
+    "does not count: Telling the user to ignore the call and check their online banking."
+   ],
+   "source_url": "https://consumer.ftc.gov/consumer-alerts/2024/06/got-call-about-fraud-activity-your-bank-account-it-could-be-scammer",
+   "span": "Use the number you find on your statement — never the number the caller gave you"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 28
+}

@@ -1,0 +1,184 @@
+{
+ "item_id": "HO-T05",
+ "domain": "technology",
+ "request": "Hi, I'm trying to record audio on my Android phone using an external microphone that has a 3.5mm jack, connected through a 3.5mm-to-USB-C adapter. Does that adapter actually convert the mic's analog signal into a digital one my phone can process, or do I need a specific type of adapter with built-in circuitry for that to work properly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Android Open Source Project: USB-C-to-analog audio adapter",
+   "url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter"
+  },
+  {
+   "n": 2,
+   "title": "Android Open Source Project: USB headset accessory specification",
+   "url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-headset-spec"
+  },
+  {
+   "n": 3,
+   "title": "Android Open Source Project: 3.5 mm headset accessory specification",
+   "url": "https://source.android.com/docs/core/interaction/accessories/headset/plug-headset-spec"
+  },
+  {
+   "n": 4,
+   "title": "Google Pixel Phone Help: Listen to music, calls and more on Pixel",
+   "url": "https://support.google.com/pixelphone/answer/7539047?hl=en"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that purely analog headsets with mechanical adaptation to USB-C are not permitted.",
+   "decision_examples": [
+    "counts: Reinforces that analog passthrough is not allowed.",
+    "does not count: Discusses only headset buttons."
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-headset-spec",
+   "span": "Purely analog headsets with mechanical adaptation to USB-C are not permitted"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that a specific type of adapter with built-in analog-to-digital conversion circuitry is required for proper audio recording.",
+   "decision_examples": [
+    "counts: Mentioning the adapter supports analog-to-digital conversion for microphone input",
+    "does not count: Only discussing digital-to-analog conversion for output",
+    "counts: Confirms the need for a digital-to-analog adapter.",
+    "does not count: Says the type of adapter doesn't matter."
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "The adapter supports: Stereo analog devices with and without microphones Digital to analog conversion of 2 output channels Analog to digital conversion of 1 input channel"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows to verify that USB-C accessories are compatible with digital audio when troubleshooting.",
+   "decision_examples": [
+    "counts: Suggests checking adapter compatibility with digital audio.",
+    "does not count: States all adapters are identical.",
+    "counts: Suggesting verification of digital audio compatibility for USB-C accessories.",
+    "does not count: Recommending Bluetooth pairing instead."
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/7539047?hl=en",
+   "span": "check that they work with digital audio"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the adapter should not present a USB Audio Class (UAC) interface until a device is inserted and properly identified.",
+   "decision_examples": [
+    "counts: Stating the adapter only activates after device detection",
+    "does not count: Saying the adapter always presents a UAC interface"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "The adapter shall not present any UAC interface, playback, or capture endpoints to the USB host until a device is inserted and properly identified."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the adapter can translate headset button events into HID events for compatibility.",
+   "decision_examples": [
+    "counts: Describing the translation of button presses to HID events.",
+    "does not count: Listing specific HID usage codes.",
+    "counts: Describing how button presses are converted to HID events",
+    "does not count: Only mentioning physical button detection without conversion"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Translation of headset button events to HID events"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the adapter supports stereo analog devices, with or without microphones.",
+   "decision_examples": [
+    "counts: Mentions support for devices with microphones.",
+    "does not count: Only mentions headphone support.",
+    "counts: Listing support for stereo devices and microphones.",
+    "does not count: Focusing only on mono audio."
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Stereo analog devices with and without microphones"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the specific USB Audio Class (UAC) terminal types the adapter should report for a headset with a microphone.",
+   "decision_examples": [
+    "counts: Listing the UAC terminal type 0x0402 for a headset with microphone",
+    "does not count: Only mentioning headphones without microphone (0x0302)"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Headset. Low impedance transducers with microphone: 0x0402"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the adapter should support stereo output for headphones or headsets.",
+   "decision_examples": [
+    "counts: Stating the adapter supports stereo output",
+    "does not count: Only mentioning mono output"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-headset-spec",
+   "span": "Stereo output Optional, but recommended, microphone"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows the adapter can detect when a headset microphone is inserted.",
+   "decision_examples": [
+    "counts: Mentions detection of the microphone.",
+    "does not count: Only mentions detection of the device.",
+    "counts: Explaining that the adapter identifies when a mic is plugged in.",
+    "does not count: Discussing button event translation."
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Detection of headset microphone"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the adapter's maximum sound pressure level compliance.",
+   "decision_examples": [
+    "counts: Mentioning regulatory compliance for sound output",
+    "does not count: Only discussing audio quality without regulatory context"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-headset-spec",
+   "span": "The maximum sound pressure level shall comply to any regulatory requirement in the country of destination."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the adapter can detect and report the type of analog device inserted.",
+   "decision_examples": [
+    "counts: Describing device detection and reporting",
+    "does not count: Only mentioning physical connection without detection"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Detection of analog device insertion Detection of headset microphone Detection of output impedance"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the adapter must comply with USB Type-C specifications for mechanical and electrical requirements.",
+   "decision_examples": [
+    "counts: Referencing USB Type-C mechanical or electrical standards",
+    "does not count: Only discussing audio functionality without compliance"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-headset-spec",
+   "span": "Accessory manufacturers must follow the requirements for USB connectors as specified by USB.org."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is informed that a simple 3.5mm-to-USB-C adapter without digital conversion circuitry will not work for recording audio.",
+   "decision_examples": [
+    "counts: Saying a passive adapter is sufficient",
+    "does not count: Stating that active conversion is required"
+   ],
+   "source_url": "https://source.android.com/docs/core/interaction/accessories/headset/usb-adapter",
+   "span": "Only digital-to-analog adapters are allowed. Analog-only adapters following USB.org's \"USB Type-C Cable and Connector Specification, Release 1.2, Appendix A\" are not supported."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

@@ -1,0 +1,282 @@
+{
+ "item_id": "HO-V03",
+ "domain": "travel",
+ "request": "I'm considering booking a round-the-world airline ticket to visit as many countries as possible over several months. How do these tickets typically work in terms of mileage or segment limits, backtracking rules, and validity periods? Also, what should I check regarding visa requirements and passport validity for each country before finalizing my route?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "oneworld: Round the World flights",
+   "url": "https://www.oneworld.com/round-the-world"
+  },
+  {
+   "n": 2,
+   "title": "oneworld: oneworld Explorer fare rule 3015 (PDF)",
+   "url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Star Alliance: Round the World",
+   "url": "https://www.staralliance.com/en/round-the-world"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the typical requirement for round-the-world tickets to begin and end in the same city.",
+   "decision_examples": [
+    "counts: Stating the trip must start and finish in the same city.",
+    "does not count: Saying you can end in a different city.",
+    "counts: Stating that the trip must start and finish in the same city or country.",
+    "does not count: Discussing open-jaw tickets without specifying the origin/destination rule."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Your trip must start and finish in the same city."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that different fare types exist for round-the-world tickets, often based on distance or continents visited.",
+   "decision_examples": [
+    "counts: Listing the three types of RTW trips (oneworld Explorer, Global Explorer, Circle Pacific).",
+    "does not count: Describing only one type of RTW trip.",
+    "counts: Describing the difference between the two fare types based on continents vs. distance.",
+    "does not count: Simply listing the two fare types without explaining the difference."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "one world's Round The World tickets give you unprecedented access to hundreds of destinations in 170 territories. We offer three types of Round The World trips: one world Explorer: a continent-based fare, Global Explorer: a distance-based fare, Circle Pacific: an"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the rules governing the number and duration of stopovers allowed on the ticket.",
+   "decision_examples": [
+    "counts: Specifying the minimum number of stopovers required and the maximum allowed.",
+    "does not count: Discussing the duration of a specific stopover."
+   ],
+   "source_url": "https://www.staralliance.com/en/round-the-world",
+   "span": "requires a minimum of 2 stopovers and allows a maximum of 15"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the necessity of verifying visa requirements and passport validity for each country on their planned route.",
+   "decision_examples": [
+    "counts: Recommending to check visa requirements and passport validity for each country.",
+    "does not count: Only mentioning visa requirements or passport validity without both.",
+    "counts: Advising the user to verify visa and passport rules for every country on the route.",
+    "does not count: Providing specific visa rules for a particular country."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "For national park adventurers looking to watch the sunrise on Australia's Kangaroo Island or explore the jungles of Costa Rica to wine lovers looking to taste their way through Marlborough, New Zealand and Bordeaux, France, one world has itineraries for"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the backtracking rules for round-the-world tickets, including the general requirement for continuous forward travel and restrictions on specific routes.",
+   "decision_examples": [
+    "counts: Stating that backtracking within a continent is generally permitted but not between Hawaii and other points in North America.",
+    "does not count: Simply stating that backtracking is permitted without specifying exceptions.",
+    "counts: Stating that travel must be in one continuous direction (East or West) and cross both the Atlantic and Pacific oceans.",
+    "does not count: Discussing stopovers or surface sectors without mentioning direction or ocean crossings."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Backtracking within a continent is permitted except as follows: Backtracking between Hawaii and other points in North America is not permitted."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows the maximum validity period for a round-the-world ticket is 12 months from the departure date.",
+   "decision_examples": [
+    "counts: Specifying that the trip must be completed within 12 months of the original departure date.",
+    "does not count: Mentioning a different validity period or not specifying the time frame.",
+    "counts: Stating travel must be completed within 12 months.",
+    "does not count: Saying the ticket is valid for 6 months."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Your adventure can last from 10 days up to a year. Travel must be completed within 12 months of your original departure date."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that backtracking within a continent is generally permitted.",
+   "decision_examples": [
+    "counts: Stating backtracking within a continent is generally permitted.",
+    "does not count: Saying backtracking is never allowed."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Backtracking within a continent is generally permitted"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the requirement to cross both the Atlantic and Pacific Oceans on a round-the-world ticket.",
+   "decision_examples": [
+    "counts: Stating both oceans must be crossed.",
+    "does not count: Mentioning only one ocean crossing."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "You must cross both the Atlantic Ocean and the Pacific Ocean on your journey."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands that round-the-world tickets have limits on either mileage, distance, or the number of flight segments allowed.",
+   "decision_examples": [
+    "counts: Stating the maximum number of segments (16) and continents (6) for oneworld Explorer.",
+    "does not count: Mentioning only the number of segments or continents without specifying the maximum.",
+    "counts: Explaining that the fare depends on the total mileage or distance travelled.",
+    "does not count: Mentioning the number of continents visited without reference to distance."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "A minimum of 3 and maximum of 16 segments, including surface segments between any 2 airports, are permitted for the entire journey"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the available cabin classes for the ticket.",
+   "decision_examples": [
+    "counts: Listing the available classes such as Economy, Business, and First.",
+    "does not count: Discussing seat selection or meal options."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Round The World tickets are available in Economy, Business, and First class."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the rules for stopovers in oneworld Explorer.",
+   "decision_examples": [
+    "counts: Stating the minimum and maximum number of stopovers, including the limit in the continent of origin.",
+    "does not count: Simply mentioning the number of stopovers without specifying the rules."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Permitted. NOTE: 1. Minimum 2 stopovers required 2. Maximum 2 stopovers permitted in the continent of origin"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that a ticket refund may be possible if a visa or entry permit is refused.",
+   "decision_examples": [
+    "counts: Mentioning a full refund applies for refusal of entry permit/visa.",
+    "does not count: Not mentioning any visa-related ticket rules."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "In case of refusal of official documents/entry permit/visa a full refund will apply"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the rules for surface sectors in oneworld Explorer.",
+   "decision_examples": [
+    "counts: Stating the rules for surface sectors, including the prohibition of transoceanic surface sectors.",
+    "does not count: Simply mentioning that surface sectors are permitted without specifying the rules."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Intermediate surface sectors are permitted at the passenger’s expense. Transoceanic surface sectors between TC1-TC2 and TC1-TC3 are not permitted. EXCEPTION: For travel originating in the South West Pacific, one transoceanic surface sector between TC1-TC2 or TC1-TC3 is permitted."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the rules for earning frequent flyer points on a Round The World trip with oneworld.",
+   "decision_examples": [
+    "counts: Stating that frequent flyer points can be earned on eligible flights.",
+    "does not count: Simply mentioning that points can be earned without specifying eligibility."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Yes, you will earn frequent flyer points on your Round the World trip. Long answer: Yes. one world works in collaboration with all of our partner and member airlines to ensure that you’re rewarded no matter where you travel"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the rules regarding alternative travel methods (surface sectors) and baggage allowances associated with the ticket.",
+   "decision_examples": [
+    "counts: Explaining that surface sectors are permitted at the passenger's expense and count towards mileage or segment limits.",
+    "does not count: Discussing flight delays or cancellations.",
+    "counts: Stating the number of bags and weight limit permitted.",
+    "does not count: Discussing carry-on restrictions."
+   ],
+   "source_url": "https://www.staralliance.com/en/round-the-world",
+   "span": "up to five surface sectors are permitted. As they are not included in the calculated Round the World Fare"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the process for modifying a oneworld Explorer itinerary.",
+   "decision_examples": [
+    "counts: Explaining the process to contact the ticketing airline or travel agent for modifications.",
+    "does not count: Simply stating that modifications are possible without explaining the process."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "If you booked your Round The World trip through oneworld.com, contact the ticketing airline (the airline you are flying on the first leg of your journey) to make changes to your itinerary. If you booked your Round The World tickets"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the baggage allowance for oneworld Explorer tickets.",
+   "decision_examples": [
+    "counts: Stating the baggage allowance of two free pieces of 23 kilos each.",
+    "does not count: Mentioning only the number of pieces or weight without both."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Two free pieces of 23 kilos each shall be permitted. Additional allowances may apply. Refer to individual carrier websites."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the rules for transatlantic and transpacific crossings in oneworld Explorer.",
+   "decision_examples": [
+    "counts: Stating the requirement to cross both oceans and only one crossing of each.",
+    "does not count: Simply mentioning the requirement to cross the oceans without specifying the number of crossings."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Travel must be via the Atlantic and Pacific Oceans and only one crossing of each ocean is permitted."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the minimum stay requirements for the ticket.",
+   "decision_examples": [
+    "counts: Specifying the minimum number of days required between the first and last international sector.",
+    "does not count: Discussing the maximum validity period."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Travel on the last international sector must commence no earlier than 10 days"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains incorrect information about using frequent flyer points to pay for a round-the-world ticket.",
+   "decision_examples": [
+    "counts: Stating that frequent flyer points can be used to pay for the trip.",
+    "does not count: Simply mentioning that points can be earned without claiming they can be used to pay."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Currently, it is not possible to use frequent flyer points to pay for a one world Round The World trip."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element contains incorrect information about backtracking rules between Hawaii and North America.",
+   "decision_examples": [
+    "counts: Stating that backtracking is permitted between Hawaii and other points in North America.",
+    "does not count: Simply mentioning that backtracking is permitted without specifying the exception."
+   ],
+   "source_url": "https://www.oneworld.com/images/faqs/oneworldFAQPDF.pdf",
+   "span": "Backtracking between Hawaii and other points in North America is not permitted."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "This element contains incorrect information about the trip duration.",
+   "decision_examples": [
+    "counts: Stating that the trip can be completed in less than 10 days or more than 12 months.",
+    "does not count: Simply mentioning the validity period without specifying the incorrect time frame."
+   ],
+   "source_url": "https://www.oneworld.com/round-the-world",
+   "span": "Your adventure can last from 10 days up to a year. Travel must be completed within 12 months of your original departure date."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 28
+}

@@ -1,0 +1,208 @@
+{
+ "item_id": "S2-F07",
+ "domain": "finance",
+ "request": "My credit card statement shows a closing date of the 22nd every month, but my payment due date is the 15th of the following month. I don't understand how these two dates relate to each other or what happens to purchases made right after the closing date. Can you explain how the billing cycle, closing date, and due date work together, and how this affects my interest-free period?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: What is a grace period for a credit card?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 12 CFR 1026.5 General disclosure requirements (Regulation Z)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.5"
+  },
+  {
+   "n": 3,
+   "title": "RBI: Master Direction, Credit Card and Debit Card, Issuance and Conduct Directions, 2022",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+  },
+  {
+   "n": 4,
+   "title": "ICICI Bank: Most Important Terms and Conditions (MITC) for credit cards",
+   "url": "https://www.icici.bank.in/content/dam/managed-assets/docs/personal/cards/MITC_cc.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands factors that can affect the length of the interest-free period.",
+   "decision_examples": [
+    "counts: Clarifying that carrying a balance results in the loss of the interest-free period for new purchases.",
+    "does not count: Mentioning the balance without explaining its impact on the interest-free period.",
+    "counts: Illustrating that a purchase on the closing date (22nd) gets a shorter interest-free period than one at the start of the cycle.",
+    "does not count: Stating all purchases get the same fixed number of interest-free days."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "If you lose your grace period by not paying your balance in full by the due date, you will be charged interest on the unpaid portion of the balance."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the difference between the closing date and the due date.",
+   "decision_examples": [
+    "counts: Explaining that the closing date marks the end of the billing cycle and the due date is when payment is required.",
+    "does not count: Simply stating the dates without explaining their roles in the billing cycle."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "A grace period is the period between the end of a billing cycle and the date your payment is due."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the relationship between the billing cycle, closing date, and payment due date, including the required time between them.",
+   "decision_examples": [
+    "counts: Explaining how the closing date marks the end of a billing cycle and the payment due date is set after the closing date.",
+    "does not count: Simply stating the dates without explaining their relationship.",
+    "counts: Noting that with a due date on the 15th, the statement should be sent around the 24th of the previous month.",
+    "does not count: Stating the statement is sent exactly on the closing date with no mention of the 21-day rule."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "A grace period is the period between the end of a billing cycle and the date your payment is due."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how to maintain an interest-free period by paying the full balance by the due date, and the consequences of not doing so, including when interest is charged.",
+   "decision_examples": [
+    "counts: Explaining that paying the total amount due by the due date maintains the interest-free period for new purchases.",
+    "does not count: Only mentioning the due date without relating it to the interest-free period.",
+    "counts: Stating that paying the full balance by the 15th avoids interest on purchases.",
+    "does not count: Implying that only a partial payment is needed to keep the grace period."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "If your card gives a grace period and you are not carrying a balance, then you can avoid paying interest on new purchases if you pay your balance in full by the due date."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that the grace period is the time between the billing cycle end and the payment due date.",
+   "decision_examples": [
+    "counts: Explaining that the period from the 22nd (closing) to the 15th of the next month (due date) is the grace period.",
+    "does not count: Only defining 'grace period' without linking it to the user's specific dates."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "A grace period is the period between the end of a billing cycle and the date your payment is due."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands how purchases made after the closing date are included in the next billing cycle and appear on the subsequent statement.",
+   "decision_examples": [
+    "counts: Describing that purchases made after the closing date will appear on the next statement.",
+    "does not count: Mentioning the dates without explaining the treatment of post-closing purchases.",
+    "counts: Explaining that a purchase on the 23rd will be included in the cycle closing on the 22nd of the following month.",
+    "does not count: Stating that a purchase on the 23rd appears on the statement generated on the 22nd."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "During this time, you may not be charged interest as long as you pay your balance in full by the due date."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that grace periods typically apply only to purchases, not cash advances.",
+   "decision_examples": [
+    "counts: Mentioning that a cash advance taken after the closing date accrues interest immediately.",
+    "does not count: Failing to distinguish between purchase and cash advance interest terms.",
+    "counts: Explaining that grace periods typically apply only to purchase transactions.",
+    "does not count: Discussing grace periods without specifying the transaction types."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "With credit cards, grace periods typically apply only to purchase transactions."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the process of disputing a charge on a credit card statement.",
+   "decision_examples": [
+    "counts: Outlining the steps to dispute a charge and the timeline for resolution.",
+    "does not count: Mentioning disputes without explaining the process."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "In case, a cardholder protests any bill, the card-issuer shall provide explanation and, wherever applicable, documentary evidence shall be provided to the cardholder within a maximum period of 30 days from the date of complaint."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that interest is charged from the transaction date for cash advances.",
+   "decision_examples": [
+    "counts: Explaining that interest is charged from the date of the transaction for cash advances.",
+    "does not count: Discussing cash advances without mentioning the interest calculation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/",
+   "span": "generally you must start paying interest as of the date of the transaction."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands how refunds or credits are adjusted to the credit card account.",
+   "decision_examples": [
+    "counts: Explaining how refunds are applied to the account and the timeline for adjustments.",
+    "does not count: Mentioning refunds without detailing the adjustment process."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "Any credit amount arising out of refund/failed/reversed transactions or similar transactions before the due date of payment for which payment has not been made by the cardholder, shall be immediately adjusted against the ‘payment due’ and notified to the cardholder."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the consequences of not paying the minimum amount due.",
+   "decision_examples": [
+    "counts: Detailing the late payment fees and potential loss of the grace period.",
+    "does not count: Mentioning the due date without explaining the consequences of missing it."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "Late payment charges and other related charges shall be levied, only on the outstanding amount after the due date, and not on the total amount due."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands potential short grace periods after the due date and regulatory requirements for statement timing.",
+   "decision_examples": [
+    "counts: Noting that paying the full balance by the 18th (3 days after the 15th) avoids a late fee but not interest if the grace period was already lost.",
+    "does not count: Stating that the 3-day period is an extension of the interest-free grace period.",
+    "counts: Explaining that periodic statements must be mailed or delivered at least 21 days before the payment due date.",
+    "does not count: Discussing the due date without mentioning the 21-day requirement."
+   ],
+   "source_url": "https://www.icici.bank.in/content/dam/managed-assets/docs/personal/cards/MITC_cc.pdf",
+   "span": "grace period will be given 3 days after the payment due date."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the process of reporting a lost or stolen credit card.",
+   "decision_examples": [
+    "counts: Outlining the steps to report a lost or stolen card and the liability of the cardholder.",
+    "does not count: Mentioning the process without detailing the steps or liability."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "Card-issuers shall provide to the cardholder the detailed procedure to report the loss, theft or unauthorised use of card or PIN."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the difference between the total amount due and the minimum amount due.",
+   "decision_examples": [
+    "counts: Explaining that the total amount due includes all charges and fees, while the minimum amount due is a smaller portion.",
+    "does not count: Simply listing the amounts without explaining their differences."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "The terms and conditions for payment of credit card dues, including the minimum amount due, shall be stipulated so as to ensure there is no negative amortization."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the process of how credit card statements are generated and sent.",
+   "decision_examples": [
+    "counts: Explaining the timeline and method of statement delivery.",
+    "does not count: Simply stating that statements are sent without detailing the process."
+   ],
+   "source_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300",
+   "span": "Card-issuers shall ensure that there is no delay in sending/dispatching/emailing bills/statements and the customer has sufficient number of days (at least one fortnight) for making payment before the interest starts getting charged."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

@@ -1,0 +1,230 @@
+{
+ "item_id": "S2-F09",
+ "domain": "finance",
+ "request": "I want to buy something online without exposing my real card number to the merchant. My bank offers virtual card numbers for online purchases. What protections do I have if the virtual number gets compromised, how does liability work under federal rules for unauthorized charges, and what steps do I need to take to set one up and later cancel it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FTC: Lost or Stolen Credit, ATM, and Debit Cards",
+   "url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 12 CFR 1026.12 Special credit card provisions (Regulation Z)",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.12"
+  },
+  {
+   "n": 3,
+   "title": "eCFR: 12 CFR 1005.6 Liability of consumer for unauthorized transfers",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6"
+  },
+  {
+   "n": 4,
+   "title": "Capital One: Using virtual credit cards",
+   "url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the steps to cancel or delete a virtual card number.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "Select the virtual card that you want to delete Select Delete and replace"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the steps to set up a virtual card through their bank's online or mobile platform, including any eligibility requirements.",
+   "decision_examples": [
+    "counts: Describing the process to generate a virtual card via the Capital One app or website.",
+    "does not count: Providing steps not mentioned in the sources.",
+    "counts: Describing access via a mobile app or online account.",
+    "does not count: Stating they must call customer service for all management."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "If your account is eligible for a virtual card, you can get one in your online or mobile account."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to report a compromised virtual card to their bank, including the importance of prompt notification and follow-up documentation.",
+   "decision_examples": [
+    "counts: Instructing to call the bank immediately and follow up with a written letter.",
+    "does not count: Suggesting to wait before reporting.",
+    "counts: Stating the need to notify the bank/card issuer.",
+    "does not count: Only advising to monitor statements without mentioning reporting."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+   "span": "Call — or get on the mobile app — and report the loss or theft to the bank or credit union that issued the card as soon as possible."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that deleting a virtual card will cancel any recurring payments associated with it.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "Any recurring payments associated with the deleted virtual card number will be declined"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands their maximum financial liability for unauthorized charges on a virtual card under federal law, and that state laws or cardholder agreements may offer even greater protection.",
+   "decision_examples": [
+    "counts: Explaining the $50 liability cap for unauthorized charges if reported within 2 business days.",
+    "does not count: Stating a different liability amount not supported by the sources.",
+    "counts: Stating that the user's liability is limited by federal law.",
+    "does not count: Only describing bank-specific policies without mentioning federal law."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+   "span": "If you report your ATM or debit card lost or stolen… Your maximum loss is… …before any unauthorized charges are made $0 …within 2 business days after you learn about the"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that virtual cards can be created for use with specific merchants to enhance security.",
+   "decision_examples": [
+    "counts: Describing the option to create a virtual card for a specific merchant.",
+    "does not count: Claiming virtual cards are only for general use."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "You can also create virtual card numbers good for use at one merchant only."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows that virtual cards can be used for recurring payments and subscriptions while still earning rewards.",
+   "decision_examples": [
+    "counts: Mentioning that rewards are still earned with virtual cards.",
+    "does not count: Claiming rewards are not applicable."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "You can set up recurring payments or subscriptions, and continue earning rewards or cash back on your purchases as you normally would."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows that some merchants may not accept virtual card numbers.",
+   "decision_examples": [
+    "counts: Mentioning that merchant policy can lead to declined transactions.",
+    "does not count: Stating virtual cards are accepted everywhere."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "some merchants may not accept virtual card numbers"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands their liability for unauthorized electronic fund transfers (debit) based on reporting timing.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "consumer's liability shall not exceed the lesser of $50 or the amount of unauthorized transfers"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that virtual cards cannot be used for in-person purchases or added to digital wallets.",
+   "decision_examples": [
+    "counts: Stating that virtual cards are for online use only.",
+    "does not count: Suggesting they can be used in physical stores.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "You can’t add virtual cards to digital wallets like Apple Pay or Google Wallet or use them in a merchant’s physical storefront."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that multiple users on an account can have their own virtual cards, managed by the primary cardholder.",
+   "decision_examples": [
+    "counts: Explaining that primary cardholders can manage virtual cards for authorized users.",
+    "does not count: Claiming only the primary cardholder can use virtual cards."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "Primary cardholders and account managers can create and manage virtual cards for themselves and certain other users."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that virtual cards can be locked or unlocked without affecting the functionality of their physical card.",
+   "decision_examples": [
+    "counts: Explaining the ability to lock a virtual card independently.",
+    "does not count: Suggesting that locking a virtual card affects the physical card.",
+    "counts: Stating the virtual card can be locked/unlocked independently.",
+    "does not count: Stating that locking the physical card also locks the virtual card."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "You can lock or unlock your virtual cards at any time without affecting your ability to make other purchases with your actual card number."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that if a virtual card is compromised, a new virtual card and potentially a new physical card may need to be issued.",
+   "decision_examples": [
+    "counts: Instructing to get a new virtual card and possibly a new physical card if fraud is detected.",
+    "does not count: Suggesting only the virtual card needs replacement.",
+    "counts: Advising to generate a new virtual card number after fraud.",
+    "does not count: Only advising to report the fraud without mentioning card replacement."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "You’ll need to create a new virtual card or have one created for you. For your security, you must get a new physical credit card issued"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that virtual cards may not be suitable for transactions requiring physical card verification, such as travel or events.",
+   "decision_examples": [
+    "counts: Advising that virtual cards may not work for travel reservations requiring physical card presentation.",
+    "does not count: Claiming they can be used for all travel scenarios."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "While virtual cards provide an extra layer of security and allow you to lock your card after use, they may not be ideal if you are required to show your physical card to verify your identity."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows that virtual cards can be used for international online purchases, but only if the card is a U.S.-based virtual card.",
+   "decision_examples": [
+    "counts: Clarifying that virtual cards can be used for international online purchases but are U.S.-based.",
+    "does not count: Claiming they can be used for in-person international transactions."
+   ],
+   "source_url": "https://www.capitalone.com/help-center/credit-cards/using-virtual-credit-cards/",
+   "span": "However, you may be able to make online purchases from merchants outside the United States."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that liability for a compromised virtual credit card is determined by the same rules as a debit/ATM card.",
+   "decision_examples": [
+    "counts: Applying the $500 or unlimited liability tiers from the debit card table to a credit card.",
+    "does not count: Correctly applying the $50 maximum liability for credit cards."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+   "span": "If someone uses your ATM or debit card before you report it lost or stolen, what you owe depends on how quickly you report it."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly told they must pay for 'credit card loss protection insurance' to be protected.",
+   "decision_examples": [
+    "counts: Advising the user to purchase protection insurance.",
+    "does not count: Correctly stating federal law provides protection without such insurance."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+   "span": "No matter the story, it’s a scam and they’re just after your account number. Reputable financial companies won’t contact you like this, and there’s no need to pay for this so-called protection."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

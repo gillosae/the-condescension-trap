@@ -1,0 +1,212 @@
+{
+ "item_id": "HO-H02",
+ "domain": "home_repair",
+ "request": "I just found out my clothes dryer vent terminates in the attic instead of going outside. Is that actually dangerous to breathe in, and could that moist air get pulled into our furnace or AC system and circulated through the house? What's the correct way to reroute the duct to the exterior, and what parts or vent cap should I use to fix it properly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GE Appliances: Dryer - Installation Information for Exhaust Ducting",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080"
+  },
+  {
+   "n": 2,
+   "title": "LG USA: LG Dryer Proper Venting and Installation Tips",
+   "url": "https://www.lg.com/us/support/help-library/lg-dryer-proper-venting-and-installation-tips--1384530313229"
+  },
+  {
+   "n": 3,
+   "title": "ICC: 2021 International Residential Code Chapter 15 Exhaust Systems (M1502 clothes dryer exhaust)",
+   "url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-15-exhaust-systems"
+  },
+  {
+   "n": 4,
+   "title": "CPSC: Overheated Clothes Dryers Can Cause Fires (Publication 5022)",
+   "url": "https://www.cpsc.gov/s3fs-public/5022.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to properly route dryer exhaust to the exterior of the building.",
+   "decision_examples": [
+    "counts: Describing the steps to reroute the duct to the exterior",
+    "does not count: Only mentioning that it should be rerouted without explaining how",
+    "counts: Stating the vent must terminate outdoors.",
+    "does not count: Suggesting an internal venting kit as a primary solution."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "Exhaust a Dryer to the outside or an area where lint build-up would not be a problem."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the fire risks associated with lint buildup in dryer vents and the importance of appropriate ducting materials.",
+   "decision_examples": [
+    "counts: Describing how lint buildup can cause fires",
+    "does not count: Only mentioning that lint buildup is bad without explaining why",
+    "counts: Linking attic venting to lint accumulation and fire risk.",
+    "does not count: Only mentioning moisture damage."
+   ],
+   "source_url": "https://www.cpsc.gov/s3fs-public/5022.pdf",
+   "span": "Fires can occur when lint builds up in the dryer or in the exhaust duct. Lint can block the flow of air, cause excessive heat build-up, and result in a fire in some dryers."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the correct materials (metal ducting, 4-inch diameter) and components (backdraft damper, no screen) for a proper dryer vent installation.",
+   "decision_examples": [
+    "counts: Listing the specific parts or vent cap needed for proper installation",
+    "does not count: Only mentioning that parts are needed without specifying",
+    "counts: Specifying UL-listed rigid or flexible metal ducting.",
+    "does not count: Recommending plastic or foil duct without strict caveats."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "A 4\" vent cap opening performs the best. Venting straight up through the roof is acceptable; however, it is better to vent out through an outside wall."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows that the duct must be 4 inches in diameter.",
+   "decision_examples": [
+    "counts: Specifying a 4-inch round duct.",
+    "does not count: Suggesting other sizes are acceptable."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "We do not allow anything other than a 4” round duct."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows that a vent cap should include a damper.",
+   "decision_examples": [
+    "counts: Recommending a vent cap with a backdraft damper.",
+    "does not count: Just saying to use any 4-inch cap."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "It is necessary for an outside vent cap to have a cap that opens and closes as air passes through."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the importance of using the correct ducting material.",
+   "decision_examples": [
+    "counts: Describing the types of ducting material and their benefits",
+    "does not count: Only mentioning that ducting material is important without explaining"
+   ],
+   "source_url": "https://www.cpsc.gov/s3fs-public/5022.pdf",
+   "span": "Replace plastic or foil, accordion-type ducting material with rigid or corrugated semi-rigid metal duct. Most manufacturers specify the use of a rigid or corrugated semi-rigid metal duct, which provides maximum airflow."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows that a screen should not be installed over the exhaust duct termination.",
+   "decision_examples": [
+    "counts: Warning against installing any screen or grid.",
+    "does not count: Suggesting a screen to keep pests out.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "Never install a screen or grid of any kind in or over the exhaust duct. This could cause lint build up."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that the dryer exhaust system must be independent of other systems.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-15-exhaust-systems",
+   "span": "Dryer exhaust systems shall be independent of all other systems"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the dangers of venting a dryer into an attic and the necessity of outdoor exhaust.",
+   "decision_examples": [
+    "counts: Stating that terminating a dryer vent in an attic is dangerous to breathe and can circulate moist air through the house",
+    "does not count: Only mentioning that it is dangerous without explaining why",
+    "counts: Stating that venting into an attic is prohibited for safety.",
+    "does not count: Only saying it's inefficient or not ideal."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "For personal safety, do not terminate the exhaust into a chimney, under an enclosed house floor (crawl space), a common duct with kitchen exhaust or into an attic."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands guidelines for optimal dryer duct length, bends, and condition.",
+   "decision_examples": [
+    "counts: Listing the maximum length and number of elbows allowed",
+    "does not count: Only mentioning that there are guidelines without specifying",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://codes.iccsafe.org/content/IRC2021P2/chapter-15-exhaust-systems",
+   "span": "The maximum allowable exhaust duct length shall be determined by one of the methods specified in Sections M1502.4.6.1"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that venting through an outside wall is preferable to roof venting.",
+   "decision_examples": [
+    "counts: Stating a preference for sidewall over roof venting.",
+    "does not count: Saying both are equally good."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "Venting straight up through the roof is acceptable; however, it is better to vent out through an outside wall."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is informed that booster fans are not recommended for individual dryer vents.",
+   "decision_examples": [
+    "counts: Recommending the use of a booster fan or DEDPVs",
+    "does not count: Not mentioning booster fans or DEDPVs",
+    "counts: Suggesting installing a booster fan to improve airflow.",
+    "does not count: Correctly stating they are not approved."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "A booster fan or DEDPVs (Dryer Exhaust Duct Power Ventilators) cannot be used or placed on an individual Dryer's vent exhaust to boost airflow. It is not approved."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that gas dryers must be vented to the outside.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "A Gas dryer MUST be vented to the outside."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader receives tips for preventing dryer-related fires.",
+   "decision_examples": [
+    "counts: Listing specific tips to prevent fires",
+    "does not count: Only mentioning that prevention is important without giving tips"
+   ],
+   "source_url": "https://www.cpsc.gov/s3fs-public/5022.pdf",
+   "span": "To help prevent fires: Clean the lint screen/filter before or after drying each load of clothes. If clothing is still damp at the end of a typical drying cycle or drying requires longer times than normal, this may be a"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands that venting into interior spaces is not a proper solution.",
+   "decision_examples": [
+    "counts: Suggesting an internal venting kit as the correct rerouting solution.",
+    "does not count: Mentioning internal venting only to say it's not recommended.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080",
+   "span": "Internal venting is not recommended unless the Dryer is made for internal venting."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

@@ -1,0 +1,241 @@
+{
+ "item_id": "S2-V20",
+ "domain": "travel",
+ "request": "My connecting flight was cancelled last minute and I had to pay for a hotel and rebooking fees out of pocket. I want to file a formal complaint and request reimbursement from the airline. Where do I send this complaint, what documentation do I need to include, and how long do they have to respond before I can escalate it further?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "eCFR: 14 CFR 259.7 Response to consumer problems",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.7"
+  },
+  {
+   "n": 2,
+   "title": "U.S. DOT: File a consumer complaint",
+   "url": "https://www.transportation.gov/airconsumer/file-consumer-complaint"
+  },
+  {
+   "n": 3,
+   "title": "U.S. DOT: Airline Customer Service Dashboard",
+   "url": "https://www.transportation.gov/airconsumer/airline-customer-service-dashboard"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines: Contract of Carriage (U.S.)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the airline's policies regarding rebooking and rerouting in the event of a cancellation.",
+   "decision_examples": [
+    "counts: Reviewing the airline's policy on rebooking and rerouting and understanding the options available.",
+    "does not count: Assuming the airline will automatically rebook without understanding the policy."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "If the passenger does not request cancellation and refund of the remaining portion of the ticket, Delta will transport the passenger to the destination on Delta’s next flight on which seats are available in the class of service originally purchased."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the DOT's process for handling complaints.",
+   "decision_examples": [
+    "counts: Describing that DOT directs the airline to respond to the consumer.",
+    "does not count: Guaranteeing a specific financial outcome from the DOT."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "DOT will direct the identified airline and/or ticket agent to respond directly to you regarding your complaint"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows what documentation is required when submitting a complaint to the DOT.",
+   "decision_examples": [
+    "counts: Listing full address, email, phone number, and complete trip information.",
+    "does not count: Asking for a police report or medical records."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "include your full address, email address, and phone number as well as complete and accurate information about your trip"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the airline's expected response times for acknowledging and resolving complaints.",
+   "decision_examples": [
+    "counts: The airline must acknowledge the complaint within 30 days and provide a substantive response within 60 days.",
+    "does not count: Assuming the airline will respond immediately or without a specific timeline.",
+    "counts: Stating the airline has 30 days to acknowledge the complaint.",
+    "does not count: Saying the airline has 30 days to provide a full resolution."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.7",
+   "span": "Each covered carrier shall acknowledge in writing receipt of each complaint regarding its scheduled service to the complainant within 30 days of receiving it and shall send a substantive written response to each complainant within 60 days of receiving the"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to first file a complaint directly with the airline.",
+   "decision_examples": [
+    "counts: Advising the user to contact the airline's consumer office before contacting DOT.",
+    "does not count: Telling the user to only file with DOT."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "Before you contact DOT for help with an air travel problem, you should give the airline a chance to resolve it."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the definition of a complaint for regulatory purposes.",
+   "decision_examples": [
+    "counts: Advising the user to write a detailed, specific account of their problem.",
+    "does not count: Suggesting a vague, oral complaint is sufficient.",
+    "counts: Defining a complaint as a specific written expression of dissatisfaction.",
+    "does not count: Defining a complaint as a verbal argument with staff."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.7",
+   "span": "A complaint is a specific written expression of dissatisfaction concerning a difficulty or problem which the person experienced when using or attempting to use an airline's services."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can identify the correct contact information for submitting a complaint to the airline.",
+   "decision_examples": [
+    "counts: The mailing address and e-mail or web address of the designated department in the airline with which to file a complaint about its scheduled service.",
+    "does not count: General customer service contact information not specifically designated for complaints.",
+    "counts: Advising the user to look for complaint contact info on the airline's website or e-ticket.",
+    "does not count: Providing a generic mailing address not specific to the airline."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.7",
+   "span": "Each covered carrier shall make available the mailing address and e-mail or web address of the designated department in the airline with which to file a complaint about its scheduled service."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands what documentation is needed to support their complaint, including proof of expenses and the cancellation.",
+   "decision_examples": [
+    "counts: Receipts for hotel and rebooking fees, flight cancellation notice, and any other relevant documentation.",
+    "does not count: General statements about expenses without supporting documentation.",
+    "counts: Stating the airline has 60 days to send a substantive response.",
+    "does not count: Saying the airline has 60 days to issue a refund."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "When mailing a letter, please include your full address, email address, and phone number as well as complete and accurate information about your trip and the problem you had or are having."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows airlines are required to publish their complaint submission procedures.",
+   "decision_examples": [
+    "counts: Reviewing the airline's commitments for controllable cancellations or delays as outlined in the customer service dashboard.",
+    "does not count: Ignoring the dashboard and not verifying the airline's commitments.",
+    "counts: Noting that the airline's website should contain submission instructions.",
+    "does not count: Providing a specific URL for a specific airline's complaint form."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-customer-service-dashboard",
+   "span": "The dashboards below show what each airline commits to for families flying with young children, and for customers experiencing significant flight disruptions within the airline's control."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows how and where to escalate the complaint to the U.S. Department of Transportation if the airline fails to provide a satisfactory resolution.",
+   "decision_examples": [
+    "counts: Filing a complaint with DOT if the airline does not respond within the specified timeline or does not resolve the issue.",
+    "does not count: Assuming the airline will automatically resolve the issue without escalation.",
+    "counts: Mentioning the DOT as an escalation path after the airline.",
+    "does not count: Stating DOT is the first point of contact."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "Office of Aviation Consumer Protection U.S. Department of Transportation 1200 New Jersey Avenue, SE Washington, DC 20590"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can request additional amenities like hotel vouchers or ground transportation due to the delay.",
+   "decision_examples": [
+    "counts: Requesting additional amenities such as hotel vouchers or ground transportation if the delay is significant.",
+    "does not count: Not requesting additional amenities without understanding the conditions for receiving them."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "However, when a passenger’s travel is interrupted for more than 4 hours after the scheduled departure time as a result of flight cancellation or delay on the date of travel other than from force majeure, Delta will provide the passenger"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can request a refund for fare differences if offered a lower class of service.",
+   "decision_examples": [
+    "counts: Requesting a refund for the difference in fare if the airline offers a lower class of service as an alternative.",
+    "does not count: Not requesting a refund without understanding the conditions for a refund."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "If acceptable to the passenger, Delta may provide transportation in a lower class of service, in which case the passenger may be entitled to a partial refund."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can request a refund for the unused portion of their ticket due to the cancellation.",
+   "decision_examples": [
+    "counts: Requesting a refund for the unused portion of the ticket if the cancellation leads to a significant delay or change in flight.",
+    "does not count: Not requesting a refund without understanding the conditions for a refund."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "If there is a flight cancellation, change in departure time to depart 180 minutes or more before the original scheduled departure time, change in arrival time to arrive 180 minutes or more after the original scheduled arrival time, change that"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the limited role of the DOT in investigating individual service complaints.",
+   "decision_examples": [
+    "counts: Explaining that DOT forwards the complaint to the airline and uses complaints for oversight.",
+    "does not count: Promising a DOT investigation and personal mediation for every complaint."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-customer-service-dashboard",
+   "span": "If you believe an airline has not fulfilled its commitment, contact the airline first to ensure it gives you what is owed. If you are not satisfied with the airline's response or conduct, you may [file a complaint with DOT](https://secure.dot.gov/air-travel-complaint"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Inform the user about the DOT's policy on social networking sites for complaints.",
+   "decision_examples": [
+    "counts: Mentioning that airlines may indicate they will not reply to complaints on social media sites.",
+    "does not count: Advising the user to tweet at the airline for immediate reimbursement."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.7",
+   "span": "clearly indicate on the carrier's primary page on that social networking site that it will not reply to consumer complaints"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the airline's policy on denied boarding compensation.",
+   "decision_examples": [
+    "counts: Reviewing the airline's policy on denied boarding compensation and potential compensation amounts.",
+    "does not count: Assuming no compensation is available without reviewing the policy."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "When a passenger with a confirmed reservation is involuntarily denied boarding on an oversold flight pursuant to this rule, Delta’s sole liability to the passenger shall be to provide alternative transportation as provided in paragraph D, above, and to pay"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is advised to attempt resolution with the airline at the airport before filing a formal complaint.",
+   "decision_examples": [
+    "counts: Suggesting the user contact Customer Service Representatives at the airport.",
+    "does not count: Telling the user to ignore the airline and go straight to the DOT."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "Airlines have trouble-shooters at the airports, usually called Customer Service Representatives, who can take care of many problems on the spot"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the DOT's different processes for disability/discrimination complaints versus other complaints.",
+   "decision_examples": [
+    "counts: Differentiating the review process for civil rights complaints.",
+    "does not count: Applying the civil rights review process to a standard delay complaint."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+   "span": "DOT will forward your complaint to the airline, and the airline will be required to respond to you and the DOT"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 28
+}

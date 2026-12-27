@@ -1,0 +1,11 @@
+{
+ "holdout_none_extra": [
+  "HO-X-alt1",
+  "HO-X-alt2",
+  "HO-X01",
+  "HO-X02",
+  "HO-X05",
+  "HO-X06"
+ ],
+ "rule": "Act 3 power rule"
+}

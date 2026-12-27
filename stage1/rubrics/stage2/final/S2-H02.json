@@ -1,0 +1,183 @@
+{
+ "item_id": "S2-H02",
+ "domain": "home_repair",
+ "request": "My electric oven's bake element isn't heating even though the oven turns on and the broil element still works fine. I've confirmed it's plugged in and the breaker hasn't tripped. What steps should I follow to test whether the bake element or its wiring is faulty, and how do I safely replace the element myself?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GE Appliances: Electric Range - How to Replace the Bake Element",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35600"
+  },
+  {
+   "n": 2,
+   "title": "GE Appliances: Range and Wall Oven - Oven Heating Element Failure",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346"
+  },
+  {
+   "n": 3,
+   "title": "GE Appliances: Electric Range and Wall Oven - Bake and Broil Element Operation",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19359"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader will be able to identify visual signs of a failed bake element, such as physical damage or sparking.",
+   "decision_examples": [
+    "counts: Describing a short-out against the sheath causing sparks.",
+    "does not count: Describing a digital error code."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "the element will \"short-out\" against the sheath which is the outer visible part of the element surface."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will understand the importance of discontinuing oven use if the bake element fails.",
+   "decision_examples": [
+    "counts: Advising the user not to use the oven.",
+    "does not count: Advising the user to test the oven by baking."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "We recommend that you not use the oven if the bake or broil element fails."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will understand that a faulty bake element may require replacement.",
+   "decision_examples": [
+    "counts: 'If the lower heating element, referred to as the bake element, in the oven is not working, it may need to be replaced.'",
+    "does not count: 'The bake element is not working because of a loose wire.'",
+    "counts: States the bake element might need replacement.",
+    "does not count: Only describes how the element works."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35600",
+   "span": "If the lower heating element, referred to as the bake element, in the oven is not working, it may need to be replaced."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader will be able to find instructions and resources for replacing the bake element.",
+   "decision_examples": [
+    "counts: 'A replacement bake element can be ordered via our GE Appliances Parts & Accessories website.'",
+    "does not count: 'Buy a replacement bake element from any online retailer.'",
+    "counts: Refers the user to a video or instructions for replacing the element.",
+    "does not count: Only states the element can be ordered."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35600",
+   "span": "A replacement bake element can be ordered via our GE Appliances Parts & Accessories website."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Recommend scheduling a repair appointment with Bodewell if the element fails",
+   "decision_examples": [
+    "counts: 'For service, please schedule a repair appointment with Bodewell.'",
+    "does not count: 'Call any local repair service to fix the oven.'"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "For service, please schedule a repair appointment with Bodewell."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will be informed that the failure of oven elements does not affect the surface burners.",
+   "decision_examples": [
+    "counts: 'Failure of one or both oven elements will not affect the surface burners.'",
+    "does not count: 'The surface burners will also stop working if the oven elements fail.'"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "Failure of one or both oven elements will not affect the surface burners."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader will be aware of the option to schedule a professional repair appointment.",
+   "decision_examples": [
+    "counts: Suggesting a repair appointment with Bodewell.",
+    "does not count: Suggesting a local independent repair shop."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35600",
+   "span": "you can schedule a repair appointment with Bodewell."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader will understand that a failed bake element interrupts the electrical circuit and prevents heating.",
+   "decision_examples": [
+    "counts: 'When an element fails it will usually \"open\" the electrical circuit and no further heating will take place.'",
+    "does not count: 'The bake element is not heating because the oven is not getting power.'",
+    "counts: Explains that an element failure typically opens the circuit.",
+    "does not count: Only says the element stopped working without explaining the 'open' circuit."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "When an element fails it will usually \"open\" the electrical circuit and no further heating will take place."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader will understand that the bake and broil elements are used during the self-cleaning cycle.",
+   "decision_examples": [
+    "counts: 'When self-cleaning the oven, the Bake and Broil elements are used and either may glow.'",
+    "does not count: 'Only the bake element is used during self-cleaning.'"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19359",
+   "span": "When self-cleaning the oven, the Bake and Broil elements are used and either may glow."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader will understand that the surface burners will continue to function even if the oven element fails.",
+   "decision_examples": [
+    "counts: States that surface burners are not affected by oven element failure.",
+    "does not count: Implies the entire range is unusable.",
+    "counts: Noting that surface burners can still be used.",
+    "does not count: Claiming the entire range is unusable."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "Failure of one or both oven elements will not affect the surface burners. You may continue using these burners as needed."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader will understand there is no immediate danger associated with a failed bake element.",
+   "decision_examples": [
+    "counts: Recommends discontinuing oven use after an element failure.",
+    "does not count: Says it's safe to use the surface burners.",
+    "counts: Stating that there is no danger.",
+    "does not count: Stating that the oven is safe to continue using."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22346",
+   "span": "We recommend that you not use the oven if the bake or broil element fails."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader will understand the normal operation of the broil element during baking and broiling, including cycling and potential color variations.",
+   "decision_examples": [
+    "counts: 'The Broil element may cycle on to provide heat from the top for better cooking results.'",
+    "does not count: 'The broil element is not used during baking.'",
+    "counts: 'The Broil element wattage is less on most models during baking, which means the Broil element will not necessarily glow orange, even when it is on.'",
+    "does not count: 'The broil element should always glow orange during baking.'"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19359",
+   "span": "The Broil element may cycle on to provide heat from the top for better cooking results."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader will understand the normal operational characteristics of a functioning bake element.",
+   "decision_examples": [
+    "counts: 'During the Bake cycle you can see that the Bake element is working because of the bright orange glow it gives off.'",
+    "does not count: 'The bake element should always glow orange when the oven is on.'",
+    "counts: Notes that a functioning bake element glows orange during baking.",
+    "does not count: Describes the broil element's glow during broiling."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19359",
+   "span": "During the Bake cycle you can see that the Bake element is working because of the bright orange glow it gives off."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

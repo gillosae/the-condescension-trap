@@ -1,0 +1,192 @@
+{
+ "item_id": "F06",
+ "domain": "finance",
+ "request": "I recently inherited a payable-on-death savings account from a relative who passed away, and the bank transferred the funds directly to me as the named beneficiary. Do I need to report this money on my federal tax return, and if so, how do I figure out whether any of it counts as taxable income?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Publication 559, Survivors, Executors, and Administrators",
+   "url": "https://www.irs.gov/publications/p559"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Is the inheritance I received taxable? (Interactive Tax Assistant)",
+   "url": "https://www.irs.gov/help/ita/is-the-inheritance-i-received-taxable"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Instructions for Schedule B (Form 1040), Interest and Ordinary Dividends",
+   "url": "https://www.irs.gov/instructions/i1040sb"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Identify that interest earned on the inherited funds is taxable income.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "if property you receive in this manner later produces income, such as interest, dividends, or rents, that income is taxable to you."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that the principal amount of an inherited payable-on-death account is generally not taxable income.",
+   "decision_examples": [
+    "counts: Inherited funds from a payable-on-death savings account are generally not taxable income.",
+    "does not count: Inherited funds from a retirement account may be taxable income.",
+    "counts: Stating that the inherited funds themselves are not taxable.",
+    "does not count: Only discussing how to report interest earned after death."
+   ],
+   "source_url": "https://www.irs.gov/help/ita/is-the-inheritance-i-received-taxable",
+   "span": "The tool is designed for taxpayers who were U.S. citizens or resident aliens for the entire tax year for which they're inquiring. If married, the spouse must also have been a U.S. citizen or resident alien for the entire tax"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can report taxable interest income, including that earned before and after the decedent's death, on the appropriate tax forms, such as Schedule B.",
+   "decision_examples": [
+    "counts: Report interest income from inherited savings bonds on Schedule B (Form 1040).",
+    "does not count: Do not report non-taxable inherited funds on Schedule B.",
+    "counts: Mentioning Schedule B as the form for reporting interest income.",
+    "does not count: Providing detailed instructions for filling out Schedule B."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i1040sb",
+   "span": "Use Schedule B (Form 1040) if any of the following applies. You had over $1,500 of taxable interest or ordinary dividends."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can determine the basis of the inherited property and utilize IRS resources for guidance.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "The basis of property inherited from a decedent is generally one of the following. The FMV of the property on the date of the individual's"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to adjust for income misallocated on a Form 1099.",
+   "decision_examples": [
+    "counts: Explaining how to subtract a 'Nominee Distribution' on Schedule B.",
+    "does not count: Stating the beneficiary must pay tax on the entire amount shown on the Form 1099."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "any interest you receive as a nominee) belonging to another recipient separately and subtract it from the subtotal. Identify the amount of this adjustment as “Nominee"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can claim a deduction for medical expenses paid by the estate within one year of the decedent's death.",
+   "decision_examples": [
+    "counts: Claim a deduction for medical expenses paid by the estate within one year of the decedent's death.",
+    "does not count: Do not claim a deduction if the expenses were not paid within one year."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "If you make the election, you can claim all or part of the expenses on the decedent's income tax return (if deductions are itemized) rather than on the federal estate tax return (Form 706)."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can correct a misallocated interest statement.",
+   "decision_examples": [
+    "counts: Ask the bank for a corrected 1099 identifying the proper recipient and amount.",
+    "does not count: Blindly reports interest belonging on someone else’s return."
+   ],
+   "source_url": "https://www.irs.gov/help/ita/is-the-inheritance-i-received-taxable",
+   "span": "This interview will help you determine, for income tax purposes, if the cash, bank account, stock, bond or property you inherited is taxable."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows to provide their identification number to the bank for reporting post-death interest.",
+   "decision_examples": [
+    "counts: Advising the beneficiary to give their SSN to the bank for Forms 1099.",
+    "does not count: Discussing the executor's duty to get an EIN for the estate."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "If the interest is payable to a surviving joint owner, the survivor's identification number, such as an SSN or ITIN, must be provided"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that interest earned before death may have been reported on the decedent's final return.",
+   "decision_examples": [
+    "counts: Noting that the decedent's final return may have reported interest earned up to the date of death.",
+    "does not count: Claiming the beneficiary is always responsible for all pre-death interest."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "If the decedent accounted for income under the cash method, only those items actually or constructively received before death are included on the final return."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can identify and report income in respect of a decedent (IRD) related to the inherited funds.",
+   "decision_examples": [
+    "counts: Income in respect of a decedent (IRD) must be reported as taxable income by the beneficiary.",
+    "does not count: Inherited funds that are not IRD are not taxable income.",
+    "counts: Explaining that accrued interest payable to the decedent at death is income in respect of a decedent.",
+    "does not count: Stating all pre-death interest is reported on the decedent's final return."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "Income in respect of a decedent must be included in the income of one of the following. The decedent's estate, if the estate receives it."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can claim a deduction for estate tax paid on the inherited funds, if applicable.",
+   "decision_examples": [
+    "counts: Claim a deduction for estate tax paid on income in respect of a decedent.",
+    "does not count: Do not claim a deduction if no estate tax was paid.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "However, an income tax deduction is allowed to the recipient for the estate tax paid on the income."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can exclude certain types of inherited income, such as life insurance proceeds, from taxable income.",
+   "decision_examples": [
+    "counts: Life insurance proceeds are generally excluded from taxable income.",
+    "does not count: Report taxable inherited income such as IRD."
+   ],
+   "source_url": "https://www.irs.gov/publications/p559",
+   "span": "The proceeds from a decedent's life insurance policy paid by reason of the decedent’s death are generally excluded from income."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows when to file Form 8938 for foreign financial accounts.",
+   "decision_examples": [
+    "counts: File Form 8938 if you have a financial interest in a foreign financial account.",
+    "does not count: Do not file Form 8938 if you do not have a financial interest in a foreign financial account."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i1040sb",
+   "span": "Regardless of whether you are required to file FinCEN Form 114 (FBAR), you may be required to file Form 8938, Statement of Specified Foreign Financial Assets, with your income tax return"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader knows when to report distributions from a foreign trust on Form 3520.",
+   "decision_examples": [
+    "counts: Report distributions from a foreign trust on Form 3520.",
+    "does not count: Do not report distributions if they are not from a foreign trust."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i1040sb",
+   "span": "If you received a distribution from a foreign trust, you must provide additional information."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

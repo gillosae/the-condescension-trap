@@ -1,0 +1,214 @@
+{
+ "item_id": "S2-V05",
+ "domain": "travel",
+ "request": "I'm flying to Japan for a one-week trip and connecting between Tokyo and Osaka using a couple of domestic flights. Can you tell me what documents I need to enter Japan, the baggage allowance rules for domestic carriers like ANA or JAL, and what my rights are if one of my flights gets delayed or cancelled?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Ministry of Foreign Affairs of Japan: Exemption of Visa (Short-Term Stay)",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+  },
+  {
+   "n": 2,
+   "title": "ANA: Weight, Size, and Number of Items which can be Checked in Free of Charge (Domestic Flights)",
+   "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/"
+  },
+  {
+   "n": 3,
+   "title": "ANA: Carry-on Baggage Size and Rules (Domestic Flights)",
+   "url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/carry-rule/"
+  },
+  {
+   "n": 4,
+   "title": "ANA: Conditions of Carriage for Passengers and Baggage",
+   "url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the refund policy for unused portions of a ticket.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "the Company will, upon a Passenger's request, make a refund for such unused Ticket or portion in accordance with this Article"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can determine the necessary travel documents for entering Japan, including visa requirements and acceptable passport types, based on their nationality.",
+   "decision_examples": [
+    "counts: Listing the countries and regions eligible for visa exemption and the specific passport requirements for each.",
+    "does not count: Providing general advice on travel documents without referencing the official list.",
+    "counts: Explains that nationals of 74 countries/regions can enter for tourism without a visa, with specific stay periods.",
+    "does not count: Only lists countries without explaining the visa exemption or stay period."
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "Japan has reciprocal visa exemption arrangements with 74 countries and regions listed in the table below."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows that excess baggage charges apply for exceeding the free baggage allowance.",
+   "decision_examples": [
+    "counts: States the fee (e.g., JPY 1,100) for a piece weighing 23 to 32kg in Economy.",
+    "does not count: Only states that excess baggage is subject to charge without specifying the amount."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Additional Charge will be applied for baggage that does not fall within the free baggage allowance"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows their rights to rerouting or refunds when a flight is delayed or cancelled, considering both airline responsibility and unforeseen circumstances.",
+   "decision_examples": [
+    "counts: Describing the options for rerouting or refunds due to flight cancellations or delays caused by the airline.",
+    "does not count: Providing general advice on flight delays without referencing the airline's specific policies.",
+    "counts: Explains that if the airline cancels a flight, they will reroute the passenger on their next available flight or provide a refund.",
+    "does not count: Only mentions the airline's right to cancel flights without stating passenger rights."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "In the event of the following circumstances due to Force Majeure, the Company will, at Passenger's option, take the measures specified in sub-paragraphs 3 or 4 of this paragraph below"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the rules regarding checked baggage allowance for domestic flights, including weight, size, and the number of bags permitted based on class of service.",
+   "decision_examples": [
+    "counts: Specifying the free baggage allowance for Premium Class (32 kg per piece) and Economy Class (23 kg per piece).",
+    "does not count: Mentioning international baggage rules without specifying domestic rules.",
+    "counts: States Economy Class allows up to 2 pieces at 23kg each, with size limits.",
+    "does not count: Only mentions carry-on rules or only weight without piece count."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Weight, Size, and Number of Items which can be Checked in Free of Charge [Japan Domestic Flights]"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the size and rules governing carry-on baggage for domestic flights.",
+   "decision_examples": [
+    "counts: Detailing the maximum dimensions and weight for carry-on baggage.",
+    "does not count: Mentioning carry-on rules without specifying the exact dimensions.",
+    "counts: Explains the 10kg total weight limit and size dimensions for carry-on and personal items.",
+    "does not count: Only discusses checked baggage rules."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/carry-rule/",
+   "span": "Each passenger is permitted to bring up to two items into the cabin: one carry-on bag and one personal item, with a total combined weight not exceeding 10 kg."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the permitted length of stay for visa-exempt entry.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "The period of stay granted upon landing permission will be \"15 days\" for Indonesia and Thailand"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is aware of the conditions under which the airline may refuse to carry a passenger.",
+   "decision_examples": [
+    "counts: Listing specific conditions like carrying prohibited items or having a contagious disease.",
+    "does not count: Providing general advice on travel restrictions without referencing the airline's specific conditions."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "The Company may refuse Carriage of, or remove, any Passenger, and in such case his/her Baggage will be handled in the same way, if the Company determines at its reasonable discretion that:"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the process and time limits for filing claims related to lost or damaged baggage.",
+   "decision_examples": [
+    "counts: Describing the time limits and procedures for filing a claim.",
+    "does not count: Providing general advice on baggage claims without referencing the airline's specific policies.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "No claim for damage may be made in the case of damage to Baggage, unless the person entitled to delivery complains to an office of the Company forthwith after the discovery thereof and no later than 7 Days after the"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows that specific passport types (e.g., ePassports) may be required for visa exemption.",
+   "decision_examples": [
+    "counts: Notes that for nationals of countries like Brazil or Thailand, visa exemption is only for holders of ICAO-compliant ePassports.",
+    "does not count: A general statement that a passport is required, without the specific ePassport condition."
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "visas are not required only for holders of ePassport in compliance with ICAO standards"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that baggage allowances can be combined for passengers traveling together.",
+   "decision_examples": [
+    "counts: States that passengers boarding together can combine free baggage allowances for check-in.",
+    "does not count: Only states individual allowances."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "you can combine your free baggage allowances and have one person check in everyone's baggage"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the liability limits of the carrier for baggage loss or damage during domestic flights.",
+   "decision_examples": [
+    "counts: Specifying the maximum liability amount for baggage loss or damage.",
+    "does not count: Mentioning liability limits without specifying the exact amount.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "For Domestic carriage, the Company's liability for Baggage shall be limited to 150,000 yen for each Passenger."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the conditions under which a ticket's validity can be extended due to illness.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/terms/conditions-of-carriage-passenger-baggage/",
+   "span": "extend such period to the date on which the Passenger becomes fit to recommence his/her travel according to a valid medical certificate"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that a visa is always required for a one-week tourist visit to Japan.",
+   "decision_examples": [
+    "counts: Claiming all tourists need a visa, or not mentioning the visa exemption for short-term stays.",
+    "does not count: Correctly stating that many nationalities do not need a visa for short stays."
+   ],
+   "source_url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "span": "Japan has reciprocal visa exemption arrangements with 74 countries and regions"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that there is no free checked baggage allowance on ANA domestic flights.",
+   "decision_examples": [
+    "counts: Stating that all baggage incurs a fee, or omitting the free allowance for Economy/Premium Class.",
+    "does not count: Correctly stating the free piece and weight allowances."
+   ],
+   "source_url": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/domestic/free/",
+   "span": "Additional Charge will be applied for baggage that does not fall within the free baggage allowance"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

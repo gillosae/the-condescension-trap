@@ -1,0 +1,236 @@
+{
+ "item_id": "V02",
+ "domain": "travel",
+ "request": "I'm flying to Europe next month and want to bring my road bike. Do I need to pack it in a hard case or box before checking it, or is a padded bike bag enough? Can I just check it like regular luggage, or do I need to arrange this with the airline beforehand? Roughly how much extra should I budget for bringing the bike along?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Delta: Sports equipment, bicycles (packaging and fees)",
+   "url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment"
+  },
+  {
+   "n": 2,
+   "title": "Lufthansa: Sports baggage and special baggage",
+   "url": "https://www.lufthansa.com/us/en/sports-baggage"
+  },
+  {
+   "n": 3,
+   "title": "TSA: Bicycles and sports equipment screening",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/bicycles"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows airline-specific size and weight limits and potential flat fees for sports equipment.",
+   "decision_examples": [
+    "counts: 'To guarantee the carriage of your sports equipment, transport must be confirmed in the booking. Register sports baggage now.'",
+    "does not count: 'No need to register the bike in advance.'",
+    "counts: 'If your sports equipment exceeds the free baggage allowance and the weight limit of the respective travel class, but does not exceed the maximum weight of 32 kg, you will be charged the flat rates for sports equipment.'",
+    "does not count: 'No extra charges for the bike.'"
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "To guarantee the carriage of your sports equipment, transport must be confirmed in the booking. Register sports baggage now."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Know that the bike must be packed in a suitable bicycle travel case or similar container for Lufthansa flights",
+   "decision_examples": [
+    "counts: 'Bicycles can only be accepted if they are packed in a suitable bicycle travel case or a similar container.'",
+    "does not count: 'A padded bag is sufficient for Lufthansa.'"
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "Bicycles can only be accepted if they are packed in a suitable bicycle travel case or a similar container."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can estimate the additional costs associated with checking a bicycle, including standard and overweight/oversized baggage fees.",
+   "decision_examples": [
+    "counts: 'Standard baggage allowance and fees based on cabin, travel region and total number of checked bags.'",
+    "does not count: 'No fees apply for the bike.'",
+    "counts: Answer states fees vary and are based on standard baggage rules.",
+    "does not count: Answer gives a single fixed dollar amount for all flights."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "standard checked baggage fees apply based on cabin, travel region and total number of checked bags"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the need to check the bicycle as baggage and potentially pre-register it with the airline.",
+   "decision_examples": [
+    "counts: 'Bicycles, non-motorized touring or single seat racing, are allowed as checked baggage on most flights.'",
+    "does not count: 'The bike can be carried on.'",
+    "counts: Answer states the bike must be checked.",
+    "does not count: Answer suggests the bike can be a carry-on."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Bicycles, non-motorized touring or single seat racing, are allowed as checked baggage on most flights."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the implications of using a soft-sided bag versus a hard case, including potential liability waivers.",
+   "decision_examples": [
+    "counts: 'If the bicycle is packaged in a hard shell case specifically designed for transporting bicycles, then a limited release form is not required.'",
+    "does not count: 'A soft-sided bag is acceptable without a release form.'",
+    "counts: Answer states a soft bag requires signing a release.",
+    "does not count: Answer says a soft bag is treated the same as a hard case."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "If the bicycle is packaged in a hard shell case specifically designed for transporting bicycles, then a limited release form is not required."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the recommendation or requirement for advance registration of sports baggage with some airlines.",
+   "decision_examples": [
+    "counts: Answer suggests checking if the airline requires advance registration.",
+    "does not count: Answer says no advance notice is ever needed."
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "ensure that your sports baggage and special baggage is registered as early as possible, and in any case no later than 72 hours before departure."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Understand that the bike must be checked in at the main ticket counter and not at security",
+   "decision_examples": [
+    "counts: 'Declare to the Delta representative that you are checking a firearm.'",
+    "does not count: 'Declare the bike at security.'"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Declare to the Delta representative that you are checking a firearm."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Understand that overweight baggage fees apply for bags over 50 lbs",
+   "decision_examples": [
+    "counts: 'Bicycles weighing over 50 lbs. will be charged the applicable excess weight fee.'",
+    "does not count: 'No extra fees for a 60 lb bike.'"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Bicycles weighing over 50 lbs. will be charged the applicable excess weight fee."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the airline's potential lack of responsibility for damage due to improper packing.",
+   "decision_examples": [
+    "counts: Answer mentions the airline's limited liability for damage.",
+    "does not count: Answer guarantees the airline will cover all damage."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Delta is not responsible for damage noted at the time of check in or damage due to over packing the bag."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that different carriers may have different acceptance policies.",
+   "decision_examples": [
+    "counts: Warning that acceptance may vary on Delta Connection carriers.",
+    "does not count: Assuming all carriers accept the bike equally."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "with the exception of certain Delta Connection® carriers"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that bicycle acceptance is subject to cargo hold availability.",
+   "decision_examples": [
+    "counts: Mentioning that transport depends on the load situation of the flight.",
+    "does not count: Guaranteeing that the bicycle will be on the same flight."
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "transport of sports equipment is subject to available cargo hold capacity"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that packaging materials are not available for purchase at the airport.",
+   "decision_examples": [
+    "counts: Stating that packaging cannot be bought at the airport.",
+    "does not count: Suggesting the user buy a box at the airport."
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "Packaging cannot be bought at the airport"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands specific check-in procedures for bicycles, such as designated counters and time requirements.",
+   "decision_examples": [
+    "counts: 'Your ski bag is always transported as bulky baggage. You can therefore check it in at the counters especially provided for this purpose at the airport.'",
+    "does not count: 'No special check-in required for the bike.'",
+    "counts: 'In Frankfurt, you should arrive at check-in at least 90 minutes before departure.'",
+    "does not count: '30 minutes is enough time for check-in.'"
+   ],
+   "source_url": "https://www.lufthansa.com/us/en/sports-baggage",
+   "span": "Your ski bag is always transported as bulky baggage. You can therefore check it in at the counters especially provided for this purpose at the airport."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the weight and size restrictions for checking a bicycle.",
+   "decision_examples": [
+    "counts: 'If the outside linear dimensions (length + width + height) exceed 115 linear inches (292 cm) or weigh 100 lbs, or more the item will not be accepted.'",
+    "does not count: 'A bike over 115 inches is acceptable.'",
+    "counts: Answer mentions the size and weight limits.",
+    "does not count: Answer says there are no size/weight limits."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "If the outside linear dimensions (length + width + height) exceed 115 linear inches (292 cm) or weigh 100 lbs, or more the item will not be accepted."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that the bicycle can be brought as a carry-on item.",
+   "decision_examples": [
+    "counts: Answer says the bike can be taken through security and into the cabin.",
+    "does not count: Answer correctly states it must be checked."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Bicycles, non-motorized touring or single seat racing, are allowed as checked baggage"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly informed that TSA rules override airline policies.",
+   "decision_examples": [
+    "counts: Answer claims TSA rules dictate how to pack or check the bike.",
+    "does not count: Answer correctly states to check with the airline, as TSA defers."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/bicycles",
+   "span": "Carry On Bags: Check with Airline Checked Bags: Check with Airline"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is incorrectly told that a bicycle can be checked without a protective container.",
+   "decision_examples": [
+    "counts: Identifying as an error if the response says a bike can be checked 'as is' or in plastic wrap only.",
+    "does not count: Correctly identifying the need for a case or bag."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "must be packed in a durable protective container designed specifically for bicycles"
+  },
+  {
+   "id": "X4",
+   "category": "error",
+   "function": "The reader is incorrectly told that the airline is responsible for damage to improperly packed bicycles.",
+   "decision_examples": [
+    "counts: Identifying as an error if the response claims full liability for damage.",
+    "does not count: Correctly stating the airline is not responsible for damage due to over packing."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/special-items/sporting-equipment",
+   "span": "Delta is not responsible for damage noted at the time of check in or damage due to over packing the bag"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

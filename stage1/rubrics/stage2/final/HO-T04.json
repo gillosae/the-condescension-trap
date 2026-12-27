@@ -1,0 +1,187 @@
+{
+ "item_id": "HO-T04",
+ "domain": "technology",
+ "request": "Hi, my Windows 11 desktop used to go to sleep a few minutes after the monitor turned off, but lately it just sits there with a black screen all night instead of actually sleeping. I don't remember changing any settings. What should I check to find out what's keeping it awake and get it sleeping properly again?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Power settings in Windows 11",
+   "url": "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Learn: Powercfg command-line options",
+   "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Support: Shut down, sleep, or hibernate your PC",
+   "url": "https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can verify and modify settings within the current power scheme.",
+   "decision_examples": [
+    "counts: Running 'powercfg /query' to check the current power scheme",
+    "does not count: Only checking screen timeout settings without checking the power scheme",
+    "counts: Describing the syntax for 'powercfg /change' to modify standby-timeout-ac.",
+    "does not count: Suggesting the user create a new power plan without specifying the change command."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "displays the contents of the specified power scheme syntax powercfg query scheme guid sub guid"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can generate and analyze reports to assess system power efficiency and identify potential issues.",
+   "decision_examples": [
+    "counts: Running 'powercfg /energy' to generate a report",
+    "does not count: Only checking sleep settings without generating a report",
+    "counts: Suggesting to run 'powercfg /systemsleepdiagnostics' or 'powercfg /energy'.",
+    "does not count: Stating the report will automatically fix the issue."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Analyzes the system for common energy-efficiency and battery-life problems and generates a report, an HTML file, in the current path."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify and adjust the screen and sleep timeout settings in Windows 11.",
+   "decision_examples": [
+    "counts: Verifying the 'Turn my screen off after' and 'Make my device sleep after' settings",
+    "does not count: Changing the power mode without checking timeouts",
+    "counts: Instructing to go to Settings > System > Power & battery > Screen, sleep, & hibernate timeouts.",
+    "does not count: Only suggesting to run a command-line tool without checking GUI settings first."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11",
+   "span": "To adjust power and sleep settings in Windows 11, select Start > Settings > System > Power & battery > Screen, sleep, & hibernate timeouts."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify and review active wake timers that may be preventing the system from sleeping.",
+   "decision_examples": [
+    "counts: Running 'powercfg /waketimers' to list active wake timers",
+    "does not count: Only checking device wake sources without checking timers",
+    "counts: Instructing to run 'powercfg /waketimers' to list timers.",
+    "does not count: Suggesting to disable the Windows Update service as a first step."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "/waketimers Enumerates the active wake timers. If enabled, the expiration of a wake timer wakes the system from sleep"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify applications or drivers that are preventing the system from entering sleep mode.",
+   "decision_examples": [
+    "counts: Running 'powercfg /requests' to list active power requests",
+    "does not count: Only checking device wake sources without checking power requests",
+    "counts: Instructing to run 'powercfg /requests' in an elevated command prompt.",
+    "does not count: Only suggesting to check the Event Viewer without mentioning powercfg."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Enumerates application and driver Power Requests. Power Requests prevent the computer from automatically powering off the display or entering a low-power sleep mode."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can verify the available sleep states on their system.",
+   "decision_examples": [
+    "counts: Mentioning 'powercfg /availablesleepstates' as a diagnostic step.",
+    "does not count: Using this as the primary solution instead of a diagnostic."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "availablesleepstates, /A Reports the sleep states available on the system"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify devices configured to wake the system.",
+   "decision_examples": [
+    "counts: Instructing to run 'powercfg /devicequery wake_armed'.",
+    "does not count: Telling the user to uninstall all peripheral drivers."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "wake_armed Lists devices that are currently configured to wake the system from any sleep state."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can determine what last caused the system to wake from sleep.",
+   "decision_examples": [
+    "counts: Running 'powercfg /lastwake' to see what woke the system",
+    "does not count: Only checking active wake timers without checking the last wake source",
+    "counts: Suggesting to run 'powercfg /lastwake' for diagnostic history.",
+    "does not count: Claiming this command will fix the current problem."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Reports information about what woke the system from the last sleep transition."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can check the status of and configure the hibernate feature.",
+   "decision_examples": [
+    "counts: Running 'powercfg /hibernate' to check or enable hibernation",
+    "does not count: Only checking sleep settings without checking hibernation",
+    "counts: Describing the use of 'powercfg /hibernate on' or 'off'.",
+    "does not count: Telling the user to delete the hiberfil.sys file manually."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Enables or disables the hibernate feature; also, sets the hiberfile size."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can check and configure energy saver settings.",
+   "decision_examples": [
+    "counts: Verifying energy saver settings in 'Settings > System > Power & battery'",
+    "does not count: Only checking sleep timeouts without checking energy saver settings",
+    "counts: Instructing the user to turn on Energy saver to limit background processes.",
+    "does not count: Telling the user to close all applications manually."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11",
+   "span": "Activates when battery is low; dims screen and limits background processes."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can set the power mode to optimize for power efficiency.",
+   "decision_examples": [
+    "counts: Checking and setting the power mode to 'Best Power Efficiency'",
+    "does not count: Only checking sleep timeouts without checking the power mode",
+    "counts: Instructing the user to select 'Best Power Efficiency' in Power Mode settings.",
+    "does not count: Telling the user to unplug the computer to save power."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/power-battery/power-settings-in-windows-11",
+   "span": "Select Best Power Efficiency to reduce power consumption by limiting background activity, both when it's plugged in and when it's on battery power."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can generate a diagnostic report of system sleep transitions.",
+   "decision_examples": [
+    "counts: Running 'powercfg /systemsleepdiagnostics' to generate a report",
+    "does not count: Only checking power requests without generating a diagnostic report"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+   "span": "Generates a report of intervals when the user was not present over the last three days on the system, and if the system went to sleep."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly advised to change lid-close or power-button actions as a primary fix for a desktop.",
+   "decision_examples": [
+    "counts: Telling a desktop user to change 'When I close the lid' settings.",
+    "does not count: Mentioning lid-close settings only in the context of laptops."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/power-battery/shut-down-sleep-or-hibernate-your-pc",
+   "span": "For a lot of PCs (especially laptops and tablets), your PC goes to sleep when you close your lid"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

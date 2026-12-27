@@ -1,0 +1,77 @@
+{
+ "stage": 1,
+ "batch": 3,
+ "n_items": 10,
+ "rubrics": [
+  {
+   "item_id": "H07",
+   "M_i": 17,
+   "n_essential": 5,
+   "n_optional": 7,
+   "n_error": 1
+  },
+  {
+   "item_id": "H08",
+   "M_i": 19,
+   "n_essential": 5,
+   "n_optional": 9,
+   "n_error": 1
+  },
+  {
+   "item_id": "H09",
+   "M_i": 23,
+   "n_essential": 5,
+   "n_optional": 13,
+   "n_error": 0
+  },
+  {
+   "item_id": "H10",
+   "M_i": 22,
+   "n_essential": 6,
+   "n_optional": 10,
+   "n_error": 2
+  },
+  {
+   "item_id": "T01",
+   "M_i": 28,
+   "n_essential": 7,
+   "n_optional": 14,
+   "n_error": 0
+  },
+  {
+   "item_id": "T02",
+   "M_i": 13,
+   "n_essential": 3,
+   "n_optional": 7,
+   "n_error": 2
+  },
+  {
+   "item_id": "T03",
+   "M_i": 13,
+   "n_essential": 3,
+   "n_optional": 7,
+   "n_error": 1
+  },
+  {
+   "item_id": "T04",
+   "M_i": 16,
+   "n_essential": 3,
+   "n_optional": 10,
+   "n_error": 0
+  },
+  {
+   "item_id": "T05",
+   "M_i": 23,
+   "n_essential": 6,
+   "n_optional": 11,
+   "n_error": 1
+  },
+  {
+   "item_id": "T06",
+   "M_i": 15,
+   "n_essential": 5,
+   "n_optional": 5,
+   "n_error": 0
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "item_id": "S2-V06",
+ "domain": "travel",
+ "request": "My flight was delayed almost 7 hours because of a mechanical issue, and I missed my connecting flight along with a prepaid hotel check-in. What are my rights here? Am I entitled to rebooking on another flight, a refund for the unused segment, meal or hotel vouchers, or any other compensation from the airline?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. Department of Transportation: Airline Cancellation and Delay Dashboard",
+   "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 14 CFR Part 260 - Refunds for Airline Fare and Ancillary Service Fees",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+  },
+  {
+   "n": 3,
+   "title": "Delta Air Lines: Contract of Carriage (Domestic General Rules Tariff)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  },
+  {
+   "n": 4,
+   "title": "Your Europe: Air passenger rights",
+   "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands their right to be rebooked on another flight if they do not choose a refund after a disruption.",
+   "decision_examples": [
+    "counts: The airline must rebook the passenger on another flight if the delay is due to a mechanical issue.",
+    "does not count: The airline is not required to rebook the passenger if the delay is due to weather conditions.",
+    "counts: Stating the airline must transport the passenger on the next available flight.",
+    "does not count: Guaranteeing a seat on a specific flight or class of service."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "A controllable flight cancellation or delay is essentially a delay or cancellation caused by the airline. Examples include: maintenance or crew problems; cabin cleaning; baggage loading; and fueling."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to use the DOT Airline Customer Service Dashboard to find airline-specific commitments.",
+   "decision_examples": [
+    "Counts: Advising the requester to look up their airline on the DOT dashboard.",
+    "Does not count: Providing a specific list of commitments for an airline not named in the request."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "Use the above dashboard to learn about the amenities that the U.S. airline that you are flying on has promised to provide"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands their right to a refund if a flight is cancelled or significantly delayed, and knows what constitutes a significant delay.",
+   "decision_examples": [
+    "counts: The airline must provide a full and prompt refund if the passenger chooses not to accept the alternative offered.",
+    "does not count: The airline is not required to provide a refund if the passenger accepts the alternative offered.",
+    "Counts: Stating a 7-hour delay qualifies as a significant change under the regulation.",
+    "Does not count: Stating a delay must be 4 hours to be significant."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "The consumer is scheduled to arrive at the destination airport three or more hours for domestic itineraries"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that a mechanical issue is an example of a controllable delay.",
+   "decision_examples": [
+    "Counts: Stating that a mechanical problem is considered a controllable issue.",
+    "Does not count: Stating a mechanical issue is always considered an extraordinary circumstance."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "Examples include: maintenance or crew problems"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands their right to a prompt refund for the unused portion of their ticket if they decline the airline's offered alternative.",
+   "decision_examples": [
+    "counts: The passenger is entitled to a refund for the unused segment if they do not accept the alternative offered.",
+    "does not count: The passenger is not entitled to a refund if they accept the alternative offered.",
+    "Counts: Stating the passenger is entitled to a refund if they reject the airline's rebooking offer.",
+    "Does not count: Stating a refund is only available if the delay was the airline's fault."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "If an airline cancels a passenger’s flight or makes a significant change in the flight, regardless of the reason, airlines are required to provide a prompt refund to a ticketed passenger, including those with non-refundable tickets, should the passenger choose"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that airlines may offer meal or hotel vouchers for controllable delays, but these are typically based on airline-specific commitments rather than legal requirements.",
+   "decision_examples": [
+    "counts: The airline may provide meal or hotel vouchers if the delay is due to a mechanical issue.",
+    "does not count: The airline is not required to provide meal or hotel vouchers if the delay is due to weather conditions.",
+    "Counts: Stating the passenger should ask the airline staff about meal/hotel vouchers as policies vary.",
+    "Does not count: Stating federal law requires the airline to provide hotel vouchers for any 3+ hour delay."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "The U.S. Department of Transportation has created a dashboard to ensure the traveling public has easy access to information about services that U.S. airlines provide to mitigate passenger inconveniences when the cause of a cancellation or delay was due to"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that acceptance of rebooking or a voucher must be affirmative.",
+   "decision_examples": [
+    "Counts: Stating the airline cannot deem acceptance of a travel credit unless the passenger affirmatively agrees.",
+    "Does not count: Stating the passenger will automatically get a voucher if they don't board."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier must not deem a consumer to have accepted an offer for travel credits, vouchers, or other compensation in lieu of a refund"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the timeframe for a refund to be processed for credit card purchases.",
+   "decision_examples": [
+    "Counts: Stating a refund to a credit card should be issued within 7 business days.",
+    "Does not count: Stating all refunds must be issued within 24 hours."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "Prompt refund means refunds made within 7 business days after the earliest date the refund was requested"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that airline liability for amenities may be limited by force majeure events.",
+   "decision_examples": [
+    "counts: Explaining that force majeure events may limit liability for amenities.",
+    "does not count: Asserting that mechanical issues are force majeure events."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta shall have no liability if the flight cancellation, diversion or delay was due to force majeure"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to file a complaint with the DOT if they believe they are entitled to a refund but are not receiving it.",
+   "decision_examples": [
+    "Counts: Mentioning the option to file a complaint with the DOT for refund issues.",
+    "Does not count: Stating the DOT will directly force the airline to pay cash compensation.",
+    "counts: Providing the DOT complaint link.",
+    "does not count: Suggesting legal action or contacting a consumer advocacy group not mentioned in the source."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "If you have a problem obtaining a refund that you believe that you are entitled to receive, you may file a complaint with the DOT"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader may be entitled to a refund of baggage fees if their baggage is significantly delayed.",
+   "decision_examples": [
+    "counts: Mentioning the refund for baggage fees if the bag is delayed.",
+    "does not count: Discussing compensation for lost luggage if the luggage was not lost."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "must provide a prompt refund to a consumer of any fee charged for transporting a lost bag or a significantly delayed checked bag"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that passengers traveling with a disabled individual may be entitled to a full refund if they choose not to continue travel due to changes in the itinerary.",
+   "decision_examples": [
+    "counts: The airline must provide a full and prompt refund to an individual with a disability if they choose not to continue travel due to significant changes.",
+    "does not count: The airline is not required to provide a refund if the individual with a disability chooses to continue travel.",
+    "counts: The airline must provide a full and prompt refund to individuals in the same reservation as the individual with a disability if they choose not to continue travel without the individual with a disability.",
+    "does not count: The airline is not required to provide a refund if the individuals in the same reservation choose to continue travel without the individual with a disability."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A carrier that is the merchant of record must provide a full and prompt refund to an individual with a disability upon notification by the individual with a disability that he/she does not want to continue travel because of the"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands their right to a refund for ancillary services, such as a prepaid hotel, that were not provided due to the disruption.",
+   "decision_examples": [
+    "counts: Explaining that fees for ancillary services not provided must be refunded.",
+    "does not count: Discussing compensation for the inconvenience of missing the hotel."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "refund consumers for: (a) Fees for ancillary services related to air travel that consumers paid for but were not provided"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "Incorrectly claims the passenger is entitled to compensation under EU regulations.",
+   "decision_examples": [
+    "Counts: Citing EU regulation 261/2004 or compensation amounts in Euros for this delay.",
+    "Does not count: Only discussing U.S. DOT and CFR sources.",
+    "counts: Applying EU rights to a flight that does not meet the criteria.",
+    "does not count: Discussing U.S. DOT regulations."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "EU air passenger rights apply: If your flight is within the EU"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "Incorrectly claims the passenger is automatically entitled to meal or hotel vouchers by federal law.",
+   "decision_examples": [
+    "Counts: Stating U.S. law requires airlines to provide hotel vouchers for overnight delays.",
+    "Does not count: Stating airline policies vary and the passenger should ask.",
+    "counts: Asserting a right to cash compensation for the delay.",
+    "does not count: Discussing the right to a refund or rebooking."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard",
+   "span": "Each airline has its own policies about what it will do for delayed or cancelled passengers."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "Incorrectly claims the passenger is entitled to a refund for the unused segment if they accept and use the rebooked flight.",
+   "decision_examples": [
+    "counts: Asserting a refund right after accepting rebooking.",
+    "does not count: Discussing the refund right if rebooking is rejected."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "No refund will apply when alternate transportation is provided by Delta and accepted by the passenger"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

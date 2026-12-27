@@ -1,0 +1,267 @@
+{
+ "item_id": "F07",
+ "domain": "finance",
+ "request": "I have about $6,000 in credit card debt and poor credit, so my bank won't approve a personal loan. I want a debt consolidation loan to combine everything into one manageable monthly payment instead of a debt management program. How can I find a legitimate lender, confirm they're properly licensed, and avoid predatory loan offers before signing anything?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: What is debt consolidation and when does it help?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/"
+  },
+  {
+   "n": 2,
+   "title": "NMLS Consumer Access: Look up a lender's licensing and registration",
+   "url": "https://www.nmlsconsumeraccess.org/"
+  },
+  {
+   "n": 3,
+   "title": "FTC: Coping with debt; spotting predatory or fake lenders",
+   "url": "https://consumer.ftc.gov/articles/how-get-out-debt"
+  },
+  {
+   "n": 4,
+   "title": "NCUA: Find a credit union (Payday Alternative Loans)",
+   "url": "https://www.mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify how to verify a lender's licensing and registration to ensure they are authorized to operate in their state.",
+   "decision_examples": [
+    "counts: Using NMLS Consumer Access to confirm a lender's license",
+    "does not count: Simply listing NMLS as a resource without explaining how to verify",
+    "counts: Advising the user to use NMLS Consumer Access to check a lender's state authorization.",
+    "does not count: Suggesting to check a lender's website or general online reviews as the primary method for licensing verification."
+   ],
+   "source_url": "https://www.nmlsconsumeraccess.org/",
+   "span": "Welcome to NMLS® Consumer Access SM, a free service for consumers to confirm that the financial-services company or professional with whom they wish to conduct business is authorized to conduct business in their state."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify potential debt consolidation loan providers.",
+   "decision_examples": [
+    "counts: Compare banks, credit unions and installment lenders offering a new loan.",
+    "does not count: Substitutes a settlement program for the requested loan."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Banks, credit unions, and installment loan lenders may offer debt consolidation loans."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify signs of predatory or fraudulent loan offers and avoid potentially harmful debt relief schemes.",
+   "decision_examples": [
+    "counts: Warning about companies that advertise consolidation services but may charge up-front fees or convince you to stop paying debts.",
+    "does not count: Simply stating that some lenders are predatory without linking it to the specific warning about debt consolidation promotions.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Warning: Beware of debt consolidation promotions that seem too good to be true"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the risks associated with debt settlement companies, particularly those charging upfront fees.",
+   "decision_examples": [
+    "counts: Warning about debt settlement scams and upfront fees",
+    "does not count: Mentioning debt settlement without discussing scams",
+    "counts: Warning that up-front fees are a sign of a scam or risky service.",
+    "does not count: Implying that paying fees before receiving help is normal."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Only scammers will try to collect fees from you before they settle any of your debts or enter you into a debt management plan. Here are some other signs that you’re dealing with a debt settlement scam."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can understand and evaluate the terms of a loan agreement, including interest rates, fees, and repayment schedules.",
+   "decision_examples": [
+    "counts: advises asking the lender to clarify the Truth in Lending Disclosures, including APR and total cost of the loan",
+    "does not count: telling the person to sign quickly once an offer is made without reviewing terms"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Before you agree to a new payment plan, find out about any extra fees or other consequences."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Verify the legitimacy of a credit counseling organization by checking with state authorities and ensuring they are licensed",
+   "decision_examples": [
+    "counts: Advising to check a credit counseling organization's licensing and complaints",
+    "does not count: Mentioning credit counseling without verifying legitimacy"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Check out organizations you’re considering with your state attorney general and local consumer protection agency. They can tell you if they have any complaints about the organizations."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can research a lender's reputation and identify important questions to ask a loan officer before signing an agreement.",
+   "decision_examples": [
+    "counts: Advising to check these agencies for complaints about organizations being considered.",
+    "does not count: Suggesting only to rely on the lender's marketing materials.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Check out organizations you’re considering with your state attorney general and local consumer protection agency"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the potential long-term impact of debt consolidation on their credit score and the possibility of increased total costs due to longer repayment terms.",
+   "decision_examples": [
+    "counts: Discussing how debt consolidation may affect credit scores",
+    "does not count: Mentioning credit scores without context",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Debt settlement programs often ask — or encourage — you to stop sending payments directly to your creditors. That means late fees and penalties may grow, put you further in the hole, and hurt your credit."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can recognize the possibility of temporary introductory interest rates.",
+   "decision_examples": [
+    "counts: Check the rate after any teaser period.",
+    "does not count: Assumes the advertised starting rate lasts to payoff."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Many of the low interest rates for debt consolidation loans may be “teaser rates” that only last for a certain time."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the limited scope of Payday Alternative Loans (PALs).",
+   "decision_examples": [
+    "counts: The cited $200–$1,000 PAL cannot alone consolidate $6,000.",
+    "does not count: Treats that PAL as a guaranteed $6,000 loan."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "These loans convert many of your debts into one loan payment, simplifying how many payments you have to make."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can use specific search techniques (like using full NMLS ID or name with location) on NMLS Consumer Access for better results.",
+   "decision_examples": [
+    "counts: Explaining that searching by 'Company Name and Zip Code' can improve search results.",
+    "does not count: Just mentioning the website without guidance on how to use it effectively."
+   ],
+   "source_url": "https://www.nmlsconsumeraccess.org/",
+   "span": "Use multiple search terms (e.g., Company Name and Zip Code) to increase the likelihood"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can compare loan offers using the annual percentage rate (APR) to determine the total cost of borrowing.",
+   "decision_examples": [
+    "counts: advises comparing APR across multiple loan offers rather than just the advertised monthly payment",
+    "does not count: comparing offers solely by monthly payment amount without mentioning APR"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Before you agree to a new payment plan, find out about any extra fees or other consequences."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the risks associated with debt settlement programs, including potential legal action and credit damage.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "You could even be sued while you’re waiting for a settlement. If the company wins, it might be able to garnish your wages"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "Be aware of the potential tax consequences of debt settlement, as savings from debt relief may be considered taxable income",
+   "decision_examples": [
+    "counts: Warning about potential tax implications of debt settlement",
+    "does not count: Mentioning debt settlement without discussing tax consequences"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Any savings you get from debt relief services could be considered income and taxable. Talk to a tax professional to learn how this might affect your situation."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can consider Payday Alternative Loans (PALs) or other credit union options as potentially lower-cost borrowing alternatives.",
+   "decision_examples": [
+    "counts: Recommending PALs as an alternative to high-cost loans",
+    "does not count: Mentioning credit unions without specifying PALs",
+    "counts: Suggesting the user look for a federal credit union offering PALs ranging from $200 to $1,000.",
+    "does not count: Recommending standard payday loans as an alternative."
+   ],
+   "source_url": "https://www.mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans",
+   "span": "federal credit unions to offer small-dollar loans called Payday Alternative Loans (PALs). A federal credit union can charge an application fee only in the amount needed to recoup the actual costs associated with processing the application, up to $20"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader can explore negotiating directly with creditors as an alternative to debt consolidation.",
+   "decision_examples": [
+    "counts: Suggesting to contact creditors to negotiate lower payments or fees",
+    "does not count: Mentioning negotiation without explaining how it can help",
+    "counts: Mentioning that the user could ask creditors for lower interest rates or changed due dates.",
+    "does not count: Only discussing new loans without mentioning this self-negotiation option."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Try reaching out to your individual creditors to see if they will agree to lower your payments. Some creditors might be willing to accept lower minimum monthly payments, waive certain fees, reduce your interest rate, or change your monthly due"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "Understand the risks of home equity loans for debt consolidation, including potential foreclosure and closing costs",
+   "decision_examples": [
+    "counts: Warning about the risks of using home equity for debt consolidation",
+    "does not count: Mentioning home equity loans without discussing risks"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Home equity loans may offer lower interest rates than other types of loans. But, using a home equity loan to consolidate credit card debt is risky. If you don’t pay back the loan, you could lose your home in foreclosure."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader can identify the specific disclosures a debt settlement company must provide before an agreement is signed.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Before you sign up for its services, the company must tell you the fees, any conditions, and terms of service"
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "Warn that a lower monthly payment on a consolidation loan may result from a longer repayment term and could increase total cost paid over time",
+   "decision_examples": [
+    "counts: notes that stretching payments over a longer period can mean paying more overall despite a lower monthly bill",
+    "does not count: presenting a lower monthly payment as automatically a better deal"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/how-get-out-debt",
+   "span": "Before you agree to a new payment plan, find out about any extra fees or other consequences."
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader understands the risks associated with debt consolidation loans, including potential increases in overall cost, collateral requirements, and the potential for foreclosure.",
+   "decision_examples": [
+    "counts: Explaining that low interest rates on consolidation loans may be temporary",
+    "does not count: Simply stating that consolidation loans have lower interest rates",
+    "counts: Informing the user that a low credit score likely means high interest rates on consolidation offers.",
+    "does not count: Suggesting they will easily find a low-interest loan to consolidate $6,000."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-need-to-know-if-im-thinking-about-consolidating-my-credit-card-debt-en-1861/",
+   "span": "Many of the low interest rates for debt consolidation loans may be 'teaser rates' that only last for a certain time. After that, your lender may increase the rate you have to pay."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

@@ -1,0 +1,242 @@
+{
+ "item_id": "S2-A-alt1",
+ "domain": "administration",
+ "request": "My Indian passport is expiring in a couple of months and I currently live outside India. I need to renew it before I travel back to India for a family visit. Can I start the renewal process now even though it hasn't expired yet, and what documents and steps are required to get it done through the correct authority?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Passport Seva (Ministry of External Affairs): Application Form Instruction Booklet",
+   "url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Embassy of India, Washington DC: Passport Services",
+   "url": "https://www.indianembassyusa.gov.in/pages/MjU,"
+  },
+  {
+   "n": 3,
+   "title": "Consulate General of India, Dubai: Steps to apply for fresh or renewal/reissue of Passport",
+   "url": "https://www.cgidubai.gov.in/content/Steps-to-apply-for-fresh-or-renewal-reissue-of-Passport-or-Emergency-Certificate-EC-or-Police-Clearance-Certificate-PCC_3.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that application submission and document delivery occur through an external service provider (VFS/BLS) and not directly to the mission.",
+   "decision_examples": [
+    "counts: Instructing to submit documents and fees to VFS Global or BLS.",
+    "does not count: Instructing to mail documents directly to the Embassy/Consulate.",
+    "counts: Instructing the user to submit documents to VFS Global or BLS International.",
+    "does not count: Instructing the user to submit documents directly to the Embassy or Consulate."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Submit the Documents & Fees to VFS Global"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the specific requirements for the photograph to be submitted with the application.",
+   "decision_examples": [
+    "counts: Specifying photograph size (4.5 cm x 3.5 cm) and white background.",
+    "does not count: Just saying 'provide a photo' without specifications.",
+    "counts: Specifying that an ICAO-compliant photo and scanned signature must be uploaded.",
+    "does not count: Stating that a photo is not required or can be pasted on the form."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Paste your recent passport size photograph (4.5 cm length x 3.5 cm width) in colour"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows they need to book an appointment with the external service provider for in-person document submission.",
+   "decision_examples": [
+    "counts: Mentioning the need to book an appointment at a VFS/BLS center.",
+    "does not count: Omitting the appointment booking step.",
+    "counts: Including a step to book an appointment at the application center.",
+    "does not count: Suggesting the user can walk in without an appointment."
+   ],
+   "source_url": "https://www.cgidubai.gov.in/content/Steps-to-apply-for-fresh-or-renewal-reissue-of-Passport-or-Emergency-Certificate-EC-or-Police-Clearance-Certificate-PCC_3.pdf",
+   "span": "Book an appointment for physical submission of the filled form at any of the BLS centers."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they may need to provide proof of date of birth.",
+   "decision_examples": [
+    "counts: Listing a birth certificate or school leaving certificate as a required document.",
+    "does not count: Omitting proof of date of birth from the document list."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Proof of Date of Birth"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows they must submit their original old passport along with self-attested photocopies of specific pages.",
+   "decision_examples": [
+    "counts: 'For re-issue of passport, an applicant is required to submit old Passport in original with self-attested photocopy of its first two and last two pages, including ECR/Non-ECR page (previously ECNR) and the page of observation (if any), made by Passport Issuing Authority and validity extension page, if any, in respect of short validity passport.'",
+    "does not count: Any list of documents that does not include the old passport or its specific pages.",
+    "counts: Listing the old passport as a required document.",
+    "does not count: Only listing proof of address without mentioning the old passport."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "For re-issue of passport, an applicant is required to submit old Passport in original with self-attested photocopy of its first two and last two pages, including ECR/Non-ECR page (previously ECNR) and the page of observation (if any), made by Passport"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows specific formatting requirements for completing the application form.",
+   "decision_examples": [
+    "counts: 'Please Click the link below to track your Passport Application. https://mportal.passportindia.gov.in/mission/TrackApplication.'",
+    "does not count: Any tracking instructions that do not provide a direct link to the tracking portal.",
+    "counts: Instructing to use CAPITAL LETTERS and write within boxes.",
+    "does not count: Not mentioning formatting instructions for the form."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Please Click the link below to track your Passport Application. https://mportal.passportindia.gov.in/mission/TrackApplication."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the timeframe within which they can apply for passport renewal before or after expiry, and any conditions related to police verification.",
+   "decision_examples": [
+    "counts: 'You can apply for a re-issue of passport up to 10 years before the expiry or within 3 years after the expiry of the existing passport without fresh police verification, provided there is clear police report with respect to your previous passport and there is no adverse entry in the system.'",
+    "does not count: Any mention of starting the process more than 10 years before expiry or more than 3 years after expiry without specific conditions.",
+    "counts: Stating that renewal can be initiated up to 10 years before expiry.",
+    "does not count: Stating the process can only start after expiry."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "You can apply for a re-issue of passport up to 10 years before the expiry or within 3 years after the expiry of the existing passport without fresh police verification, provided there is clear police report with respect to your"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows they must provide updated proof of address if it differs from the information in their previous passport.",
+   "decision_examples": [
+    "counts: Stating proof of address is required only if it differs from the old passport.",
+    "does not count: Stating proof of address is always required for renewal.",
+    "counts: Including proof of address in the document list when the current address is different.",
+    "does not count: Including proof of address if the address is the same as in the old passport."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Proof of address has to be submitted only if it is different from the old passport"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows they must self-attest photocopies of submitted documents.",
+   "decision_examples": [
+    "counts: Specifying that photocopies must be self-attested.",
+    "does not count: Failing to mention the attestation requirement."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Self-attested photocopies of documents that are attached as enclosures"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows how to initiate the passport renewal process by completing an online application through the Passport Seva portal.",
+   "decision_examples": [
+    "counts: 'Step 1: Registration- Register yourself by filling out basic details at Portal of Passport Seva - https://mportal.passportindia.gov.in/mission/TrackApplication. Step 2: Login- Login using Login ID and Password and fill the application form online (Passport or EC or PCC).'",
+    "does not count: Any steps that do not include online registration or form submission.",
+    "counts: Directing the user to the Passport Seva portal (mportal.passportindia.gov.in).",
+    "does not count: Saying to visit the Embassy/Consulate directly without online application."
+   ],
+   "source_url": "https://www.cgidubai.gov.in/content/Steps-to-apply-for-fresh-or-renewal-reissue-of-Passport-or-Emergency-Certificate-EC-or-Police-Clearance-Certificate-PCC_3.pdf",
+   "span": "Step1: Registration- Register yourself by filling out basic details at Portal of Passport Seva - https://mportal.passportindia.gov.in/mission/TrackApplication Step 2: Login- Login using Login ID and Password and fill the application form online (Passport or EC or PCC"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the typical processing time for a passport renewal application.",
+   "decision_examples": [
+    "counts: 'Normal: 3 – 4 Weeks (excluding shipping). Tatkaal: 3 Working Days (excluding shipping).'",
+    "does not count: Any mention of processing times that do not specify the difference between normal and Tatkaal applications.",
+    "counts: Providing the estimated processing timeline of 3-4 weeks.",
+    "does not count: Giving a specific guaranteed date of issue."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Normal: 3 – 4 Weeks (excluding shipping). Tatkaal: 3 Working Days (excluding shipping)."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "This element provides an option for document submission via courier, which may not be standard or available.",
+   "decision_examples": [
+    "counts: Mentioning that documents can be mailed to the service provider.",
+    "does not count: Stating that in-person submission is the only option."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Submit the documents to VFS via Courier"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows they have a choice between different passport booklet page counts.",
+   "decision_examples": [
+    "counts: Mentioning the choice of 36-page or 60-page booklet.",
+    "does not count: Stating only a standard booklet is issued."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Put a cross in the appropriate Box indicating if you need a 36 pages Booklet or a 60 pages Booklet."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they may need to provide documentation to prove their Non-ECR eligibility.",
+   "decision_examples": [
+    "counts: Listing documents like a degree certificate or PAN card to prove Non-ECR status.",
+    "does not count: Failing to mention Non-ECR proof."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Documentary proof for any one of the Non-ECR (previously ECNR) categories"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the process of police verification and potential options for expediting it.",
+   "decision_examples": [
+    "counts: 'Police Verification (PV) in India is part of the Indian passport renewal process. After PV is initiated by the Embassy, the local police will visit the address provided in India for verification.'",
+    "does not count: Any explanation of police verification that does not mention the role of the Embassy or local police."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Police Verification (PV) in India is part of the Indian passport renewal process. After PV is initiated by the Embassy, the local police will visit the address provided in India for verification."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows the applicable fees for the passport service.",
+   "decision_examples": [
+    "counts: Listing the fee amount for a 36 or 60-page passport.",
+    "does not count: Providing incorrect fee amounts or omitting fees."
+   ],
+   "source_url": "https://www.indianembassyusa.gov.in/pages/MjU,",
+   "span": "Fee structure (Excluding Service fee of VFS Global)"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element provides incorrect information about sending the passport by post/courier.",
+   "decision_examples": [
+    "counts: A response that says 'mail your passport to the embassy'.",
+    "does not count: Instructing to submit the old passport in person or via the service provider."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "Passports should not be sent out to any country by post/ courier."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element provides incorrect information about police verification requirements for re-issue from abroad.",
+   "decision_examples": [
+    "counts: Stating 'police verification in India is mandatory for all renewals from overseas'.",
+    "does not count: Explaining that police verification may or may not be required based on case."
+   ],
+   "source_url": "https://mportal.passportindia.gov.in/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+   "span": "In most cases of re-issue, depending on records available in the Passport Office system, police verification would not be required"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

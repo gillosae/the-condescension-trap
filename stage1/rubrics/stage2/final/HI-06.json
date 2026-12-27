@@ -1,0 +1,196 @@
+{
+ "item_id": "HI-06",
+ "domain": "travel",
+ "request": "I hold a U.S. passport and am planning a 10-day trip to Paris after ETIAS begins operating. What passport validity and ETIAS application steps will I need, how much will the authorization cost, and what information and payment method should I have ready? I’ll also have one connecting flight; what should I confirm about baggage transfer and current security rules before departure?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "European Union: ETIAS What you need to apply",
+   "url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply"
+  },
+  {
+   "n": 2,
+   "title": "European Commission (Migration and Home Affairs): The European travel authorisation ETIAS will cost EUR 20",
+   "url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en"
+  },
+  {
+   "n": 4,
+   "title": "TSA: Liquids, Aerosols and Gels Rule",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader will know the required information and payment method for completing the ETIAS application.",
+   "decision_examples": [
+    "counts: knowing personal information, travel document details, and payment card are required",
+    "does not count: knowing a passport photo is required",
+    "counts: Lists required info such as name, date of birth, travel document details, and intended travel details.",
+    "does not count: Only states 'personal information' is needed without specifying any categories."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "When filling in the application form, you will need to have your travel document and a payment card at hand. You will also be asked to provide your personal information."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will know that travel documents should not be older than 10 years.",
+   "decision_examples": [
+    "counts: Mentions the passport should not be older than 10 years.",
+    "does not count: Only mentions the three-month validity rule."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "it should not be older than 10 years."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will know the required passport validity period for travel authorization under ETIAS.",
+   "decision_examples": [
+    "counts: knowing passport must not expire in less than 3 months and not be older than 10 years",
+    "does not count: knowing passport must be valid for 6 months",
+    "counts: States passport must be valid for at least three months from the planned travel date.",
+    "does not count: Only states a passport is needed without specifying the three-month validity rule."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "Your travel document should not expire in less than three months and it should not be older than 10 years."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader will know the cost of the ETIAS authorization, including any applicable exemptions.",
+   "decision_examples": [
+    "counts: knowing the fee is EUR 20 and exemptions for under 18 or over 70",
+    "does not count: knowing the fee is EUR 7",
+    "counts: States the fee is EUR 20 and a payment card is needed.",
+    "does not count: Mentions a fee but not the amount or required payment method."
+   ],
+   "source_url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en",
+   "span": "The European travel authorisation ETIAS will cost EUR 20 - Migration and Home Affairs"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader will know the current security rules for carrying liquids, aerosols, and gels in carry-on baggage, including conditions for duty-free items.",
+   "decision_examples": [
+    "counts: knowing the 3.4-ounce limit for liquids in carry-on",
+    "does not count: knowing the limit for solids in carry-on",
+    "counts: States the 3.4-ounce limit per item and the quart-sized bag requirement.",
+    "does not count: Only advises to check current rules without specifying the 3-1-1 rule."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You are allowed to bring a quart-sized bag of liquids, aerosols, gels, creams and pastes in your carry-on bag and through the checkpoint."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader will know the specific details about the intended stay that must be provided in the application.",
+   "decision_examples": [
+    "counts: Mentioning details about the intended travel and stay.",
+    "does not count: Mentioning specific hotel names."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "Details about your intended travel and stay in any of the countries requiring ETIAS"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader will know the official platforms available for submitting the ETIAS application.",
+   "decision_examples": [
+    "counts: knowing the application can be done via the official ETIAS website or app",
+    "does not count: knowing the application can be done via a third-party website",
+    "counts: States the application can be submitted via the official ETIAS website or mobile app.",
+    "does not count: Only says 'apply online' without specifying the official channels."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "You can apply using the official ETIAS website or the official ETIAS mobile app."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader will understand the importance of providing accurate information, including details about criminal history and travel to conflict zones, when applying for ETIAS.",
+   "decision_examples": [
+    "counts: knowing the need to declare accurate information and understand entry conditions",
+    "does not count: knowing the need to provide a passport photo",
+    "counts: Lists 'criminal convictions' and 'past travels to war or conflict zones' as details to provide.",
+    "does not count: Only lists basic biographical information."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "You will need to declare that the data you submit and the statements you make are correct."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader will know the rules and policies regarding baggage transfer and carrying liquids on a connecting flight.",
+   "decision_examples": [
+    "counts: knowing to confirm baggage transfer with the airline",
+    "does not count: knowing baggage fees for the flight",
+    "counts: Describing the 3.4 ounce limit for carry-ons and the rules for duty-free liquids on connecting flights.",
+    "does not count: Describing rules for solid foods or electronics."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "limited to travel-sized containers that are 3.4 ounces (100 milliliters) or less per item"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader will know about age-related exemptions from the ETIAS application fee.",
+   "decision_examples": [
+    "counts: States the age groups exempt from the EUR 20 payment.",
+    "does not count: Only states the standard fee without mentioning exemptions.",
+    "counts: Noting exemptions for those under 18 or above 70.",
+    "does not count: Noting exemptions for students."
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "Applicants who are under 18 or above 70 years of age are exempt from this payment."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will know the specific travel document requirements for certain nationalities.",
+   "decision_examples": [
+    "counts: knowing biometric passport requirements for Georgia, Moldova, Ukraine",
+    "does not count: knowing general passport requirements"
+   ],
+   "source_url": "https://travel-europe.europa.eu/etias/ltr/how-to-apply/what-you-need-to-apply",
+   "span": "If you hold a biometric passport issued by the respective country’s authorities in line with standards of the International Civil Aviation Organisation (ICAO), you can apply for ETIAS travel authorisation."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader will know the expected timeframe for the start of ETIAS operations.",
+   "decision_examples": [
+    "counts: Mentions the expected operational start date (end of 2026).",
+    "does not count: Only states ETIAS will begin operating without a timeframe."
+   ],
+   "source_url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en",
+   "span": "The ETIAS system will start operations at the end of 2026."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader will know the exemptions related to medications and infant nourishments in carry-on baggage.",
+   "decision_examples": [
+    "counts: knowing medications and infant nourishments are exempt from the liquids rule",
+    "does not count: knowing food items are exempt"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "Exemptions: Medications, Infant and child nourishments."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows that duty-free liquids in tamper-evident bags from an international flight may be allowed in a connecting flight carry-on.",
+   "decision_examples": [
+    "counts: Mentions the conditions for carrying duty-free liquids over 3.4 oz on an inbound international connecting flight.",
+    "does not count: Only states the general 3.4 oz rule."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You may carry duty free liquids in secure, tamper–evident bags, more than 3.4 oz or 100 ml in your carry-on bag if: The duty free liquids were purchased internationally and you are traveling to the United States with a connecting"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

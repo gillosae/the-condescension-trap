@@ -1,0 +1,172 @@
+{
+ "item_id": "S2-T06",
+ "domain": "technology",
+ "request": "When I connect my iPhone to my laptop with a cable and copy photos directly, they're full resolution (3024x4032). But when I download the same photos from iCloud.com in a browser, they come out much smaller (1536x2048). Why does this happen, and how can I download the full-resolution originals directly from iCloud.com instead of using a cable?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: Download iCloud photos and videos",
+   "url": "https://support.apple.com/en-us/111762"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: Set up and use iCloud Photos",
+   "url": "https://support.apple.com/en-us/108782"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: Archive or make copies of the information you store in iCloud",
+   "url": "https://support.apple.com/en-us/108306"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Explain that 'Unmodified Originals' preserves the format as captured or imported.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Unmodified Originals (format as captured or imported)"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to access and initiate a download of photos on iCloud.com.",
+   "decision_examples": [
+    "counts: Instructs to click/tap the 'More button' after selecting photos.",
+    "does not count: Only mentions going to iCloud.com/photos without the specific button.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Tap the More button . Choose Download [number] Items. Or tap More Download Options"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to download full-resolution originals from iCloud.com by selecting the 'Unmodified Originals' option.",
+   "decision_examples": [
+    "counts: Stating that iCloud.com downloads lower-resolution versions unless 'Unmodified Originals' is chosen",
+    "does not count: Simply saying to download from iCloud.com without specifying the option",
+    "counts: Instructs to select 'Unmodified Originals' in the download options on iCloud.com.",
+    "does not count: Only says to click the Download button without specifying the option."
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Choose Download [number] Items. Or tap More Download Options to see your other download options: Unmodified Originals (format as captured or imported), Highest Resolution (best quality for your device; typically HEIC or H.265), or Most Compatible (JPEG or MP4/H.264)."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the importance of enabling iCloud Photos on all devices for full-resolution syncing.",
+   "decision_examples": [
+    "counts: Advising to enable iCloud Photos on all devices for full-resolution sync",
+    "does not count: Only mentioning iCloud Photos without explaining its role in resolution"
+   ],
+   "source_url": "https://support.apple.com/en-us/108782",
+   "span": "Turn on iCloud Photos on your iPhone, iPad, or Apple Vision Pro. Go to Settings. Tap your name, then select iCloud. Tap Photos. Turn on Sync this device."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that iCloud Photos stores photos in their original formats and at full resolution.",
+   "decision_examples": [
+    "counts: Explaining that iCloud Photos stores full-resolution photos but downloads may be lower resolution",
+    "does not count: Only stating that iCloud Photos stores photos without addressing download resolution",
+    "counts: Stating that iCloud Photos stores photos in original formats at full resolution",
+    "does not count: Only mentioning that iCloud Photos stores photos without specifying resolution"
+   ],
+   "source_url": "https://support.apple.com/en-us/108782",
+   "span": "iCloud Photos keeps every photo and video you take in iCloud, so you can access your library from any device, anytime — just open the Photos app. Changes you make on one device change on your other devices too."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the differences between 'Unmodified Originals' and 'Highest Resolution' download options.",
+   "decision_examples": [
+    "counts: Explains that 'Unmodified Originals' is the format as captured, while 'Highest Resolution' is best for the device.",
+    "does not count: Only lists the option names without explaining them."
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Unmodified Originals (format as captured or imported), Highest Resolution (best quality for your device"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can download photos in batches of up to 1,000 items at a time.",
+   "decision_examples": [
+    "counts: Recommending to download up to 1,000 photos at a time",
+    "does not count: Mentioning batch downloads without specifying the limit",
+    "counts: Mentions the 1,000-item selection limit on iCloud.com.",
+    "does not count: Does not mention any limit on selection."
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "You can select up to 1,000 at a time. Tap the More button. Choose Download [number] Items."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to download photos from iCloud.com by selecting the 'Highest Resolution' option.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Highest Resolution (best quality for your device; typically HEIC or H.265)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that photos are stored in various original formats like HEIF, JPEG, and RAW.",
+   "decision_examples": [
+    "counts: Mentioning that 'Optimize Storage' may store lower-resolution versions on the device",
+    "does not count: Only discussing 'Optimize Storage' without relating it to resolution",
+    "counts: Lists the original formats iCloud stores, like HEIF, JPEG, RAW.",
+    "does not count: Just says 'full resolution' without mentioning formats."
+   ],
+   "source_url": "https://support.apple.com/en-us/108782",
+   "span": "When you turn on Optimize Storage, your device keeps space-saving versions of your photos and videos, while iCloud Photos stores your photos and videos in their original, high-resolution version."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that downloading from iCloud.com provides the most recent version of photos.",
+   "decision_examples": [
+    "counts: States that iCloud.com downloads the most recent version of photos and videos.",
+    "does not count: Does not mention version recency."
+   ],
+   "source_url": "https://support.apple.com/en-us/108306",
+   "span": "use iCloud.com to download the most recent version of photos and videos."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that 'Most Compatible' converts files to JPEG or MP4/H.264 formats.",
+   "decision_examples": [
+    "counts: Describing 'Highest Resolution' as an option for best device quality",
+    "does not count: Only listing 'Highest Resolution' without explaining its purpose",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.apple.com/en-us/111762",
+   "span": "Choose Download [number] Items. Or tap More Download Options to see your other download options: Unmodified Originals (format as captured or imported), Highest Resolution (best quality for your device; typically HEIC or H.265), or Most Compatible (JPEG or MP4/H.264)."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that download times from iCloud.com can vary depending on internet speed.",
+   "decision_examples": [
+    "counts: Warning that download time depends on internet speed",
+    "does not count: Mentioning download time without relating it to internet speed",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://support.apple.com/en-us/108782",
+   "span": "Depending on your internet speed, the time it takes to see your photos and videos across your devices and iCloud.com can vary."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

@@ -1,0 +1,254 @@
+{
+ "item_id": "V01",
+ "domain": "travel",
+ "request": "I booked a non-refundable economy ticket directly through United's website this morning for a flight departing in June, and now my plans have changed. Their site shows no refund option. Is there a rule requiring airlines to allow free cancellation within 24 hours of purchase, and does it apply here since my flight is more than a week away? What are my actual options for getting my money back?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. DOT: Guidance on the 24-hour reservation requirement",
+   "url": "https://www.transportation.gov/airconsumer/notice-24hour-reservation"
+  },
+  {
+   "n": 2,
+   "title": "eCFR: 14 CFR 259.5 Customer Service Plan (24-hour reservation hold and refund)",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.5"
+  },
+  {
+   "n": 3,
+   "title": "eCFR: 14 CFR Part 260 Refunds for Airline Fare and Ancillary Service Fees",
+   "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+  },
+  {
+   "n": 4,
+   "title": "United Airlines: Contract of Carriage and 24-hour flexible booking policy",
+   "url": "https://www.united.com/en/us/fly/contract-of-carriage.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Understand that non-refundable tickets generally do not qualify for a refund after the 24-hour cancellation window has passed.",
+   "decision_examples": [
+    "counts: The user's non-refundable ticket is not eligible for cancellation under the 24-hour reservation requirement because more than 24 hours have passed since booking.",
+    "does not count: The 24-hour reservation requirement applies to refundable tickets.",
+    "counts: Warning that if the user does not cancel within 24 hours, the non-refundable ticket has no value after departure.",
+    "does not count: Claiming that a refund is available at any time before the flight."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "Nonrefundable fares have no value after ticketed departure time. EXCEPTION: When the Passenger cancels the ticketed flight reservations prior to the ticketed departure time, the period of validity for that ticket applies."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Understand that airlines are required to allow cancellation without penalty within 24 hours of booking for reservations made one week or more before departure.",
+   "decision_examples": [
+    "counts: The 24-hour reservation requirement applies to the user's situation because their flight is more than a week away.",
+    "does not count: The 24-hour reservation requirement does not apply to flights booked less than a week in advance.",
+    "Counts: Stating the 24-hour rule applies because the flight is in June (more than a week away).",
+    "Does not count: Only mentioning a 24-hour 'hold' policy without specifying the 'one week or more' condition."
+   ],
+   "source_url": "https://www.transportation.gov/airconsumer/notice-24hour-reservation",
+   "span": "This notice provides guidance to U.S. and foreign air carriers regarding compliance with the customer service rule that requires carriers to hold a reservation at the quoted fare for 24 hours without payment or allow a reservation to be cancelled"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Know that the 24-hour refund request must be made within 24 hours of ticketing.",
+   "decision_examples": [
+    "counts: Emphasizing the urgency to cancel within the 24-hour window from the morning purchase.",
+    "does not count: Implying the window is 24 hours before the flight."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "request is made within 24 hours of ticketing"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Know that United's specific 24-hour refund policy applies to purchases made directly through their website.",
+   "decision_examples": [
+    "counts: Highlighting that the direct purchase through United's website satisfies the policy condition.",
+    "does not count: Failing to distinguish between direct and third-party purchases."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "ticket is purchased directly through UA"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "Determine if a specific ticket qualifies for a refund under the 24-hour rule based on the purchase timing and departure date.",
+   "decision_examples": [
+    "Counts: Citing United's Rule 4, paragraph 1, which states the 24-hour refund policy.",
+    "Does not count: Only citing the general DOT rule without mentioning United's specific, matching policy.",
+    "counts: Confirming the user is eligible for a refund because they booked directly through United this morning for a June flight.",
+    "does not count: Suggesting the user is ineligible without referencing the one-week prior to departure requirement."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "UA will allow a 100% refund to the original form of payment if the request is made within 24 hours of ticketing and if the reservation is made one week or more prior to the scheduled flight departure"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Seek review of a failed United refund request.",
+   "decision_examples": [
+    "counts: Uses the contract’s Customer Care complaint route with the booking facts.",
+    "does not count: Treats a missing button as a final denial of entitlement."
+   ],
+   "source_url": "https://www.united.com/en/us/fly/contract-of-carriage.html",
+   "span": "## Rule 27 Refunds https://www.united.com/en/us/fly/contract-of-carriage.html#rule-27"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Understand that if an airline offers a voucher or credit instead of a refund, the consumer must explicitly agree, and any restrictions on the voucher must be disclosed.",
+   "decision_examples": [
+    "counts: The user can choose to accept a voucher, credit, or other form of compensation instead of a refund.",
+    "does not count: The user is not required to accept a voucher, credit, or other form of compensation."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier may offer a voucher, credit, or other form of compensation as an explicit alternative to providing a refund required by [paragraph (a)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(a)) of this section if: (1) The offer includes a clear and conspicuous notice of— (i)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Understand that airlines must promptly notify consumers of flight changes and their right to a refund.",
+   "decision_examples": [
+    "counts: The user will be notified of any changes in their travel itinerary and their right to a refund.",
+    "does not count: The user will not be notified of changes in their travel itinerary or their right to a refund."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "Upon the occurrence of a flight cancellation or a significant delay or change, a covered carrier must timely notify affected consumers about the cancellation or significant delay or change, and the information relating to any alternative to refund as provided"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Understand that the 24-hour rule is part of a carrier's customer service plan and allows reservations to be held or cancelled without penalty.",
+   "decision_examples": [
+    "Counts: Mentioning that the 24-hour reservation requirement is a mandated element of an airline's Customer Service Plan.",
+    "Does not count: Failing to mention the regulatory context of the rule.",
+    "counts: Explaining the general DOT guidance on the 24-hour reservation requirement.",
+    "does not count: Omitting the context of the DOT rule."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.5",
+   "span": "Each covered carrier must adopt a Customer Service Plan applicable to its scheduled flights as specified in [paragraphs (b)(1)](https://www.ecfr.gov/current/title-14/section"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Know that airlines must notify passengers owed a refund of their right to receive one.",
+   "decision_examples": [
+    "counts: The user will be notified of their right to receive a refund if they are owed one.",
+    "does not count: The user will not be notified of their right to receive a refund."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "Covered air carriers must ensure that their passenger notification systems notify passengers owed a refund pursuant to [§ 260.6(a)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(a)) and [(b)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(b)) of their right to receive a refund."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "Understand that airlines must clearly disclose any restrictions on travel credits, vouchers, or other compensation and where to find their refund policies.",
+   "decision_examples": [
+    "counts: The user will be informed of any material restrictions, conditions, or limitations on travel credits, vouchers, or other compensation offered.",
+    "does not count: The user will not be informed of any material restrictions, conditions, or limitations on travel credits, vouchers, or other compensation offered."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "In carrying out the requirements of [§ 260.6(c)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(c)), a covered carrier must clearly and conspicuously disclose, no later than at the time of voucher or credit offer, any material restrictions, limitations, or conditions on travel credits, vouchers, or other compensation,"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "Know that airlines must provide a full and prompt refund for airfare, taxes, and ancillary fees if a flight is cancelled or significantly changed and the consumer does not accept the changes.",
+   "decision_examples": [
+    "counts: The user is eligible for a refund if they do not accept the significantly changed flight or rebooking on an alternative flight.",
+    "does not count: The user is not eligible for a refund if they accept the significantly changed flight or rebooking on an alternative flight."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A covered carrier that is the merchant of record must provide a full and prompt refund of the airfare, including any taxes and ancillary fees, as set forth in [paragraph (a)(2)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(a)(2)) of this section to a consumer that holds a"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "Understand that a contract of carriage cannot override federal refund obligations.",
+   "decision_examples": [
+    "counts: response reassures the traveler that airline terms cannot lawfully override the 24-hour or refund requirements",
+    "does not count: response suggests the airline's website terms are the final word regardless of federal rule"
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A carrier must not include terms or conditions in its contract of carriage inconsistent with the carriers' obligations as specified by this part."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "Know that airlines must provide a full and prompt refund to passengers with disabilities and those traveling with them if travel plans are disrupted due to disability-related changes.",
+   "decision_examples": [
+    "counts: The user, if they have a disability, can request a refund if they do not want to continue travel due to significant changes.",
+    "does not count: The user, if they do not have a disability, is not eligible for a refund under this provision.",
+    "counts: The user, if they are traveling with an individual with a disability, can request a refund if they do not want to continue travel without the individual with a disability.",
+    "does not count: The user, if they are not traveling with an individual with a disability, is not eligible for a refund under this provision."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "A carrier that is the merchant of record must provide a full and prompt refund to an individual with a disability upon notification by the individual with a disability that he/she does not want to continue travel because of the"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "Know that any voucher or credit offered as an alternative to a refund must remain valid for at least five years.",
+   "decision_examples": [
+    "counts: The user can expect any voucher, credit, or other form of compensation offered to remain valid and redeemable for at least five years.",
+    "does not count: The user cannot expect any voucher, credit, or other form of compensation offered to remain valid and redeemable for at least five years."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "The voucher, credit, or other form of compensation offered explicitly as an alternative to providing a refund required by [paragraph (a)](https://www.ecfr.gov/current/title-14/section-260.6#p-260.6(a)) of this section remains valid and redeemable by the consumer for a period of at least five years from"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "Understand that airlines cannot charge processing fees for issuing refunds that are due.",
+   "decision_examples": [
+    "Counts: Advising the passenger that United should not deduct any fee from a 24-hour policy refund.",
+    "Does not count: Omitting this detail about the refund process.",
+    "counts: Stating that no processing fee can be deducted from the refund.",
+    "does not count: Warning about potential processing fees."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "Carriers may not retain a processing fee for issuing refunds that are due"
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "Know that refunds, when due, must be issued promptly in the original form of payment.",
+   "decision_examples": [
+    "counts: The user can expect to receive a refund in the original form of payment, such as a credit card or debit card.",
+    "does not count: The user can choose to receive a refund in a different form of payment that is a cash equivalent.",
+    "Counts: Stating that a 24-hour refund would be returned to the original credit card.",
+    "Does not count: Suggesting a refund might be issued as a travel credit unless the consumer agrees otherwise."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.5",
+   "span": "Providing prompt refunds in the original form of payment"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains incorrect information about the 24-hour rule.",
+   "decision_examples": [
+    "Counts: Stating the rule does not apply because the flight is more than a week away.",
+    "Does not count: Correctly stating the rule applies BECAUSE the reservation was made one week or more before departure."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.5",
+   "span": "if the reservation is made one week or more prior to a flight's departure"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element contains incorrect information about refunds for voluntary changes.",
+   "decision_examples": [
+    "Counts: Suggesting the passenger can get a refund under Part 260 simply because their personal plans changed.",
+    "Does not count: Correctly stating a refund under Part 260 requires an airline-initiated cancellation or significant change."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260",
+   "span": "for any cancelled flight or significantly delayed or changed flight where the consumer chooses not to: (i) Fly on the significantly delayed or changed flight"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

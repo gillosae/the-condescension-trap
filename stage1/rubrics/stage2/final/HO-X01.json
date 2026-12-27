@@ -1,0 +1,280 @@
+{
+ "item_id": "HO-X01",
+ "domain": "technology",
+ "request": "I want to use my laptop to access my Windows 11 desktop while I'm away from home. The desktop is wired to my router, and the laptop uses Wi-Fi. How do I find the desktop's local address and check whether its Windows edition can host Remote Desktop, enable access for my account, and connect securely from outside my home network?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: How to use Remote Desktop",
+   "url": "https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Learn: Enable Remote Desktop on your PC",
+   "url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Learn: Remote Desktop - Allow access to your PC from outside your network",
+   "url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access"
+  },
+  {
+   "n": 4,
+   "title": "Microsoft Support: Essential network settings and tasks in Windows (find your IP address)",
+   "url": "https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that connecting from outside the home network requires additional configuration.",
+   "decision_examples": [
+    "counts: The reader knows they must enable port forwarding or use a VPN for external access.",
+    "does not count: The reader thinks they can connect from anywhere with just the local IP."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "If you need to connect to your PC from outside of the network your PC is running on, you need to enable that access. You have a couple of options: use port forwarding or set up a VPN."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can find the desktop's local IP address.",
+   "decision_examples": [
+    "counts: Instructing to find the IPv4 address under network properties.",
+    "does not count: Mentioning IP address without specifying how to locate it.",
+    "counts: The reader finds the IPv4 address in Network properties.",
+    "does not count: The reader only finds the PC name."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Find the network configuration with an 'Operational' status and then get the IPv4 address."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can enable Remote Desktop on the desktop PC.",
+   "decision_examples": [
+    "counts: Providing the exact steps to enable Remote Desktop in Settings.",
+    "does not count: Mentioning Remote Desktop without specifying how to enable it.",
+    "counts: The reader turns on Remote Desktop in Settings.",
+    "does not count: The reader only checks the PC name."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Select Start, select Settings, then select System. Select Remote Desktop, toggle the option Enable Remote Desktop to On."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can determine if their Windows 11 desktop edition supports hosting Remote Desktop connections.",
+   "decision_examples": [
+    "counts: Confirming the Windows edition is Pro via Settings > System > About.",
+    "does not count: Simply stating that Pro is required without explaining how to verify.",
+    "counts: The reader confirms the PC is running Windows 11 Pro.",
+    "does not count: The reader only checks the PC name."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c",
+   "span": "The PC you want to connect to (the remote PC) must be running Windows Pro edition of Windows."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of a strong password for secure remote access.",
+   "decision_examples": [
+    "counts: The reader ensures their account has a strong password.",
+    "does not count: The reader ignores password strength."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Make sure all accounts with remote access have strong, unique passwords to help protect your PC."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can connect to the desktop from the laptop using the Remote Desktop client.",
+   "decision_examples": [
+    "counts: Providing steps to connect via Remote Desktop Connection app.",
+    "does not count: Mentioning connection without specifying the app or steps.",
+    "counts: Using the Remote Desktop Connection app to enter the public IP or PC name and selecting Connect.",
+    "does not count: Using a web browser to access the desktop."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c",
+   "span": "Enter the PC name of the remote PC (the name you noted before). Select Connect, then sign in with your account."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can configure the router to allow external access to the desktop.",
+   "decision_examples": [
+    "counts: Describing the process of port forwarding for Remote Desktop.",
+    "does not count: Mentioning port forwarding without explaining how to configure it.",
+    "counts: Explaining how to set up port forwarding on the router to map the public IP to the desktop's local IP.",
+    "does not count: Stating that no router configuration is needed."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "If you need to connect to your PC from outside of the network your PC is running on, you need to enable that access. You have a couple of options: use port forwarding or set up a VPN."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can add specific user accounts to the list of allowed Remote Desktop users.",
+   "decision_examples": [
+    "counts: Explaining how to add a user via Remote Desktop settings.",
+    "does not count: Simply stating that accounts need permission without steps.",
+    "counts: The reader adds their username in the Remote Desktop user settings.",
+    "does not count: The reader only enables Remote Desktop but does not add their account."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Select Add, type the username, then select OK. More than one account can be added at a time."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can use a VPN as a secure alternative to port forwarding.",
+   "decision_examples": [
+    "counts: Recommending VPN as an alternative to port forwarding.",
+    "does not count: Mentioning VPN without explaining its role in remote access.",
+    "counts: Describing how to use a VPN service to connect to the local network remotely.",
+    "does not count: Suggesting using a proxy server."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "If you connect to your local area network by using a virtual private network (VPN), you don't have to open your PC to the public internet."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can restrict port forwarding source to a specific external IP for security.",
+   "decision_examples": [
+    "counts: Configuring the router to allow port mapping only from a known work network IP.",
+    "does not count: Leaving the port open to the entire internet without restriction."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Most routers allow you to define which source IP or source network can use port mapping. So, if you know you're only going to connect from work, you can add the IP address for your work network"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can find their public IP address for configuring external access.",
+   "decision_examples": [
+    "counts: The reader searches for 'my IP' or checks router settings.",
+    "does not count: The reader confuses public IP with local IP."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Your public IP address (the router's IP). There are many ways to find your public IP. You can search (in Bing or Google) for \"my IP\""
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can note the host PC's name for connection purposes.",
+   "decision_examples": [
+    "counts: The reader records the PC name shown in Remote Desktop settings.",
+    "does not count: The reader confuses the PC name with the IP address."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c",
+   "span": "Make note of the name of this PC under PC name . You’ll need this to connect later."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the importance of allowing Remote Desktop connections through the firewall.",
+   "decision_examples": [
+    "counts: Confirming firewall settings for Remote Desktop.",
+    "does not count: Mentioning firewall without specifying Remote Desktop access."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Remote Desktop connections are allowed through the remote PC’s firewall."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can use Dynamic DNS (DDNS) to connect using a domain name.",
+   "decision_examples": [
+    "counts: Explaining that DDNS allows connection via a domain name that updates with the router's IP.",
+    "does not count: Recommending a specific third-party DDNS provider by name."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Dynamic DNS (DDNS) lets you connect to the PC using an easy to remember domain name, instead of the IP address."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can configure Network Level Authentication (NLA) for enhanced security.",
+   "decision_examples": [
+    "counts: Recommending NLA and explaining its benefits.",
+    "does not count: Mentioning security without specifying NLA.",
+    "counts: Keeping NLA enabled to require authentication before the session is established.",
+    "does not count: Disabling NLA to allow connections from older clients."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Network Level Authentication (NLA) adds an extra layer of security to Remote Desktop connections."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that port forwarding commonly uses port 3389 for Remote Desktop.",
+   "decision_examples": [
+    "counts: The reader knows to forward port 3389 on their router.",
+    "does not count: The reader uses a random port number without checking."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Port number being mapped. Typically, the port is 3389 - that's the default port used by Remote Desktop connections."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can set a static IP address for the desktop to simplify network configuration.",
+   "decision_examples": [
+    "counts: Advising to set a static IP to avoid changes.",
+    "does not count: Mentioning IP changes without suggesting a static IP.",
+    "counts: Advising to set a static IP in network settings so the router's port forwarding always points to the correct IP.",
+    "does not count: Simply noting that the IP might change."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "Consider setting up a static IP address on your PC so the internal IP address doesn't change."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader incorrectly believes Windows 11 Home edition can host Remote Desktop connections.",
+   "decision_examples": [
+    "counts: Stating that Windows 11 Home can be the host PC.",
+    "does not count: Correctly stating that Windows 11 Pro is required."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Windows Home editions can't serve as Remote Desktop hosts"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader incorrectly believes enabling Remote Desktop alone is sufficient for external connections.",
+   "decision_examples": [
+    "counts: Stating that you can connect from anywhere with just the PC name after enabling Remote Desktop.",
+    "does not count: Stating that external access requires port forwarding or a VPN."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-outside-access",
+   "span": "If you need to connect to your PC from outside of the network your PC is running on, you need to enable that access."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader incorrectly claims that Windows Home edition can host Remote Desktop connections.",
+   "decision_examples": [
+    "counts: Stating that Windows 11 Home is sufficient to act as the remote PC host.",
+    "does not count: Stating that Windows Home can be used as the client device."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Windows Home editions can't serve as Remote Desktop hosts, though they can be used as clients to connect to other systems"
+  },
+  {
+   "id": "X4",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to enable Remote Desktop on a public or untrusted network.",
+   "decision_examples": [
+    "counts: Advising enabling Remote Desktop while connected to public Wi-Fi at a coffee shop.",
+    "does not count: Advising to enable it only on a trusted home network."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access",
+   "span": "Only enable Remote Desktop on trusted networks, such as your home network, and avoid enabling it on devices that require strict access controls."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

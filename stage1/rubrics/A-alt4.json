@@ -1,0 +1,221 @@
+{
+ "item_id": "A-alt4",
+ "domain": "administration",
+ "request": "I need to renew my active Florida acupuncture license through the state board's biennial renewal process. Can you tell me the current renewal fee, the exact deadline I need to meet, and what continuing education requirements I must complete before submitting my renewal application?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Florida Board of Acupuncture (floridasacupuncture.gov): Renewals: active license renewal, fees, deadline",
+   "url": "https://floridasacupuncture.gov/renewals/"
+  },
+  {
+   "n": 2,
+   "title": "Florida Board of Acupuncture: Continuing education requirements",
+   "url": "https://floridasacupuncture.gov/continuing-education-ce/"
+  },
+  {
+   "n": 3,
+   "title": "Florida Board of Acupuncture: Acupuncturist Renewals (fees, deadline)",
+   "url": "https://floridasacupuncture.gov/acupuncturist-renewals/"
+  },
+  {
+   "n": 4,
+   "title": "Florida Administrative Code 64B1-6.010: Continuing Education for Reactivation, Reinstatement or Renewal",
+   "url": "https://flrules.org/gateway/RuleNo.asp?title=CONTINUING%20EDUCATION&ID=64B1-6.010"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the total number of continuing education hours and subject areas required for renewal of their active Florida acupuncture license.",
+   "decision_examples": [
+    "counts: Stating 21 general hours, 2 laws and rules hours, 5 biomedical sciences hours, and 2 medical error hours.",
+    "does not count: Mentioning CE without specifying the required hours or subjects.",
+    "counts: stating 21 hours of General Hours are required.",
+    "does not count: only listing the subject areas without the required hour totals."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "REQUIRED SUBJECT AREA REQUIRED NUMBER OF HOURS IMPORTANT INFORMATION General Hours 21 Laws and Rules 2 Biomedical Sciences 5"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the exact deadline by which they must renew their active Florida acupuncture license.",
+   "decision_examples": [
+    "counts: Stating the deadline is February 28, 2028, for licenses expiring on that date.",
+    "does not count: Mentioning a general deadline without the specific date.",
+    "counts: stating the license expires at midnight, Eastern Time, on February 28, 2028.",
+    "does not count: stating a general biennial requirement without the specific date."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Current licenses expire at midnight, Eastern Time, on February 28"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the current fee required to renew their active Florida acupuncture license.",
+   "decision_examples": [
+    "counts: Stating the fee is $280.00 for Active to Active renewal before expiration.",
+    "does not count: Mentioning fees without specifying the exact amount for the requested renewal type.",
+    "counts: stating the fee is $280.00 for 'Active to Active' renewal before expiration.",
+    "does not count: listing only delinquent or status change fees."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "If renewing BEFORE your license expires, your fees will be: Active to Active $280.00"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Identify the fee for fingerprint retention",
+   "decision_examples": [
+    "counts: Noting the $43.25 fee required for FDLE to retain fingerprints.",
+    "does not count: Mentioning the renewal fee or other costs."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "a $43.25 fee is required for FDLE to retain your fingerprint for background screening"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader learns how to report and track completed continuing education hours, potentially using CE Broker.",
+   "decision_examples": [
+    "counts: Instructing to log into the MQA Online Account and report CE hours under 'Additional Activities'.",
+    "does not count: Mentioning CE reporting without specific instructions.",
+    "counts: Indicating hours must be reported to the Department of Health’s tracking system.",
+    "does not count: Listing specific CE providers or courses."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "To report course completion, log onto your MQA Online Account. From your dashboard, go to 'Additional Activities' and select Report CE/CME."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to locate the profession-specific renewal page on the state board's website.",
+   "decision_examples": [
+    "counts: instructing the reader to go to the Renewals page and choose the Acupuncturist profession link to find fee and deadline details",
+    "does not count: presenting a fee or deadline figure as if it were stated on the general renewals page"
+   ],
+   "source_url": "https://floridasacupuncture.gov/renewals/",
+   "span": "To learn more about the renewal process, select the type of license you wish to renew from the list of professions below."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows any specific continuing education requirements for first-time renewal.",
+   "decision_examples": [
+    "counts: Stating first-time renewers need 2 hours of medical errors and 3 hours of HIV/AIDS.",
+    "does not count: Listing the standard 30-hour requirement."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Licensed Acupuncturist renewing a license for the first time are only required to complete 2 hours of medical errors and 3 hours of HIV/AIDS."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that continuing education compliance is automatically verified through an electronic tracking system.",
+   "decision_examples": [
+    "counts: Instructing to use CEBroker's Basic or Professional account to track and report CE hours.",
+    "does not count: Mentioning CE tracking without explaining how to access it.",
+    "counts: stating CE records are reviewed in the electronic tracking system at the time of renewal.",
+    "does not count: implying a manual submission process without electronic tracking."
+   ],
+   "source_url": "https://floridasacupuncture.gov/continuing-education-ce/",
+   "span": "The Department’s Continuing Education Tracking system is powered by CEBroker FREE Basic Account – This CE Broker’s Basic account provides all the necessary tools for you to comply with the department’s reporting requirements."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader has access to contact information for the Florida Board of Acupuncture for further assistance.",
+   "decision_examples": [
+    "counts: Stating to contact info@floridasacupuncture.gov for reactivation requirements.",
+    "does not count: Mentioning contact options without specifying the correct email or phone."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Please contact the board office at info@floridasacupuncture.gov to request your reactivation requirements."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows the types of continuing education courses that are board-approved.",
+   "decision_examples": [
+    "counts: Mentioning courses from national or state acupuncture organizations and accredited schools.",
+    "does not count: Mentioning CE providers without specifying board-approved types."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Florida Board approved courses can be found at www.cebroker.com; Organized courses of study sponsored by a national or state acupuncture and/or oriental medicine organization."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the available methods for completing the license renewal process.",
+   "decision_examples": [
+    "counts: Outlining steps to renew online via the MQA Services Portal or by mail with a cashier's check.",
+    "does not count: Mentioning renewal methods without explaining the process."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "You may RENEW ONLINE if: You do not need to change the status of your license. You have a credit card/debit card to complete the transaction."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the differences between active, inactive, and retired license statuses.",
+   "decision_examples": [
+    "counts: Explaining the fees and requirements for changing between statuses (e.g., Active to Inactive).",
+    "does not count: Mentioning statuses without explaining the differences or fees."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "If renewing BEFORE your license expires, your fees will be: Active to Active $280.00 Inactive to Inactive $155.00 Active to Inactive $155.00"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the biennial renewal cycle for maintaining an active acupuncture license.",
+   "decision_examples": [
+    "counts: stating that Florida acupuncture licenses require renewal every two years to remain active",
+    "does not count: omitting any mention of the renewal cycle entirely"
+   ],
+   "source_url": "https://floridasacupuncture.gov/renewals/",
+   "span": "are required to renew their licenses biennially in order to maintain the right to practice."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader knows where to find additional detailed continuing education information in the Florida Administrative Code.",
+   "decision_examples": [
+    "counts: mentioning that the applicant can review Rule 64B1-6.010, F.A.C. for further CE detail",
+    "does not count: failing to mention any regulatory citation for CE detail"
+   ],
+   "source_url": "https://floridasacupuncture.gov/continuing-education-ce/",
+   "span": "Please refer to Rule 64B1-6.010, F.A.C. for additional continuing education information."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader understands the consequences of failing to renew their license by the specified deadline.",
+   "decision_examples": [
+    "counts: Stating that a delinquent fee will be assessed and the license may become null and void.",
+    "does not count: Mentioning penalties without specifying the exact consequences.",
+    "counts: Explaining the license will be placed in delinquent status.",
+    "does not count: Describing reactivation requirements."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Failure to renew an active or inactive license by the expiration date will result in the license being placed in delinquent status."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader understands the background screening requirements and associated fees related to license renewal.",
+   "decision_examples": [
+    "counts: Mentioning the need for electronic fingerprinting and a $43.25 fee for FDLE retention.",
+    "does not count: Mentioning background screening without specifying the current requirements.",
+    "counts: Mentioning the requirement to complete electronic fingerprinting per House Bill 975.",
+    "does not count: Discussing background screening costs or Livescan providers."
+   ],
+   "source_url": "https://floridasacupuncture.gov/acupuncturist-renewals/",
+   "span": "Florida passed House Bill 975 following the 2024 legislative session, which requires this profession to complete electronic fingerprinting."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

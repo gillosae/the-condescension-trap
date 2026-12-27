@@ -1,0 +1,137 @@
+{
+ "item_id": "HI-04",
+ "domain": "administration",
+ "request": "My naturalization interview is next month, but I lost my green card and passport. At my biometrics appointment, my driver’s license and a police report for the missing documents were accepted. What replacement evidence should I bring to the interview, should I file to replace the green card now, and how do the English and civics testing requirements or exemptions apply to me?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "USCIS: Document Checklist (Form M-477)",
+   "url": "https://www.uscis.gov/sites/default/files/document/guides/M-477.pdf"
+  },
+  {
+   "n": 2,
+   "title": "USCIS: Application to Replace Permanent Resident Card (Form I-90)",
+   "url": "https://www.uscis.gov/i-90"
+  },
+  {
+   "n": 3,
+   "title": "USCIS: The Naturalization Interview and Test",
+   "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the components of the naturalization test (English and civics), potential exemptions, and how to find more information about accommodations.",
+   "decision_examples": [
+    "counts: Describing the English test components (speaking, reading, writing) and civics test requirements.",
+    "does not count: Providing incorrect test details or exemptions not supported by the sources.",
+    "counts: Describing the speaking, reading, and writing components of the English test.",
+    "does not count: Only mentioning the civics test."
+   ],
+   "source_url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test",
+   "span": "Unless you qualify for an exemption, you will also take a naturalization test which is made up of two components, an English and civics test."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the differences between the 2008 and 2025 civics tests and the passing score for the 2008 test.",
+   "decision_examples": [
+    "counts: Stating that applicants filing before Oct. 20, 2025, take the 2008 test, and those filing on or after take the 2025 test.",
+    "does not count: Incorrectly describing the test versions or dates.",
+    "counts: Specifying the 6/10 passing score for the 2008 test.",
+    "does not count: Only stating there is a civics test without the passing criteria."
+   ],
+   "source_url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test",
+   "span": "Aliens who file Form N-400 to apply for naturalization before Oct. 20, 2025, will take the 2008 naturalization civics test."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the ongoing requirement to possess a valid green card or equivalent documentation, even while applying for naturalization.",
+   "decision_examples": [
+    "counts: Advise to file Form I-90 as soon as possible to obtain a receipt for the interview.",
+    "does not count: Suggesting to wait until after the interview to file.",
+    "counts: Stating the requirement to maintain a valid green card.",
+    "does not count: Suggesting the N-400 application alone is sufficient."
+   ],
+   "source_url": "https://www.uscis.gov/i-90",
+   "span": "Use this form to replace your Green Card. Before filing Form I-90, use our Check Naturalization Eligibility tool."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the process for requesting a disability exception to the testing requirements.",
+   "decision_examples": [
+    "counts: Describing the requirement for Form N-648 completed by a licensed medical professional.",
+    "does not count: Incorrectly stating the form or requirements."
+   ],
+   "source_url": "https://www.uscis.gov/sites/default/files/document/guides/M-477.pdf",
+   "span": "If you are applying for a disability exception to the testing requirement, send an original Form N-648, Medical Certification for Disability Exceptions."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the necessary steps to replace a lost green card and what documentation to bring as evidence of a pending replacement to the naturalization interview.",
+   "decision_examples": [
+    "counts: A photocopy of the receipt of Form I-90 (Application to Replace Permanent Resident Card).",
+    "does not count: Suggesting to bring the original green card or passport.",
+    "counts: Advising to bring the I-90 receipt notice.",
+    "does not count: Only advising to bring a police report or driver's license."
+   ],
+   "source_url": "https://www.uscis.gov/sites/default/files/document/guides/M-477.pdf",
+   "span": "If you have lost the card, submit a photocopy of the receipt of your Form I-90, Application to Replace Permanent Resident Card."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to file Form I-90 to replace a lost green card, including options for online or mail submission.",
+   "decision_examples": [
+    "counts: Mentioning both online and mail filing options for Form I-90.",
+    "does not count: Providing only one filing method without acknowledging the other.",
+    "counts: Explaining the online filing process or mailing address for Form I-90.",
+    "does not count: Omitting filing instructions."
+   ],
+   "source_url": "https://www.uscis.gov/i-90",
+   "span": "You have two options for filing your Form I-90 application with USCIS: Online; or By mail (paper)."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about the availability of free study materials for the English and civics tests.",
+   "decision_examples": [
+    "counts: Referencing USCIS's study materials for the English and civics tests.",
+    "does not count: Providing unsupported or incorrect study resources."
+   ],
+   "source_url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test",
+   "span": "See below to learn more about the naturalization test and the free study materials and resources available to help you prepare."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the retesting process if they fail a portion of the naturalization test.",
+   "decision_examples": [
+    "counts: Mentioning the retest opportunity and the 60-90 day timeframe.",
+    "does not count: Stating failure is final with no retest option.",
+    "counts: Explaining the 60-90 day retest window.",
+    "does not count: Saying the application is denied immediately."
+   ],
+   "source_url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test",
+   "span": "If you fail any of the tests at your initial interview, you will be retested on the portion of the test that you failed (English or civics) between 60 and 90 days from the date of your initial interview."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the requirement to bring a completed Form G-28 if represented by an attorney or accredited representative.",
+   "decision_examples": [
+    "counts: Stating that Form G-28 is required for legal representation.",
+    "does not count: Omitting this requirement or suggesting incorrect forms."
+   ],
+   "source_url": "https://www.uscis.gov/sites/default/files/document/guides/M-477.pdf",
+   "span": "If an attorney or accredited representative is acting on your behalf, send a completed original Form G-28, Notice of Entry of Appearance as Attorney or Representative."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

@@ -1,0 +1,206 @@
+{
+ "item_id": "S2-F04",
+ "domain": "finance",
+ "request": "My checking account at one bank went negative and I think it may get reported to ChexSystems. I also have a savings account in good standing at a separate credit union. If the checking account gets reported, could the credit union freeze or close my savings account too? Also, how can I find a bank or credit union that will open a new checking account for me despite a ChexSystems listing, and what's the process to get the negative record removed once I pay off the balance?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: Chex Systems, Inc. (consumer reporting companies list)",
+   "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/chex-systems/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: How do I dispute an error on my checking account consumer report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: Why was I denied a checking account?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/"
+  },
+  {
+   "n": 4,
+   "title": "eCFR: 12 CFR 701.39 Statutory lien",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-VII/subchapter-A/part-701/section-701.39"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the time limitations on negative information appearing on ChexSystems reports, generally up to seven years.",
+   "decision_examples": [
+    "counts: Stating that most negative information cannot be included if more than seven years old",
+    "does not count: Mentioning a different timeframe without source support",
+    "counts: States that the FCRA prevents inclusion of most negative information more than seven years old.",
+    "does not count: Claiming negative information stays on the report indefinitely."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "This means they must make sure information in the reports is as accurate as possible, and they can’t include most negative information that’s more than seven years old."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to obtain a free copy of their ChexSystems report, either annually, after an adverse action, or through a dispute.",
+   "decision_examples": [
+    "counts: Explaining how to request a free report annually or after an adverse action",
+    "does not count: Only mentioning the existence of a report without instructions",
+    "counts: States that one free report is available every 12 months upon request or after receiving an adverse action notice.",
+    "does not count: Saying reports always cost money or are only available from the bank."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "You can contact the reporting company and request a free copy of the report."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader receives guidance on choosing and managing lower-risk accounts.",
+   "decision_examples": [
+    "counts: Linking to or summarizing guides on lower-risk accounts",
+    "does not count: Only mentioning the existence of such accounts"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "Many banks and credit unions offer checking accounts and prepaid cards that are designed to reduce risks for both you and financial institutions."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to dispute inaccurate information on a checking account consumer report by contacting both the reporting company and the original bank.",
+   "decision_examples": [
+    "counts: Outlining steps to file a dispute with ChexSystems and the bank/credit union",
+    "does not count: Mentioning only one step without the full process",
+    "counts: Instructs to file a dispute with ChexSystems and separately with the bank that reported the information.",
+    "does not count: Only advising to call the bank or suggesting the process is automatic upon payment."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/",
+   "span": "You should file a dispute with the checking account reporting company that compiled the report. You should also file a dispute with the bank, credit union, or company that provided the information."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows about financial institutions and alternative options, like prepaid cards, that may offer accounts despite a negative ChexSystems report.",
+   "decision_examples": [
+    "counts: Suggesting specific institutions known for second-chance accounts",
+    "does not count: Only stating that such institutions exist without naming any",
+    "counts: Mentions that some banks offer checking accounts designed to prevent overdrafts, which are considered less risky.",
+    "does not count: Guaranteeing that any specific bank will offer an account."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "Many banks and credit unions offer checking accounts and prepaid cards that are designed to reduce risks for both you and financial institutions."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader has access to sample letters for disputing information with ChexSystems or their bank/credit union.",
+   "decision_examples": [
+    "counts: Linking to or including sample dispute letters",
+    "does not count: Only advising to write a dispute letter without providing examples"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/",
+   "span": "View sample letter to dispute inaccurate information."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands their rights regarding freezing a ChexSystems report.",
+   "decision_examples": [
+    "counts: Explaining how to request a freeze on the report",
+    "does not count: Only mentioning the existence of a freeze option"
+   ],
+   "source_url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/chex-systems/",
+   "span": "This company will freeze your consumer report if you request it."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the potential for a credit union to access funds from a member's accounts to satisfy debts, including through statutory liens.",
+   "decision_examples": [
+    "counts: Stating that the credit union may or may not take action based on the negative report",
+    "does not count: Providing a definitive answer without citing sources",
+    "counts: Explains that an unpaid negative balance leading to an involuntary closure is a type of negative information reported to companies like ChexSystems.",
+    "does not count: Stating that all overdrafts are reported or that credit scores are affected."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "Banks and credit unions use these reports to help determine whether to offer you a checking account and the type of checking account to offer you."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands their right to include a statement in their ChexSystems file if a dispute is unresolved.",
+   "decision_examples": [
+    "counts: Explaining the right to add a statement to the file",
+    "does not count: Only mentioning the possibility of a dispute"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/",
+   "span": "You also have the right to send a brief statement explaining why you think the record is inaccurate to the checking account reporting company to keep in your file."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they can submit a complaint to the CFPB regarding credit reporting issues.",
+   "decision_examples": [
+    "counts: Mentions the option to submit a complaint online to the CFPB.",
+    "does not count: Stating the CFPB will directly remove the record."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/",
+   "span": "If you have a problem with credit reporting, you can [submit a complaint online](https://www.consumerfinance.gov/complaint/)"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to report identity theft to the FTC if it relates to the ChexSystems dispute.",
+   "decision_examples": [
+    "counts: Providing steps to report identity theft to the FTC",
+    "does not count: Only mentioning identity theft as a possibility"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-checking-account-consumer-report-en-2029/",
+   "span": "It may also be helpful to report the [identity theft with the Federal Trade Commission"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the role of prepaid cards as an alternative to traditional checking accounts.",
+   "decision_examples": [
+    "counts: Describing prepaid cards as an option for those with ChexSystems issues",
+    "does not count: Only mentioning prepaid cards without context"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "You might also consider getting a prepaid card."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader is reminded to review other consumer reports, such as traditional credit reports, which banks may also use.",
+   "decision_examples": [
+    "counts: Advising the user to check their credit reports.",
+    "does not count: Advising the user to check their social media."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+   "span": "Some banks and credit unions will use your traditional credit reports in addition to—or instead of—a checking account report"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader has access to ChexSystems contact information for requesting a report or filing a dispute.",
+   "decision_examples": [
+    "counts: Provides the phone number 800-428-9623 or website chexsystems.com.",
+    "does not count: Providing generic contact information for the CFPB instead."
+   ],
+   "source_url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/chex-systems/",
+   "span": "Website | Phone number | Mailing address | | --- | --- | --- | | [chexsystems.com](http://www.chexsystems.com/) | 800-428-9623"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains inaccurate information and stands alone.",
+   "decision_examples": [
+    "counts: Claiming the credit union can freeze or take money from the savings account because of a debt owed to a different bank.",
+    "does not count: Explaining the credit union's statutory lien applies only to debts owed to that specific credit union."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-VII/subchapter-A/part-701/section-701.39",
+   "span": "a federal credit union may enforce its statutory lien against a member's account(s) by debiting funds in the account and applying them to the extent of any of the member's outstanding financial obligations to the credit union."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

@@ -1,0 +1,218 @@
+{
+ "item_id": "S2-V13",
+ "domain": "travel",
+ "request": "I'm starting my holiday in Cyprus and then want to add on stops in Naxos, Milos, Paros and Crete before heading home. Since Cyprus isn't in the Schengen zone but Greece is, what entry and exit checks should I expect between these countries, and can I book separate one-way flights with different airlines without running into visa or baggage allowance problems?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "European Commission Migration and Home Affairs: Schengen Area",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/schengen-area_en"
+  },
+  {
+   "n": 2,
+   "title": "Your Europe: Travel documents for non-EU nationals",
+   "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm"
+  },
+  {
+   "n": 3,
+   "title": "GOV.UK: Cyprus entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+  },
+  {
+   "n": 4,
+   "title": "GOV.UK: Greece entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/greece/entry-requirements"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the implications of exceeding the 90-day Schengen visa-free limit.",
+   "decision_examples": [
+    "counts: Warning about the consequences of overstaying the 90-day limit in Schengen.",
+    "does not count: Only mentioning the 90-day rule without consequences.",
+    "counts: Mentioning the '90 days in any 180-day period' rule for Schengen.",
+    "does not count: Only stating a 90-day limit without the 180-day context."
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/greece/entry-requirements",
+   "span": "If you overstay the 90-day visa-free limit, you may be banned from entering Schengen countries for up to 3 years."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that Greece is part of the Schengen area and follows Schengen rules.",
+   "decision_examples": [
+    "counts: Describing that border checks are required between Cyprus and Greece but not between the Greek islands.",
+    "does not count: Only mentioning that there are no checks between the Greek islands without explaining the Cyprus-Greece transition.",
+    "counts: Stating that Greece is in the Schengen area and Schengen rules (like the 90/180 day rule) apply.",
+    "does not count: Failing to identify Greece as a Schengen country."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "Once you have crossed the external Schengen border and border guards have verified that your documents satisfy the entry requirements, you will not be subject to further checks when travelling within the Schengen area."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows that their passport must meet validity requirements for travel to the Schengen area and/or Cyprus.",
+   "decision_examples": [
+    "counts: Recommending passport validity requirements for entry into both Cyprus and Greece.",
+    "does not count: Only mentioning passport requirements for one of the destinations.",
+    "counts: Advising that the passport must be valid for 3 months after leaving Greece/Schengen.",
+    "does not count: Only mentioning the 10-year issuance rule."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "Your passport should be valid for at least 3 months after the date you intend to leave the EU and it must have been issued within the last 10 years"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that Cyprus is not part of the Schengen area.",
+   "decision_examples": [
+    "counts: Stating that Cyprus is not part of the Schengen area and Greece is.",
+    "does not count: Only mentioning that Cyprus is not in Schengen without clarifying the status of the other destinations.",
+    "counts: Stating that Cyprus is not in the Schengen area and has its own visa/border rules.",
+    "does not count: Implying Schengen rules apply to entry into Cyprus."
+   ],
+   "source_url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/schengen-area_en",
+   "span": "Cyprus participates in the Schengen cooperation. Nevertheless, internal borders controls have not yet been abolished by the Council. The integration process into the Schengen area is currently underway."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that there are no border checks when travelling between Schengen countries, including the Greek islands.",
+   "decision_examples": [
+    "counts: Explaining that after the initial entry check into the Schengen area, travel between Naxos, Milos, Paros, and Crete involves no internal border checks.",
+    "does not count: Stating that each island hop requires a passport check.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "you will not be subject to further checks when travelling within the Schengen area"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that entry from Cyprus to Greece involves full Schengen entry checks.",
+   "decision_examples": [
+    "counts: Stating that the Cyprus-to-Greece leg involves crossing the external Schengen border with passport and possible visa checks.",
+    "does not count: Treating the Cyprus-to-Greece flight as an internal Schengen flight."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "Once you have crossed the external Schengen border and border guards have verified that your documents satisfy the entry requirements"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that time spent in Cyprus does not count towards the 90-day Schengen limit, and vice versa.",
+   "decision_examples": [
+    "counts: Stating that time spent in Cyprus does not count towards the Schengen 90-day limit and vice versa.",
+    "does not count: Only mentioning the 90-day rule without specifying the separation between Cyprus and Schengen.",
+    "counts: Clarifying that the Cyprus and Schengen 90-day limits are separate.",
+    "does not count: Combining time in Cyprus and Greece for a single 90-day limit."
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+   "span": "visits to Cyprus do not count towards your 90-day visa-free limit in the Schengen area; visits to other EU or Schengen countries do not count towards your 90-day visa-free limit in Cyprus."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that booking separate one-way flights is generally allowed, but baggage policies should be confirmed with each airline.",
+   "decision_examples": [
+    "counts: Advising to check baggage allowances with each airline when booking separate flights.",
+    "does not count: Only stating that one-way flights are allowed without mentioning baggage policies."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "You may also have to produce other supporting documents to border officials upon arrival such as an invitation letter, proof of lodging, return or round-trip ticket."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is aware of the possibility of temporary reintroduction of internal Schengen border checks.",
+   "decision_examples": [
+    "counts: Mentioning the possibility of temporary border checks within Schengen.",
+    "does not count: Only stating that there are no internal border checks without acknowledging exceptions.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/schengen-area_en",
+   "span": "Countries may temporarily reintroduce internal border controls as a measure of last resort in cases of a serious threat to public policy or internal security."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is informed about the potential future impact of the Entry/Exit System (EES) on travel to the Schengen area.",
+   "decision_examples": [
+    "counts: Mentioning that biometric registration (EES) may be required on first entry to Schengen/Greece.",
+    "does not count: Stating that EES definitely applies to Cyprus.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/greece/entry-requirements",
+   "span": "The European Union’s (EU) new Entry/Exit System (EES) is now being implemented across the Schengen area"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the mutual exclusivity of Cypriot and Schengen visas/residence permits.",
+   "decision_examples": [
+    "counts: Stating that Schengen visas are not valid for Cyprus and Cyprus visas are not valid for Schengen.",
+    "does not count: Only mentioning one direction of this rule.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "However, visas or residence permits issued by Cyprus are not valid for travel to countries in the Schengen area"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows they may need to provide proof of onward travel and sufficient funds to border officials.",
+   "decision_examples": [
+    "counts: Advising to have a return or onward ticket and proof of financial means.",
+    "does not count: Only mentioning one of these documents.",
+    "counts: Advising the traveler to be prepared to show a return ticket and proof of funds.",
+    "does not count: Guaranteeing that no such checks will be made."
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/greece/entry-requirements",
+   "span": "You may also need to: show a return or onward ticket; prove that you have enough money for your stay."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is advised to ensure their passport is stamped upon entry and exit from Cyprus.",
+   "decision_examples": [
+    "counts: Advising to get passport stamps when entering and exiting Cyprus.",
+    "does not count: Only mentioning the importance of passport stamps without specifying Cyprus.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+   "span": "Make sure you get your passport stamped on entry and exit. If your passport is missing a stamp, show evidence of when and where you entered or left Cyprus."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element contains an incorrect claim about the validity of Cypriot visas in the Schengen area.",
+   "decision_examples": [
+    "counts: Stating 'A Cyprus visa allows you to enter Greece'.",
+    "does not count: Correctly stating the opposite."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+   "span": "visas or residence permits issued by Cyprus are not valid for travel to countries in the Schengen area"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element contains an incorrect claim about the application of the EES to entry into Cyprus.",
+   "decision_examples": [
+    "counts: Stating 'You will need to register for EES when entering Cyprus'.",
+    "does not count: Correctly stating EES does not apply to Cyprus."
+   ],
+   "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements",
+   "span": "Cyprus is not affected by the new Entry/Exit System (EES)"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

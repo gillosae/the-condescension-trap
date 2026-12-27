@@ -1,0 +1,257 @@
+{
+ "item_id": "S2-A-alt5",
+ "domain": "administration",
+ "request": "I need to authorize someone to represent me before the IRS for a specific tax matter—handling correspondence, calls, and negotiations on my behalf. I understand IRS Form 2848 is the right form. Who is eligible to be named as my representative, what details do I need to specify on the form, and what's the correct way to submit it to the IRS?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: About Form 2848, Power of Attorney and Declaration of Representative",
+   "url": "https://www.irs.gov/forms-pubs/about-form-2848"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Instructions for Form 2848",
+   "url": "https://www.irs.gov/instructions/i2848"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Submit Forms 2848 and 8821 online",
+   "url": "https://www.irs.gov/tax-professionals/submit-forms-2848-and-8821-online"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can specify the necessary details on Form 2848, including the tax matter, form number, and relevant year(s) or period(s).",
+   "decision_examples": [
+    "counts: Explains that line 3 requires a description, tax form number, and year/period.",
+    "does not count: Says to just write 'all taxes' or leaves out the need for specific years.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "In order for the power of attorney to be valid, you must enter the description of the matter, the tax form number (where applicable), and the year(s) or period(s) (where applicable)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the specific actions a representative is authorized to perform on their behalf.",
+   "decision_examples": [
+    "counts: Listing the acts authorized, such as inspecting tax information and representing the taxpayer in examinations.",
+    "does not count: Including acts that are not authorized or not mentioned in the sources.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Your authorization of an eligible representative will also allow that individual to inspect and/or receive your confidential tax information"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify individuals eligible to represent them before the IRS, including attorneys, CPAs, enrolled agents, and qualified students.",
+   "decision_examples": [
+    "counts: Listing attorneys, CPAs, enrolled agents, and students in LITCs or STCPs as eligible representatives.",
+    "does not count: Including individuals without any of these qualifications.",
+    "counts: Explains the representative must be an attorney, CPA, enrolled agent, etc.",
+    "does not count: Says any person can be a representative."
+   ],
+   "source_url": "https://www.irs.gov/forms-pubs/about-form-2848",
+   "span": "The individual you authorize must be a person eligible to practice before the IRS. You may authorize a student who works in a qualified Low Income Taxpayer Clinic (LITC) or Student Tax Clinic Program (STCP) to represent you under a"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the representative must sign Part II and list their professional designation.",
+   "decision_examples": [
+    "counts: Explains the representative must sign the declaration and enter their designation (a-r).",
+    "does not count: Omits the requirement for the representative to sign."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "The representative(s) you name must sign and date this declaration and enter the designation (for example, items (a)–(r)) under which he or she is authorized to practice before the IRS."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the requirements for using electronic signatures when submitting Form 2848 online.",
+   "decision_examples": [
+    "counts: States that if you use an electronic signature, you must submit your Form 2848 online.",
+    "does not count: Says electronic signatures are accepted for faxed forms.",
+    "counts: Explaining the types of electronic signatures accepted and the steps for authenticating the taxpayer's identity.",
+    "does not count: Including information about electronic signatures that is not supported by the sources."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you use an electronic signature (see Electronic Signatures below), you must submit your Form 2848 online."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows that for a specific matter not recorded on the CAF, they should send the form to the office handling it.",
+   "decision_examples": [
+    "counts: Explains that if the box on line 4 is checked, mail/fax to the office handling the specific matter.",
+    "does not count: Says to always send it to the addresses in the Where To File chart."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you check the box on line 4, mail or fax Form 2848 to the IRS office handling the specific matter."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows they can authorize the representative to receive copies of IRS notices.",
+   "decision_examples": [
+    "counts: Mentions checking the box under the representative's address on line 2.",
+    "does not count: Omits this detail."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you want to authorize your representative to receive copies of all notices and communications sent to you by the IRS, you must check the box provided under the representative's name and address."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the signature requirements for Form 2848 based on the chosen submission method.",
+   "decision_examples": [
+    "counts: States the taxpayer must sign and date the power of attorney.",
+    "does not count: Says only the representative needs to sign.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "You must handwrite your signature on Form 2848 if you file it by mail or by fax."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows the correct methods for submitting Form 2848 to the IRS, including online submission, fax, or mail, and understands the requirements for each method.",
+   "decision_examples": [
+    "counts: Providing instructions for submitting Form 2848 online, by fax, or by mail, and explaining the requirements for electronic signatures.",
+    "does not count: Omitting any of these submission methods or signature requirements.",
+    "counts: Lists online submission at IRS.gov/Submit2848, fax, or mail to the addresses in the chart.",
+    "does not count: Says to submit it to a local IRS office or only provides one method."
+   ],
+   "source_url": "https://www.irs.gov/forms-pubs/about-form-2848",
+   "span": "Submit Forms 2848 and 8821 online Low Income Taxpayer Clinics About Publication 1, Your Rights as a Taxpayer Publication 216, Conference and Practice Requirements PDF About Publication 947, Practice Before the IRS and Power of Attorney"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the submission process for specific-use powers of attorney.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you check the box on line 4, mail or fax Form 2848 to the IRS office handling the specific matter."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows they can name more than four representatives by attaching additional forms.",
+   "decision_examples": [
+    "counts: Explains to write 'See attached for additional representatives' if naming more than four.",
+    "does not count: Says the form is limited to four representatives with no option for more."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you want to name more than four representatives, write \"See attached for additional representatives\" in the space to the right of line 2 and attach an additional Form(s) 2848."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the requirement to enter the representative's CAF number.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Enter the nine-digit CAF number for each representative."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the process for revoking a previously granted power of attorney or withdrawing as a representative.",
+   "decision_examples": [
+    "counts: Describing how to revoke a power of attorney by writing 'REVOKE' and how a representative can withdraw by writing 'WITHDRAW'.",
+    "does not count: Including instructions for revoking or withdrawing that are not supported by the sources.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you want to revoke a previously executed power of attorney and do not want to name a new representative, you must write 'REVOKE' across the top of the first page with a current signature and date below this annotation."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the limitations of a representative's authority, specifically that they cannot endorse or negotiate government checks.",
+   "decision_examples": [
+    "counts: Listing the acts that are not authorized, such as endorsing government checks and signing certain returns without specific authorization.",
+    "does not count: Including unauthorized acts that are not mentioned in the sources.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Representatives are not authorized to endorse or otherwise negotiate any check (including directing or accepting payment by any means, electronic or otherwise, into an account owned or controlled by the representative or any firm or other entity with whom the"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows about the Tax Pro Account for real-time processing of Form 2848.",
+   "decision_examples": [
+    "counts: Explaining the benefits of using the Tax Pro Account for real-time processing and managing authorizations.",
+    "does not count: Including information about the Tax Pro Account that is not supported by the sources."
+   ],
+   "source_url": "https://www.irs.gov/tax-professionals/submit-forms-2848-and-8821-online",
+   "span": "Get real-time processing for individual POA and TIA with Tax Pro Account. Securely upload and submit forms for power of attorney (POA) and tax information authorization (TIA)."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows about Form 8821 for authorizing access to tax information without full representation.",
+   "decision_examples": [
+    "counts: Explaining the use of Form 8821 for authorizing inspection and receipt of tax information without representation.",
+    "does not count: Including information about Form 8821 that is not supported by the sources."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Use Form 8821, Tax Information Authorization, if you want to authorize an individual or organization to inspect and/or receive your confidential tax return information, but do not want to authorize an individual to represent you before the IRS."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the process for substituting or adding a representative.",
+   "decision_examples": [
+    "counts: Describing the process for substituting or adding a representative, including the requirement for written permission or specific delegation of authority.",
+    "does not count: Including substitution or addition processes that are not supported by the sources."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Your representative cannot substitute or add another representative unless you provide your written permission or specifically delegate this authority to your representative by checking the box on line 5a."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that for a joint return, each spouse must submit a separate Form 2848.",
+   "decision_examples": [
+    "counts: Explains spouses filing jointly must execute separate forms.",
+    "does not count: Says one form covers both spouses."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "If you filed a joint return, your spouse must execute his or her own power of attorney on a separate Form 2848 to designate a representative"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands they should not use general references like 'All years' or 'All taxes' on the form.",
+   "decision_examples": [
+    "counts: Telling the user to write 'All years' on line 3.",
+    "does not count: Correctly instructing to list specific years/periods.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/instructions/i2848",
+   "span": "Do not use a general reference such as \"All years,\" \"All periods,\" or \"All taxes.\" The IRS will return any power of attorney with a general reference."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

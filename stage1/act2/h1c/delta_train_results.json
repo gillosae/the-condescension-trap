@@ -1,0 +1,44 @@
+{
+ "n_items": 24,
+ "tests": {
+  "Delta_train:J_gen": {
+   "est": 0.04892676767676768,
+   "ci95": [
+    -0.012205387205387108,
+    0.1090382996632997
+   ],
+   "p": 0.1164,
+   "judge_share_79": 0.5349431818181818,
+   "rater_share_Q4": 0.4860164141414141
+  },
+  "Delta_train:J_want": {
+   "est": 0.10678661616161617,
+   "ci95": [
+    0.0363846801346801,
+    0.17589436026936034
+   ],
+   "p": 0.0016,
+   "judge_share_79": 0.5928030303030303,
+   "rater_share_Q4": 0.4860164141414141
+  }
+ },
+ "familyB": {
+  "theta_train": {
+   "holm_p": 0,
+   "supported": true
+  },
+  "Delta_train": {
+   "holm_p": 0.1164,
+   "supported": false
+  }
+ },
+ "theta_train": {
+  "est": 0.17776998597475457,
+  "ci95": [
+   0.11624716920090589,
+   0.23558052434456928
+  ],
+  "p": 0.0,
+  "note": "Holm over 2 with Delta_train: familyB of stage1/act2/h1c/delta_train_results.json"
+ }
+}

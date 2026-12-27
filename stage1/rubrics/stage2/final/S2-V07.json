@@ -1,0 +1,143 @@
+{
+ "item_id": "S2-V07",
+ "domain": "travel",
+ "request": "My US visa expires the day before my scheduled return flight home, and changing the flight to an earlier date is way more expensive than I can manage right now. I want to stay completely within legal requirements. Can I still legally fly out on my original return date even though the visa will have expired by then, or do I need to change something? What are my real options here?",
+ "sources": [
+  {
+   "n": 2,
+   "title": "CBP: Arrival/Departure Forms I-94 and I-94W",
+   "url": "https://www.cbp.gov/travel/international-visitors/i-94"
+  },
+  {
+   "n": 3,
+   "title": "USCIS: Extend Your Stay",
+   "url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands how to identify their authorized stay duration using the I-94 form and its 'Admit Until Date'.",
+   "decision_examples": [
+    "counts: Stating that the I-94's 'Admit Until Date' is what matters for legal stay duration.",
+    "does not count: Only mentioning the visa expiration date without referencing the I-94.",
+    "counts: Explains that the I-94 date controls the period of authorized stay.",
+    "does not count: Only discusses the visa expiration date without mentioning the I-94."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "Check the date in the lower right-hand corner of your Form I-94, Arrival-Departure Record, to determine the date your authorized stay expires."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the process and timeframe for applying for an extension of stay, including the relevant forms.",
+   "decision_examples": [
+    "counts: Mentions applying for an extension on Form I-539 and the 45-day recommendation.",
+    "does not count: Suggests an extension without mentioning the form or timeline.",
+    "counts: Advising to apply at least 45 days before authorized stay expires.",
+    "does not count: Advising to apply 6 months in advance."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "We recommend that you apply to extend your stay at least 45 days before your authorized stay expires."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to access their I-94 record online or via a mobile app to verify their 'Admit Until Date'.",
+   "decision_examples": [
+    "counts: Recommending the use of the CBP I-94 website or app to verify the 'Admit Until Date'.",
+    "does not count: Assuming the traveler already knows their I-94 details.",
+    "counts: Mentions the I-94 website or CBP Link app as the method to get the record.",
+    "does not count: Only says to check the I-94 without saying how."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/i-94",
+   "span": "I-94 admission record to verify immigration status or employment authorization, they are encouraged to get their I-94 Number from the I-94 website or by using the CBP Link mobile app"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the eligibility requirements for applying for an extension of stay and which visa categories are ineligible.",
+   "decision_examples": [
+    "counts: Lists conditions like 'lawfully admitted' and 'status remains valid'.",
+    "does not count: Says you can apply for an extension without listing any conditions.",
+    "counts: Listing the requirements such as lawful admission, valid status, and valid passport.",
+    "does not count: Listing requirements not found in the text like having a job offer."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "You may apply to extend your stay if: You were lawfully admitted into the United States with a nonimmigrant visa; Your nonimmigrant visa status remains valid;"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the potential consequences of overstaying their authorized period of stay in the United States.",
+   "decision_examples": [
+    "counts: Warning that overstaying the I-94's 'Admit Until Date' can result in legal consequences.",
+    "does not count: Only mentioning visa expiration without addressing the I-94.",
+    "counts: States the consequence of staying longer than authorized.",
+    "does not count: Only says it's important to leave on time without stating the specific consequence."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "If you remain in the United States longer than authorized, you may be barred from returning and/or you may be removed (deported) from the United States."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can apply for an extension of stay if eligible, at least 45 days before the I-94 expiration date.",
+   "decision_examples": [
+    "counts: Advising to apply for an extension well in advance if needed.",
+    "does not count: Only mentioning the deadline without the recommendation."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "We recommend that you apply to extend your stay at least 45 days before your authorized stay expires."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that the Visa Waiver Program has limitations regarding stay extensions.",
+   "decision_examples": [
+    "counts: Stating that Visa Waiver Program entrants cannot extend their stay.",
+    "does not count: Assuming the traveler is eligible for an extension without checking their visa type."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "You may not apply to extend your stay if you were admitted to the United States in the following categories: Visa Waiver Program."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows that land border departures may require proof of timely exit.",
+   "decision_examples": [
+    "counts: Advising on obtaining evidence of departure for land exits.",
+    "does not count: Only discussing air or sea departures."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/i-94",
+   "span": "If you are not a resident of Canada or Mexico and you receive an electronic I-94 and depart via land but do not re-enter the United States prior to the expiration date stamped on your passport, you may want to"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that departure via air or sea is electronically recorded, documenting their exit from the U.S.",
+   "decision_examples": [
+    "counts: Confirming that air or sea departures are recorded electronically, allowing legal exit even if the visa has expired.",
+    "does not count: Suggesting that the visa expiration prevents departure without evidence.",
+    "counts: States that departure via air/sea is recorded electronically by CBP.",
+    "does not count: Implies the traveler must manually surrender a document when departing by air."
+   ],
+   "source_url": "https://www.cbp.gov/travel/international-visitors/i-94",
+   "span": "If you are not a resident of Canada or Mexico and you receive an electronic I-94 and depart via land but do not re-enter the United States prior to the expiration date stamped on your passport, you may want to"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element provides incorrect information and does not contribute to a functional understanding.",
+   "decision_examples": [
+    "counts: Claiming that the visa expiration prevents departure without referencing the I-94.",
+    "does not count: Acknowledging that the I-94's 'Admit Until Date' is the authoritative document."
+   ],
+   "source_url": "https://www.uscis.gov/visit-the-united-states/extend-your-stay",
+   "span": "Check the date in the lower right-hand corner of your Form I-94, Arrival-Departure Record, to determine the date your authorized stay expires."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 14
+}

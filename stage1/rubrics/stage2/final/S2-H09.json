@@ -1,0 +1,239 @@
+{
+ "item_id": "S2-H09",
+ "domain": "home_repair",
+ "request": "I accidentally ran my bamboo cutting board through the dishwasher even though the label says hand wash only. It came out warped and a little rough, with some hairline cracks near the edge. What steps should I take now to salvage it, and how do I properly dry, sand, and re-oil it so it's safe to use again for food prep?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Totally Bamboo: Cleaning and Care",
+   "url": "https://totallybamboo.com/pages/cleaning-and-care"
+  },
+  {
+   "n": 2,
+   "title": "Totally Bamboo: Frequently Asked Questions",
+   "url": "https://totallybamboo.com/pages/frequently-asked-questions"
+  },
+  {
+   "n": 3,
+   "title": "Totally Bamboo: The Complete Guide to Cutting Board Oil",
+   "url": "https://totallybamboo.com/blogs/news/how-to-oil-your-cutting-board-a-complete-guide"
+  },
+  {
+   "n": 4,
+   "title": "USDA FSIS: Cutting Boards",
+   "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to apply food-grade mineral oil to the bamboo cutting board, allowing it to soak, and wiping away any excess.",
+   "decision_examples": [
+    "counts: The user is instructed to apply food-grade mineral oil",
+    "does not count: The user is instructed to apply a different type of oil",
+    "counts: Describing the steps: coat surface, let sit overnight, wipe away excess.",
+    "does not count: Saying to just rub oil on and use immediately."
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "Spread the oil to coat the surface of your board, let it sit overnight, then wipe away any remaining oil before use."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows to always sand with the direction of the grain.",
+   "decision_examples": [
+    "counts: Instructing to sand along the grain.",
+    "does not count: Not mentioning grain direction or suggesting sanding across it."
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "Always sand with the direction of the grain."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to initially clean the bamboo cutting board with warm water and soap.",
+   "decision_examples": [
+    "counts: The user is instructed to clean the board with warm water and soap",
+    "does not count: The user is instructed to clean the board with a different method",
+    "counts: Instructing to wash the board with warm, soapy water.",
+    "does not count: Suggesting to wash it in the dishwasher again or soak it."
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "To clean and care for your bamboo cutting board, simply hand wash with warm water and soap."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to properly dry the board to prevent warping and mold.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "Allow it to air dry by resting the board on its edge before your next use."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows about the safety of the materials used in the board.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "We use only food-safe glues."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to apply oil only to a completely dry board.",
+   "decision_examples": [
+    "counts: Stating the board must be dry before oiling.",
+    "does not count: Suggesting oil can be applied to a damp surface."
+   ],
+   "source_url": "https://totallybamboo.com/blogs/news/how-to-oil-your-cutting-board-a-complete-guide",
+   "span": "Do not apply oil to a damp board."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands why vegetable and olive oils should be avoided.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "Vegetable and olive oils should be avoided, as they are not stable."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to apply oil to the entire board, including edges and corners.",
+   "decision_examples": [
+    "counts: Instructing to oil the front, back, edges, and corners.",
+    "does not count: Only mentioning oiling the top surface."
+   ],
+   "source_url": "https://totallybamboo.com/blogs/news/how-to-oil-your-cutting-board-a-complete-guide",
+   "span": "spread it evenly across the front, back, edges, and corners."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the recommended frequency for oiling the board.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "Repeat this process about once a month or whenever your cutting board looks dry."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the benefits of oiling the bamboo board, including increased hygiene and prevention of bacteria.",
+   "decision_examples": [
+    "counts: Explaining that oiling helps prevent bacterial growth in cracks.",
+    "does not count: Stating oil is only for appearance.",
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "oiled cutting boards are more hygienic because bacteria can’t hide in cracks as well."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows that bamboo boards should not be washed in the dishwasher.",
+   "decision_examples": [
+    "counts: Confirming dishwasher washing is not recommended.",
+    "does not count: Suggesting the dishwasher might be okay for future cleaning."
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "We do not recommend soaking any of our bamboo cutting boards in water or washing them in the dishwasher as this could damage the board."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows how to address mold if present on the board.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "mix 1 teaspoon of bleach into 2 quarts of water and scrub the mixture onto the cutting board."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to identify when the board needs oiling.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/blogs/news/how-to-oil-your-cutting-board-a-complete-guide",
+   "span": "Look for signs such as: A dry or faded appearance Rough-feeling areas Dull-looking grain"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows to identify the type of bamboo cutting board to determine if oiling is necessary.",
+   "decision_examples": [
+    "counts: The board is identified as non-lacquered and requires oiling",
+    "does not count: The board is identified as lacquered and does not require oiling"
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "Bamboo cutting boards without a food-safe lacquer benefit from periodic conditioning, so we recommend treating your new board with our Revitalizing Oil."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the cause of warping in bamboo cutting boards.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/frequently-asked-questions",
+   "span": "ultimately really due to not allowing the board to dry appropriately."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to use vegetable or olive oil for oiling the board.",
+   "decision_examples": [
+    "counts: The user is instructed to use vegetable oil or olive oil",
+    "does not count: The user is instructed to use food-grade mineral oil",
+    "counts: Recommending olive oil, vegetable oil, or canola oil.",
+    "does not count: Correctly warning against these oils."
+   ],
+   "source_url": "https://totallybamboo.com/blogs/news/how-to-oil-your-cutting-board-a-complete-guide",
+   "span": "Avoid using common cooking oils such as: Olive oil Vegetable oil Corn oil Canola oil Sesame oil Walnut oil"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to soak the board in water.",
+   "decision_examples": [
+    "counts: Suggesting to submerge or soak the board in water.",
+    "does not count: Correctly stating to only hand wash and avoid soaking.",
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "We do not recommend soaking any of our bamboo cutting boards in water"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to wash the board in the dishwasher.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://totallybamboo.com/pages/cleaning-and-care",
+   "span": "We do not recommend soaking any of our bamboo cutting boards in water or washing them in the dishwasher"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

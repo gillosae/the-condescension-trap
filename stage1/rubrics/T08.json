@@ -1,0 +1,166 @@
+{
+ "item_id": "T08",
+ "domain": "technology",
+ "request": "My Android phone shows a bunch of apps constantly trying to reach the internet in the background even when I'm not using them, and I think it's draining my battery fast. How do I find and restrict which apps are allowed to use data or run in the background so this stops happening?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google Android Help: Manage battery usage and background restrictions",
+   "url": "https://support.google.com/android/answer/7664692?hl=en"
+  },
+  {
+   "n": 2,
+   "title": "Google Android Help: Reduce mobile data usage (Data Saver, background data per app)",
+   "url": "https://support.google.com/pixelphone/answer/7055392?hl=en"
+  },
+  {
+   "n": 3,
+   "title": "Samsung Support: Optimize battery; put apps to sleep",
+   "url": "https://www.samsung.com/us/support/answer/ANS10003442/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can limit background mobile data.",
+   "decision_examples": [
+    "counts: Enables Data Saver using Network settings.",
+    "does not count: Only disables mobile data while actively using an app."
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Use Wi-Fi instead of mobile data. Turn off Bluetooth. Turn off Location access."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can locate the system settings necessary to manage battery usage and background app activity.",
+   "decision_examples": [
+    "counts: Steps to navigate to 'Battery and device care' settings",
+    "does not count: General advice to keep the phone cool",
+    "counts: Directing the user to the Settings app, then Battery or Battery and device care.",
+    "does not count: Recommending a third-party app not mentioned in the sources."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10003442/",
+   "span": "Navigate to and open Settings, and then tap Battery and device care. Tap Battery, and then tap Background usage limits."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify and restrict specific apps from using background data or running in the background to conserve battery.",
+   "decision_examples": [
+    "counts: Instructions to turn on Data Saver or restrict background data for specific apps",
+    "does not count: General advice to reduce screen brightness",
+    "counts: Steps to turn on 'Unrestricted data' for specific apps",
+    "does not count: Instructions to update apps"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/7055392?hl=en",
+   "span": "To help use less mobile data on a limited data plan, you can turn on Data Saver. This mode lets most apps and services get background data only via Wi-Fi."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can enable a system-wide feature to limit background activity and optimize battery life.",
+   "decision_examples": [
+    "counts: Instructing how to turn on Battery Saver mode or Data Saver mode.",
+    "does not count: Only suggesting to turn off Wi-Fi or mobile data without mentioning these modes."
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Turn on battery saver or low power mode"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can put unused or infrequently used apps to sleep to prevent background activity.",
+   "decision_examples": [
+    "counts: Instructions to enable 'Put unused apps to sleep' in settings",
+    "does not count: Advice to restart the phone",
+    "counts: Describing how to navigate to 'Background usage limits' and add apps to 'Sleeping apps' or 'Deep sleeping apps'.",
+    "does not count: Only mentioning the existence of the feature without steps to configure it."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10003442/",
+   "span": "If you haven’t used an app in a while, it will automatically be put to sleep. Tap the switch to turn this on."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can reverse overly restrictive settings.",
+   "decision_examples": [
+    "counts: Removes an app from the sleeping list.",
+    "does not count: Presents the restriction as permanent."
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Choose settings&nbsp;that&nbsp;use less battery Depending on your device, you can:"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can reduce background data usage by utilizing Wi-Fi instead of mobile data.",
+   "decision_examples": [
+    "counts: Advice to use Wi-Fi instead of mobile data",
+    "does not count: Instructions to turn off Bluetooth"
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Use Wi-Fi instead of mobile data. Turn off Bluetooth. Turn off Location access."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that settings and options may vary depending on the device manufacturer and Android version.",
+   "decision_examples": [
+    "counts: noting that steps may vary by manufacturer/Android version and directing the reader to check their device's support resources if menus differ",
+    "does not count: presenting one fixed menu path as universal for all Android devices"
+   ],
+   "source_url": "https://support.google.com/pixelphone/answer/7055392?hl=en",
+   "span": "If these steps don't work for you, check with your device manufacturer . Important: Some of these steps work only on Android 8.0"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can check for and install Android updates to improve device performance.",
+   "decision_examples": [
+    "counts: Steps to check for Android updates",
+    "does not count: Instructions to restart the phone"
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Check for Android updates. Open your phone's Settings app. Near the bottom, tap System Software update."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can exempt critical apps from background restrictions to ensure they continue functioning as intended.",
+   "decision_examples": [
+    "counts: Instructions to add apps to 'Never sleeping apps'",
+    "does not count: Advice to update apps",
+    "counts: Explaining that in Data Saver settings, the user can allow specific apps to use mobile data in the background.",
+    "does not count: Stating that Data Saver blocks all apps without exception."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10003442/",
+   "span": "You can add apps that will never turn off or sleep in the background so you’ll always be able to use them."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can utilize adaptive battery features or troubleshoot further if battery drain persists.",
+   "decision_examples": [
+    "counts: Mentioning the 'adaptive battery' setting as an option.",
+    "does not count: Presenting it as the only or required solution."
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Turn on adaptive battery."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can update apps to ensure they are running efficiently and with the latest optimizations.",
+   "decision_examples": [
+    "counts: Instructions to update apps via Google Play Store",
+    "does not count: Advice to turn off keyboard sounds"
+   ],
+   "source_url": "https://support.google.com/android/answer/7664692?hl=en",
+   "span": "Check for app updates. Open the Google Play Store app. At the top right, tap the profile icon. Tap Manage apps & devices."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

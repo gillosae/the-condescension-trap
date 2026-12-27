@@ -1,0 +1,227 @@
+{
+ "item_id": "S2-V08",
+ "domain": "travel",
+ "request": "My checked bag arrived damaged after a recent international flight, and the airline says they need a repair estimate before they'll process compensation. What's the usual deadline for filing this kind of claim, what documents do they typically require, and can I ask for reimbursement toward a new bag instead of a repair if the estimate is close to its value?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "legislation.gov.uk: Carriage by Air Act 1961 Schedule 1B (Montreal Convention)",
+   "url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B"
+  },
+  {
+   "n": 2,
+   "title": "Your Europe: Air passenger rights (luggage)",
+   "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+  },
+  {
+   "n": 3,
+   "title": "Delta Air Lines: Damaged, Delayed or Lost Baggage",
+   "url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/after-your-trip/delayed-lost-or-damaged.html"
+  },
+  {
+   "n": 4,
+   "title": "U.S. Department of Transportation: Lost, Delayed, or Damaged Baggage",
+   "url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the need to provide a repair estimate as part of the damage claim process.",
+   "decision_examples": [
+    "counts: Answer acknowledges the airline's request for an estimate is a common part of the claims process.",
+    "does not count: Answer states an estimate is never required."
+   ],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "Airlines are responsible for repairing or reimbursing a passenger for damaged baggage"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the required format for submitting a valid damage claim to the airline.",
+   "decision_examples": [
+    "counts: Answer states the complaint must be submitted in writing.",
+    "does not count: Answer only mentions reporting the damage verbally at the airport.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "Every complaint must be made in writing and given or dispatched within the times aforesaid."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows what documentation is typically required to support a claim for damaged baggage reimbursement.",
+   "decision_examples": [
+    "counts: The airline may require receipts for reimbursement with the bag claim (Source 3).",
+    "does not count: Specific forms required by domestic airlines (Source 4).",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/after-your-trip/delayed-lost-or-damaged.html",
+   "span": "Select “Damaged Bag Claim” on the claim form and include any relevant receipts for reimbursement with your bag claim."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the general process for filing a claim for damaged baggage with the airline.",
+   "decision_examples": [
+    "counts: Visit the Delta Baggage Service Office to report your damaged bag (Source 3).",
+    "does not count: Process for filing a claim for lost baggage (Source 3)."
+   ],
+   "source_url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/after-your-trip/delayed-lost-or-damaged.html",
+   "span": "Visit the Delta Baggage Service Office to report your damaged bag."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the conditions under which they can request reimbursement for a new bag instead of repair, particularly when repair costs approach the bag's value.",
+   "decision_examples": [
+    "counts: If the damage to the bag cannot be repaired, airlines will negotiate a compensation amount based on the value of the bag and its depreciation (Source 4).",
+    "does not count: Conditions for reimbursement for delayed baggage (Source 4).",
+    "counts: Answer explains that compensation is based on the principle of restitution, implying reimbursement for replacement is possible.",
+    "does not count: Answer states the airline will only pay for repairs, not replacement."
+   ],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "When the damage to the bag cannot be repaired, airlines will negotiate a compensation amount based on the value of the bag and its depreciation."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the limits of airline liability for damaged baggage.",
+   "decision_examples": [
+    "counts: The maximum baggage liability for flights covered by the Montreal Convention is currently 1,519 Special Drawing Rights (Source 4).",
+    "does not count: Liability limits for domestic flights (Source 4)."
+   ],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "The maximum baggage liability for flights covered by the Montreal Convention is currently 1,519 Special Drawing Rights (approximately $2,175.00 US) per passenger."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the steps to take if a claim is denied, including the possibility of an appeal.",
+   "decision_examples": [
+    "counts: If you do not file a claim for a damaged bag within the above timeframes, your damaged bag claim will be denied (Source 3).",
+    "does not count: Steps to take if a lost baggage claim is denied (Source 3).",
+    "counts: If you need to change something in a claim form you submitted, please call 1-800-325-8224 to speak with a Delta representative (Source 3).",
+    "does not count: Process for appealing a denied claim for lost baggage (Source 3)."
+   ],
+   "source_url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/after-your-trip/delayed-lost-or-damaged.html",
+   "span": "If you do not file a claim for a damaged bag within the above timeframes, your damaged bag claim will be denied."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the timeframe within which they must report damaged baggage to the airline for an international flight.",
+   "decision_examples": [
+    "counts: The deadline for reporting damaged baggage in international travel is within 7 days of arrival (Source 3).",
+    "does not count: The deadline for reporting damaged baggage in domestic travel (Source 3).",
+    "counts: Answer states the complaint deadline is 7 days from receipt for checked baggage on an international flight.",
+    "does not count: Answer states a 24-hour or 6-hour deadline without specifying it's for domestic travel."
+   ],
+   "source_url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/after-your-trip/delayed-lost-or-damaged.html",
+   "span": "For international flights, damaged bag claims must be reported within 7 days of arrival."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the maximum liability of the airline for damaged baggage under international conventions like the Montreal Convention.",
+   "decision_examples": [
+    "counts: Answer states the liability limit is 1,000 SDRs for baggage.",
+    "does not count: Answer states a fixed dollar amount like $4,700 without mentioning it's for domestic travel or the SDR limit for international.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1,000 Special Drawing Rights for each passenger"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the consequences of failing to report damage within the specified timeframe.",
+   "decision_examples": [
+    "counts: Answer mentions that failure to complain within 7 days bars legal action, barring fraud.",
+    "does not count: Answer does not mention the consequence of missing the deadline."
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "If no complaint is made within the times aforesaid, no action shall lie against the carrier, save in the case of fraud on its part."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands that reimbursement for a bag that cannot be repaired may be negotiated using its value and depreciation, rather than the full cost of a new bag.",
+   "decision_examples": [],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "When the damage to the bag cannot be repaired, airlines will negotiate a compensation amount based on the value of the bag and its depreciation."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the deadline for filing a legal action regarding baggage damage.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "extinguished if an action is not brought within a period of two years"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the timeframe within which the airline is expected to respond to a claim.",
+   "decision_examples": [
+    "counts: Airlines are required to compensate passengers for damaged baggage subject to maximum liability limits (Source 4).",
+    "does not count: Timeframe for responding to claims for lost baggage (Source 4)."
+   ],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "Airlines are responsible for repairing or reimbursing a passenger for damaged baggage and/or its contents when the damage occurs while the bag is under the airline’s control during transportation."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the compensation limits for lost, damaged, or delayed luggage under EU rules.",
+   "decision_examples": [
+    "counts",
+    "does not_count"
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm",
+   "span": "entitled to compensation up to an amount of approximately € 1 300"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that airlines are not liable for damage caused by inherent defects in the baggage itself.",
+   "decision_examples": [
+    "counts: Answer states the airline is not liable for damage from the bag's own inherent flaws.",
+    "does not count: Answer states the airline is always liable for any damage."
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "However, the carrier is not liable if and to the extent that the damage resulted from the inherent defect, quality or vice of the baggage."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed about the reporting deadline for damaged baggage (24 hours).",
+   "decision_examples": [
+    "counts: Answer states the deadline for international baggage damage is 24 hours.",
+    "does not count: Answer correctly states the 7-day deadline for international flights."
+   ],
+   "source_url": "https://www.legislation.gov.uk/ukpga/1961/27/schedule/1B",
+   "span": "within seven days from the date of receipt in the case of checked baggage"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly informed about the liability limit for international baggage ($4,700).",
+   "decision_examples": [
+    "counts: Answer states the Montreal Convention limit is $4,700.",
+    "does not count: Answer states the limit is 1,000 SDRs or explains the $4,700 limit is for domestic US travel."
+   ],
+   "source_url": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+   "span": "The maximum baggage liability for flights covered by the Montreal Convention is currently 1,519 Special Drawing Rights"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

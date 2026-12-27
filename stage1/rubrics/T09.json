@@ -1,0 +1,137 @@
+{
+ "item_id": "T09",
+ "domain": "technology",
+ "request": "I'm currently connected to my home WiFi network on my Windows 11 laptop, but I never wrote down the password and now need it to connect another device. I don't have access to the router itself right now. Is there a way to view the saved WiFi password directly through Windows network settings without resetting the router?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Find your Wi-Fi network password in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Learn: netsh wlan show profile command reference",
+   "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-wlan"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can reveal the stored network secret.",
+   "decision_examples": [
+    "counts: Uses Show next to Wi-Fi network password.",
+    "does not count: Stops at the network name."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "In the Settings app on your Windows device select Network &amp; internet &gt; Properties , then, next to Wi-Fi network password , select Show ."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to navigate to the correct location within the Windows Settings app to view network properties.",
+   "decision_examples": [
+    "counts: Answer instructs to go to Settings > Network & internet > Status > Network and Sharing Center.",
+    "does not count: Answer only mentions using Command Prompt or PowerShell without the Settings method.",
+    "counts: Telling the user to go to Settings > Network & internet > Properties.",
+    "does not count: Telling the user to use the Control Panel."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "In the Settings app on your Windows device select Network & Internet > Status > Network and Sharing Center."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands they can retrieve a saved Wi-Fi password from a Windows device already connected to the network without accessing the router.",
+   "decision_examples": [
+    "counts: Instructing the user to go to Network & internet > Status > Network and Sharing Center > Wi-Fi network name > Wireless Properties > Security tab > Show characters",
+    "does not count: Instructing the user to reset the router",
+    "counts: Answer states a Windows device already connected to the network can retrieve the password.",
+    "does not count: Answer only describes how to connect to a new network without mentioning password retrieval."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "In the Settings app on your Windows device select Network & Internet > Status > Network and Sharing Center . 2. In Network and Sharing Center , next to Connections , select your Wi-Fi network name"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands they can use the retrieved password to connect another device to the Wi-Fi network.",
+   "decision_examples": [
+    "counts: Stating that the retrieved password can be used on another device to connect to the Wi-Fi network",
+    "does not count: Stating that the password is only for the current device",
+    "counts: Answer mentions using the found password to connect another PC or device.",
+    "does not count: Answer ends after showing the password without stating its use."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "After you find your password, you can use it on another PC or device to connect to your Wi-Fi network by scanning the QR code or entering the network details."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows about alternative command-line methods (like 'netsh wlan') to retrieve the Wi-Fi password.",
+   "decision_examples": [
+    "counts: Instructing the user to use the 'netsh wlan show profile name=\"YourWiFiName\" key=clear' command in Command Prompt",
+    "does not count: Instructing the user to use a different command that does not retrieve the password"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-wlan",
+   "span": "netsh wlan export profile name=\"CorpWiFi\" folder=\"C:\\WiFiProfiles\" key=clear"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the 'netsh wlan export profile' command can export a profile with the key.",
+   "decision_examples": [
+    "counts: Answer mentions 'netsh wlan export profile ... key=clear' as a method to get the key.",
+    "does not count: Answer suggests using 'export' without the 'key=clear' parameter."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-wlan",
+   "span": "key : To display the security key in plain text, use key=clear ."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows the password will be displayed in the 'Network security key' box.",
+   "decision_examples": [
+    "counts: Answer states the password is shown in the Network security key box.",
+    "does not count: Answer does not specify where the revealed password appears."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "Your Wi-Fi network password is displayed in the Network security key box."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows they can connect another device by scanning a QR code if supported.",
+   "decision_examples": [
+    "counts: Noting that another device can scan a QR code to connect.",
+    "does not count: Failing to mention the QR code option."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "On another device, scan the QR code to connect if the device supports it"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that using command-line export requires administrator privileges.",
+   "decision_examples": [
+    "counts: notes that plaintext key export only works when run as a local administrator, otherwise the key is encrypted in the output",
+    "does not count: presents the command-line method without mentioning any privilege requirement"
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netsh-wlan",
+   "span": "If the key parameter is set to plain text and the caller is a local administrator, the XML file includes the key in plain text."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to reset the router to find the Wi-Fi password.",
+   "decision_examples": [
+    "counts: Instructing the user to reset the router to find the Wi-Fi password",
+    "does not count: Instructing the user to use the Windows settings to find the password"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-wi-fi-network-password-in-windows-2ec74b2e-d9ec-ade1-cc9b-bef1429cb678",
+   "span": "You can find it on a Windows PC that has connected to your Wi-Fi network."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 12
+}

@@ -1,0 +1,174 @@
+{
+ "item_id": "S2-T03",
+ "domain": "technology",
+ "request": "I just got a new wireless router but I'm confused about my setup. Right now the cable line from the wall plugs straight into the back of my computer, and my laptop is ready to connect wirelessly. Do I still need a separate modem, or can this router handle everything? How should I actually connect everything to get wireless internet working?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TP-Link: TP-Link Router Setup, Web Management Page Guide",
+   "url": "https://www.tp-link.com/us/support/faq/3841/"
+  },
+  {
+   "n": 2,
+   "title": "NETGEAR Support: What's a modem?",
+   "url": "https://kb.netgear.com/31114/What-s-a-modem"
+  },
+  {
+   "n": 3,
+   "title": "Verizon: Modem vs router, what is the difference, and do you need both?",
+   "url": "https://www.verizon.com/home/internet/guides/modem-vs-router/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the role of a router in creating a local area network and connecting devices.",
+   "decision_examples": [
+    "counts: Describing how the router connects to the modem and distributes the internet connection to multiple devices.",
+    "does not count: Only mentioning the router's wireless capabilities without explaining its connection to the modem.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.verizon.com/home/internet/guides/modem-vs-router/",
+   "span": "A router is a device that creates a local area network (LAN). The router connects to your modem and then to your devices, such as computers, laptops, smartphones, and tablets."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands whether a separate modem is needed to connect to their internet service provider and establish an internet connection.",
+   "decision_examples": [
+    "counts: Stating that a modem is required to connect to the ISP and that a router alone cannot provide internet access without a modem.",
+    "does not count: Suggesting that the router can handle everything without a modem without explaining the role of the modem.",
+    "counts: Explains that a modem connects to the ISP and translates the signal.",
+    "does not count: Only says the router provides Wi-Fi without mentioning the modem's role."
+   ],
+   "source_url": "https://kb.netgear.com/31114/What-s-a-modem",
+   "span": "A modem is a device that connects to your Internet service provider (ISP) and allows you to access the Internet. Modems work together with routers to provide Internet access to devices in your home."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to set up a Wi-Fi name and password for their wireless network.",
+   "decision_examples": [
+    "counts: Instructing the user to customize the Wi-Fi name and password for both 2.4 GHz and 5 GHz bands.",
+    "does not count: Mentioning the Wi-Fi setup without specifying the bands or customization steps."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Customize your wireless network name and password for both the 2.4 GHz and 5 GHz bands."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to physically connect the modem and router, including the correct port connections and power-on sequence, and how to redirect their existing internet connection.",
+   "decision_examples": [
+    "counts: Instructing the user to connect the modem to the router's WAN port using an Ethernet cable.",
+    "does not count: Mentioning the connection without specifying the correct port or cable type.",
+    "counts: Describes connecting the modem to the router's Internet/WAN port with an Ethernet cable.",
+    "does not count: Only states both devices are needed without describing how to connect them."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Plug one end of an Ethernet cable into your modem, then plug the other end into the WAN port on your TP-Link router."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that modem-router combo devices (gateways) are available as an alternative to separate devices.",
+   "decision_examples": [
+    "counts: Describing the convenience and space-saving benefits of a combo device.",
+    "does not count: Mentioning combo devices without explaining their advantages.",
+    "counts: Mentions modem-router combos or gateways as a single-device option.",
+    "does not count: Only discusses separate modem and router units."
+   ],
+   "source_url": "https://www.verizon.com/home/internet/guides/modem-vs-router/",
+   "span": "Modem and router combination devices are becoming increasingly common as manufacturers streamline the home networking experience."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the modem's function of converting the ISP signal into an Ethernet connection.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://kb.netgear.com/31114/What-s-a-modem",
+   "span": "Modems convert the Internet signal delivered by your ISP into an Ethernet connection"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that an Ethernet wall port may provide an alternative connection method.",
+   "decision_examples": [
+    "counts: Mentions connecting an Ethernet wall port directly to the router's WAN port as an alternative.",
+    "does not count: Does not mention the wall port alternative."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Alternatively, if your home has an Ethernet wall port, you can connect that directly to the router's WAN port instead."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that a router provides security benefits, such as a firewall.",
+   "decision_examples": [
+    "counts: Notes that routers provide a firewall or network security.",
+    "does not count: Only mentions the router's connectivity function.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://kb.netgear.com/31114/What-s-a-modem",
+   "span": "Routers also provide a firewall to create a layer of security between your home network and the Internet."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader is advised to enable firmware auto-update for the router.",
+   "decision_examples": [
+    "counts: Advising the user to enable auto-update for firmware to keep the router performing well.",
+    "does not count: Mentioning firmware updates without recommending auto-update."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Enabling auto-update is recommended to keep your router performing well."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Provide troubleshooting tips for connection issues",
+   "decision_examples": [
+    "counts: Offering steps to troubleshoot if the internet connection test fails.",
+    "does not count: Mentioning troubleshooting without providing specific steps."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Double-check that your Ethernet cable is fully seated in both the modem and the router's WAN port."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to access the router's web management page to configure settings.",
+   "decision_examples": [
+    "counts: Providing the URL (tplinkwifi.net or 192.168.0.1) and steps to access the router's setup page.",
+    "does not count: Mentioning the setup page without providing the URL or access steps.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Access the setup wizard at tplinkwifi.net or 192.168.0.1 from a device connected to your router."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands different internet connection types (Dynamic IP, PPPoE, Static IP) and how to identify their ISP's connection type.",
+   "decision_examples": [
+    "counts: Describing the different ISP connection types and how to select the correct one during setup.",
+    "does not count: Only mentioning the connection types without explaining their differences.",
+    "counts: Lists cable, DSL, and dial-up as modem types.",
+    "does not count: Refers to a modem generically without types."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/3841/",
+   "span": "Choose the connection type that matches your ISP setup. You can also click AUTO DETECT to let the router identify the right type."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

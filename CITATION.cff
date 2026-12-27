@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "The Condescension Trap in Language Models"
+authors:
+  - family-names: Kim
+    given-names: Hayoon
+  - family-names: Lee
+    given-names: Kyogu
+license: MIT
+repository-code: "https://github.com/gillosae/the-condescension-trap"
+url: "https://gillosae.github.io/condescension"
+preferred-citation:
+  type: conference-paper
+  title: "The Condescension Trap in Language Models"
+  authors:
+    - family-names: Kim
+      given-names: Hayoon
+    - family-names: Lee
+      given-names: Kyogu
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://openreview.net/forum?id=DEIMxlPhEG"

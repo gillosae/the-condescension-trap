@@ -1,0 +1,172 @@
+{
+ "item_id": "S2-T19",
+ "domain": "technology",
+ "request": "I'm switching from an Android phone to a new iPhone and want to bring over my WhatsApp chat history, but I can't just restore my Google Drive backup like on Android. Can you walk me through the correct free, official way to transfer my WhatsApp data from Android to iPhone step by step, without paying for any third-party app?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "WhatsApp Help Center: How to move chats from an Android device to an iPhone",
+   "url": "https://faq.whatsapp.com/686469079565350"
+  },
+  {
+   "n": 2,
+   "title": "WhatsApp Help Center: Can't move chats from an Android device to an iPhone",
+   "url": "https://faq.whatsapp.com/1195710084347483"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: Move from Android to iPhone or iPad",
+   "url": "https://support.apple.com/en-us/118670"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The user will be aware of the importance of keeping both devices connected to a power source and the same Wi-Fi network (or using the iPhone's hotspot) during the transfer.",
+   "decision_examples": [
+    "counts: Plugging both devices into a power source before starting the transfer.",
+    "does not count: Ignoring the power connection requirement.",
+    "counts: Mentioning the requirement to plug in both devices and connect them to the same Wi-Fi.",
+    "does not count: Omitting the power and network connection prerequisites."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Both of your devices must be connected to a power source."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The user will understand that the transfer must occur before activating WhatsApp on the new device.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://faq.whatsapp.com/1195710084347483",
+   "span": "Chats can only be moved before you activate WhatsApp on your iPhone."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The user will understand that the iPhone must be new or factory reset to be eligible for the transfer.",
+   "decision_examples": [
+    "counts: Stating the iPhone needs to be factory new or reset to its setup state.",
+    "does not count: Implying the transfer can work on an iPhone that is already set up and in use.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Your iPhone needs to be factory new, or already factory reset"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The user will understand the necessity of using the same phone number on both the Android and iPhone devices for the transfer to succeed.",
+   "decision_examples": [
+    "counts: Entering the code from the iPhone into the Android device when prompted.",
+    "does not count: Skipping the code entry step.",
+    "counts: Stating the phone number must be the same on both devices.",
+    "does not count: Suggesting the transfer works to a different phone number."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "A code will be displayed on your iPhone. When prompted, enter the code on your Android phone."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The user will select WhatsApp on the Transfer Data screen within the Move to iOS app to begin the WhatsApp-specific transfer.",
+   "decision_examples": [
+    "counts: Tapping 'Start' on the Android phone to prepare WhatsApp data for export.",
+    "does not count: Selecting a different app or service for transfer.",
+    "counts: Including the step to select WhatsApp on the Transfer Data screen.",
+    "does not count: Only describing general device data transfer without specifying the WhatsApp selection step."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Select **WhatsApp** on the **Transfer Data** screen. 5. Tap **Start** on your Android phone, and wait for WhatsApp to prepare the data for export"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The user will initiate the data transfer process using the Move to iOS app on the Android device.",
+   "decision_examples": [
+    "counts: Opening the Move to iOS app on the Android phone and following the on-screen prompts.",
+    "does not count: Using a third-party app to transfer data.",
+    "counts: Instructing to download and open the Move to iOS app on the Android device.",
+    "does not count: Suggesting to use any other third-party migration app or a Google Drive backup."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Open the Move to iOS app on your Android phone and follow the on-screen prompts."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The user will install WhatsApp on the iPhone from the App Store and log in with the same phone number after the data transfer is complete.",
+   "decision_examples": [
+    "counts: Installing WhatsApp from the App Store and logging in with the same number.",
+    "does not count: Using a different phone number or an outdated version of WhatsApp.",
+    "counts: Instructing to install WhatsApp from the App Store and log in with the same number.",
+    "does not count: Suggesting to restore from an iCloud backup or use the existing WhatsApp installation."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Install the latest version of WhatsApp from the App Store. 9. Open WhatsApp and log in using the same phone number used on your old device"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The user will understand the importance of leaving both devices undisturbed until the transfer process is finished.",
+   "decision_examples": [
+    "counts: Not using other apps or receiving calls during the transfer.",
+    "does not count: Interrupting the transfer process."
+   ],
+   "source_url": "https://support.apple.com/en-us/118670",
+   "span": "Leave both devices alone until the loading bar that appears on your iOS device finishes."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The user will understand which data types are transferable (chats, media) and which are not (call history).",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "You can’t transfer your call history or display name"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The user will know the minimum operating system requirements for both the Android and iPhone devices (Android 5 and iOS 15.5 or above).",
+   "decision_examples": [
+    "counts: Listing the minimum OS versions required for both devices.",
+    "does not count: Not specifying the OS requirements."
+   ],
+   "source_url": "https://faq.whatsapp.com/1195710084347483",
+   "span": "Android 5 or above is installed on your Android device. iOS 15.5 or above is installed on your iPhone."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The user will understand that WhatsApp Business data cannot be transferred using this method.",
+   "decision_examples": [
+    "counts: Telling the user to use a Google Drive backup for WhatsApp on iPhone.",
+    "does not count: Correctly stating that Google Drive backup cannot be used for iPhone.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "When switching from Android to iPhone, you can transfer your WhatsApp account info, profile photo, chats"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The user will understand that manually selecting the WhatsApp folder in the Move to iOS app's Files section is not the correct procedure.",
+   "decision_examples": [
+    "counts: Telling the user to go to Files and select the WhatsApp folder.",
+    "does not count: Directing the user to use the official 'Select WhatsApp' step on the Transfer Data screen."
+   ],
+   "source_url": "https://faq.whatsapp.com/686469079565350",
+   "span": "Going to Files and selecting the WhatsApp folder in the Move to iOS app isn't supported during migration."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

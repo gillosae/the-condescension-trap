@@ -1,0 +1,232 @@
+{
+ "item_id": "S2-V-alt1",
+ "domain": "travel",
+ "request": "I'm planning a 10-day trip with several domestic flights along Australia's east coast, stopping in Sydney, Brisbane, and Cairns. What do I need to know about checked baggage allowances between these flights, change or cancellation policies if my plans shift, and any current ID or government travel requirements for domestic flights in Australia?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Qantas: Checked baggage",
+   "url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html"
+  },
+  {
+   "n": 2,
+   "title": "Qantas: Conditions of Carriage",
+   "url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage"
+  },
+  {
+   "n": 3,
+   "title": "Qantas: Travel documents and requirements",
+   "url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html"
+  },
+  {
+   "n": 4,
+   "title": "ACCC: Travel delays and cancellations",
+   "url": "https://www.accc.gov.au/consumers/specific-products-and-activities/travel-delays-and-cancellations"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the maximum size limits for checked baggage on Australian domestic flights.",
+   "decision_examples": [
+    "counts: Stating the total dimensions for each piece cannot exceed 140cm.",
+    "does not count: Only mentioning weight limits without size restrictions.",
+    "counts: Stating that total dimensions cannot be more than 140cm.",
+    "does not count: Providing size limits for international flights or carry-on baggage."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html",
+   "span": "The total dimensions for each piece can’t be more than 140cm (55in)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands their rights and potential remedies in the event of a flight delay or cancellation, whether due to airline or external factors, including rebooking or refunds.",
+   "decision_examples": [
+    "counts: Remedies available to passengers if a flight is delayed or cancelled due to events within the airline's control.",
+    "does not count: Specific personal travel plans.",
+    "counts: Remedies available to passengers if a flight is delayed or cancelled due to events beyond the airline's control.",
+    "counts: Explaining that for a Significant Change due to Events Within Our Control, Qantas will rebook or refund."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "If, due to Events Within Our Control, after you buy your Ticket we make a Significant Change to your flight we will, in addition to any other rights you have: (a) rebook you on the next available flight (or combination"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows they can find their specific ticketed baggage allowance in their booking details.",
+   "decision_examples": [
+    "counts: Directing the reader to 'Manage booking' to see their ticketed baggage allowance.",
+    "does not count: Only providing the general standard allowance."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html",
+   "span": "If you’ve already booked your flight, you can see your ticketed baggage allowance at Manage booking ."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that change and cancellation policies are determined by the specific fare rules associated with their ticket.",
+   "decision_examples": [
+    "counts: Conditions under which a flight can be changed or cancelled without penalty.",
+    "does not count: Specific examples of personal travel plans.",
+    "counts: Directing the reader to check the Fare Rules for their specific booking to understand change fees or restrictions.",
+    "does not count: Providing a generic statement like 'changes are allowed' without referencing the Fare Rules."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "The Fare Rules include information about whether you can change or cancel your fare. Please note in particular any change fees or restrictions that may apply."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that baggage allowances may vary for partner airlines or codeshare flights.",
+   "decision_examples": [
+    "counts: Advising the user to check Manage booking for partner airline allowances.",
+    "does not count: Providing specific baggage rules for Jetstar or other specific partners."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html",
+   "span": "If you’re travelling on a partner airline, your baggage allowance may be different."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify the checked baggage allowance for domestic flights within Australia, considering travel class and frequent flyer status, as well as weight and size restrictions.",
+   "decision_examples": [
+    "counts: Economy class domestic flight baggage allowance of 1 piece up to 23kg.",
+    "does not count: Specific instructions on how to pack baggage.",
+    "counts: Stating that for Economy on Australian domestic flights, the allowance is 1 piece up to 23kg.",
+    "does not count: Stating a general weight limit without specifying the piece allowance for the relevant travel class."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html",
+   "span": "Your allowance on Qantas-operated flights in Economy top-aligned Australian domestic 1 piece Up to 23kg (50lb)"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows the current identification requirements for domestic flights in Australia, including acceptable forms of identification.",
+   "decision_examples": [
+    "counts: Acceptable forms of photo ID for domestic flights within Australia.",
+    "does not count: Specific personal identification details.",
+    "counts: Listing acceptable forms of photo ID like a valid passport or Australian Driver's Licence.",
+    "does not count: Stating that no ID is required for domestic flights."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html",
+   "span": "A valid passport. A valid Australian Driver's Licence (physical or digital). An original or certified copy of an Australian birth certificate or citizenship document."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that additional identification may be required for domestic flights departing from international terminals.",
+   "decision_examples": [
+    "counts: Specifying that for flights QF1-QF399 from an international terminal, a valid photo ID is required.",
+    "does not count: Applying the same ID rules to all domestic flights without this distinction.",
+    "counts: Mentioning that valid photo ID is required and international check-in times apply.",
+    "does not count: Discussing ID requirements for international travel or unaccompanied minors."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html",
+   "span": "If your domestic flight departs from an international terminal: you'll need to show a valid photo ID"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows acceptable forms of non-photo ID for domestic travel.",
+   "decision_examples": [
+    "counts: Listing an Australian Medicare card or Qantas booking reference as acceptable non-photo ID.",
+    "does not count: Including a library card or a handwritten note."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html",
+   "span": "Acceptable forms of non-photo ID non-photo Australian Medicare card. ATM or credit card. Qantas booking reference or"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the conditions under which a passenger may be denied boarding, including the need for valid travel documents.",
+   "decision_examples": [
+    "counts: Conditions under which a passenger may be refused carriage due to invalid travel documents.",
+    "does not count: Specific personal travel plans."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "You must ensure you have with you when you travel your Ticket or a booking reference for domestic travel, identification, all necessary travel documents and anything else you need to travel"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that power banks are prohibited in checked baggage and must be carried in carry-on luggage.",
+   "decision_examples": [
+    "counts: Advising that power banks must be packed in carry-on, not checked baggage.",
+    "does not count: Not mentioning restrictions on power banks.",
+    "counts: Stating that power banks must be packed in carry-on baggage.",
+    "does not count: Discussing rules for spare batteries or medical equipment."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/baggage/checked-baggage.html",
+   "span": "Power banks are prohibited in your checked baggage. Please pack them in your carry-on"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the consequences of missing a flight or failing to check in.",
+   "decision_examples": [
+    "counts: Stating that the booking may be cancelled and the user should check the Fare Rules.",
+    "does not count: Guaranteeing a refund or credit in all cases of missed flights."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "If you do not turn up or miss your flight your booking may be cancelled and you need to check the Fare Rules."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they may be eligible for a travel credit if their plans shift due to events beyond their control.",
+   "decision_examples": [
+    "counts: Explaining that for non-refundable fares, a credit may be given if prevented from travelling by Events Beyond Your Control.",
+    "does not count: Stating that all tickets are fully refundable for any reason."
+   ],
+   "source_url": "https://www.accc.gov.au/consumers/specific-products-and-activities/travel-delays-and-cancellations",
+   "span": "where the booking can’t proceed due to reasons out of both your control and the travel provider’s control. This is sometimes called a ‘force majeure’ term. What you are entitled to might be different in each situation"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows the conditions under which a passenger may be entitled to compensation for lost, delayed, or damaged baggage.",
+   "decision_examples": [
+    "counts: Conditions under which a passenger may be entitled to compensation for delayed, lost, or damaged baggage.",
+    "does not count: Specific personal travel plans."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "If your Checked Baggage is damaged, lost or delayed you may have a right to compensation from us: (a) in the case of international carriage, under the applicable Convention (see 16.1), (b) where your Ticket is wholly for carriage within"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the specific conditions and requirements for travelling with children.",
+   "decision_examples": [
+    "counts: Additional requirements for children under 12 years of age travelling unaccompanied.",
+    "does not count: Specific personal travel plans."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html",
+   "span": "There are additional requirements for children under 12 years of age travelling unaccompanied. For more information, see unaccompanied minors and young passengers."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly states that no identification is needed for domestic flights.",
+   "decision_examples": [
+    "counts: Stating 'No ID is needed for domestic flights in Australia.'",
+    "does not count: Correctly stating that ID may be requested and listing acceptable forms."
+   ],
+   "source_url": "https://www.qantas.com/au/en/travel-info/travel-advice/travel-documents.html",
+   "span": "If you're travelling on a Qantas domestic flight within Australia (flights QF400 and above), you may be asked to show ID."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element incorrectly claims that all tickets can be changed or cancelled without charge.",
+   "decision_examples": [
+    "counts: Stating 'You can change or cancel your booking anytime without fees.'",
+    "does not count: Correctly stating that change fees and rules depend on the Fare Rules."
+   ],
+   "source_url": "https://www.qantas.com/en-au/book/flights/conditions-of-carriage",
+   "span": "Your booking is subject to the Fare Rules applicable to the type of fare you choose."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

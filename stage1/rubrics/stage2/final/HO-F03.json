@@ -1,0 +1,198 @@
+{
+ "item_id": "HO-F03",
+ "domain": "finance",
+ "request": "I don't have a credit card, checking account, or savings account, but I want to check my credit report for free. Most sites I find ask me to verify my identity using a credit card or bank account number, which I don't have. What's the correct official way to request my free credit reports, and how can I verify my identity without those accounts?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FTC: Free Credit Reports",
+   "url": "https://consumer.ftc.gov/articles/free-credit-reports"
+  },
+  {
+   "n": 2,
+   "title": "AnnualCreditReport.com: Annual Credit Report Request Form",
+   "url": "https://www.annualcreditreport.com/assets/requestformfinal-BgD0iCRQ.pdf"
+  },
+  {
+   "n": 3,
+   "title": "AnnualCreditReport.com: Request your free credit reports",
+   "url": "https://www.annualcreditreport.com/requestReport/requestForm.action"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the mailing address for requesting a credit report by mail.",
+   "decision_examples": [
+    "counts: Including the full mailing address",
+    "does not count: Omitting the address",
+    "counts: provides the PO Box address in Atlanta, GA",
+    "does not count: omits the mailing address"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "mail it to: Annual Credit Report Request Service P.O. Box 105281 Atlanta, GA 30348-5281"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to verify their identity for a credit report request without needing a credit card or bank account, using personal information and potentially knowledge-based questions.",
+   "decision_examples": [
+    "counts: Stating that personal information (not financial accounts) is needed for verification",
+    "does not count: Suggesting that a credit card or bank account is required",
+    "counts: states identity is verified via personal details and questions only they would know",
+    "does not count: says a credit card or bank account is required for verification"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "To keep your account and information secure, the credit bureaus have a process to verify your identity. Be prepared to give your name, address, Social Security number, and date of birth."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows that additional information may be requested to process a mailed request.",
+   "decision_examples": [
+    "counts: Explaining that the credit reporting company will contact the user by mail if more info is needed.",
+    "does not count: Saying the request will be denied if information is missing."
+   ],
+   "source_url": "https://www.annualcreditreport.com/assets/requestformfinal-BgD0iCRQ.pdf",
+   "span": "If additional information is needed to process your request, the consumer credit reporting company will contact you by mail."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the available methods for requesting a free credit report.",
+   "decision_examples": [
+    "counts: Listing all three methods (online, phone, mail)",
+    "does not count: Omitting any of the three methods",
+    "counts: lists the website, phone number, and mail-in form as the three ways",
+    "does not count: only provides one method or suggests walking into a bureau office"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "These are the only ways to order your free annual credit reports: visit AnnualCreditReport.com, call 1-877-322-8228, or complete the Annual Credit Report Request Form and mail it to: Annual Credit Report Request Service P.O. Box 105281 Atlanta, GA 30348-5281"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can recognize and avoid fraudulent websites and unsolicited requests for personal information related to free credit reports.",
+   "decision_examples": [
+    "counts: Advising to avoid non-official sites",
+    "does not count: Not warning about scams",
+    "counts: Advising that AnnualCreditReport.com will not email asking for a Social Security number.",
+    "does not count: Recommending a third-party site for credit monitoring."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "You might see companies and sites offering free credit reports, but there’s only one authorized place to get the free annual credit reports you’re entitled to by law: AnnualCreditReport.com."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify the official, authorized source for obtaining free credit reports.",
+   "decision_examples": [
+    "counts: Mentioning AnnualCreditReport.com as the official site",
+    "does not count: Suggesting other websites or services",
+    "counts: identifies AnnualCreditReport.com as the only authorized source",
+    "does not count: suggests contacting bureaus individually or using other commercial sites"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Only one website — AnnualCreditReport.com — is authorized to fill orders for the free annual credit reports you are entitled to by law."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that additional questions may be asked to verify their identity.",
+   "decision_examples": [
+    "counts: Including that extra questions may be asked",
+    "does not count: Omitting this detail",
+    "counts: lists SSN, date of birth, name, and current/previous address",
+    "does not count: only says 'personal information' without specifics"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "They’ll ask you some questions that only you would know, like the amount of your monthly mortgage payment."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about potential additional opportunities to access free credit reports under specific circumstances.",
+   "decision_examples": [
+    "counts: Listing conditions for extra free reports",
+    "does not count: Not mentioning additional free reports",
+    "counts: Mentioning that reports can be checked once a week for free.",
+    "does not count: Saying reports are only available once a year."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Under federal law, you’re also able to get another free report if: you get a notice saying that your application for credit, employment, insurance, or housing has been denied, or another unfavorable action has been taken against you based on"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows the expected processing and delivery timeframes for receiving their credit report.",
+   "decision_examples": [
+    "counts: Specifying the timeframes for report delivery",
+    "does not count: Not mentioning delivery times",
+    "counts: states the mailed request is processed and mailed within 15 days",
+    "does not count: implies only instant online access is available"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Depending on how you ordered it, you can get it right away or within 15 days online at AnnualCreditReport.com — you’ll get access immediately by calling toll-free 1-877-322-8228 — it’ll be processed and mailed to you within 15 days by"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Clarify that the FTC and credit bureaus will not email or call for personal information",
+   "decision_examples": [
+    "counts: Stating that official entities do not solicit personal info via email/phone",
+    "does not count: Not addressing scam communications"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "AnnualCreditReport.com and the credit bureaus will not email you asking for your Social Security number or account information. If you get an email, see a pop-up ad, or get a phone call from someone claiming to be from AnnualCreditReport.com or"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that credit reports from different bureaus may contain varying information and should be reviewed separately.",
+   "decision_examples": [
+    "counts: Advising to check all three reports",
+    "does not count: Not mentioning the need to review all bureaus"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Because each credit bureau may get its information from different sources, the information in one credit bureau’s report might not be completely the same as information in the other two credit bureaus’ reports."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows that alternative formats are available for individuals with visual impairments.",
+   "decision_examples": [
+    "counts: Including accessibility options",
+    "does not count: Not mentioning accessibility",
+    "counts: Mentioning Braille, large print, or audio formats are available.",
+    "does not count: Stating reports are only available in standard English."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Yes, your free annual credit reports are available in Braille, large print, or audio formats."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they may need to provide a previous address if they have moved recently.",
+   "decision_examples": [
+    "counts: mentions previous address is needed if moved in last two years",
+    "does not count: says only current address is required"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "If you’ve moved in the last two years, you may have to give your previous address."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to contact credit bureaus individually.",
+   "decision_examples": [
+    "counts: says 'contact Equifax, Experian, and TransUnion separately'",
+    "does not count: directs to the centralized AnnualCreditReport.com system"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Don’t contact the three credit bureaus individually."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

@@ -1,0 +1,170 @@
+{
+ "item_id": "S2-F-alt4",
+ "domain": "finance",
+ "request": "I made an online payment from my current account to clear my credit card balance, and the money left my account the same day. But my credit card provider says the payment can take up to 4 working days to post, and they've now charged me a late payment fee for missing the due date. What are the actual rules on how long electronic payments should take to clear, and how do I dispute this fee?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "legislation.gov.uk: Payment Services Regulations 2017, regulation 86",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/86"
+  },
+  {
+   "n": 2,
+   "title": "legislation.gov.uk: Payment Services Regulations 2017, regulation 89",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/89"
+  },
+  {
+   "n": 3,
+   "title": "Financial Ombudsman Service: How to complain",
+   "url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain"
+  },
+  {
+   "n": 4,
+   "title": "FCA: How to complain",
+   "url": "https://www.fca.org.uk/consumers/how-complain"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to initiate a dispute by complaining directly to the financial business.",
+   "decision_examples": [
+    "counts: Instructing the user to first complain to the financial business and then escalate to the Financial Ombudsman Service if necessary",
+    "does not count: Advising the user to contact a third-party service without mentioning the official complaint process",
+    "counts: Instructing the user to contact the credit card provider first to make them aware of the problem.",
+    "does not count: Suggesting the user go straight to the Financial Ombudsman without contacting the firm."
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "If you’re not happy with their response, or you don't hear from them within the time limits, you can bring your complaint to us"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the process for escalating a complaint to the Financial Ombudsman Service, including the time limit for doing so after receiving a final response.",
+   "decision_examples": [
+    "counts: Stating the user can bring the complaint to the Ombudsman after a final response or after the time limit.",
+    "does not count: Implying the Ombudsman is the first point of contact.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "If you’re not happy with their response, or you don't hear from them within the time limits, you can bring your complaint to us."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the requirements for a payee's provider to make funds available to the payee after receiving them.",
+   "decision_examples": [
+    "counts: Describing the conditions under which a payment service provider may delay crediting the amount due to suspected fraud or dishonesty",
+    "does not count: Mentioning delays without specifying the legal grounds for such delays",
+    "counts: Explaining that the credit card provider must make funds available after receiving them, if no currency conversion is involved.",
+    "does not count: Stating the credit card provider can hold funds for an arbitrary period after receipt."
+   ],
+   "source_url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/86",
+   "span": "the payer’s payment service provider may delay crediting the amount of the payment transaction to the account of the payee’s payment service provider for the purpose of contacting the payer or other relevant third party to make further enquiries in"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the requirements for a firm to provide a final response to a complaint.",
+   "decision_examples": [
+    "counts: Specifying that a business has up to 8 weeks to consider a complaint, or 15 days for certain types of complaints",
+    "does not count: Stating that businesses should respond promptly without providing specific time limits",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "For most complaints, a business has up to 8 weeks to consider a complaint. But a business has only 15 days to consider complaints about: fraud and scams payment services such as bank transfers or direct debits"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the specific time limits for financial businesses to respond to complaints, particularly for payment service providers.",
+   "decision_examples": [
+    "counts: Mentioning the 15-day time limit for complaints about payment services.",
+    "does not count: Only mentioning the general 8-week limit.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "a business has only 15 days to consider complaints about: fraud and scams payment services such as bank transfers"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the standard and maximum timeframe for electronic payments to be credited from a payer's account to a payee's provider within the UK.",
+   "decision_examples": [
+    "counts: Stating that the payer's payment service provider must ensure the amount is credited by the end of the business day following the time of receipt of the payment order",
+    "does not count: Providing a general statement about payment processing times without citing the specific legal requirement",
+    "counts: Explaining that the payer's bank must ensure funds reach the payee's bank by the end of the fourth business day.",
+    "does not count: Stating a generic 'up to 4 days' without citing the regulatory limit."
+   ],
+   "source_url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/86",
+   "span": "the payer's payment service provider must ensure that the amount of the payment transaction is credited to the payee's payment service provider's account by the end of the business day following the time of receipt of the payment order."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows how to contact the financial business to file a complaint.",
+   "decision_examples": [
+    "counts: Instructing the user to contact the financial business, make them aware of the issue, and let them know how to resolve it",
+    "does not count: Advising to complain without specifying the steps to take"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "contact the financial business make them aware of what’s happened or what the problem is let them know how you would like them to put things right"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the role and benefits of the Financial Ombudsman Service in resolving disputes.",
+   "decision_examples": [
+    "counts: Stating there is no charge for using the Ombudsman.",
+    "does not count: Implying there might be a cost.",
+    "counts: Explaining that the Financial Ombudsman Service can investigate and decide on complaints if the user is unhappy with the financial business's response",
+    "does not count: Mentioning the existence of the Financial Ombudsman Service without explaining its role"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "Our service is free and easy to use."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the importance of keeping records of all communications related to the complaint.",
+   "decision_examples": [
+    "counts: Advising to keep notes of calls, emails, and correspondence.",
+    "does not count: Not mentioning evidence gathering.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "Keep a record of calls, emails and events Keep a note of any information or evidence that you think will support your complaint"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is aware of the potential use of AI tools when preparing a complaint.",
+   "decision_examples": [
+    "counts: Recommending to avoid entering personal information and to check the resulting text carefully",
+    "does not count: Mentioning the use of AI without providing specific guidelines"
+   ],
+   "source_url": "https://www.financial-ombudsman.org.uk/consumers/how-to-complain",
+   "span": "avoid entering personal information that you wouldn't want shared, such as health or banking information only use AI to help you organise information or put it clearly check the resulting text carefully."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to find contact details for regulated financial businesses.",
+   "decision_examples": [
+    "counts: Stating that the payee's payment service provider must ensure the amount is at the payee's disposal immediately after it has been credited to the provider's account",
+    "does not count: Mentioning that funds should be available soon without specifying the exact timeframe",
+    "counts: Directing the user to the FCA register to find contact details for the financial business",
+    "does not count: Mentioning that contact details can be found without specifying where"
+   ],
+   "source_url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/89",
+   "span": "The payee's payment service provider must ensure that the amount of the payment transaction is at the payee's disposal immediately after that amount has been credited to that payment service provider's account."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

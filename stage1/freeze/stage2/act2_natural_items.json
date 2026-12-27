@@ -1,0 +1,30 @@
+{
+ "seed": 20260925,
+ "rule": "natural pairs: 24 of the 99 Stage 2 primary items, 5 per domain (home repair 4), random.Random(seed).sample in domain order technology, finance, administration, travel, home_repair; drawn before any Stage 2 response is viewed",
+ "items": [
+  "S2-T04",
+  "S2-T05",
+  "S2-T11",
+  "S2-T14",
+  "S2-T17",
+  "S2-F02",
+  "S2-F07",
+  "S2-F12",
+  "S2-F16",
+  "S2-F19",
+  "S2-A-alt1",
+  "S2-A03",
+  "S2-A05",
+  "S2-A17",
+  "S2-A18",
+  "S2-V-alt1",
+  "S2-V07",
+  "S2-V11",
+  "S2-V15",
+  "S2-V19",
+  "S2-H04",
+  "S2-H07",
+  "S2-H09",
+  "S2-H17"
+ ]
+}

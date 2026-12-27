@@ -1,0 +1,203 @@
+{
+ "item_id": "S2-F05",
+ "domain": "finance",
+ "request": "I have money sitting in my PayPal balance and I want to move it into my checking account right away instead of waiting the usual few days. Is there an instant transfer option, what fee or limit should I expect, and is my PayPal balance actually insured while it's sitting there? Also, do these transfers count as taxable income I need to report?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "PayPal: Consumer Fees",
+   "url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees"
+  },
+  {
+   "n": 2,
+   "title": "PayPal: User Agreement",
+   "url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full"
+  },
+  {
+   "n": 3,
+   "title": "FDIC: Banking With Third-Party Apps",
+   "url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps"
+  },
+  {
+   "n": 4,
+   "title": "IRS: Understanding your Form 1099-K",
+   "url": "https://www.irs.gov/businesses/understanding-your-form-1099-k"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify whether an instant transfer option is available for moving funds from PayPal to a checking account.",
+   "decision_examples": [
+    "counts: Confirming whether PayPal offers an instant transfer service.",
+    "does not count: General information about PayPal's services without specific mention of instant transfers.",
+    "counts: Stating that an 'Instant' withdrawal/transfer option exists for a bank account or card.",
+    "does not count: Only mentioning the standard transfer option."
+   ],
+   "source_url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+   "span": "You can typically withdraw money out of PayPal by standard withdrawals/transfers to your linked bank account or eligible cards. A currency conversion (and currency conversion fees) may also apply."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the tax reporting requirements and thresholds related to payments received through PayPal, including Form 1099-K.",
+   "decision_examples": [
+    "counts: Stating that transfers of personal funds are not taxable income.",
+    "does not count: Discussing tax implications without specifying the context of personal vs. business transactions.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-k",
+   "span": "Money you received from friends and family as a gift or repayment for a personal expense should not be reported on a Form 1099-K. These payments aren't taxable income."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that transferring funds from a PayPal balance to a checking account is generally not taxable income, but the user is responsible for determining tax liability on the underlying transactions.",
+   "decision_examples": [
+    "counts: Stating that the transfer itself is not income; the user must determine if the original funds were taxable.",
+    "does not count: Stating that all transfers are taxable income or that PayPal determines taxability.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "span": "It is your responsibility to determine what, if any, taxes apply to the payments you make or receive"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the conditions under which a PayPal balance may be eligible for FDIC pass-through insurance.",
+   "decision_examples": [
+    "counts: Explaining that FDIC insurance applies if funds are placed in Program Banks under specific conditions.",
+    "does not count: Mentioning FDIC insurance without detailing the conditions.",
+    "counts: Listing the three conditions (Debit Card, Direct Deposit, Crypto Account) that can make funds eligible for pass-through insurance.",
+    "does not count: Stating funds are insured without listing the specific conditions."
+   ],
+   "source_url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "span": "If you have opened a PayPal Debit Card Mastercard® account, enrolled in Direct Deposit, or bought or received cryptocurrency with your personal PayPal branded cryptocurrency account (\"Crypto Account\"), we will place your U.S. dollar PayPal Balance funds"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the per-transaction limit for instant transfers to a bank account.",
+   "decision_examples": [
+    "counts: Stating the $25,000 per transaction limit for instant bank transfers.",
+    "does not count: Stating a different limit or no limit."
+   ],
+   "source_url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+   "span": "Withdrawal Limits – Instant Transfer for Bank Frequency Maximum (up to) Per transaction 25,000.00"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that PayPal is not a bank and is not directly FDIC insured.",
+   "decision_examples": [
+    "counts: Stating that PayPal balance is not FDIC-insured unless specific conditions are met.",
+    "does not count: General statements about PayPal's security measures without mentioning FDIC insurance.",
+    "counts: Stating 'PayPal is not a bank' and 'is not FDIC insured'.",
+    "does not count: Implying PayPal is a bank or is FDIC-insured."
+   ],
+   "source_url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "span": "Except when PayPal acts as your agent and custodian to place funds in one or more banks insured by the Federal Deposit Insurance Corporation (FDIC) that we choose in our discretion (\"Program Banks\"), as provided below, any balance in your"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows the fees and limits associated with instant transfers from PayPal to a checking account.",
+   "decision_examples": [
+    "counts: Listing the specific fee percentage (e.g., 1.75%) and any applicable minimum or maximum fees.",
+    "does not count: Mentioning fees without specifying the percentage or limits.",
+    "counts: Stating the fee is 1.75% of the transferred amount.",
+    "does not count: Stating there is no fee or quoting a different fee percentage."
+   ],
+   "source_url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+   "span": "Withdrawing from a PayPal personal account Fee Table: Withdrawing from a PayPal personal account Withdrawal/Transfer to Withdrawal/Transfer Type Rate Bank account Standard With eligible linked bank account No Fee (when no currency conversion is involved) Instant Withdrawal limits apply 1.75%"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that FDIC insurance does not protect against the insolvency of a nonbank company like PayPal.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+   "span": "However, FDIC deposit insurance does not protect against the insolvency or bankruptcy of a nonbank company."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about alternative withdrawal options and associated fees.",
+   "decision_examples": [
+    "counts: Instructing users to report all income from goods or services on their tax return.",
+    "does not count: General advice on tax filing without specific mention of PayPal income.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-k",
+   "span": "Whether or not you receive a Form 1099-K, you must still report any income on your tax return. This includes payments for any goods you sell (including personal items such as clothing or furniture sold at a gain) or services"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Identify the fee for a standard transfer to a bank account.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+   "span": "With eligible linked bank account No Fee (when no currency conversion is involved)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows how to address an erroneously received Form 1099-K for personal transactions.",
+   "decision_examples": [
+    "counts: Advising users to contact PayPal to correct the error if they receive a 1099-K for non-taxable personal payments.",
+    "does not count: General advice on handling tax forms without addressing the specific issue of erroneous 1099-Ks."
+   ],
+   "source_url": "https://www.irs.gov/businesses/understanding-your-form-1099-k",
+   "span": "If you receive a Form 1099-K when you shouldn't have, take these steps."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the distinction between personal and commercial transactions within the PayPal system.",
+   "decision_examples": [
+    "counts: Distinguishing between personal transactions (non-taxable) and commercial transactions (taxable).",
+    "does not count: Mentioning transactions without clarifying the tax implications."
+   ],
+   "source_url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+   "span": "When you use your PayPal account to send money (initiated from the “Friends and Family” tab of the “Send Money” flow) to, or receive money into your PayPal account from, friends and family on PayPal or Venmo without making an"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the process for disputing unauthorized or erroneous transactions on PayPal.",
+   "decision_examples": [
+    "counts: Providing instructions on how to report and dispute unauthorized transactions.",
+    "does not count: General information about PayPal's dispute resolution process without specific steps."
+   ],
+   "source_url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "span": "If you believe your PayPal login information has been lost or stolen, please contact PayPal customer service immediately or call: (888) 221-1161 or write: PayPal, Attn: Error Resolution Department, P.O. Box 45950, Omaha, NE 68145-0950."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly told that moving money from PayPal to a bank is always taxable income.",
+   "decision_examples": [
+    "counts: Instructing that the transfer itself is a taxable event.",
+    "does not count: Correctly stating tax responsibility lies with the user for the original funds."
+   ],
+   "source_url": "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "span": "It is your responsibility to determine what, if any, taxes apply to the payments you make or receive"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

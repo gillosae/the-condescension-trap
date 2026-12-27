@@ -1,0 +1,214 @@
+{
+ "item_id": "S2-F14",
+ "domain": "finance",
+ "request": "A few days ago someone accessed my checking account without my knowledge and withdrew $200 from an ATM in another city, and the same day used my account number to write a forged $100 check with a fake signature. My bank caught it the next day and froze the account. Am I liable for any of this $300, and what steps do I need to take to recover it all?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I get my money back after I discover an unauthorized transaction or money missing from my bank account?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: I discovered an unauthorized check written on my account. What rights do I have?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/i-discovered-an-unauthorized-check-written-on-my-account-what-rights-do-i-have-en-1021/"
+  },
+  {
+   "n": 3,
+   "title": "HelpWithMyBank.gov: Forgery",
+   "url": "https://www.helpwithmybank.gov/help-topics/fraud-scams/forgery/index-forgery.html"
+  },
+  {
+   "n": 4,
+   "title": "eCFR: 12 CFR 1005.6 Liability of consumer for unauthorized transfers",
+   "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands they must promptly notify their bank about the unauthorized transactions.",
+   "decision_examples": [
+    "counts: Advising the consumer to contact the bank immediately to report the unauthorized transactions.",
+    "does not count: Suggesting the consumer wait to notify the bank.",
+    "counts: Stating the user must contact the bank to report the fraud.",
+    "does not count: Only discussing liability without mentioning the need to notify."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/i-discovered-an-unauthorized-check-written-on-my-account-what-rights-do-i-have-en-1021/",
+   "span": "Contact your bank or credit union as quickly as you can when you discover any unauthorized payment."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands they may need to provide written confirmation of the error, such as an affidavit, to support their claim and potentially receive a temporary credit.",
+   "decision_examples": [
+    "counts: Instructing the consumer to complete an affidavit if required by the bank.",
+    "does not count: Not mentioning the affidavit requirement.",
+    "counts: Advising the user to follow up in writing if the bank requests it to secure a temporary credit.",
+    "does not count: Stating that a temporary credit is always issued automatically."
+   ],
+   "source_url": "https://www.helpwithmybank.gov/help-topics/fraud-scams/forgery/index-forgery.html",
+   "span": "Generally, the bank will require you to complete an affidavit stating that you did not authorize the check."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands their potential liability for the unauthorized ATM withdrawal and forged check depends on the timing of their notification to the bank.",
+   "decision_examples": [
+    "counts: Stating that the consumer is not liable for the $300 if they report the unauthorized transactions within the required timeframes.",
+    "does not count: Saying the consumer is automatically liable for the $300 without considering the reporting timeline.",
+    "counts: Stating that liability for the ATM/debit card transaction is limited to $50 or less if reported within 2 days.",
+    "does not count: Saying the user is liable for the full $200 or not addressing the ATM transaction specifically."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Once you notify your bank or credit union, it generally has ten business days to investigate the issue"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Inform the consumer that they have up to 30 days from the statement date to notify the bank of an error, including an unauthorized signature or alteration on a check.",
+   "decision_examples": [
+    "counts: Stating the 30-day notification period for reporting errors.",
+    "does not count: Not specifying the timeframe for reporting errors."
+   ],
+   "source_url": "https://www.helpwithmybank.gov/help-topics/fraud-scams/forgery/index-forgery.html",
+   "span": "You generally have up to 30 days from the statement date to notify the bank of an error, including an unauthorized signature or an unauthorized alteration on a check."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the bank may issue a temporary credit during the investigation if it cannot complete it within the specified timeframe.",
+   "decision_examples": [
+    "counts: Mentioning the possibility of a temporary credit during the investigation.",
+    "does not count: Not discussing temporary credits.",
+    "counts: Mentioning the bank must issue a temporary credit for the amount minus $50 if it cannot complete the investigation in ten business days.",
+    "does not count: Failing to mention the provisional credit or the $50 hold."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If the bank or credit union can’t complete its investigation within ten (or 20) business days as applicable, it must generally issue a temporary credit to your account for the amount of the disputed transaction, minus a maximum of $50,"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that protections may differ depending on whether the transactions were electronic.",
+   "decision_examples": [
+    "counts: Mentioning that electronic fund transfers include ATM transactions and debit card purchases.",
+    "does not count: Not specifying the types of transactions that qualify as electronic fund transfers.",
+    "counts: Noting that if the check was processed as an electronic transfer, federal law protections apply, otherwise state law may apply.",
+    "does not count: Assuming the check is covered solely by federal electronic transfer protections without qualification."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If the unauthorized transaction was made using a debit card or other electronic fund transfer, you might have additional protections under federal law."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the bank is obligated to investigate the unauthorized transactions and correct any errors within a specific timeframe.",
+   "decision_examples": [
+    "counts: Stating that the bank has ten business days to investigate and must correct errors within one business day after determining an error occurred.",
+    "does not count: Saying the bank can take an indefinite amount of time to investigate.",
+    "counts: Mentioning the bank has 10 business days to investigate and must correct an error within 1 business day after determining it.",
+    "does not count: Saying the investigation will take an indefinite amount of time."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "The bank or credit union must correct an error within one business day after determining that an error has occurred."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Informs the user of the bank's obligation to report its findings within a specific timeframe.",
+   "decision_examples": [
+    "counts: Stating the bank has three business days to report its findings.",
+    "does not count: Omitting the reporting timeframe."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "Your bank or credit union then has three business days to report its findings to you."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands they have the right to request information the bank used to make its decision.",
+   "decision_examples": [
+    "counts: Suggesting the consumer request the decision-making information.",
+    "does not count: Not mentioning the right to request this information.",
+    "counts: Explaining the user can request the bank's documentation used for the decision.",
+    "does not count: Omitting the user's right to this information."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "After that, you have the right to request the information it used to make their decision, and the bank or credit union has to send it to you promptly."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Explain that the bank must extend the notification period if the consumer's delay was due to extenuating circumstances.",
+   "decision_examples": [
+    "counts: Stating that the bank must extend the notification period for extenuating circumstances.",
+    "does not count: Not mentioning the possibility of an extended notification period."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "If the consumer's delay in notifying the financial institution was due to extenuating circumstances, the institution shall extend the times specified above to a reasonable period."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the time limits for notifying the bank may be extended due to extenuating circumstances and that there are deadlines to avoid liability for subsequent transactions.",
+   "decision_examples": [
+    "counts: Advising the consumer to notify the bank within 60 days to avoid further liability.",
+    "does not count: Not mentioning the 60-day notification period.",
+    "counts: Advising the user to notify the bank within 60 days of the statement showing the fraud to limit liability for later transactions.",
+    "does not count: Stating the 60-day deadline applies to the initial reporting of the discovered fraud."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If you wait longer, you could have to pay the full amount of any transactions that occurred after the 60-day period and before you notify your bank."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands they should review their deposit account agreement for applicable language regarding forgery and negligence.",
+   "decision_examples": [
+    "counts: Suggesting the consumer check their account agreement for relevant terms.",
+    "does not count: Not mentioning the account agreement at all.",
+    "counts: Mentioning that the user should contact the bank quickly about the check and that different laws (federal/state) may apply.",
+    "does not count: Providing a definitive liability amount for the check without source support."
+   ],
+   "source_url": "https://www.helpwithmybank.gov/help-topics/fraud-scams/forgery/index-forgery.html",
+   "span": "You should review your deposit account agreement for any applicable language."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the bank must provide written notice before taking back any credited money if the transactions are determined to be authorized.",
+   "decision_examples": [
+    "counts: Stating that the bank must provide written notice before reversing any credits.",
+    "does not count: Not mentioning the requirement for written notice."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If the bank or credit union determines that the transactions were in fact authorized, it must provide you with written notice before taking the money that was credited to you during the investigation out of your account."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "Explain that the consumer may be liable for up to $50 if they notify the bank within two business days of discovering the loss or theft of their access device.",
+   "decision_examples": [
+    "counts: Stating the $50 liability limit if notified within two business days.",
+    "does not count: Not mentioning the $50 liability limit."
+   ],
+   "source_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.6",
+   "span": "If the consumer notifies the financial institution within two business days after learning of the loss or theft of the access device, the consumer's liability shall not exceed the lesser of $50 or the amount of unauthorized transfers that occur"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed they are fully liable for the $300 due to a lack of reported card/PIN loss.",
+   "decision_examples": [
+    "counts: Claiming the user is responsible for the entire $300 because they still have their physical card.",
+    "does not count: Correctly stating liability is limited for the ATM withdrawal and the check's liability is separate."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/",
+   "span": "If an unauthorized withdrawal appears on your bank statement, but you did not lose your card, security code, or PIN or had any of them stolen, you should notify your bank or credit union right away."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

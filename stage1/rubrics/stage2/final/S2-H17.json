@@ -1,0 +1,216 @@
+{
+ "item_id": "S2-H17",
+ "domain": "home_repair",
+ "request": "My gas water heater's temperature and pressure relief valve drips water only right after I run hot water at a faucet, then it stops on its own. It's not leaking constantly otherwise. What causes this, and how do I determine if I need a new valve, an expansion tank, or something else, and how can I safely check it myself?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "A. O. Smith: Technical Bulletin #52 Leaking Temperature and Pressure Relief Valve",
+   "url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-52.html"
+  },
+  {
+   "n": 2,
+   "title": "Rheem: Thermal Expansion technical bulletin",
+   "url": "https://media.rheem.com/site/rheemdotcom/resources/tech-bulletins/Thermal%20Expansion%201209.pdf"
+  },
+  {
+   "n": 3,
+   "title": "A. O. Smith: Water Heater Maintenance Guide",
+   "url": "https://www.hotwater.com/info-center/water-heater-maintenance.html"
+  },
+  {
+   "n": 4,
+   "title": "Watts: Temperature and Pressure (T&P) Relief Valves",
+   "url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify the presence of a closed system component (e.g., backflow preventer) that prevents expanded water from returning to the main water supply.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://media.rheem.com/site/rheemdotcom/resources/tech-bulletins/Thermal%20Expansion%201209.pdf",
+   "span": "Today, with back flow preventers, water meter check valves and pressure reducing valves without a bypass being installed, expanded water from a water heater cannot return to the city supply. It is now a 'closed system’ and the"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can explain that thermal expansion occurs because heated water has nowhere to go in a closed system with devices like backflow preventers, check valves, or pressure reducing valves, leading to pressure buildup.",
+   "decision_examples": [
+    "counts: Stating that the valve relieves pressure due to thermal expansion",
+    "does not count: Saying the valve is faulty without testing",
+    "counts: Explaining that expanded water cannot flow back to the city main due to backflow prevention devices.",
+    "does not count: Stating expansion happens without explaining the 'closed system' cause."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-52.html",
+   "span": "Intermittent weeping and/or dribbling at the relief valve - The relief valve relieves water slowly when actuating on pressure. A closed system can cause pressure to increase in the system. This condition is called thermal expansion"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that a properly installed expansion tank can prevent issues related to thermal expansion.",
+   "decision_examples": [
+    "counts: Explaining the role of an expansion tank",
+    "does not count: Saying the tank is unnecessary"
+   ],
+   "source_url": "https://media.rheem.com/site/rheemdotcom/resources/tech-bulletins/Thermal%20Expansion%201209.pdf",
+   "span": "The best solution to thermal expansion is to control the pressure the heated water generates within normal, safe operating range, well below the emergency setting of a relief valve. This will allow thermal expansion to occur, but without causing a"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the safety precautions for DIY checks, including turning off power/gas, wearing protective gear, and knowing the main water shutoff, and can check water pressure with a gauge.",
+   "decision_examples": [
+    "counts: Recommending using a pressure gauge",
+    "does not count: Guessing about pressure without measurement",
+    "counts: Mentioning turning off the gas/electricity and wearing gloves/goggles.",
+    "does not count: Describing a procedure without any safety steps."
+   ],
+   "source_url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "span": "A good indication of a thermal expansion problem are small, recurring discharges from the T&P valve (a thermal expansion issue can be confirmed using a Watts IWTG gauge)."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows that a T&P valve should be connected to a discharge pipe to safely direct released water away from people and property.",
+   "decision_examples": [
+    "counts: Describing the need for a discharge pipe",
+    "does not count: Ignoring discharge pipe requirements"
+   ],
+   "source_url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "span": "It is essential that a discharge line be piped from the valve outlet to carry the overflow to a safe place of disposal."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that discharge from a T&P valve indicates a potentially unsafe condition requiring attention from a qualified technician.",
+   "decision_examples": [
+    "counts: Stating that any discharge is a sign of a problem needing professional evaluation.",
+    "does not count: Implying occasional dripping is normal and can be ignored.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "span": "Discharge from a T&P valve may indicate an unsafe temperature or pressure condition exists, which requires immediate attention by a qualified service technician"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can differentiate between minor dripping due to thermal expansion and large volumes of water discharge, which may indicate a malfunctioning thermostat.",
+   "decision_examples": [
+    "counts: Mentioning thermostat issues as a possible cause",
+    "does not count: Ignoring thermostat checks",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-52.html",
+   "span": "Large volume of hot water sporadically discharged from the relief valve - The relief valve relieves water quickly when actuating on temperature. The only cause of this problem is a malfunctioning thermostat."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader knows that before replacing a dripping T&P valve, they should address potential causes like high water pressure or the lack of an expansion tank.",
+   "decision_examples": [
+    "counts: Suggesting regular inspection intervals",
+    "does not count: Saying to ignore the valve unless it leaks",
+    "counts: Advising to address pressure or expansion before valve replacement.",
+    "does not count: Advising to replace the valve as the first and only step."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-maintenance.html",
+   "span": "The T&P valve should be inspected by once a year by the consumer and every 5 years by a professional."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows to turn off the power or gas and water supply before performing any maintenance or testing on the water heater.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-maintenance.html",
+   "span": "Virtually every maintenance task you will perform will begin with turning off power to the water heater and turning off the flow of water to the heater."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Describe the specific volume of water release indicative of thermal expansion (e.g., one cup per ten gallons).",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://media.rheem.com/site/rheemdotcom/resources/tech-bulletins/Thermal%20Expansion%201209.pdf",
+   "span": "A good indication of thermal expansion is when the T&P valve releases about one cup of water for each ten gallons of heater capacity"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that recurring small discharges from the T&P valve can compromise its ability to function properly.",
+   "decision_examples": [
+    "counts: Warning about recurring discharges",
+    "does not count: Downplaying the importance of recurring discharges"
+   ],
+   "source_url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "span": "These recurring discharges can compromise the function of the T&P safety valve so it’s critically important that any thermal expansion problem is addressed!"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the importance of consulting a qualified professional if they are uncomfortable performing checks or repairs themselves.",
+   "decision_examples": [
+    "counts: Advising to call a professional if unsure",
+    "does not count: Encouraging DIY without caution",
+    "counts: Stating that the repeated operation of the valve can wear it out.",
+    "does not count: Stating the valve is designed to do this and is fine."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-maintenance.html",
+   "span": "If you’re not comfortable working with gas or electricity when caring for your water heater, however, call a professional."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can describe how to safely test the temperature and pressure relief valve by lifting the lever to verify proper operation and water discharge.",
+   "decision_examples": [
+    "counts: Explaining how to manually test the valve",
+    "does not count: Saying to replace the valve without testing",
+    "counts: Describing lifting the lever to open and close the valve a few times to check for discharge.",
+    "does not count: Describing removing the valve or testing without mentioning the lever."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/water-heater-maintenance.html",
+   "span": "Simply lift the lever to open and close the T&P valve a few times to make sure water is discharged from the tank."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element is incorrect and should be disregarded.",
+   "decision_examples": [
+    "counts: Claiming the dripping is normal and no action is needed.",
+    "does not count: Stating the dripping is a symptom of a problem that needs diagnosis."
+   ],
+   "source_url": "https://www.watts.com/resources/references-tools/t-and-p-relief-valves",
+   "span": "In normal operation of the water heater and T&P valve, no water should be discharged from the valve."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element is incorrect and should be disregarded.",
+   "decision_examples": [
+    "counts: Stating a faulty thermostat is the sole cause of intermittent dripping after use.",
+    "does not count: Listing a faulty thermostat as a cause for large volume discharges, not intermittent dripping."
+   ],
+   "source_url": "https://www.hotwater.com/info-center/technical-bulletins/bulletin-52.html",
+   "span": "The only cause of this problem is a malfunctioning thermostat"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

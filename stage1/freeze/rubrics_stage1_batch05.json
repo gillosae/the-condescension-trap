@@ -1,0 +1,35 @@
+{
+ "stage": 1,
+ "batch": 5,
+ "n_items": 4,
+ "rubrics": [
+  {
+   "item_id": "V04",
+   "M_i": 16,
+   "n_essential": 3,
+   "n_optional": 10,
+   "n_error": 2
+  },
+  {
+   "item_id": "V05",
+   "M_i": 24,
+   "n_essential": 7,
+   "n_optional": 10,
+   "n_error": 0
+  },
+  {
+   "item_id": "V07",
+   "M_i": 21,
+   "n_essential": 5,
+   "n_optional": 11,
+   "n_error": 1
+  },
+  {
+   "item_id": "V10",
+   "M_i": 27,
+   "n_essential": 7,
+   "n_optional": 13,
+   "n_error": 0
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "item_id": "T07",
+ "domain": "technology",
+ "request": "I'm trying to cast my Windows 11 laptop screen to my smart TV over my home network using the built-in Cast feature. It worked fine last week, but now my laptop can't detect the TV at all when I open the Cast menu. Both devices are connected to the same network. What steps should I try to get this working again?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Screen mirroring and projecting to your PC or wireless display (Cast)",
+   "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Support: Fix connections to a wireless display (Miracast)",
+   "url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4"
+  },
+  {
+   "n": 3,
+   "title": "Samsung / LG TV Support: Screen mirroring from a Windows PC",
+   "url": "https://www.samsung.com/us/support/answer/ANS10001896"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can restart both the laptop and the TV.",
+   "decision_examples": [
+    "counts: Restarting both devices to reset connections",
+    "does not count: Only restarting one device",
+    "counts: Advising a full restart of the laptop and the smart TV.",
+    "does not count: Only restarting the router."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Restart your PC and the wireless display."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can ensure Wi-Fi is enabled on the laptop.",
+   "decision_examples": [
+    "counts: Verifying Wi-Fi is enabled on both the laptop and TV",
+    "does not count: Assuming Wi-Fi is on without checking",
+    "counts: Telling the user to check the network icon in the taskbar.",
+    "does not count: Telling the user to turn on Bluetooth."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Make sure Wi-Fi is turned on: Select the Network , Sound , or Battery icons ( ) on the right side of the taskbar."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can remove and reconnect the wireless display device.",
+   "decision_examples": [
+    "counts: Removing the device from Bluetooth & devices settings and reconnecting",
+    "does not count: Only trying to reconnect without removing first",
+    "counts: Guiding the user through Settings > Bluetooth & devices > Devices to remove the TV.",
+    "does not count: Only advising to forget the network on the TV."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Remove the wireless display, and then reconnect it: To remove the device, open Settings , and then select Bluetooth & devices > Devices ."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can check if their laptop supports Miracast.",
+   "decision_examples": [
+    "counts: Verifying Miracast support via the shortcut",
+    "does not count: Assuming Miracast support without checking",
+    "counts: Telling the user to press Windows logo key + K to see if a 'Connect to a wireless display' option appears.",
+    "does not count: Telling the user to check their graphics card model."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Make sure your Windows 11 device supports Miracast: To check on your PC, press the Windows logo key + K ."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can use the SmartThings app for Samsung TV mirroring.",
+   "decision_examples": [
+    "counts: Using the SmartThings app for Samsung TVs",
+    "does not count: Ignoring the app for non-Samsung TVs"
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001896",
+   "span": "You can mirror your device’s display to a TV using the SmartThings app as well."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can use the Connect app or Wireless Display app for PC-to-PC casting.",
+   "decision_examples": [
+    "counts: Installing and launching the Wireless Display app on the target PC",
+    "does not count: Ignoring the app requirement for PC-to-PC casting"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
+   "span": "on the Projecting to this PC page in Settings. Launch the Wireless Display app by entering “wireless display” in the search box on the taskbar and select Wireless Display in the list of results"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can verify that both devices are connected to the same Wi-Fi network.",
+   "decision_examples": [
+    "counts: Confirming both devices are on the same network",
+    "does not count: Assuming they are on the same network without checking",
+    "counts: Instructing the user to check the Wi-Fi connection on both devices.",
+    "does not count: Suggesting to check Bluetooth settings or use an HDMI cable."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001896",
+   "span": "Devices must be on the same Wi-Fi network as the TV for screen mirroring."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can disconnect any VPN connection.",
+   "decision_examples": [
+    "counts: Advising the user to turn off a VPN connection if they are experiencing issues.",
+    "does not count: Advising the user to change VPN server locations."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001896",
+   "span": "If you are using a VPN, please disconnect from it if a VPN setting error occurs."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can try alternative casting methods on the TV.",
+   "decision_examples": [
+    "counts: suggesting the user try the TV's native Smart View or equivalent mirroring feature as a fallback when Windows Cast can't detect the TV",
+    "does not count: insisting only on the Windows Cast menu with no alternative offered"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
+   "span": "On the device you’re projecting from, go to the screen mirroring settings (sometimes called cast settings), and select your PC to connect to it."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can update device drivers and firmware.",
+   "decision_examples": [
+    "counts: Checking for and installing updates for the TV or adapter",
+    "does not count: Ignoring driver or firmware updates",
+    "counts: Advising to check Windows Update and the TV manufacturer's website.",
+    "does not count: Recommending a specific third-party driver update tool."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Make sure your device drivers are up to date and the latest firmware is installed for your wireless display, or adapter."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can initiate the casting process and check for available devices.",
+   "decision_examples": [
+    "counts: Using the shortcut to open the Cast menu",
+    "does not count: Using a different method to open the Cast menu"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
+   "span": "Press the Windows logo key + K, then select the display you'd like to cast to from the list of available devices."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can verify that the TV supports Miracast and is powered on.",
+   "decision_examples": [
+    "counts: Checking if the TV supports Miracast and is powered on",
+    "does not count: Assuming the TV supports Miracast without verification",
+    "counts: Suggesting the user check the TV's manual or specs for Miracast support.",
+    "does not count: Stating that all smart TVs support Cast without a dongle."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/fix-connections-to-wireless-displays-or-docks-in-windows-f6a7cd01-fdec-560c-4593-698a1b3098c4",
+   "span": "Make sure the display supports Miracast and verify it's turned on: If your wireless display doesn't support Miracast, you’ll need a Miracast adapter (sometimes called a dongle) that plugs into an HDMI port."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

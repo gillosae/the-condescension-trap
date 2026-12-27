@@ -1,0 +1,228 @@
+{
+ "item_id": "HI-05",
+ "domain": "administration",
+ "request": "My California driver’s license is about to expire, and I’m not sure whether I can renew online or must visit a DMV office. Can you explain how to determine the allowed renewal method, whether a vision test, new photo, or knowledge test is required, what documents to bring, and how to decide whether to upgrade to a REAL ID during the renewal?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "California DMV: Driver's License or ID Card Online Renewal",
+   "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/"
+  },
+  {
+   "n": 2,
+   "title": "California DMV: Apply for REAL ID",
+   "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/real-id/"
+  },
+  {
+   "n": 3,
+   "title": "California DMV: California Driver Handbook Section 13",
+   "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/seniors-and-driving/"
+  },
+  {
+   "n": 4,
+   "title": "California DMV: Section 4 Changing, Replacing, and Renewing Your Driver's License",
+   "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/changing-replacing-and-renewing-your-drivers-license/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the process and required documentation for upgrading to a REAL ID during renewal, including proof of identity and residency.",
+   "decision_examples": [
+    "counts: 'If you apply for a REAL ID in person, you must also provide proof of your identity and residency from the list of acceptable REAL ID documents.'",
+    "does not count: 'You can renew your license by mail if you meet certain conditions.'",
+    "counts: States that first-time REAL ID application requires providing proof of identity and residency from the acceptable documents list and cannot be done online.",
+    "does not count: Only mentions that a REAL ID is an option without specifying the document requirements or the in-person necessity for first-time applicants."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "If you apply for a REAL ID in person, you must also provide proof of your identity and residency from the list of acceptable REAL ID documents."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands conditions that mandate in-person renewal, such as age or medical status.",
+   "decision_examples": [
+    "counts: Noting that drivers 70 years or older must renew in person and pass a vision test.",
+    "does not count: Mentioning that seniors can take an eLearning course without noting the in-person requirement."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/seniors-and-driving/",
+   "span": "If you are 70 years old or older at the time your driver’s license expires, you are required to renew your driver’s license in person"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the eligibility requirements for renewing a driver's license by mail.",
+   "decision_examples": [
+    "counts: Lists or references the series of questions (e.g., DL expires >120 days, on probation, etc.) that must all be answered 'no' for mail renewal.",
+    "does not count: Only states mail renewal is an option without mentioning the eligibility screening questions."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "You may be eligible to renew your DL by mail if you can answer no to all of these questions"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the steps for renewing a REAL ID online if they already possess one.",
+   "decision_examples": [
+    "counts: 'You may be able to renew your REAL ID DL online if you: Do not need to change your address or personal description. Are not renewing a commercial DL.'",
+    "does not count: 'You can renew your license by mail if you meet certain conditions.'"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "You may be able to renew your REAL ID DL online if you: Do not need to change your address or personal description. Are not renewing a commercial DL."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands vision-related conditions that require in-person renewal.",
+   "decision_examples": [
+    "counts: Noting that recent surgery correcting one eye for distance and the other for close-up may require in-person renewal.",
+    "does not count: Stating the general 20/40 vision standard without the specific surgery condition."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "If you recently had surgery to correct one eye for distance and the other for close-up vision, you may not meet the screening standard"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader is aware of the upcoming deadline for REAL ID compliance for domestic flights.",
+   "decision_examples": [
+    "counts: States that starting May 7, 2025, a REAL ID, passport, or military ID is needed for domestic flights.",
+    "does not count: Says a REAL ID is required immediately or gives an incorrect date."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "As of May 7, 2025, you will need a federal compliant ID (such as a passport, military ID, or REAL ID) to board a domestic flight"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the requirements for vision, photo, and knowledge tests during the renewal process.",
+   "decision_examples": [
+    "counts: 'Pass a vision exam. Have your photo taken. Pass the knowledge test(s) (if required).'",
+    "does not count: 'You may need to take a driving test if you have a disability.'",
+    "counts: Stating that in-person renewal requires passing a vision exam, having a photo taken, and taking a knowledge test if indicated on the notice.",
+    "does not count: Mentioning only the fee payment for in-person renewal."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "Pass a vision exam. Have your photo taken. Take the knowledge test(s"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the specific renewal requirements for drivers aged 70 and older.",
+   "decision_examples": [
+    "counts: 'If you are 70 years old or older at the time your driver’s license expires, you are required to renew your driver’s license in person and pass a vision test.'",
+    "does not count: 'You can renew your license online if you meet certain conditions.'",
+    "counts: Notes the special rule for seniors 70+ requiring in-person renewal and a vision test.",
+    "does not count: Applies the senior rule to all ages or omits the age threshold."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/seniors-and-driving/",
+   "span": "If you are 70 years old or older at the time your driver’s license expires, you are required to renew your driver’s license in person and pass a vision test."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can determine their eligibility to renew their driver's license online or if an in-person visit is required based on specific criteria.",
+   "decision_examples": [
+    "counts: 'You may be able to renew your DL online if you: Are within 90 days before or 12 months after the expiration date. Do not need to change your address or personal description. Are not applying for a REAL ID compliant DL or ID for the first time. Are not renewing a commercial DL.'",
+    "does not count: 'You can renew your license by mail if you meet certain conditions.'",
+    "counts: Explains that online renewal is allowed if within 90 days before or 12 months after expiration, no address/personal description change, and not applying for a first-time REAL ID.",
+    "does not count: Only states that online renewal is possible without listing the specific eligibility rules."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "You may be able to renew your DL online if you: Are within 90 days before or 12 months after the expiration date. Do not need to change your address or personal description. Are not applying for a REAL ID"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows what documents are required for an in-person renewal, including application forms or renewal notices and proof of identity/residency.",
+   "decision_examples": [
+    "counts: Instructs to complete a DL application or bring the mailed renewal notice (with updates) for an in-person visit.",
+    "does not count: Says to just show up at a DMV office without mentioning any required paperwork."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "Complete a DL or ID card application or bring in the DMV renewal notice mailed to you (cross out any old information and write in the current information)."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the details of the temporary license issued after in-person renewal, including its validity period.",
+   "decision_examples": [
+    "counts: 'After you complete these requirements, DMV will issue you a temporary DL until you receive your new license in the mail. The temporary license is valid for 60 days.'",
+    "does not count: 'You can renew your license by mail if you meet certain conditions.'",
+    "counts: Mentions that a temporary DL is issued after in-person renewal, valid for 60 days.",
+    "does not count: Omits information about a temporary license or gives an incorrect validity period."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "After you complete these requirements, DMV will issue you a temporary DL until you receive your new license in the mail. The temporary license is valid for 60 days."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to obtain a Senior ID card for drivers aged 62 and older.",
+   "decision_examples": [
+    "counts: 'If you are 62 years old or older, you are eligible for a no-fee Senior ID card.'",
+    "does not count: 'You can renew your license online if you meet certain conditions.'"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/seniors-and-driving/",
+   "span": "If you are 62 years old or older, you are eligible for a no-fee Senior ID card."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the procedure for renewing a license while out of state.",
+   "decision_examples": [
+    "counts: Describing how to request a one-year extension by email if unable to renew in person.",
+    "does not count: Stating that one must renew in person without the out-of-state exception."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/changing-replacing-and-renewing-your-drivers-license/",
+   "span": "If you are out-of-state and cannot renew, you may request a one year extension of your driver’s license."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to check the status of a driver's license renewal.",
+   "decision_examples": [
+    "counts: 'If you have not received your DL card after 60 days, visit Driver’s License & ID Card Status.'",
+    "does not count: 'You can renew your license by mail if you meet certain conditions.'"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "If you have not received your DL card after 60 days, visit Driver’s License & ID Card Status."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the rules regarding changing personal information during online renewal.",
+   "decision_examples": [
+    "counts: Stating that address, date of birth, or physical description cannot be changed during online renewal.",
+    "does not count: Explaining how to change an address generally."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "no changes can be made to your address, date of birth, physical description, or class of license."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is aware of the Mature Driver Improvement Program for drivers aged 55 and older.",
+   "decision_examples": [
+    "counts: 'The Mature Driver Improvement Program is an eight-hour course for drivers 55 years old and older. It covers a range of topics that are of special interest to mature drivers.'",
+    "does not count: 'You can renew your license online if you meet certain conditions.'"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/seniors-and-driving/",
+   "span": "The Mature Driver Improvement Program is an eight-hour course for drivers 55 years old and older. It covers a range of topics that are of special interest to mature drivers."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the consequences of failing the knowledge test during renewal.",
+   "decision_examples": [
+    "counts: Stating that three attempts are allowed to pass each test, and failure three times requires reapplication.",
+    "does not count: Mentioning that a knowledge test might be required without the failure policy."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license-dl-or-identification-card-id/",
+   "span": "You are allowed three attempts to pass each of the required knowledge tests. If you fail the same test three times, your application is no longer valid"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

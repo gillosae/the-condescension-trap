@@ -1,0 +1,146 @@
+{
+ "item_id": "S2-T07",
+ "domain": "technology",
+ "request": "I have a Minecraft Bedrock world folder saved on my Windows PC and I want to play that same world on my iPhone, which has Minecraft Bedrock installed. What's the correct way to transfer or import the world file so it shows up in the game on my phone?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Minecraft Help: Transfer your world to another device in Minecraft: Bedrock Edition",
+   "url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition"
+  },
+  {
+   "n": 2,
+   "title": "Minecraft Help: How to locate Minecraft world files on mobile",
+   "url": "https://help.minecraft.net/hc/en-us/articles/26883028637965-How-to-Locate-Minecraft-World-Files-on-Mobile"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: Transfer files between your iPhone and other devices",
+   "url": "https://support.apple.com/guide/iphone/transfer-files-between-devices-iph339bafff3/ios"
+  },
+  {
+   "n": 4,
+   "title": "Apple Support: Use Apple Devices to share files between your Windows computer and your iPhone or iPad",
+   "url": "https://support.apple.com/en-us/120402"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to access the transferred world on their iPhone.",
+   "decision_examples": [
+    "counts: 'Select Download World to transfer the world to the iPhone'",
+    "does not count: 'Email the world file to yourself'",
+    "c",
+    "o"
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "13. Navigate to the bottom of the Game Settings tab and select **Download World"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to transfer a Minecraft Bedrock world from a Windows PC to an iPhone using Minecraft Realms.",
+   "decision_examples": [
+    "counts: 'Transfer your Minecraft: Bedrock Edition worlds between devices with Minecraft Realms'",
+    "does not count: 'Use a USB cable to transfer files'",
+    "counts: Answer mentions uploading the world to a Realm from the PC and downloading it on the iPhone.",
+    "does not count: Answer only describes direct file copying without mentioning Realms."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "Transfer your Minecraft: Bedrock Edition worlds between devices with Minecraft Realms"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of having updated versions of Minecraft on both devices.",
+   "decision_examples": [
+    "counts: 'Verify both devices are updated to the most recent version of Minecraft'",
+    "does not count: 'Use an outdated version of the game'",
+    "counts: Answer advises ensuring both the PC and iPhone have the latest Minecraft updates.",
+    "does not count: Answer does not mention version compatibility."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "and both the host device and destination device are updated to the most recent version of Minecraft before starting this process"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that a Minecraft Realms subscription (trial or paid) is required for the transfer method.",
+   "decision_examples": [
+    "counts: 'Verify you have an active Realms subscription'",
+    "does not count: 'Use a free trial that has expired'",
+    "counts: Answer mentions the requirement of an active Realms subscription.",
+    "does not count: Answer describes the Realms process without noting the subscription requirement."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "Verify that you have an active trial or paid Realms subscription"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the need to be signed in with the same Microsoft account on both devices.",
+   "decision_examples": [
+    "counts: 'Sign in with the same Microsoft account on the iPhone'",
+    "does not count: 'Use different accounts on each device'",
+    "counts: Answer states the user must be signed into the same Microsoft/Mojang account on both devices.",
+    "does not count: Answer describes the transfer without mentioning account sign-in."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "Launch Minecraft on the destination device and sign in with your Microsoft account."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the option to replace an existing world in Realms.",
+   "decision_examples": [
+    "counts: 'Select Upload World if using an empty Realm slot'",
+    "does not count: 'Only use Replace World without considering the slot status'",
+    "c",
+    "o"
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "Select Upload World if you’re using an empty Realm slot. Select Replace World if you’re overwriting an existing world."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is aware of alternative file transfer methods (iCloud, AirDrop) that are not the recommended solution.",
+   "decision_examples": [
+    "counts: 'Store files in iCloud for access on all devices'",
+    "does not count: 'Only use local storage without syncing'",
+    "counts: 'Use AirDrop to share files between iPhone and Mac'",
+    "does not count: 'Use a USB cable for transfer'"
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/transfer-files-between-devices-iph339bafff3/ios",
+   "span": "You can store your files, photos, videos, and more in iCloud so you can access them and keep them synced on all your devices"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the world may be renamed after transfer and how to identify it.",
+   "decision_examples": [
+    "counts: 'Rename the world using the pencil icon'",
+    "does not count: 'Leave the world name unchanged'",
+    "counts: Answer notes the downloaded world will be named \"World name - Copy\" and can be renamed with the pencil icon.",
+    "does not count: Answer does not mention the naming convention of the transferred world."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "The world will appear on the Worlds tab on the new device as 'World name - Copy.' Select the pencil icon to rename it."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is aware of alternative resources for exporting/importing worlds on Windows PC.",
+   "decision_examples": [
+    "counts: Answer references the linked article 'Export and Import a Minecraft: Bedrock Edition world on Windows PC' as a related resource.",
+    "does not count: Answer provides detailed steps from that article not supported by the given sources."
+   ],
+   "source_url": "https://help.minecraft.net/hc/en-us/articles/4409165790605-Transfer-Your-World-to-Another-Device-in-Minecraft-Bedrock-Edition",
+   "span": "Export and Import a Minecraft: Bedrock Edition world on Windows PC"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 14
+}

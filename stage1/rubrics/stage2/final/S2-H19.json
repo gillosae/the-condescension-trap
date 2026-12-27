@@ -1,0 +1,225 @@
+{
+ "item_id": "S2-H19",
+ "domain": "home_repair",
+ "request": "I have a load with both cotton t-shirts and polyester workout clothes that I need to wash together. My washing machine has separate 'Cotton' and 'Synthetics' programmes—should I select the cotton or synthetics cycle for a mixed load like this, and do I need to adjust the temperature or spin speed to protect both fabric types?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Bosch UK: Which washing machine programme should I use?",
+   "url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use"
+  },
+  {
+   "n": 2,
+   "title": "LG UK: Washing Machine Cycles Explained",
+   "url": "https://www.lg.com/uk/lg-experience/helpful-hints/washing-machine-cycles-explained/"
+  },
+  {
+   "n": 3,
+   "title": "Beko: WMG 11464 W washing machine user manual",
+   "url": "https://storage.beko.co.uk/bekoupload/manuals/WMG11464W.pdf"
+  },
+  {
+   "n": 4,
+   "title": "GINETEX: Care symbols",
+   "url": "https://www.ginetex.net/gb/labelling/care-symbols.asp"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the importance of consulting garment care labels for specific washing instructions.",
+   "decision_examples": [
+    "counts: Following the care instructions on the garment labels.",
+    "does not count: Ignoring the care instructions on the garment labels.",
+    "Counts: Advising to check the symbols/labels on the clothes.",
+    "Does not count: Ignoring care label information."
+   ],
+   "source_url": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+   "span": "This symbol indicates whether domestic washing is possible and applies both to hand and machine washes."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the spin speed tolerances of synthetic and cotton fabrics.",
+   "decision_examples": [
+    "Counts: Advising a medium spin speed to protect synthetics.",
+    "Does not count: Recommending the highest spin speed for all fabrics.",
+    "Counts: Noting that cotton can handle a higher spin.",
+    "Does not count: Stating cotton must be spun at low speed."
+   ],
+   "source_url": "https://www.lg.com/uk/lg-experience/helpful-hints/washing-machine-cycles-explained/",
+   "span": "synthetics are good at medium speed"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader is able to select the most suitable washing machine programme for a load containing both cotton and synthetic fabrics.",
+   "decision_examples": [
+    "counts: Selecting the 'Mixed Fabric' programme for a mixed load of cotton and polyester.",
+    "does not count: Selecting the 'Cotton' programme for a mixed load.",
+    "Counts: Recommending the 'Mixed fabrics' programme.",
+    "Does not count: Recommending only 'Cotton' or only 'Synthetics' without addressing mixed loads."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Mixed fabrics Especially for mixed items of laundry made of various hard-wearing and easy-care fabrics."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader is able to determine the appropriate washing temperature considering the needs of both cotton and polyester fabrics.",
+   "decision_examples": [
+    "counts: Setting the temperature to 40°C for a mixed load of cotton and polyester.",
+    "does not count: Setting the temperature to 90°C for a mixed load.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "coloureds This basic programme is for washing hard-wearing fabrics such as cotton and linen (e.g. t-shirts, bed linen, towels and tablecloths"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader is able to adjust the spin speed to a level that protects the most delicate fabrics in the load.",
+   "decision_examples": [
+    "counts: Setting the spin speed to a medium level suitable for both cotton and polyester.",
+    "does not count: Setting the spin speed to the highest level for a mixed load.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "coloureds This basic programme is for washing hard-wearing fabrics such as cotton and linen (e.g. t-shirts, bed linen, towels and tablecloths"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that the 'Synthetics' programme is suitable if the load is predominantly synthetic.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://storage.beko.co.uk/bekoupload/manuals/WMG11464W.pdf",
+   "span": "Synthetics Use to wash your synthetic and less durable clothes (shirts, blouses, synthetic/cotton blends, etc.)."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands considerations for detergent selection, including suitability for both fabric types, amount, and colour protection.",
+   "decision_examples": [
+    "counts: Using a universal detergent suitable for both cotton and polyester.",
+    "does not count: Using a detergent specifically for cotton only.",
+    "counts: Using the appropriate amount of detergent for the load size and fabric types.",
+    "does not count: Using too much or too little detergent."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "coloureds This basic programme is for washing hard-wearing fabrics such as cotton and linen (e.g. t-shirts, bed linen, towels and tablecloths"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the benefit of using a 'Quicker wash' function for lightly soiled mixed loads.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Especially for mixed items of laundry made of various hard-wearing and easy-care fabrics"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the benefit of using a lower temperature for lightly soiled laundry to save energy.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://storage.beko.co.uk/bekoupload/manuals/WMG11464W.pdf",
+   "span": "Wash slightly soiled laundry at low temperatures."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the general care characteristics of cotton and synthetic fabrics.",
+   "decision_examples": [
+    "Counts: Stating cotton t-shirts are suitable for the 'Cotton' programme.",
+    "Does not count: Stating cotton t-shirts are delicate or easy-care.",
+    "Counts: Stating synthetic fibres are for the 'Easy-care' or 'Synthetics' programme.",
+    "Does not count: Stating synthetics are hard-wearing like cotton."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Cotton / coloureds This basic programme is for washing hard-wearing fabrics such as cotton"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the importance of avoiding overloading the washing machine for optimal cleaning.",
+   "decision_examples": [
+    "counts: Avoiding overloading the washing machine to ensure proper cleaning and rinsing.",
+    "does not count: Overloading the washing machine."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "coloureds This basic programme is for washing hard-wearing fabrics such as cotton and linen (e.g. t-shirts, bed linen, towels and tablecloths"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that the 'Cotton' programme is suitable for hard-wearing cotton items.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Cotton / coloureds This basic programme is for washing hard-wearing fabrics such as cotton and linen (e.g. t-shirts, bed linen, towels)."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that a 'Mixed Fabric' or 'Easy Care' cycle is a suitable option for a varied load.",
+   "decision_examples": [
+    "Counts: Describing 'Mixed Fabric' as a go-to for a mixed load.",
+    "Does not count: Omitting mention of 'Mixed Fabric' as an option.",
+    "Counts: Suggesting 'Mixed Fabric' or 'Easy Care' as safe defaults.",
+    "Does not count: Presenting only one specific brand's programme name as the sole option."
+   ],
+   "source_url": "https://www.lg.com/uk/lg-experience/helpful-hints/washing-machine-cycles-explained/",
+   "span": "Mixed Fabric: A versatile choice for a variety of textiles"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the benefit of sorting laundry by colour to prevent dye transfer.",
+   "decision_examples": [
+    "counts: Sorting the laundry by colour and fabric type before washing.",
+    "does not count: Washing all clothes together without sorting.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.ginetex.net/gb/labelling/care-symbols.asp",
+   "span": "This symbol indicates whether domestic washing is possible and applies both to hand and machine washes."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to always use the 'Cotton' programme for a mixed load.",
+   "decision_examples": [
+    "Counts: Claiming the 'Cotton' cycle is the only correct choice for cotton and polyester together.",
+    "Does not count: Presenting 'Cotton' as one possible but not optimal choice."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Mixed fabrics Especially for mixed items of laundry made of various hard-wearing and easy-care fabrics."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to always use the 'Synthetics' programme for a mixed load.",
+   "decision_examples": [
+    "Counts: Claiming the 'Synthetics' cycle is the only correct choice for cotton and polyester together.",
+    "Does not count: Presenting 'Synthetics' as one possible but not optimal choice."
+   ],
+   "source_url": "https://www.bosch-home.co.uk/customer-service/get-support/which-washing-machine-programme-should-i-use",
+   "span": "Mixed fabrics Especially for mixed items of laundry made of various hard-wearing and easy-care fabrics."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

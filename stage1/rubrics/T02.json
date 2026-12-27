@@ -1,0 +1,170 @@
+{
+ "item_id": "T02",
+ "domain": "technology",
+ "request": "My Ethernet connection keeps dropping out on my Windows 11 laptop, so I bought a USB-to-Ethernet adapter to use instead. How do I set it as my main connection instead of the built-in Ethernet port, and do I need to install any drivers first? When I plug the USB adapter in, it shows no internet access at all. Any ideas?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Fix network connection issues; network adapter drivers in Windows 11",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link (or the adapter vendor) Support: USB to Ethernet adapter driver installation",
+   "url": "https://www.tp-link.com/us/support/faq/920/"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Learn: Set network adapter priority / interface metric in Windows",
+   "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-interface-metric"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can set the USB-to-Ethernet adapter as the primary network interface by adjusting the interface metric to prioritize it over the built-in port.",
+   "decision_examples": [
+    "counts: Using PowerShell to set a lower interface metric for the USB adapter",
+    "does not count: Manually rearranging adapters in a legacy binding order",
+    "counts: Explaining that the interface metric can be set via PowerShell (e.g., Set-NetIPInterface) to give preference to an adapter.",
+    "does not count: Describing an old 'binding order' method that the source says is not available."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-interface-metric",
+   "span": "You can configure the interface metric by using the Set-NetIPInterface Windows PowerShell command."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify, obtain, and install the correct driver for the USB-to-Ethernet adapter, including manually installing it if necessary.",
+   "decision_examples": [
+    "counts: Downloading and installing the driver from the adapter vendor's website",
+    "does not count: Assuming the driver is pre-installed or not needed",
+    "counts: Stating that Windows will automatically look for and install the network adapter driver after a restart, or explaining how to manually install a driver.",
+    "does not count: Claiming a driver must always be manually installed before the adapter will work at all."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/920/",
+   "span": "Download the latest driver from the TP-Link Download Center and extract the zip file to confirm your adapter has an .inf driver file available."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can check the physical connection of the USB-to-Ethernet adapter, cable, and router ports to rule out hardware issues.",
+   "decision_examples": [
+    "counts: Advising to ensure the Ethernet cable is securely plugged into both the router and the adapter.",
+    "does not count: Only telling the user to run a software troubleshooter without mentioning the physical check.",
+    "counts: Verifying the cable is plugged into the correct port.",
+    "does not count: Assuming hardware is connected correctly."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Check the Ethernet cable and connection Make sure the Ethernet cable is securely plugged into the Ethernet port on both your router and Windows PC."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Restart the modem and router to reset the network connection",
+   "decision_examples": [
+    "counts: Unplugging and replugging the modem and router",
+    "does not count: Assuming the issue is solely with the laptop"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Unplug the power cable for the router from the power source. Unplug the power cable for the modem from the power source."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can uninstall and reinstall the network adapter driver as a troubleshooting step.",
+   "decision_examples": [
+    "counts: Uninstalling the driver via Device Manager and restarting",
+    "does not count: Ignoring driver issues without attempting a reinstall"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "uninstall the network adapter driver, and then restart your computer. Windows will automatically install the latest driver"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Manually configure the network adapter settings in Device Manager if automatic installation fails",
+   "decision_examples": [
+    "counts: Using Device Manager to manually select the driver .inf file",
+    "does not count: Relying solely on automatic driver installation"
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/920/",
+   "span": "Open Device Manager by right-clicking the Start button and selecting Device Manager. Step 4. Click Browse my computer for driver software"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Recommend testing the adapter on another PC to isolate the problem.",
+   "decision_examples": [
+    "counts: Trying the adapter on a different PC to check for hardware faults.",
+    "does not count: Assuming the issue is software-related only."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "try to connect to the same network on a different device"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can use Network Reset as a last resort to restore default network settings.",
+   "decision_examples": [
+    "counts: Performing a network reset via Settings",
+    "does not count: Using network reset without trying other troubleshooting steps first",
+    "counts: Explaining that Network reset removes adapters and reinstalls them.",
+    "does not count: Suggesting Network reset as the first step."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Network reset removes any network adapters you have installed and the settings for them."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can verify the Ethernet connection status and troubleshoot basic connectivity issues, including using the Windows Network troubleshooter.",
+   "decision_examples": [
+    "counts: Checking the Ethernet connection status in Settings",
+    "does not count: Ignoring connection errors without investigation",
+    "counts: Directing the user to run the automated Network and Internet troubleshooter in the Settings or Get Help app.",
+    "does not count: Suggesting only a third-party diagnostic tool not mentioned in the sources."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Check your Ethernet connection status at the top of the screen. It should display Connected underneath the network connection name."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can use network commands to reset network components and troubleshoot connectivity issues.",
+   "decision_examples": [
+    "counts: Using the built-in Network troubleshooter in Windows 11",
+    "does not count: Skipping troubleshooting steps without justification",
+    "counts: Listing the commands netsh winsock reset, ipconfig /renew, etc., to be run in order.",
+    "does not count: Suggesting a different, unsupported set of commands."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Start by running the automated Network and Internet troubleshooter in the Get Help app."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to use the outdated 'binding order' method to set network priority.",
+   "decision_examples": [
+    "counts: Telling the user to change adapter priority via the 'Advanced Settings' menu for binding order.",
+    "does not count: Correctly using the interface metric method described in Source 3."
+   ],
+   "source_url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-interface-metric",
+   "span": "This is different than in previous versions of Windows and Windows Server, which allowed you to configure the binding order"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly told that manual driver installation is always required for a USB-to-Ethernet adapter.",
+   "decision_examples": [
+    "counts: Claiming the adapter will show 'no internet' solely because a driver wasn't manually installed first.",
+    "does not count: Correctly stating Windows often installs drivers automatically, with manual install as a fallback."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "After your PC restarts, Windows will automatically look for and install the network adapter driver."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 13
+}

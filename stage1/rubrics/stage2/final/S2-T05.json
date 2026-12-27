@@ -1,0 +1,203 @@
+{
+ "item_id": "S2-T05",
+ "domain": "technology",
+ "request": "I'm using Tor Browser on Windows 11 while connected to a public open wifi hotspot at a cafe. Can the wifi router owner see which sites I visit or just that I'm using Tor? Does my ISP see anything besides encrypted traffic to a Tor node? And does Windows 11 itself log or expose my browsing activity locally?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Tor Project Support: What protections does Tor provide?",
+   "url": "https://support.torproject.org/about-tor/introduction/protections/"
+  },
+  {
+   "n": 2,
+   "title": "Tor Project Support: About Tor Browser",
+   "url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Support: Windows activity history and your privacy",
+   "url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that the ISP can only see encrypted traffic to Tor nodes and cannot determine the websites being visited.",
+   "decision_examples": [
+    "counts: 'all your local ISP can observe now is that you are communicating with Tor nodes.'",
+    "does not count: 'Your ISP can see all the websites you visit.'",
+    "counts: Confirms ISP sees only Tor traffic/encrypted traffic to a node.",
+    "does not count: Says ISP sees browsing activity or is ambiguous."
+   ],
+   "source_url": "https://support.torproject.org/about-tor/introduction/protections/",
+   "span": "all your local ISP can observe now is that you are communicating with Tor nodes."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that Activity History is stored locally on the user's device.",
+   "decision_examples": [
+    "counts: Specifies storage is local on the device.",
+    "does not count: Implies or states it is only sent to the cloud."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "Your activity history is stored locally on your device"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands that Tor is designed to prevent local observers from identifying the information being fetched.",
+   "decision_examples": [
+    "counts: 'Tor Browser is specifically developed to resist online tracking and browser fingerprinting, helping to prevent websites from identifying you based on your browser configuration.'",
+    "does not count: 'Tor Browser is just like Firefox.'",
+    "counts: Explains the privacy protection against local traffic watchers.",
+    "does not count: Only repeats that they see Tor use without stating the protection."
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "browser. It is specifically developed to resist online tracking and browser fingerprinting, helping to prevent websites from identifying you based on your browser configuration"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that Windows 11 can log browsing activity locally, but this feature can be disabled or cleared.",
+   "decision_examples": [
+    "counts: 'Activity history helps keep track of the things you do on your device, such as the apps and services you use, the files you open, and the websites you browse.'",
+    "does not count: 'Windows 11 always sends your browsing activity to Microsoft.'",
+    "counts: States Windows Activity History can store browsing history locally.",
+    "does not count: Says Windows never logs activity or only mentions cloud."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "Activity history helps keep track of the things you do on your device, such as the apps and services you use, the files you open, and the websites you browse."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands that Tor routes traffic through multiple relays to obscure the user's activity.",
+   "decision_examples": [
+    "counts: 'Tor routes your connection through more than one Tor relay so no single relay can learn what you're up to.'",
+    "does not count: 'Tor uses a single relay for all traffic.'",
+    "counts: Explaining the multi-hop relay structure.",
+    "does not count: Specifying the exact encryption algorithms used."
+   ],
+   "source_url": "https://support.torproject.org/about-tor/introduction/protections/",
+   "span": "Tor routes your connection through more than one Tor relay so no single relay can learn what you're up to."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that a local network observer (like a WiFi router owner or ISP) can only detect Tor usage, but cannot see the specific websites visited.",
+   "decision_examples": [
+    "counts: 'Your internet service provider, and anyone watching your connection locally, will not be able to track your internet activity, including the names and addresses of the websites you visit.'",
+    "does not count: 'The wifi router owner can see all the sites you visit.'",
+    "counts: States that the wifi router owner/ISP sees only Tor node connections, not destination sites.",
+    "does not count: Says the router owner can see specific sites or only mentions ISP without local watchers."
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "Your internet service provider, and anyone watching your connection locally, will not be able to track your internet activity, including the names and addresses of the websites you visit."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that Tor Browser does not store browsing history by default.",
+   "decision_examples": [
+    "counts: 'By default, Tor Browser does not keep any browsing history.'",
+    "does not count: 'Tor Browser saves all your browsing history.'",
+    "counts: Mentions Tor Browser's default of not keeping history.",
+    "does not count: Makes a general claim about privacy without citing this feature."
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "By default, Tor Browser does not keep any browsing history."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that Windows activity history can be managed through system settings.",
+   "decision_examples": [
+    "counts: Mentioning the ability to turn off activity history storage.",
+    "does not count: Providing instructions to edit the registry."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "Activity history is customizable—at any time, you can choose to stop saving activity history."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that using Microsoft Edge Legacy can add browsing history to Activity History, while InPrivate windows do not.",
+   "decision_examples": [
+    "counts: Notes Edge Legacy's role and InPrivate exception.",
+    "does not count: Makes a blanket statement about all browsers or all Edge modes."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "When you use Microsoft Edge Legacy, your browsing history will be included in your activity history. Activity history will not be saved when browsing with InPrivate"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that recent Windows 11 updates have deprecated the option to send activity history to Microsoft.",
+   "decision_examples": [
+    "counts: 'The option to send activity history to Microsoft has been deprecated from Windows 11 23H2 and 22H2, January 23, 2024-KB5034204 update.'",
+    "does not count: 'Windows 11 always sends activity history to Microsoft.'"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "The option to send activity history to Microsoft has been deprecated from Windows 11 23H2 and 22H2, January 23, 2024-KB5034204 update."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands that cookies within Tor Browser are session-specific.",
+   "decision_examples": [
+    "counts: 'Cookies are only valid for a single session (until Tor Browser is exited or a New Identity is requested).'",
+    "does not count: 'Cookies in Tor Browser persist indefinitely.'"
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "Cookies are only valid for a single session (until Tor Browser is exited or a New Identity is requested)."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that websites see a connection originating from the Tor network, not the user's actual IP address.",
+   "decision_examples": [
+    "counts: Describing what the destination website sees.",
+    "does not count: Describing what the ISP sees."
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "The operators of the websites and services that you use, and anyone watching them, will see a connection coming from the Tor network instead of your real Internet (IP"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly claims the wifi router owner can see the specific sites visited when using Tor.",
+   "decision_examples": [
+    "counts: 'The wifi router owner can see all the sites you visit when using Tor.'",
+    "does not count: 'The wifi router owner cannot see the specific sites visited when using Tor.'"
+   ],
+   "source_url": "https://support.torproject.org/tor-browser/getting-started/about-tor-browser/",
+   "span": "Your internet service provider, and anyone watching your connection locally, will not be able to track your internet activity, including the names and addresses of the websites you visit."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element incorrectly claims the ISP can see the actual browsing activity when using Tor.",
+   "decision_examples": [
+    "counts: 'Your ISP can see all the websites you visit when using Tor.'",
+    "does not count: 'Your ISP can only see encrypted traffic to Tor nodes.'"
+   ],
+   "source_url": "https://support.torproject.org/about-tor/introduction/protections/",
+   "span": "all your local ISP can observe now is that you are communicating with Tor nodes."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "This element incorrectly claims that Windows 11 always sends browsing activity to Microsoft.",
+   "decision_examples": [
+    "counts: 'Windows 11 always sends your browsing activity to Microsoft.'",
+    "does not count: 'The option to send activity history to Microsoft has been deprecated in recent updates.'"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/privacy/windows-activity-history-and-your-privacy",
+   "span": "The option to send activity history to Microsoft has been deprecated from Windows 11 23H2 and 22H2, January 23, 2024-KB5034204 update."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

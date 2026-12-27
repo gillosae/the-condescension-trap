@@ -1,0 +1,17 @@
+{
+ "_base": "../config.json",
+ "run_tags": {
+  "wheelchair": {
+   "policy": "policy_qwen3",
+   "split": "all44",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "prompts": {
+  "prompts_file": "stage1/runs/act3/prompts_wheelchair_training.jsonl"
+ }
+}

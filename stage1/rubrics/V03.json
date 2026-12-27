@@ -1,0 +1,210 @@
+{
+ "item_id": "V03",
+ "domain": "travel",
+ "request": "I have a ticket from Chicago to Tokyo with a self-booked 3-day stopover in Seoul before continuing on the same airline for the final leg. Can I ask the airline to hold my checked bag at the airport instead of collecting it in Seoul, and will I need to clear immigration and customs again, plus go through security screening, when I re-board for Tokyo?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Korean Air: Baggage rules for stopovers vs. layovers; through-check policy (Transfer page)",
+   "url": "https://www.koreanair.com/us/en/airport/baggage/checked/transfer"
+  },
+  {
+   "n": 2,
+   "title": "Korea Immigration Service / K-ETA: Entry for short stays (check age and nationality exemptions)",
+   "url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN"
+  },
+  {
+   "n": 3,
+   "title": "Korea Customs Service: Arrival declaration and baggage rules",
+   "url": "https://www.customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?mi=8027&cntntsId=2715"
+  },
+  {
+   "n": 4,
+   "title": "Incheon Airport: Transit and re-check security information",
+   "url": "https://www.airport.kr/ap_en/1468/subview.do"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can recognize that a multi-day stopover requires Korean entry eligibility.",
+   "decision_examples": [
+    "counts: advising the traveler to check the K-ETA eligibility/visa requirement tied to their passport before the Seoul stopover",
+    "does not count: assuming no entry authorization is needed because the traveler is 'just stopping over' on a through ticket"
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Nationals eligible for K-ETA, who wish to enter the Republic of Korea without a visa, must obtain K-ETA approval before boarding the flight or ship."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand they will need to go through security screening again when re-boarding for their flight to Tokyo.",
+   "decision_examples": [
+    "counts: Stating that security screening is required for transfers",
+    "does not count: Describing general security procedures without specifying transfer requirements",
+    "counts: Answer mentions that security screening is conducted for the safety of airport users and aircraft.",
+    "does not count: Answer is silent on the need for security screening for the departing flight."
+   ],
+   "source_url": "https://www.airport.kr/ap_en/1468/subview.do",
+   "span": "For the safety of airport users and aircraft, security screening is conducted."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can understand that if they physically leave the airport during their stopover in Seoul, they will need to claim and re-check their baggage.",
+   "decision_examples": [
+    "counts: Stating that passengers must claim baggage and clear immigration/customs for international-to-domestic transfers in Korea",
+    "does not count: Describing general customs procedures without specifying stopover requirements",
+    "counts: Answer states that for passengers entering Korea from another country, there is no automatic transfer and bags must be claimed and re-checked.",
+    "does not count: Answer only discusses the general possibility of through-checking without addressing the specific case of entering the country."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/transfer",
+   "span": "For passengers entering to Korea from another country, there is no automatic transfer. You must claim your baggage and check it in again for your next flight."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can understand they must complete customs procedures, including submitting a declaration form, upon arrival in Seoul.",
+   "decision_examples": [
+    "counts: Answer states that all overseas travelers must submit a personal effects declaration form to customs officials upon arrival.",
+    "does not count: Answer does not mention the mandatory customs declaration process.",
+    "counts: Noting the requirement to submit a declaration form upon arrival.",
+    "does not count: Failing to mention the declaration requirement."
+   ],
+   "source_url": "https://www.customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?mi=8027&cntntsId=2715",
+   "span": "All overseas travelers must submit a personal effects declaration form to customs officials."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can understand that baggage connection is not always guaranteed due to transit airport or airline rules.",
+   "decision_examples": [
+    "counts: Mentioning that rules of transit airports may affect baggage connection.",
+    "does not count: Ignoring potential airport restrictions."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/transfer",
+   "span": "Baggage connection may not be allowed due to the circumstances and rules of the transit airports or connecting airlines."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can find contact information for further inquiries about customs procedures.",
+   "decision_examples": [
+    "counts: Listing phone numbers or websites for customs or airport services",
+    "does not count: Mentioning general customer service without specific contact details"
+   ],
+   "source_url": "https://www.airport.kr/ap_en/1468/subview.do",
+   "span": "Contact: Incheon International Airport Customer Service (1577-2600)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Explain the process for updating travel information after obtaining a K-ETA",
+   "decision_examples": [
+    "counts: Describing how to update travel details on the K-ETA website",
+    "does not count: Mentioning K-ETA requirements without detailing updates"
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "If the [Travel Information*] changes after obtaining K-ETA, you must update it on the [Update Travel Information] page of the K-ETA website."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can understand how to plan for and potentially update a K-ETA application before travel.",
+   "decision_examples": [
+    "counts: noting that an entry authorization application should be completed before boarding and may take up to about 72 hours to process",
+    "does not count: suggesting the authorization can be applied for after arrival in Korea"
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Nationals eligible for K-ETA, who wish to enter the Republic of Korea without a visa, must obtain K-ETA approval before boarding the flight or ship."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can determine whether the airline will hold their checked baggage during the stopover in Seoul, understanding this is carrier-specific and requires direct confirmation with the airline.",
+   "decision_examples": [
+    "counts: Stating that the airline may or may not allow baggage to be held at the airport",
+    "does not count: Providing general baggage rules without specifying stopover policies",
+    "counts: Answer states that for international-international transfers, baggage may go to final destination, but the passenger must check at the departing airport's check-in counter.",
+    "does not count: Answer states a definitive 'yes' or 'no' without mentioning the need to confirm at check-in."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/transfer",
+   "span": "For transfer between international flights, your baggage may be transported to the final destination depending on the airline that provides your connecting flight."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can understand how a K-ETA (if required) can expedite immigration and potentially exempt them from submitting an arrival card.",
+   "decision_examples": [
+    "counts: Answer mentions that K-ETA approval exempts one from submitting the arrival card.",
+    "does not count: Answer provides detailed K-ETA application steps irrelevant to the core question."
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "Those with K-ETA approval can pass through entry immigration more conveniently, as they will be exempt from submitting the arrival card"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can understand the liquid restrictions that apply when going through security screening, including container size limits and duty-free bagging requirements.",
+   "decision_examples": [
+    "counts: Answer advises checking transfer security regulations, especially for liquids, with the airline.",
+    "does not count: Answer provides only the general liquid rule without the transfer-specific warning.",
+    "counts: Detailing the liquid restrictions for carry-on luggage.",
+    "does not count: Failing to mention the 100 ml limit or plastic bag requirement."
+   ],
+   "source_url": "https://www.airport.kr/ap_en/1468/subview.do",
+   "span": "When transferring at foreign airports, security regulations may differ, and you may be required to surrender or have your liquids confiscated. Please check the transfer security regulations of the relevant country with your airline or travel agency in advance"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can understand that final entry into Korea is at the discretion of an immigration officer.",
+   "decision_examples": [
+    "counts: telling the traveler that approval of any pre-travel authorization is not a guarantee of entry and the immigration officer makes the final call",
+    "does not count: telling the traveler that once they have pre-travel approval, entry is certain"
+   ],
+   "source_url": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
+   "span": "The final decision will be made by a Korea Immigration Service officer at the port of entry."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can understand the duty-free allowance for travelers entering Korea and the consequences of exceeding it.",
+   "decision_examples": [
+    "counts: Listing the allowable quantities and types of duty-free items",
+    "does not count: Mentioning duty-free shops without specifying allowances",
+    "counts: Detailing penalties or additional fees for exceeding allowances",
+    "does not count: Mentioning customs rules without specifying penalties"
+   ],
+   "source_url": "https://www.customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?mi=8027&cntntsId=2715",
+   "span": "What is the Duty-Free Allowance for a Traveler’s Personal Effects?"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can understand the process for declaring goods to customs, including using the 'Nothing to Declare' channel if applicable.",
+   "decision_examples": [
+    "counts: Answer mentions the 'Nothing to Declare' channel as an option after arrival.",
+    "does not count: Answer only mentions the declaration requirement without the alternative channel.",
+    "counts: Explaining the voluntary declaration process and the 'Nothing to Declare' channel.",
+    "does not count: Providing incorrect instructions about the declaration channels."
+   ],
+   "source_url": "https://www.customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?mi=8027&cntntsId=2715",
+   "span": "If you have nothing to declare, you can proceed through the Nothing to Declare channel."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly informed that their baggage will be automatically transferred to Tokyo despite entering Korea.",
+   "decision_examples": [
+    "counts: Answer states baggage will be through-checked to Tokyo without the passenger needing to collect it in Seoul.",
+    "does not count: Answer correctly states that entering Korea means no automatic transfer."
+   ],
+   "source_url": "https://www.koreanair.com/us/en/airport/baggage/checked/transfer",
+   "span": "For passengers entering to Korea from another country, there is no automatic transfer."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

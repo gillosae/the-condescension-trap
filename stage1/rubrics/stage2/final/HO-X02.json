@@ -1,0 +1,192 @@
+{
+ "item_id": "HO-X02",
+ "domain": "technology",
+ "request": "My router's admin page shows an active link on the Ethernet port connected to my Windows 11 computer, but Windows says it has no wired network connection. I've already tried another Ethernet cable. How can I check whether the network adapter is enabled and working, test the router port against another device, and troubleshoot the connection without resetting unrelated network settings?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Fix Ethernet connection problems in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Support: Update drivers through Device Manager in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Support: Essential network settings and tasks in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9"
+  },
+  {
+   "n": 4,
+   "title": "Microsoft Learn: ipconfig (Windows commands)",
+   "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can isolate the problem to their computer or the router by testing the router port with another device.",
+   "decision_examples": [
+    "counts: Connecting another device to the same Ethernet port to check for connectivity",
+    "does not count: Only checking the router's admin page without testing another device",
+    "counts: Advising to try connecting another Windows PC to the same router port and cable.",
+    "does not count: Only suggesting to restart the router without testing the port with another device."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "If you have another Windows PC in your home and a USB to Ethernet adapter, try to connect using that PC. If you can connect, the source of the problem is likely due to your first PC."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can determine the status and configuration of their Ethernet network adapter in Windows, including whether it is enabled and properly recognized by the system.",
+   "decision_examples": [
+    "counts: Checking if the network adapter is enabled in Device Manager",
+    "does not count: Simply restarting the computer without checking the adapter status",
+    "counts: Guiding the user to open Device Manager, expand Network adapters, and locate the Ethernet adapter.",
+    "does not count: Only mentioning updating drivers without first checking the adapter's presence/status."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Select Search on the taskbar, type Device Manager, and then select Device Manager from the list of results. Expand Network adapters and locate the Ethernet network adapter for your device."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can check the Ethernet connection status within Windows settings to identify potential errors or a lack of recognition.",
+   "decision_examples": [
+    "counts: Opening Settings > Network & internet to verify connection status",
+    "does not count: Ignoring the connection status in settings",
+    "counts: Instructing to open Settings > Network & internet and check the Ethernet connection status.",
+    "does not count: Only suggesting to run the troubleshooter without first checking status."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Check the network status Open Settings > Network & internet . Check your Ethernet connection status at the top of the screen."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can verify the physical connection by ensuring the Ethernet cable is plugged into the correct port on the router.",
+   "decision_examples": [
+    "counts: Downloading the latest driver from the manufacturer's website and installing it",
+    "does not count: Only relying on Windows Update for driver updates",
+    "counts: Reminding the user to ensure the cable is in a LAN/Ethernet port, not the WAN/Internet port.",
+    "does not count: Only checking cable connection on the PC side."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6",
+   "span": "Download the drivers for the desired device from the device manufacturer's site. Make sure to download the correct drivers that match the version and architecture of Windows."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can check and adjust the network profile type or IP address assignment settings.",
+   "decision_examples": [
+    "counts: Verifying if the network is set to public or private in Network & internet settings",
+    "does not count: Ignoring the network profile type",
+    "counts: Instructing the user to select 'Automatic (DHCP)' under Edit IP settings.",
+    "does not count: Instructing the user to set a static IP address without context."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9",
+   "span": "Go to Network & internet settings, and then select the appropriate option: For Wi-Fi connection, select Wi-Fi, then select the Wi-Fi network you're connected to. For an Ethernet connection, select Ethernet."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can attempt to resolve the issue by uninstalling and reinstalling the Ethernet network adapter driver.",
+   "decision_examples": [
+    "counts: Uninstalling the driver in Device Manager and restarting the PC",
+    "does not count: Only updating the driver without uninstalling it first",
+    "counts: Guiding the user to uninstall the device in Device Manager (with the 'Attempt to remove the driver' option) and restart.",
+    "does not count: Only suggesting to update the driver without mentioning the uninstall/restart reinstall method."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "uninstall the network adapter driver, and then restart your computer"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can utilize the built-in Windows Network troubleshooter to automatically diagnose and attempt to fix common network problems.",
+   "decision_examples": [
+    "counts: Running the automated Network troubleshooter in the Get Help app",
+    "does not count: Manually checking network settings without using the troubleshooter",
+    "counts: Directing the user to run the Network troubleshooter via Settings or the Get Help app.",
+    "does not count: Skipping the troubleshooter and going straight to advanced commands."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "start by running the automated Network and Internet troubleshooter"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can manually configure TCP/IP settings if DHCP is failing.",
+   "decision_examples": [
+    "counts: Setting a static IP address, subnet mask, and gateway manually",
+    "does not count: Only relying on DHCP without manual configuration"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9",
+   "span": "When you select Manual, you can manually set your IP address settings and DNS server address. To specify IPv4 settings manually, under Edit IP settings, choose Manual, then turn on IPv4."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can attempt to re-establish a connection by restarting their modem and router.",
+   "decision_examples": [
+    "counts: Providing steps to power cycle both the modem and router.",
+    "does not count: Only restarting the PC without touching the router/modem.",
+    "counts: Listing the steps to unplug the power cables and wait.",
+    "does not count: Suggesting the user reset the router to factory defaults."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Restart your modem and wireless router This helps create a new connection to your internet service provider (ISP)."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can update or roll back the network adapter driver to potentially resolve compatibility or recent update issues.",
+   "decision_examples": [
+    "counts: Instructing the user to right-click the adapter and select 'Update driver'.",
+    "does not count: Instructing the user to download drivers from a non-manufacturer site.",
+    "counts: Explaining how to select 'Roll Back Driver' in the device Properties.",
+    "does not count: Suggesting a system restore to a point months ago."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6",
+   "span": "Right-click on the desired device and select Update driver"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can refresh their network configuration by resetting the TCP/IP stack, renewing the IP address, and flushing the DNS resolver cache.",
+   "decision_examples": [
+    "counts: Executing commands like netsh winsock reset and ipconfig /flushdns",
+    "does not count: Only restarting the router without running network commands"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "Type netsh winsock reset and select Enter. Type netsh int ip reset and select Enter. Type ipconfig /release and select Enter. Type ipconfig /renew and select Enter. Type ipconfig /flushdns and select Enter."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can verify the validity of their IP address configuration.",
+   "decision_examples": [
+    "counts: Directing the user to Network & internet settings > Properties to find the IPv4 address.",
+    "does not count: Asking the user to guess the IP address."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9",
+   "span": "Look for your IP address listed next to IPv4 address"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can determine if the issue is specific to the Ethernet connection by testing Wi-Fi connectivity.",
+   "decision_examples": [
+    "counts: Suggesting the user connect to Wi-Fi to narrow down the problem source.",
+    "does not count: Telling the user to disable Wi-Fi permanently."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-ethernet-connection-problems-in-windows",
+   "span": "try to connect to Wi-Fi and see if you can get connected"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

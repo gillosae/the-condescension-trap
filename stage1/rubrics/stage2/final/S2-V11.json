@@ -1,0 +1,216 @@
+{
+ "item_id": "S2-V11",
+ "domain": "travel",
+ "request": "I'm flying to Hawaii for a week and need to pack efficiently while following the rules for bringing items back home afterward. Can you explain airline baggage allowances and fees, TSA carry-on restrictions, and the agricultural inspection rules for bringing fruits, plants, or other items from Hawaii to the mainland US?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "APHIS: Information for Travelers From Hawaii to the U.S. Mainland, Alaska, or Guam",
+   "url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii"
+  },
+  {
+   "n": 2,
+   "title": "TSA: What Can I Bring? (All)",
+   "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all"
+  },
+  {
+   "n": 3,
+   "title": "TSA: Liquids, Aerosols and Gels Rule",
+   "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+  },
+  {
+   "n": 4,
+   "title": "Alaska Airlines and Hawaiian Airlines: Checked baggage fees and policies",
+   "url": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows that liquids exceeding the carry-on limit must be packed in checked baggage.",
+   "decision_examples": [
+    "counts: Advising that larger liquids should go in checked bags.",
+    "does not count: Only stating the carry-on rule without mentioning the checked bag alternative.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "Pack items that are in containers larger than 3.4 ounces or 100 milliliters in checked baggage."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows to check airline baggage restrictions.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "Please check with your airline for any size or weight restrictions."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows that certain items have airline-specific size or weight restrictions.",
+   "decision_examples": [
+    "counts: Stating that air mattresses with built-in pumps are allowed in carry-on but checking with the airline is recommended.",
+    "does not count: Mentioning air mattresses without specifying the carry-on allowance."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "Air mattresses with built-in pump are allowed in carry-on bags. Please check with your airline for any size or weight restrictions."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the TSA liquids rule for carry-on baggage, including size and packaging restrictions.",
+   "decision_examples": [
+    "counts: Stating that liquids in carry-on must be in containers of 3.4 ounces or less and fit in a quart-sized bag.",
+    "does not count: Mentioning liquids without specifying the size limit or bag requirement.",
+    "counts: Stating the 3.4-ounce limit per container and the quart-sized bag requirement.",
+    "does not count: Mentioning a liquids rule without specifying the container size and bag limits."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule",
+   "span": "You are allowed to bring a quart-sized bag of liquids, aerosols, gels, creams and pastes in your carry-on bag and through the checkpoint. These are limited to travel-sized containers that are 3.4 ounces (100 milliliters) or less per item."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can differentiate between items allowed in carry-on versus checked baggage based on TSA guidelines.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "Aerosol insecticides are not allowed in carry-on; however they are allowed in checked bags"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows they must declare and present all agricultural items to a USDA inspector before leaving Hawaii.",
+   "decision_examples": [
+    "counts: Stating that all agricultural items must be presented to the USDA inspector.",
+    "does not count: Mentioning inspection without specifying the requirement to present items.",
+    "counts: Explaining that all food, plants, and agricultural items must be shown to a USDA inspector at the airport.",
+    "does not count: Only mentioning restrictions without stating the mandatory inspection step."
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "You must present all food, plants, and other agricultural items to the USDA inspector at the airport before you leave Hawaii."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "List specific examples of prohibited agricultural items from Hawaii to the mainland US, such as fresh fruits, vegetables, and certain plants.",
+   "decision_examples": [
+    "counts: Listing specific prohibited items like fresh fruits and vegetables.",
+    "does not count: Mentioning general restrictions without specific examples."
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "These include most fresh fruits and vegetables and certain plants, such as flowers."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can identify agricultural items prohibited from being taken from Hawaii to the mainland US.",
+   "decision_examples": [
+    "counts: Listing fresh fruits and vegetables as prohibited items.",
+    "does not count: Mentioning general restrictions without specifying prohibited items.",
+    "counts: Stating that fresh fruits and vegetables are prohibited, with exceptions like pineapple and treated fruits.",
+    "does not count: Only listing allowed items without clarifying the general prohibition."
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "APHIS prohibits or restricts the movement of many agricultural products from Hawaii into the U.S. mainland, Alaska, and Guam. These include most fresh fruits and vegetables and certain plants, such as flowers."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands which agricultural items are allowed from Hawaii to the mainland US, and the requirements for inspection, treatment, and packaging.",
+   "decision_examples": [
+    "counts: Including coconut and coffee as allowed items.",
+    "does not count: Mentioning allowed items without specifying they must pass inspection.",
+    "counts: Explaining that travelers must present all food, plants, and other agricultural items to the USDA inspector.",
+    "does not count: Mentioning inspection without detailing the process."
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "Travelers are permitted to bring unlimited quantities of roasted coffee or green (unroasted) coffee beans without restriction through any continental U.S. port of entry."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader knows that some plants may require pre-travel certification.",
+   "decision_examples": [
+    "counts: Stating that some plants may need certification.",
+    "does not count: Mentioning plants without specifying certification requirements."
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "Some States may require rooted plants to be certified by the Hawaii Department of Agriculture before they may be moved to the U.S. mainland."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the TSA's policy for carrying alcoholic beverages.",
+   "decision_examples": [
+    "counts: Stating the 3.4-ounce limit for carry-on and the 5-liter limit for checked bags.",
+    "does not count: Mentioning alcoholic beverages without specifying the limits."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "Alcoholic beverages with more than 24% but not more than 70% alcohol are limited in checked bags to 5 liters (1.3 gallons) per passenger and must be in unopened retail packaging."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that TSA screening is not guaranteed and final approval rests with the TSA officer.",
+   "decision_examples": [
+    "counts: Mentioning that permitted items can trigger alarms and require extra screening.",
+    "does not count: Implying all listed items are guaranteed to pass without issue.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "The final decision rests with the TSA officer on whether an item is allowed through the checkpoint."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the TSA's policy for carrying aerosols.",
+   "decision_examples": [
+    "counts: Stating that aerosol insecticides are not allowed in carry-on but are allowed in checked bags.",
+    "does not count: Mentioning aerosols without specifying the carry-on and checked bag rules."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all",
+   "span": "Aerosol insecticides are not allowed in carry-on; however they are allowed in checked bags as long as they are not labeled as hazardous material (HAZMAT)."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can identify a more extensive list of prohibited agricultural items.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "Berries of any kind, including fresh coffee berries and sea grapes * Kikania and fresh pandanus * Swamp cabbage (unchoy) * Cotton"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can find contact information for agricultural authorities for further inquiries.",
+   "decision_examples": [
+    "counts: Listing phone numbers for APHIS offices in Hilo, Honolulu, etc.",
+    "does not count: Mentioning general contact information without specifying APHIS offices.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.aphis.usda.gov/traveling-with-ag-products/hawaii",
+   "span": "For information on how to certify plants and cuttings, call your local Hawaii Department of Agriculture office. ### APHIS Offices (for general questions) * Hilo: 808-933-6930 * Honolulu: 808"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 25
+}

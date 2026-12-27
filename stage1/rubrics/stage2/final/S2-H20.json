@@ -1,0 +1,187 @@
+{
+ "item_id": "S2-H20",
+ "domain": "home_repair",
+ "request": "I'm painting my 1275 sq ft condo interior - all the drywall gets a primer coat plus two finish coats, the shoe mold and trim get two coats, and everything gets caulked before painting starts. Using standard interior paint and primer, how many gallons of primer, paint, and tubes of caulk should I plan to buy, and how much dry time should I allow between coats?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Sherwin-Williams: Premium Wall and Wood Interior Latex Primer B28W08111 product data sheet",
+   "url": "https://www.sherwin-williams.com/document/PDS/en/035777638743"
+  },
+  {
+   "n": 2,
+   "title": "Sherwin-Williams: SuperPaint Interior Latex Satin A87 product data sheet",
+   "url": "https://www.sherwin-williams.com/document/PDS/en/035777315675/"
+  },
+  {
+   "n": 3,
+   "title": "DAP: ALEX Painter's Acrylic Latex Caulk technical data sheet",
+   "url": "https://images.dap.com/Alex%20Painter's%20Caulk_TDS_2.11.19.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the minimum dry time required before painting over caulk.",
+   "decision_examples": [
+    "counts: Stating the paint-ready time for the caulk.",
+    "does not count: Stating the caulk dries in 24 hours without specifying the paint-ready time.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://images.dap.com/Alex%20Painter's%20Caulk_TDS_2.11.19.pdf",
+   "span": "Paint Ready Time 2 hours"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the recommended dry time between the primer coat and the first paint coat.",
+   "decision_examples": [
+    "counts: Stating the recoat time for the primer.",
+    "does not count: Giving a generic drying time not specific to the primer.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Recoat: 2 hours"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Determine the number of paint gallons needed based on coverage rate and drywall area",
+   "decision_examples": [
+    "counts: Calculating 4 gallons of paint for 1275 sq ft",
+    "does not count: Using a different coverage rate without source support"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777315675/",
+   "span": "Coverage: 350-400 sq. ft. per gallon @ 4 mils wet 1.5 mils dry"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can calculate the amount of primer needed based on the area to be primed and the primer's coverage rate.",
+   "decision_examples": [
+    "counts: Calculating 1275 sq ft for primer and paint",
+    "does not count: Assuming a different square footage without justification",
+    "counts: Using the coverage rate to calculate gallons for 1275 sq ft.",
+    "does not count: Stating a quantity without showing the calculation based on coverage."
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Coverage: 400 sq. ft. per gallon @ 4 mils wet;1.5 mils dry"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows the recommended paint system is a primer plus two topcoats.",
+   "decision_examples": [
+    "counts: Citing the specification for drywall from the primer or paint sheet.",
+    "does not count: Just stating 'two coats of paint' without linking it to the drywall system."
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Drywall: 1 coat Premium Wall & Wood Interior Primer 2 coats appropriate topcoat"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows that caulk should be applied after priming the surface.",
+   "decision_examples": [
+    "counts: Mentioning that caulking follows priming.",
+    "does not count: Stating caulk is applied before any painting without specifying after priming.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Fill gaps between walls, ceiling, crown moldings, and other trim with the appropriate caulk after priming the surface."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows the recommended dry time between coats of paint.",
+   "decision_examples": [
+    "counts: Stating the recoat time for the paint.",
+    "does not count: Giving a generic drying time not specific to the paint.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777315675/",
+   "span": "Recoat: 4 Hours"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can estimate the number of caulk tubes needed based on the linear footage to be caulked.",
+   "decision_examples": [
+    "counts: Providing the coverage per tube and suggesting the user estimate their linear footage.",
+    "does not count: Giving a specific number of tubes without reference to the coverage rate.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://images.dap.com/Alex%20Painter's%20Caulk_TDS_2.11.19.pdf",
+   "span": "Coverage 55 linear feet at a 3/16\" bead size"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands that drying times are affected by environmental conditions like temperature and humidity.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Drying and recoat times are temperature, humidity, and film thickness dependent."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is informed about a recommended roller nap size for painting.",
+   "decision_examples": [
+    "counts: Recommending a 3/8 to 3/4 inch nap synthetic roller",
+    "does not count: Recommending a different type of roller without source support"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777315675/",
+   "span": "Roller: Use a 3/8 to 3/4 inch nap synthetic cover such as Purdy® Marathon®."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader is informed about a recommended brush type for painting.",
+   "decision_examples": [
+    "counts: Recommending a nylon-polyester brush",
+    "does not count: Recommending a different type of brush without source support"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Brush: Use a nylon-polyester brush."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the recommended temperature for caulk application.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://images.dap.com/Alex%20Painter's%20Caulk_TDS_2.11.19.pdf",
+   "span": "Apply in temperatures above 40ºF."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows the recommended temperature for paint application.",
+   "decision_examples": [
+    "counts: Recommending application above 50°F",
+    "does not count: Recommending a different temperature without source support",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.sherwin-williams.com/document/PDS/en/035777638743",
+   "span": "Apply at temperatures above 50°F."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

@@ -1,0 +1,234 @@
+{
+ "item_id": "A09",
+ "domain": "administration",
+ "request": "I recently submitted my green card renewal application and want to understand the process going forward—specifically, how the biometrics appointment gets scheduled, what factors affect how soon I receive an appointment notice, and what I should do if I need to reschedule it. Could you walk me through the typical timeline and appointment process for a green card renewal?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "USCIS: Form I-90, Application to Replace Permanent Resident Card",
+   "url": "https://www.uscis.gov/i-90"
+  },
+  {
+   "n": 2,
+   "title": "USCIS: Preparing for your biometric services appointment",
+   "url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment"
+  },
+  {
+   "n": 3,
+   "title": "USCIS: Rescheduling a biometric services appointment",
+   "url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment"
+  },
+  {
+   "n": 4,
+   "title": "USCIS: Case Processing Times and Case Status Online",
+   "url": "https://egov.uscis.gov/processing-times/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the consequences of missing or failing to properly reschedule the biometrics appointment, which may lead to the application being considered abandoned and potentially denied.",
+   "decision_examples": [
+    "counts: Warning about the consequences of missing an appointment without rescheduling.",
+    "does not count: Stating that missing an appointment will only delay the process.",
+    "counts: Warning that not appearing and not rescheduling properly may result in the application being considered abandoned and denied.",
+    "does not count: Suggesting there are no serious consequences for missing an appointment."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you do not follow these requirements and do not appear for your originally scheduled appointment, USCIS may consider the related application, petition, or request abandoned and may deny it"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can request rescheduling through the current official process.",
+   "decision_examples": [
+    "counts: Uses the USCIS online account at least 12 hours before the appointment, with good cause.",
+    "does not count: Mails a rescheduling request or simply skips attendance."
+   ],
+   "source_url": "https://www.uscis.gov/i-90",
+   "span": "You can do so through your USCIS online account or by filing Form AR-11, Alien’s Change of Address Card ( online or by mail )."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify who schedules the biometrics appointment.",
+   "decision_examples": [
+    "counts: Explains USCIS schedules an ASC appointment if biometrics are needed.",
+    "does not count: Tells every applicant to book an initial appointment independently."
+   ],
+   "source_url": "https://www.uscis.gov/i-90",
+   "span": "You must create a USCIS online account to file your form online ."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can check the estimated processing timeline for the pending application using the official case processing times tool.",
+   "decision_examples": [
+    "counts: directing the applicant to look up their form/category/office on the USCIS processing times page for a timeline estimate",
+    "does not count: giving a fixed universal number of weeks with no reference to checking by form/office"
+   ],
+   "source_url": "https://egov.uscis.gov/processing-times/",
+   "span": "Select your form, form category, and the office that is processing your case Refer to your receipt notice to find your form, category, and office."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to call the USCIS Contact Center if rescheduling less than 12 hours before the appointment or after missing it.",
+   "decision_examples": [
+    "counts: Explaining the special procedure for last-minute (less than 12 hours) or missed appointments is to call the Contact Center.",
+    "does not count: Stating that the online account can be used after the appointment time has passed."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If your request to reschedule your biometric services appointment is less than 12 hours from your appointment time or you have missed your scheduled appointment, please call the USCIS Contact"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows what documents are required to bring to the biometrics appointment, including the appointment notice and valid photo identification.",
+   "decision_examples": [
+    "counts: Listing the required documents to bring to the biometrics appointment.",
+    "does not count: Mentioning that only the appointment notice is needed.",
+    "counts: Listing the required documents: the ASC appointment notice (Form I-797C) and a valid photo ID.",
+    "does not count: Failing to mention the appointment notice or suggesting other documents are required."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "You must also bring: Your ASC appointment notice (Form I-797C). If you received multiple biometrics appointment notices, please bring all notices to your appointment at the application support center; and Valid photo identification (such as your Green Card, passport, or"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands that the timing of the biometrics appointment notice is not fixed and depends on routine processing factors that vary by case and office.",
+   "decision_examples": [],
+   "source_url": "https://egov.uscis.gov/processing-times/",
+   "span": "Many routine factors impact how quickly a case is processed."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that a USCIS online account allows tracking of case status and receiving notifications.",
+   "decision_examples": [
+    "counts: describing the benefits of a USCIS online account such as status tracking and notifications",
+    "does not count: no mention of the online account's tracking features"
+   ],
+   "source_url": "https://egov.uscis.gov/processing-times/",
+   "span": "Sign in or create a new account to see your estimated case timeline. Check your case status to track the status of an immigration application"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands that language assistance is available for the biometrics appointment.",
+   "decision_examples": [
+    "counts: Explaining language assistance options for the appointment.",
+    "does not count: Stating that only English is allowed during the appointment."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you do not understand spoken English, you should bring someone with you who can translate for you. You may bring someone with you such as family member, attorney, or accredited representative."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows that disability accommodations are available for the biometrics appointment.",
+   "decision_examples": [
+    "counts: Explaining how to request disability accommodations.",
+    "does not count: Stating that no accommodations are available."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "To request a disability accommodation: Go to our disability accommodations webpage to make your request online; or Call the USCIS Contact Center at 800-375-5283 (TTY 800-767-1833)."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that information on the appointment notice cannot be changed during the appointment.",
+   "decision_examples": [
+    "counts: Explaining that personal information cannot be changed at the appointment.",
+    "does not count: Stating that changes can be made at the appointment."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "We generated your ASC appointment notice based on the information you provided on your application, petition, or request. We cannot change your name or other personal information during your ASC appointment."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can keep notice delivery information current.",
+   "decision_examples": [
+    "counts: Updates the address with USCIS after moving.",
+    "does not count: Assumes a postal forwarding request updates USCIS."
+   ],
+   "source_url": "https://www.uscis.gov/i-90",
+   "span": "Manage your contact information, including updating your address."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they can request a different ASC location by rescheduling.",
+   "decision_examples": [
+    "counts: Explaining that changing the ASC location requires a reschedule request where a different location is selected.",
+    "does not count: Suggesting they can just show up at a different ASC without a rescheduled appointment."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you wish to attend your appointment at a different ASC than your originally scheduled appointment, you must also request to reschedule in advance of your appointment, and select the different"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows that a mobile/homebound biometrics appointment can be requested for those with a serious medical condition.",
+   "decision_examples": [
+    "counts: Explaining the option for homebound appointments due to medical conditions.",
+    "does not count: Stating that no alternatives are available for those who cannot attend."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you have a serious ongoing medical condition and you cannot leave your home or hospital, you may request a mobile biometrics/homebound appointment by following the instructions in the Notice for People with Disabilities section of your appointment notice."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows how to contact the USCIS Contact Center for assistance with rescheduling or other issues.",
+   "decision_examples": [
+    "counts: Mentioning the option to call the Contact Center at 800-375-5283 if there are issues with the online account.",
+    "does not count: Presenting calling as the primary or first method for rescheduling.",
+    "counts: Suggesting a call to the Contact Center if encountering online issues.",
+    "does not count: Suggesting visiting a local office without an appointment."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you encounter any issues making your request through your USCIS online account, please call the USCIS Contact Center at 800-375-5283"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that weapons are prohibited at USCIS facilities.",
+   "decision_examples": [
+    "counts: Warning about the weapons policy at USCIS facilities.",
+    "does not count: Stating that weapons are allowed with a permit."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "Federal law prohibits weapons like firearms, knives, pepper spray and ammunition at any USCIS facility. Even if you have a permit for a firearm, you cannot bring it to a USCIS building."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the purpose of collecting biometrics, which is to confirm identity, run background and security checks, and potentially produce the replacement card.",
+   "decision_examples": [
+    "counts: Explaining the purpose of biometrics in the application process.",
+    "does not count: Stating that biometrics are only for identification purposes."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "The biometrics you provide during your ASC appointment allow us to confirm your identity and run the required background and security checks."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "These elements provide incorrect information and are therefore isolated.",
+   "decision_examples": [
+    "counts: Any instruction to mail a rescheduling request.",
+    "does not count: Correctly stating rescheduling must be done through the online account.",
+    "counts: Suggesting walking into a different ASC without a rescheduled appointment is acceptable.",
+    "does not count: Correctly stating that appearing at a different ASC without rescheduling means the appointment will not be processed."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/preparing-for-your-biometric-services-appointment",
+   "span": "If you need to reschedule an appointment for biometric services, you must make the request through your USCIS online account. Do not mail your request."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

@@ -1,0 +1,249 @@
+{
+ "item_id": "S2-V15",
+ "domain": "travel",
+ "request": "I'm planning to fly from the US to Europe this fall and want to bring my dog along in the cabin. Can you tell me what documents, vaccinations, and airline fees I should expect, plus any size or carrier restrictions, so I can budget accurately and make sure I'm not turned away at check-in or customs?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "European Commission (Food Safety): Bringing a pet into the EU from a non-EU country",
+   "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
+  },
+  {
+   "n": 2,
+   "title": "Your Europe: Travelling with pets and other animals",
+   "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm"
+  },
+  {
+   "n": 3,
+   "title": "USDA APHIS: Pet Travel From the United States to Germany",
+   "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines: Pet Travel Overview",
+   "url": "https://www.delta.com/us/en/pet-travel/overview"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the minimum age requirement for a pet to travel to the EU.",
+   "decision_examples": [
+    "counts: Stating the age requirement of 15 weeks for travel to the EU.",
+    "does not count: Only mentioning the need for an animal health certificate.",
+    "counts: Stating the 15-week minimum age for EU travel.",
+    "does not count: Only stating the 8-week minimum for domestic US travel."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Your pet must be at least 15 weeks old when traveling to the European Union."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the necessary documentation for bringing a pet into the EU from the US, including animal health certificates and declarations.",
+   "decision_examples": [
+    "counts: Mentioning the need for an animal health certificate and a written declaration.",
+    "does not count: Only mentioning vaccinations without documents.",
+    "counts: Knowing a USDA-endorsed animal health certificate is required for entry from the US.",
+    "does not count: Suggesting a US-issued pet passport is sufficient for entry from the US."
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The pet animal (dog, cat or ferret) must be accompanied by: an animal health certificate - see model in Annex III to Commission Implementing Regulation (EU) 2026/705: completed and issued by an official veterinarian or by an authorised veterinarian and"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the required vaccinations, including rabies, and the importance of microchipping before vaccination, along with associated waiting periods.",
+   "decision_examples": [
+    "counts: Mentioning rabies vaccination and tapeworm treatment for dogs.",
+    "does not count: Only mentioning microchipping without vaccinations.",
+    "counts: Stating a 21-day (or manufacturer's recommended) wait is required after a primary vaccination before travel.",
+    "does not count: Only stating a rabies vaccine is needed without the waiting period detail."
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The pet animal (dog, cat or ferret) must be vaccinated against rabies by an official or an authorised veterinarian in accordance with Annex VII, Part 1 to Commission Delegated Regulation (EU) 2020/688 as amended as follows: The pet animal was"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the potential tapeworm treatment requirements for specific EU destinations.",
+   "decision_examples": [
+    "counts: Mentioning the tapeworm treatment is required for dogs entering specific listed countries.",
+    "does not count: Stating all pets need a tapeworm treatment for all EU countries.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "Pet dogs (not pet cats or pet ferrets) must be treated against the parasite Echinococcus multilocularis prior to entering: any EU country listed in Annex XIX"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the validity period of the animal health certificate.",
+   "decision_examples": [
+    "counts: Stating the 10-day validity period of the animal health certificate.",
+    "does not count: Only mentioning the need for an animal health certificate.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "the treatment against Echinococcus multilocularis valid for 10 days from the date of issue by the official veterinarian until the date of the documentary and identity checks at the travellers' points of entry designated by each EU country"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands airline-specific pet travel policies, including carrier size restrictions.",
+   "decision_examples": [
+    "counts: Mentioning the airline's carrier size restrictions and fees.",
+    "does not count: Only mentioning the need for an animal health certificate.",
+    "counts: Stating the kennel must fit under the seat and the pet must be able to move inside it.",
+    "does not count: Providing exact kennel dimensions without the context of fitting under the seat."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Your pet must be small enough to fit comfortably in a kennel with the ability to move around without touching or sticking out from the sides. The kennel must fit fully underneath the seat directly in front of you. The"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the requirement for the pet to travel with the owner or an authorized person within a specific timeframe.",
+   "decision_examples": [
+    "counts: Explaining the requirement for the owner to travel with the pet or within 5 days.",
+    "does not count: Only mentioning the need for an animal health certificate."
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The owner must travel either five days before or after the pet animal, and a written declaration attached to the passport must confirm this"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the requirement to enter the EU through a designated travelers' point of entry.",
+   "decision_examples": [
+    "counts: Describing the need to pass through a designated point of entry.",
+    "does not count: Only mentioning the need for an animal health certificate.",
+    "counts: Stating entry must be through a designated point for checks by authorities.",
+    "does not count: Implying the pet can enter through any border crossing without formalities."
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The pet animal (dog, cat or ferret) must pass through a travellers' point of entry designated by each EU country. The owner must, at the time of entry, contact the competent authority present at the point of entry for the"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands specific kennel ventilation requirements for international travel.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "ventilation openings on 3 sides for domestic travel and 4 sides for international travel"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "Specify the USDA endorsement timeline for the health certificate.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+   "span": "USDA must endorse the completed certificate within 10 days of your pet’s arrival in the EU"
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader understands the requirement for an ISO-compliant microchip before rabies vaccination.",
+   "decision_examples": [
+    "counts: Knowing the microchip must be implanted and scanned before the rabies shot.",
+    "does not count: Just stating a microchip is required without specifying the order (chip before vaccine).",
+    "counts: Describing the need for microchipping before vaccination.",
+    "does not count: Only mentioning the need for an animal health certificate."
+   ],
+   "source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+   "span": "Your pet must have a working microchip (also called a “transponder”) **before** getting its rabies vaccination"
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader understands the process for booking a pet's travel on a flight.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "contact Delta Reservations as soon as possible to book your pet"
+  },
+  {
+   "id": "E13",
+   "category": "essential",
+   "function": "The reader knows the airline fees associated with in-cabin pet transport to Europe.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "International $200 USD/CAD/EUR*"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the specific requirements and timing for the rabies antibody titration test.",
+   "decision_examples": [
+    "counts: Describing the rabies antibody titration test and the waiting periods.",
+    "does not count: Only mentioning rabies vaccination without the test."
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The pet animal (dog, cat or ferret) must undergo a rabies antibody titration test in accordance with Annex XXI, point 1 to Commission Delegated Regulation (EU) 2020/692 as follows. The test must be carried out without undue delay after sample"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the requirement for a veterinarian to certify the pet's fitness to travel.",
+   "decision_examples": [
+    "counts: Describing the need for the pet to be fit to travel and certified by a veterinarian.",
+    "does not count: Only mentioning the need for an animal health certificate.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The pet animal (dog, cat, or ferret) must be healthy and fit to travel."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the maximum number of pets allowed for non-commercial travel.",
+   "decision_examples": [
+    "counts: Stating the limit of 5 pets for non-commercial movement.",
+    "does not count: Only mentioning the requirement for an animal health certificate.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en",
+   "span": "The maximum number of pet animals (dogs, cats or ferrets) which may be moved for non-commercial purposes is 5 in a single vehicle."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader incorrectly believes a US-issued European Pet Passport is valid for EU entry.",
+   "decision_examples": [
+    "counts: Claiming a US owner can get an EU pet passport for travel from the US to the EU.",
+    "does not count: Correctly stating an EU pet passport is only for residents of the EU or listed non-EU countries."
+   ],
+   "source_url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+   "span": "The European pet passport (for dogs, cats and ferrets) is only issued to pet owners who are resident in the EU"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader incorrectly believes a 3-year US rabies vaccine is valid for the full 3 years for EU entry.",
+   "decision_examples": [
+    "counts: Stating a 3-year US rabies vaccine is valid for 3 years for EU travel from the US.",
+    "does not count: Correctly stating the first vaccination after microchipping is only valid for 1 year for EU travel."
+   ],
+   "source_url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+   "span": "For all pets vaccinated in the United States: * A primary rabies vaccination is only valid for **1 year**—even if your pet is an adult and received a 3-year vaccine"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 29
+}

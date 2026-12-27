@@ -1,0 +1,148 @@
+{
+ "item_id": "T06",
+ "domain": "technology",
+ "request": "Whenever I try to add an extension to Chrome from the Web Store on my personal laptop, I get an error saying 'This extension is blocked by your administrator.' I'm not on any organization's managed network—this is just my own device at home. I've restarted Chrome and my computer but the message keeps appearing. How do I figure out what's causing this and remove the restriction so I can install extensions again?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google Chrome Help: Remove unwanted policies / 'Managed by your organization' on a personal computer",
+   "url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop"
+  },
+  {
+   "n": 2,
+   "title": "Chrome Enterprise policy list: ExtensionInstallBlocklist",
+   "url": "https://chromeenterprise.google/policies/extension-install-blocklist/"
+  },
+  {
+   "n": 3,
+   "title": "Google Chrome Help: Remove unwanted ads, pop-ups and malware (Chrome cleanup guidance)",
+   "url": "https://support.google.com/chrome/answer/2765944?hl=en&co=GENIE.Platform%3DDesktop"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify and remove unwanted programs or extensions that may be enforcing restrictions on extension installation.",
+   "decision_examples": [
+    "counts: Uninstalling unrecognized programs or extensions",
+    "does not count: Only disabling extensions without removing them",
+    "counts: Advising the user to remove unwanted ads, pop-ups, and malware from their computer.",
+    "does not count: Telling the user to disable all extensions in the Chrome extensions menu."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Step 3: Remove unwanted programs or problematic apps Remove unwanted ads, pop-ups, and malware . Step 4: Remove extensions that you don’t recognize"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can check if they are signed into Chrome with a work or school account that might be causing the management status.",
+   "decision_examples": [
+    "counts: Verifying the email domain in Chrome profile settings",
+    "does not count: Assuming the account is personal without checking",
+    "counts: Telling them to go to chrome://extensions to review and remove extensions.",
+    "does not count: Telling them to delete all extensions without checking."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Personal: Google Account ends with @gmail.com. Managed: Google Account associated with work or school ends with a custom domain"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine if their Chrome browser is currently managed by an organization.",
+   "decision_examples": [
+    "counts: Checking if 'Managed by your organization' appears in the Chrome menu",
+    "does not count: Simply restarting Chrome without checking management status",
+    "counts: Instructing to look for 'Managed by your organization' in the menu.",
+    "does not count: Only telling them to restart Chrome."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "If you see 'Managed by your organization,' your browser is managed. If you don’t, your browser isn’t managed."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can check for and understand active Chrome policies, including those that might be blocking extension installations.",
+   "decision_examples": [
+    "counts: Reviewing policies at chrome://policy",
+    "does not count: Ignoring policy settings and assuming no restrictions exist",
+    "counts: Telling the user to enter chrome://policy in the address bar.",
+    "does not count: Only suggesting they check their Windows Control Panel."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "If your browser is managed, you can find the policies that are set by your organization."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify an extension-install block policy.",
+   "decision_examples": [
+    "counts: Recognizes ExtensionInstallBlocklist and a wildcard block.",
+    "does not count: Assumes the extension store is offline."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "install extensions, monitor activity, and control how you use Chrome."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can practice safe browsing habits to avoid malware and ensure secure connections.",
+   "decision_examples": [
+    "counts: Verifying HTTPS and official download sources",
+    "does not count: Ignoring security warnings"
+   ],
+   "source_url": "https://support.google.com/chrome/answer/2765944?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Avoid insecure connections when you visit sites and don’t download files from sites that don’t start with HTTPS."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can reset Chrome settings to their original defaults to remove potentially unwanted configurations.",
+   "decision_examples": [
+    "counts: Resetting settings via chrome://settings/reset",
+    "does not count: Only restarting Chrome without resetting settings",
+    "counts: Instructing to go to Settings > Reset settings > Restore settings to their original defaults.",
+    "does not count: Suggesting they reinstall Windows."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Reset Chrome settings Reset Chrome settings to default ."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can understand that extension-blocking policies are typically enterprise-configured and shouldn't persist on personal devices.",
+   "decision_examples": [
+    "counts: explaining that the blocking policy corresponds to an enterprise-type control that a personal, unmanaged device should not have applied",
+    "does not count: treating the block as an unexplained, unresolvable built-in Chrome limitation"
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "If you use Chrome at school or work, it might be managed, or set up and maintained by a school, company, or other group."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Turn on only trusted extensions after resetting browser settings.",
+   "decision_examples": [
+    "counts: Warning the user to only turn on extensions they trust after a reset.",
+    "does not count: Telling the user to enable all extensions automatically."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/2765944?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Only turn on extensions you trust. If the steps above don't work, go to the Chrome Help Forum ."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can restart Chrome and their device after making changes to ensure those changes take effect.",
+   "decision_examples": [
+    "counts: Including restart as a final step after other troubleshooting.",
+    "does not count: Presenting restart as the sole solution.",
+    "counts: Instructing the user to close and re-open Chrome or restart the device.",
+    "does not count: Telling the user to shut down the device and leave it off for an hour."
+   ],
+   "source_url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+   "span": "Step 6: Restart Chrome and your device On your computer, open Chrome. To close your browser, at the top right, select Close . Re-open Chrome. You can also try to restart your device."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

@@ -1,0 +1,258 @@
+{
+ "item_id": "S2-V03",
+ "domain": "travel",
+ "request": "I'm planning a multi-city domestic trip this year: Miami to Chicago, then Buffalo, then New York, over 8 days, using separate one-way tickets possibly on different airlines. What do I need to know about checked baggage allowances, change or cancellation fees, and the ID I'll need to get through TSA checkpoints for each leg?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TSA: Identification",
+   "url": "https://www.tsa.gov/travel/security-screening/identification"
+  },
+  {
+   "n": 2,
+   "title": "Delta Air Lines: Baggage Policy and Fees",
+   "url": "https://www.delta.com/us/en/baggage/overview"
+  },
+  {
+   "n": 3,
+   "title": "Delta Air Lines: Change Flight",
+   "url": "https://www.delta.com/us/en/change-cancel/change-flight"
+  },
+  {
+   "n": 4,
+   "title": "Delta Air Lines: Contract of Carriage (Domestic General Rules Tariff)",
+   "url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the weight and size limits for standard checked baggage.",
+   "decision_examples": [
+    "counts: Stating the limit is 50 lbs and 62 linear inches.",
+    "does not count: Stating the limit is 70 lbs."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "standard checked bag under 50 lbs. (23 kg), each way Baggage size must not exceed 62 inches (157 cm"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the policy for checking baggage on separate tickets with multiple airlines.",
+   "decision_examples": [
+    "counts: Mentioning that baggage rules of the marketing carrier on the first segment govern.",
+    "does not count: Stating bags are always checked through to the final destination."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "baggage rules of the marketing carrier on the first Segment of a round trip, or the marketing carrier on the first Segment of each one way trip will govern"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the policy regarding the acceptance of expired identification at TSA checkpoints.",
+   "decision_examples": [
+    "counts: Stating that expired ID is accepted up to two years after expiration.",
+    "does not count: Stating that expired ID is not accepted at all.",
+    "counts: mentioning the two-year expired ID acceptance policy",
+    "does not count: stating all IDs must be currently valid"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "TSA currently accepts expired ID up to two years after expiration, for the above listed forms of identification."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the requirements and deadlines related to REAL ID compliance for identification.",
+   "decision_examples": [
+    "counts: Stating that non-REAL ID compliant licenses are no longer accepted as of May 7, 2025.",
+    "does not count: Stating that non-REAL ID compliant licenses are still accepted.",
+    "counts: stating the May 2025 deadline and the need for a REAL ID or alternative like a passport",
+    "does not count: only listing acceptable IDs without mentioning the REAL ID deadline"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "As of May 7, 2025, state-issued driver’s licenses and IDs that are not REAL ID compliant are no longer accepted as valid forms of identification at airports."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the requirement to pay fare differences when changing flights.",
+   "decision_examples": [
+    "counts: Stating the passenger must pay the difference if the new flight costs more.",
+    "does not count: Stating the passenger pays only the change fee."
+   ],
+   "source_url": "https://www.delta.com/us/en/change-cancel/change-flight",
+   "span": "If this happens, you will need to pay the difference in price."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the identification requirements for adult passengers at TSA checkpoints.",
+   "decision_examples": [
+    "counts: stating that adults need a valid ID like a REAL ID or passport",
+    "does not count: stating only children need ID or not mentioning the adult requirement",
+    "counts: Listing a U.S. passport or REAL ID-compliant driver's license as acceptable IDs.",
+    "does not count: Suggesting a library card or birth certificate as acceptable ID."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "Adult passengers 18 and older must show valid identification at the airport checkpoint in order to travel."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows that baggage fees and rules are airline-specific.",
+   "decision_examples": [
+    "counts: stating that baggage fees vary by airline and ticket type, using Delta as one example",
+    "does not count: stating a single universal baggage fee applies to all airlines"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "The baggage fees shown below are for Delta Comfort and Delta Main customers traveling on domestic flights within the U.S."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands that change and cancellation fees vary based on ticket type, route, and airline policies.",
+   "decision_examples": [
+    "counts: Listing the range of change and cancellation fees.",
+    "does not count: Not mentioning the fees or listing incorrect fees.",
+    "counts: stating that fees vary by fare class (Basic/Classic) and destination",
+    "does not count: stating a single flat fee applies to all ticket changes"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "Review the change and cancel fees below (ranging from $0 to $500) based on your origin, destination and ticket type."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands baggage fee exceptions for Delta SkyMiles American Express Card Members.",
+   "decision_examples": [
+    "counts: Mentioning that eligible card members get the first bag free.",
+    "does not count: Mentioning free bags for all passengers."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "Delta SkyMiles Medallion Members and eligible Delta SkyMiles American Express Card Members can check their first standard checked bag for free"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the standard checked baggage fees for domestic flights, specifically with Delta.",
+   "decision_examples": [
+    "counts: Stating that the first and second checked bags are free on domestic Delta flights.",
+    "does not count: Stating that all checked bags are free without restrictions.",
+    "counts: stating the $45 fee for a first checked bag on domestic Delta flights",
+    "does not count: stating baggage is always free"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "45 USD For your first standard checked bag under 50 lbs. (23 kg), each way +1 Free Carry-On Bag and 1 Personal Item $55 USD For your second standard checked bag under 50 lbs. (23 kg), each way"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the identification requirements for children traveling domestically.",
+   "decision_examples": [
+    "counts: Stating that children under 18 do not require ID.",
+    "does not count: Stating that all children require ID.",
+    "counts: stating TSA does not require ID for under-18s domestically",
+    "does not count: stating all passengers, regardless of age, need ID"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "TSA does not require children under 18 to provide identification when traveling within the United States."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the change and cancellation fees associated with Delta Basic Economy tickets.",
+   "decision_examples": [
+    "counts: Listing the fees for the first and second checked bags.",
+    "does not count: Not mentioning the fees or listing incorrect fees.",
+    "counts: stating Basic Economy tickets have specific fees like $99",
+    "does not count: stating Basic tickets have the same rules as Classic tickets"
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "$45 USD For your first standard checked bag under 50 lbs. (23 kg), each way +1 Free Carry-On Bag and 1 Personal Item $55 USD For your second standard checked bag under 50 lbs. (23 kg), each way"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader is aware of the TSA ConfirmID option and associated fees for passengers without acceptable identification.",
+   "decision_examples": [
+    "counts: Mentioning the $45 fee for TSA ConfirmID.",
+    "does not count: Not mentioning the fee or the service.",
+    "counts: mentioning the $45 ConfirmID option for no acceptable ID",
+    "does not count: stating you cannot fly without a standard ID"
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "Starting February 1, 2026, if you are unable to provide the required acceptable form of ID at a TSA checkpoint, you will have the option to pay a $45 fee to use TSA ConfirmID."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands that airlines are not liable for pre-existing damage to baggage.",
+   "decision_examples": [
+    "counts: Stating that Delta is not liable for preexisting damage or ordinary wear and tear.",
+    "does not count: Stating that Delta is liable for all damage."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta is not liable for preexisting damage (including minor cuts, scratches, and broken zippers as a result of over packing) or for wear and tear resulting from ordinary handling of baggage."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the limitations of airline liability for lost, damaged, or delayed baggage.",
+   "decision_examples": [
+    "counts: Stating the $4,700 liability limit for checked baggage.",
+    "does not count: Stating a different liability limit.",
+    "counts: Stating liability is limited to $4,700 per passenger.",
+    "does not count: Stating liability is unlimited."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "Delta’s liability for loss, damage, or delay in the delivery of a passenger's checked baggage, carry-on baggage, or other personal property tendered to Delta in connection with air transportation on Delta shall be limited to proven damage or loss. Actual"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands that Delta does not charge change fees for certain tickets originating from specific regions.",
+   "decision_examples": [
+    "counts: Stating that there are no change fees for tickets originating from the U.S., Canada, and the Caribbean.",
+    "does not count: Stating that change fees apply to all tickets."
+   ],
+   "source_url": "https://www.delta.com/us/en/change-cancel/change-flight",
+   "span": "We understand that your plans may change. We’ve simplified travel by eliminating change fees for tickets originating from the United States, Canada and the Caribbean to anywhere in the world (excluding Basic experiences)."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that Delta SkyMiles Medallion Members and eligible Delta SkyMiles American Express Card Members can check their first standard checked bag for free.",
+   "decision_examples": [
+    "counts: Mentioning that Medallion Members and eligible card members can check their first bag for free.",
+    "does not count: Not mentioning this benefit."
+   ],
+   "source_url": "https://www.delta.com/us/en/baggage/overview",
+   "span": "Delta SkyMiles Medallion Members and eligible Delta SkyMiles American Express Card Members can check their first standard checked bag for free; eligible Basic Card Members can also check their second standard bag for free on domestic Delta flights."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows that TSA accepts variations on suffixes on boarding passes and ID.",
+   "decision_examples": [
+    "counts: Mentioning that suffixes are not required on boarding passes.",
+    "does not count: Stating that suffixes are required on boarding passes."
+   ],
+   "source_url": "https://www.tsa.gov/travel/security-screening/identification",
+   "span": "Suffixes are not required on boarding passes. If there is a suffix on the boarding pass, and there is not one on the ID or vice versa, that is considered an acceptable variation."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands the policy for voluntary standby travel on Basic Economy fares.",
+   "decision_examples": [
+    "counts: Stating voluntary standby is not permitted for Basic fares.",
+    "does not count: Stating standby is permitted for a fee."
+   ],
+   "source_url": "https://www.delta.com/us/en/legal/contract-of-carriage-dgr",
+   "span": "voluntary standby travel is not permitted for Delta Main Basic, Delta Comfort Basic, Delta First Basic, Delta Premium Select Basic, and Basic Business fares."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

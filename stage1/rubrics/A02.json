@@ -1,0 +1,250 @@
+{
+ "item_id": "A02",
+ "domain": "administration",
+ "request": "I submitted my passport application with my birth certificate at a passport center over two months ago and haven't heard anything back yet. Who should I contact to check on the status, and is this length of delay normal? I'd also like to know how to get my birth certificate returned if it's still with them.",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. Department of State (travel.state.gov): Check your passport application status",
+   "url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html"
+  },
+  {
+   "n": 2,
+   "title": "U.S. Department of State: Passport processing times",
+   "url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Department of State: Returning your citizenship evidence / What happens to my documents",
+   "url": "https://travel.state.gov/content/travel/en/passports/how-apply/citizenship-evidence.html"
+  },
+  {
+   "n": 4,
+   "title": "U.S. Department of State: Contact the National Passport Information Center",
+   "url": "https://travel.state.gov/content/travel/en/contact-us/passports.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can understand the process for retrieving their birth certificate, including that it is mailed separately, the expected timeframe for its return, and what to do if it is not received.",
+   "decision_examples": [
+    "counts: Instructing the user to call NPIC if they have not received their documents after four weeks",
+    "does not count: Suggesting the user visit the passport center in person without calling first",
+    "counts: Advising to call after four weeks for missing documents.",
+    "does not count: Advising to call immediately or after two months for missing documents."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "If you have been waiting more than four weeks for your documents, call us at 1-877-487-2778 to report that you have not received your documents."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand typical passport processing times to determine if their current wait time is normal.",
+   "decision_examples": [
+    "counts: Stating that routine processing times are 4 to 6 weeks",
+    "does not count: Claiming that processing times are always less than 2 weeks",
+    "counts: Mentioning the 4-6 week routine processing time for context.",
+    "does not count: Stating the delay is normal or within expected times."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Current Processing Times Routine 4 to 6 weeks Expedited 2 to 3 weeks"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the correct contact information (specifically the National Passport Information Center and its phone number) to inquire about their passport application status.",
+   "decision_examples": [
+    "counts: Directing the user to call the National Passport Information Center (NPIC) at 1-877-487-2778",
+    "does not count: Suggesting contacting a private courier service",
+    "counts: Providing the NPIC phone number for status issues after two weeks.",
+    "does not count: Suggesting to contact the local acceptance facility or USPS for a status update."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/contact-us/passports.html",
+   "span": "Call 1-877-487-2778. You must have an appointment to go to a passport agency or center."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that requests for additional information can delay processing.",
+   "decision_examples": [
+    "counts: Stating that delays may occur if additional information is requested",
+    "does not count: Ignoring the possibility of additional information requests"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "If you receive a letter or email requesting more information to complete your application, respond as soon as possible."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to seek help for imminent travel.",
+   "decision_examples": [
+    "counts: Calls NPIC if international travel is within 14 days.",
+    "does not count: Shows up at an agency without an appointment."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "and can contact the U.S. Department of State to receive information or assistance."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands potential issues with the online status checker and how to interpret its results.",
+   "decision_examples": [
+    "counts: Directing the user to the Online Passport Status System",
+    "does not count: Suggesting the use of a third-party website",
+    "counts: Listing reasons why the online status might not be found.",
+    "does not count: Stating a \"Not Available\" status always means the application is lost."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "You can also check the status of the application online and learn more about each status update."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows the phone number for deaf or hard of hearing applicants.",
+   "decision_examples": [
+    "counts: Listing the TDD/TTY number 1-888-874-7793.",
+    "does not count: Providing a general relay service number."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/contact-us/passports.html",
+   "span": "call 1-888-874-7793 for TDD/TTY teletype services."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that mailing times are not included in official processing times.",
+   "decision_examples": [
+    "counts: Explaining that processing times do not include mailing.",
+    "does not count: Claiming the total time includes mailing."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "Mailing times are not included in processing times."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can interpret the meaning of different application status labels.",
+   "decision_examples": [
+    "counts: explaining that 'Supporting Documents Mailed' means the birth certificate has already been sent back",
+    "does not count: omitting any explanation of what a status result signifies"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "What each status means Application Status Description In Process Your application is being reviewed at one of our agencies or centers."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows they can expedite processing for an additional fee.",
+   "decision_examples": [
+    "counts: Stating that expedited processing is available for $60",
+    "does not count: Claiming expedited processing is free"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "Get expedited service for $60. Get 1-3 day delivery of your completed passport book for $22.05."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows how to update their contact information for status updates.",
+   "decision_examples": [
+    "counts: Stating that the user can change the email address for status updates",
+    "does not count: Claiming that email updates cannot be changed"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "You can change the email address for the status updates at any time or unsubscribe by clicking on the 'Unsubscribe' link included in the update emails."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands that it can take time for an application to show as 'In Process'.",
+   "decision_examples": [
+    "counts: Explaining the initial 2-week period before status updates appear.",
+    "does not count: Implying the status should be available immediately."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "It may take up to 2 weeks from the day you apply until your application status is &quot;In Process&quot;"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can check their passport application status online using identifying information.",
+   "decision_examples": [
+    "counts: Instructing the user to use the online status checker.",
+    "does not count: Only providing a phone number without mentioning the online checker."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "you can change the email address for the status updates at any time or unsubscribe by clicking on the &quot;Unsubscribe&quot; link included in the update emails. If you did not include an email address on your application or if you"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader is warned against using unofficial third-party services.",
+   "decision_examples": [
+    "counts: noting that non-.gov sites offering status checks or expediting are private companies not affiliated with the passport agency",
+    "does not count: recommending a third-party tracking service as an official channel"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/contact-us/passports.html",
+   "span": "Do not email us if you are requesting a status update or you have a travel emergency."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader knows the operating hours of the National Passport Information Center.",
+   "decision_examples": [
+    "counts: Providing the hours of operation for the contact number.",
+    "does not count: Only providing the phone number without hours.",
+    "counts: Stating the hours are 8:00 a.m. to 10:00 p.m. ET weekdays.",
+    "does not count: Stating they are available 24/7."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/contact-us/passports.html",
+   "span": "Representatives are available Mondays through Fridays 8:00 a.m. to 10:00 p.m. Eastern Time, or on Saturdays and Sundays from 10:00 a.m. to 3:00 p.m. Eastern Time."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader can follow up on an unexplained missing status.",
+   "decision_examples": [
+    "counts: Calls NPIC at 877-487-2778 when payment was processed but status remains unavailable after two weeks.",
+    "does not count: Calls only the birth-record office."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
+   "span": "You can also check the status of the application online and learn more about each status update ."
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "The reader knows to check their status if it has been over two weeks.",
+   "decision_examples": [
+    "counts: Suggesting to check the status if the application has not been processed in two weeks",
+    "does not count: Ignoring the two-week timeframe"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "If it has been over two weeks and your payment has not been processed, most likely we have not received your application yet."
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader knows about the possibility of reimbursement for a lost birth certificate.",
+   "decision_examples": [
+    "counts: Stating that reimbursement requires a receipt and reporting within 90 days",
+    "does not count: Claiming reimbursement is automatic"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "If you want us to reimburse you for a lost supporting document, you must contact us within 90 days of the date which we mailed your passport."
+  },
+  {
+   "id": "O16",
+   "category": "optional",
+   "function": "The reader knows how to update their mailing address.",
+   "decision_examples": [
+    "counts: Stating that the user can contact NPIC to update their mailing address",
+    "does not count: Claiming that the mailing address cannot be changed"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/need-passport/status.html",
+   "span": "Contact us at 1-877-487-2778 only if your mailing address changed while you are waiting for your new passport and supporting documents."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

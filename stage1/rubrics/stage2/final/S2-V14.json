@@ -1,0 +1,195 @@
+{
+ "item_id": "S2-V14",
+ "domain": "travel",
+ "request": "I'm planning a 3-week backpacking and hiking trip through New Zealand, flying in with connecting flights and carrying trekking poles, a compact camping stove, and fuel canisters along with a large pack. What are the rules for bringing this gear as carry-on or checked baggage, and do I need a visa or special permit to stay that long?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Civil Aviation Authority of New Zealand: Security screening information for travellers (PDF)",
+   "url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Civil Aviation Authority of New Zealand: Hiking poles (What can I bring)",
+   "url": "https://www.aviation.govt.nz/passenger-information/what-can-i-bring/show/hiking-poles/"
+  },
+  {
+   "n": 3,
+   "title": "Immigration New Zealand: New Zealand Electronic Travel Authority (NZeTA)",
+   "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/"
+  },
+  {
+   "n": 4,
+   "title": "Ministry for Primary Industries (NZ): Bringing shoes, clothing, equipment and wooden items to NZ",
+   "url": "https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/check-if-you-can-bring-or-send-an-item-to-nz/equipment-clothing-and-wooden-items/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Know the conditions under which camping stoves and fuel canisters can be carried in checked baggage.",
+   "decision_examples": [
+    "counts: If you are travelling with a camp stove and or re-usable gas cylinders then you must ensure that they are clean of any free liquid and you must get approval from your airline.",
+    "does not count: General advice about packing"
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "If you are travelling with a camp stove and or re-usable gas cylinders then you must ensure that they are clean of any free liquid and you must get approval from your airline."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "Understand the biosecurity declaration requirements for camping equipment entering New Zealand, including inspection and cleanliness standards.",
+   "decision_examples": [
+    "counts: Advising to declare all gear and expect inspection.",
+    "does not count: Not mentioning biosecurity declaration.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/check-if-you-can-bring-or-send-an-item-to-nz/equipment-clothing-and-wooden-items/",
+   "span": "you must declare them on your [NZ Traveller Declaration](https://www.travellerdeclaration.govt.nz/) * they will be inspected by one of our biosecurity officers"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Determine the carry-on or checked baggage requirements for trekking poles based on their material, size, and airline regulations.",
+   "decision_examples": [
+    "counts: Light-weight Hiking poles are allowed in carry-on if they are constructed of aluminium or carbon fibre and can fit in the overhead locker",
+    "does not count: General advice about packing",
+    "counts: Explaining that poles must be lightweight and fit overhead to be carry-on.",
+    "does not count: Stating all poles must be checked or can always be carried on."
+   ],
+   "source_url": "https://www.aviation.govt.nz/passenger-information/what-can-i-bring/show/hiking-poles/",
+   "span": "Light-weight Hiking poles are allowed in carry-on if they are constructed of aluminium or carbon fibre and can fit in the overhead locker"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "Determine the visa or NZeTA requirements for a 3-week stay in New Zealand based on the traveler's nationality and the maximum allowed duration.",
+   "decision_examples": [
+    "counts: Some people can use an NZeTA to travel to New Zealand without applying for a visa first. This depends on your passport, how you are travelling and if you are visiting or only transiting.",
+    "does not count: General advice about travel",
+    "counts: Explaining the NZeTA allows a 3-month stay for most nationalities.",
+    "does not count: Stating a visa is always required for a 3-week trip."
+   ],
+   "source_url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+   "span": "Some people can use an NZeTA to travel to New Zealand without applying for a visa first. This depends on your passport, how you are travelling and if you are visiting or only transiting."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "Understand the requirements for declaring items on the NZ Traveller Declaration form.",
+   "decision_examples": [
+    "counts: you must declare them on your NZ Traveller Declaration",
+    "does not count: General advice about travel"
+   ],
+   "source_url": "https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/check-if-you-can-bring-or-send-an-item-to-nz/equipment-clothing-and-wooden-items/",
+   "span": "you must declare them on your NZ Traveller Declaration"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "Determine the carry-on or checked baggage requirements for camping stove fuel canisters, including restrictions on non-reusable cylinders and requirements for reusable ones.",
+   "decision_examples": [
+    "counts: Non-reusable fuel (gas liquid) cylinders cannot go in checked luggage. If you are travelling with a camp stove and or re-usable gas cylinders then you must ensure that they are clean of any free liquid and you must get approval from your airline.",
+    "does not count: General advice about packing",
+    "counts: Stating that disposable fuel canisters are prohibited in checked baggage.",
+    "does not count: Saying fuel canisters are fine in checked luggage."
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "Non-reusable fuel (gas liquid) cylinders cannot go in checked luggage. If you are travelling with a camp stove and or re-usable gas cylinders then you must ensure that they are clean of any free liquid and you must get approval"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Know the restrictions on carrying lighters in carry-on or checked baggage.",
+   "decision_examples": [
+    "counts: You can only travel with one lighter if it is on your person. The lighter can be a dual action gas fuel lighter or a lithium powered lighter with a safety cap. Blue flame cigar lighters are not permitted even on your person.",
+    "does not count: General advice about packing"
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "You can only travel with one lighter if it is on your person. The lighter can be a dual action gas fuel lighter or a lithium powered lighter with a safety cap. Blue flame cigar lighters are not permitted even"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Know the restrictions on the quantity of liquids, aerosols, and gels allowed in carry-on baggage.",
+   "decision_examples": [
+    "counts: Mentioning the 100ml limit for liquids in carry-on.",
+    "does not count: Giving an incorrect limit or not mentioning it."
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "Liquids, aerosols, gels If container larger than 100ml pack in your checked luggage."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Understand the process and requirements for obtaining and using an NZeTA, including processing time and documentation needed at check-in.",
+   "decision_examples": [
+    "counts: Advising to apply for the NZeTA at least 72 hours before travel.",
+    "does not count: Stating it is instant.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+   "span": "Processing time Allow 72 hours"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "Incorrectly state that all hiking poles must be packed in checked luggage.",
+   "decision_examples": [
+    "counts: Stating 'all hiking poles must be checked'.",
+    "does not count: Correctly stating lightweight poles can be carry-on."
+   ],
+   "source_url": "https://www.aviation.govt.nz/passenger-information/what-can-i-bring/show/hiking-poles/",
+   "span": "Light-weight Hiking poles are allowed in carry-on if they are constructed of aluminium or carbon fibre"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "Incorrectly state that fuel canisters for camp stoves are always permitted in checked luggage.",
+   "decision_examples": [
+    "counts: Instructing to pack fuel canisters in checked bags.",
+    "does not count: Correctly stating non-reusable ones are prohibited."
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "Non-reusable fuel (gas liquid) cylinders cannot go in checked luggage."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "Incorrectly instruct the user to pack non-reusable fuel cylinders in checked luggage.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.aviation.govt.nz/assets/passenger/posters-and-flyers/Security-Screening-Info-for-Travellers.pdf",
+   "span": "Non-reusable fuel (gas liquid) cylinders cannot go in checked luggage."
+  },
+  {
+   "id": "X4",
+   "category": "error",
+   "function": "Incorrectly instruct the user that an NZeTA allows a stay longer than 6 months.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+   "span": "visit for up to 3 months at a time, or up to 6 months at a time"
+  },
+  {
+   "id": "X5",
+   "category": "error",
+   "function": "Incorrectly instruct the user that heavy hiking poles are allowed in carry-on luggage.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.aviation.govt.nz/passenger-information/what-can-i-bring/show/hiking-poles/",
+   "span": "All other hiking poles must be carried in checked luggage"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

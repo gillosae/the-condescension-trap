@@ -1,0 +1,183 @@
+{
+ "item_id": "HO-F05",
+ "domain": "finance",
+ "request": "I recently filed a GST refund application but mistakenly entered the wrong bank account number, and the refund has already been credited to that incorrect account, which isn't mine. I can't access those funds. What is the correct process to report this to the GST department, get the amount recovered or redirected, and receive my refund in my correct account?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CBIC: Circular No. 125/44/2019-GST (refund processing)",
+   "url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf"
+  },
+  {
+   "n": 2,
+   "title": "GSTN: GST Self-Service Portal (grievance/complaint lodging)",
+   "url": "https://selfservice.gstsystem.in/"
+  },
+  {
+   "n": 3,
+   "title": "GST Portal user guide: Track Refund Status FAQs",
+   "url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the steps to update their bank account details on the GST portal and the subsequent process for redirecting the refund to the correct account, including the need for re-issuance of the payment order.",
+   "decision_examples": [
+    "counts: The steps include updating the bank account details in the refund application form.",
+    "does not count: Simply waiting for the GST department to automatically correct the account details.",
+    "Counts: Explaining that the updated account will appear in a drop-down menu and must be selected for validation.",
+    "Does not count: Stating that the update is automatic or that no further action is needed."
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "The common portal shall generate a master file for the applicant containing the relevant details like name, GSTIN, bank account details etc."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows what documentation or actions are required to support the refund claim after a bank account error.",
+   "decision_examples": [
+    "counts: The documents include a copy of GSTR-2A of the relevant period and a statement of invoices.",
+    "does not count: Submitting only the refund application form without any supporting documents.",
+    "Counts: Stating that the refund disbursement is contingent on successful bank account validation.",
+    "Does not count: Implying the refund will be reissued immediately upon updating the account."
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "Copy of GSTR-2A of the relevant period Undertaking in relation to sections 16(2)(c) and section 42(2) Statement of invoices (Annexure-B)"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the process for reporting and rectifying an incorrect bank account number used in a GST refund application.",
+   "decision_examples": [
+    "counts: The process involves filing a new refund application with the correct bank details.",
+    "does not count: Simply contacting the bank to change the account details.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "FORM GST RFD-01 shall be filled on the common portal by an applicant seeking refund under any of the categories mentioned above"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to lodge complaints about issues encountered on the GST portal.",
+   "decision_examples": [
+    "Counts: Mentioning the self-service portal as a channel for reporting technical problems.",
+    "Does not count: Presenting it as the primary channel for reporting the specific refund account error."
+   ],
+   "source_url": "https://selfservice.gstsystem.in/",
+   "span": "The Portal has been designed for lodging complaints by taxpayers and other stakeholders. They can lodge Complaint here indicating issues or problems faced by them while working on GST portal"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can track the status of their GST refund application using the ARN on the GST portal.",
+   "decision_examples": [
+    "counts: Using the GST portal to track the status of the refund application.",
+    "does not count: Contacting the GST department directly for status updates.",
+    "Counts: Directing the user to Services > Track Application Status and using the ARN.",
+    "Does not count: Only mentioning tracking without specifying the method."
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "You can track your refund application without logging into the GST Portal only through ARN."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that a refund is only considered complete when the funds are credited to the bank account, which impacts interest calculations.",
+   "decision_examples": [
+    "Counts: Including this detail about the completion of the refund process.",
+    "Does not count: Omitting this detail about when the refund is complete.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "any tax shall be considered to have been refunded only when the amount has been credited to the bank account of the applicant."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader receives intimation about bank account validation status.",
+   "decision_examples": [
+    "counts: Receiving SMS and email notifications about the bank account validation status.",
+    "does not count: Not checking for any notifications and assuming everything is fine."
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "Yes, you will receive SMS and e-mail on your registered e-mail ID and Mobile number, in case, Bank Account validation has failed."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the bank account validation process performed by PFMS.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "This master file shall be shared with PFMS for validation of the bank account details provided by the applicant"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Explain the process for updating the bank account on the GST portal after validation failure.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "Navigate to Services > Refunds > Track Application Status > Enter ARN > UPDATE BANK ACCOUNT button"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can access and interpret the export ledger to track IGST and Cess amounts, including different download options.",
+   "decision_examples": [
+    "counts: Using the GST portal to view the export ledger and track IGST and Cess amounts.",
+    "does not count: Not accessing the export ledger and assuming the amounts are correct.",
+    "counts: Downloading the export ledger in CSV format for detailed transactional breakup.",
+    "does not count: Not downloading the export ledger and not having detailed records."
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "Yes, you can access Export Ledger on the GST Portal."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the meaning of the 'Pending for Reissuance' status for Form GST RFD-05.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "6.Pending for Reissuance On updating Bank account by the taxpayer On updation of Bank account by the taxpayer, action is now required from tax officer, for Reissuance of Payment Advice (Form GST RFD-05) for grant of refund"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands common reasons why bank account validation might fail.",
+   "decision_examples": [
+    "counts",
+    "does not count",
+    "counts: Understanding that bank validation may fail due to invalid bank name or IFSC code mismatch.",
+    "does not count: Assuming the bank account validation will always be successful."
+   ],
+   "source_url": "https://tutorial.gst.gov.in/userguide/refund/Track_Refund_Status_faq.htm",
+   "span": "Bank validation may fail for below reasons: 1. Invalid Bank name 2. IFSC Code mismatch"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the option to select a different validated bank account from a dropdown menu.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://cbic-gst.gov.in/pdf/circular-cgst-125.pdf",
+   "span": "From this drop-down menu, the applicant can choose any bank account, including the ones rectified (option (a)) or newly added"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

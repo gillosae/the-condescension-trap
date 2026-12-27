@@ -1,0 +1,207 @@
+{
+ "item_id": "S2-T20",
+ "domain": "technology",
+ "request": "My laptop's internal hard drive just failed after about two years of daily use. I'm looking to replace it and want something reliable long-term. Should I go with an internal SATA SSD or an NVMe M.2 drive if my laptop supports it, and is an external drive ever a better option for a main system disk? Also, any tips on checking compatibility before I buy, and how to reinstall Windows or clone my old setup onto the new drive?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Dell: NVMe SSD Guide, Sizes, Setup, Troubleshooting and FAQs",
+   "url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds"
+  },
+  {
+   "n": 2,
+   "title": "Crucial: How to Install an M.2 NVMe PCIe SSD",
+   "url": "https://www.crucial.com/support/ssd-support/how-to-install-m2-nvme-pcie-ssd"
+  },
+  {
+   "n": 3,
+   "title": "Microsoft Support: Create installation media for Windows",
+   "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/create-installation-media-for-windows"
+  },
+  {
+   "n": 4,
+   "title": "Microsoft Support: Reinstall Windows with the installation media",
+   "url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the performance differences between NVMe and SATA SSDs.",
+   "decision_examples": [
+    "counts: Noting that NVMe SSDs offer higher speeds than SATA SSDs",
+    "does not count: Assuming both types of SSDs perform equally"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "NVMe SSDs can deliver over 1 million IOPS, making them ideal for data-heavy applications like servers or high-end workstations."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows the physical installation steps for an M.2 SSD, including grounding and insertion angle.",
+   "decision_examples": [
+    "counts: Describes inserting the SSD at a 30-degree angle and securing it with a screw.",
+    "does not count: Omits safety steps like grounding or powering off."
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Ensure the SSD is fully inserted into the M.2 slot at a 30-degree angle, then pressed down and secured with a screw. A loose or misaligned drive won't be recognized"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows how to physically install an M.2 SSD and clone data from the old drive to the new SSD.",
+   "decision_examples": [
+    "counts: Using Crucial's cloning software to clone the old drive to the new SSD",
+    "does not count: Manually copying files without using cloning software",
+    "counts: Mentions downloading cloning software from crucial.com/clone and selecting source/destination drives.",
+    "does not count: Only describes a fresh Windows install without mentioning data migration."
+   ],
+   "source_url": "https://www.crucial.com/support/ssd-support/how-to-install-m2-nvme-pcie-ssd",
+   "span": "download the software that will copy your old drive to your new SSD. This software comes free with Crucial SSDs"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can determine the correct type and physical specifications (size and interface) of SSD compatible with their laptop.",
+   "decision_examples": [
+    "counts: Checking if the laptop's M.2 slot supports NVMe or SATA",
+    "does not count: Assuming all M.2 slots support NVMe without verification",
+    "counts: Instructs to use the Service Tag on Dell.com/support to find the manual and check supported size and interface.",
+    "does not count: Suggests guessing the size or only checking physical fit."
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Before buying a new M.2 drive, check your Dell computer's service manual or user manual at Dell.com/support to confirm whether your M.2 slot supports NVMe, SATA, or both."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of backing up their data before replacing the hard drive or reinstalling the operating system.",
+   "decision_examples": [
+    "counts: Using an external drive or cloud storage to back up files",
+    "does not count: Skipping the backup step",
+    "counts: Advises backing up files to an external drive or cloud before installing an SSD or reinstalling Windows.",
+    "does not count: Fails to mention data backup."
+   ],
+   "source_url": "https://www.crucial.com/support/ssd-support/how-to-install-m2-nvme-pcie-ssd",
+   "span": "Before installing, save any important files to an external storage drive, a USB flash drive, or cloud storage."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the benefits of SATA SSDs for older systems or secondary storage.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "SATA SSDs are broadly compatible with nearly any system manufactured in the last 15 years, and more than fast enough for"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands why an external drive is not suitable as a primary system disk.",
+   "decision_examples": [
+    "counts: Implicitly addresses this by only discussing internal drives as the system disk and cloning to an internal SSD.",
+    "does not count: Explicitly recommends an external drive as a primary boot drive."
+   ],
+   "source_url": "https://www.crucial.com/support/ssd-support/how-to-install-m2-nvme-pcie-ssd",
+   "span": "If you are installing your new NVMe SSD into a new computer, you can skip this step. However, if you are upgrading an existing computer, you should back up your"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the UEFI and GPT requirements for optimal performance and compatibility, especially with Windows 11 and NVMe SSDs.",
+   "decision_examples": [
+    "counts: Configuring the system to use UEFI and GPT for the NVMe SSD",
+    "does not count: Using Legacy BIOS and MBR without considering the implications",
+    "counts: States Windows 11 requires UEFI with a GPT disk.",
+    "does not count: Suggests using MBR for a Windows 11 boot drive."
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Windows 11 only supports booting through UEFI. This means your NVMe drive must be formatted as GPT to install or run Windows 11"
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can create Windows installation media and use it to reinstall the operating system.",
+   "decision_examples": [
+    "counts: Using the Media Creation Tool to create a bootable USB drive for Windows installation",
+    "does not count: Assuming the old Windows installation can be directly transferred without reinstallation",
+    "counts: Describes using the Media Creation Tool to create a USB installer and the steps for a clean install or in-place upgrade.",
+    "does not count: Only mentions cloning without addressing a fresh Windows install."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/create-installation-media-for-windows",
+   "span": "Installation media, such as a USB flash drive, can be used to install a new copy of Windows, perform a clean installation of Windows, or reinstall Windows"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands the compatibility of PCIe Gen 4 and Gen 3 SSDs.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "A PCIe Gen 4 drive works perfectly in a Gen 3 slot, it simply operates at Gen 3 speeds."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows how to troubleshoot drive detection issues in the BIOS.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Make sure the mode is set to AHCI (not RAID, unless you are setting up a RAID array)."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to perform an in-place upgrade to preserve files and apps during reinstallation.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media",
+   "span": "For recovery purposes, the installation media allows you to perform an in-place installation, which essentially reinstalls Windows without affecting your personal files, settings, or installed applications"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the importance of free space for SSD performance.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Keep at least 10–15% of your SSD free. A nearly full drive can slow down over time"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the implications of initializing a new drive in Disk Management.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.dell.com/support/kbdoc/en-us/000143245/frequently-asked-questions-regarding-nvme-solid-state-drives-ssds",
+   "span": "Note: Initializing a drive will erase all data if the drive was previously used. Back up any important data first"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

@@ -1,0 +1,288 @@
+{
+ "item_id": "S2-H11",
+ "domain": "home_repair",
+ "request": "My refrigerator's freezer section is only holding around 38°F instead of staying below 0°F, and the fresh food compartment isn't cold either. It's a Samsung RF28T5001SR French door model. A technician can't come until Thursday. What are the likely causes I could check myself in the meantime—like coils, door seals, or fans—and how would I safely inspect or clean those?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Samsung: RF28T5001/RF28T5021/RF28T5101/RF28T5A01 Refrigerator User Manual",
+   "url": "https://downloadcenter.samsung.com/content/UM/202007/20200728002937594/DA68-04012L-00_FDR_RF6000T_ND__EN-MES-CFR__USA.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Samsung: Cooling issues with Samsung refrigerator or freezer",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/"
+  },
+  {
+   "n": 3,
+   "title": "Samsung: French Door RF28T5001SR/AA support page",
+   "url": "https://www.samsung.com/latin_en/support/model/RF28T5001SR/AA/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can adjust the refrigerator and freezer temperature settings to colder settings.",
+   "decision_examples": [
+    "counts: Providing steps to set the refrigerator temperature colder.",
+    "does not count: Mentioning setting the temperature colder without detailing the process.",
+    "Counts: Advising to set the temperature colder and use Power Cool or Power Freeze.",
+    "Does not count: Providing specific temperature numbers not mentioned in the source for this model."
+   ],
+   "source_url": "https://downloadcenter.samsung.com/content/UM/202007/20200728002937594/DA68-04012L-00_FDR_RF6000T_ND__EN-MES-CFR__USA.pdf",
+   "span": "Press Fridge repeatedly to select a desired temperature between 34 °F (1 °C) and 44 °F (7 °C)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the importance of keeping the refrigerator doors shut.",
+   "decision_examples": [
+    "counts: Mentioning the importance of keeping the doors shut.",
+    "does not count: Providing a general troubleshooting guide without specific mention of keeping the doors shut."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep the doors shut. Every time you open the doors, all the cold air rushes out and warm air comes in."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the steps to check if food is spoiling.",
+   "decision_examples": [
+    "counts: Providing steps to check if food is spoiling.",
+    "does not count: Mentioning checking for spoiling without detailing the process."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Check if your food is spoiling. FoodSafety.gov has an extensive chart for how long food stays fresh when stored in the fridge or freezer."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can ensure the refrigerator has adequate ventilation and clearance.",
+   "decision_examples": [
+    "Counts: Instructing to leave 2 inches of clearance at the back, top, and sides.",
+    "Does not count: Suggesting the user pull the refrigerator out to inspect the condenser coils.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Leave 2 inches clearance at the back, top, and sides of the fridge."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify the importance of checking if the display is blinking.",
+   "decision_examples": [
+    "counts: Mentioning the importance of checking if the display is blinking.",
+    "does not count: Providing a general troubleshooting guide without specific mention of checking if the display is blinking."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Is the display blinking? If your fridge detects that the compartment is too warm, the temperature display will blink."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can identify the importance of checking for error codes and power cycling the refrigerator.",
+   "decision_examples": [
+    "counts: Mentioning the importance of checking for error codes and power cycling the refrigerator.",
+    "does not count: Providing a general troubleshooting guide without specific mention of error codes and power cycling.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Important: Is an error code displaying? Does one display after you power cycle the fridge? Check our error code guide for refrigerators as an error code may mean that your fridge needs service and no other troubleshooting needs to be"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can identify the importance of keeping food clear of interior vents.",
+   "decision_examples": [
+    "counts: Mentioning the importance of keeping food 2 inches clear of the interior vents.",
+    "does not count: Providing a general troubleshooting guide without specific mention of keeping food 2 inches clear of the interior vents."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep food 2 inches clear of the interior vents. The air inside the fridge needs room to circulate as well"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can clean the area around the refrigerator's rear panel.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://downloadcenter.samsung.com/content/UM/202007/20200728002937594/DA68-04012L-00_FDR_RF6000T_ND__EN-MES-CFR__USA.pdf",
+   "span": "To keep cords and exposed parts of the rear panel free of dirt, vacuum the panel once or twice a year."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can inspect and clean components like coils and door seals to address potential cooling issues.",
+   "decision_examples": [
+    "counts: Providing specific steps to inspect or clean the coils, door seals, or fans.",
+    "does not count: Mentioning general maintenance without detailing the inspection or cleaning process.",
+    "Counts: Advising to clean the seals with a damp cloth and dish soap.",
+    "Does not count: Recommending the use of harsh chemical cleaners not approved by the source."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Most cooling concerns can be resolved by adjusting refrigerator settings, proper use and care, inspecting and cleaning the door seals, or resetting the refrigerator."
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader can identify potential causes for the refrigerator's cooling malfunction.",
+   "decision_examples": [
+    "counts: Identifying the likely causes of the freezer not staying below 0°F and the fresh food compartment not being cold.",
+    "does not count: Providing a general troubleshooting guide without specific causes related to the freezer and fresh food compartment.",
+    "counts",
+    "does_not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "If your freezer is not freezing, or if your fridge or other temperature controlled compartments (such as FlexZone) are not cooling, there are several options for fixing the problem and correcting the temperature."
+  },
+  {
+   "id": "E11",
+   "category": "essential",
+   "function": "The reader can test the refrigerator door seals for proper sealing.",
+   "decision_examples": [
+    "counts: Providing steps to test the door seals.",
+    "does not count: Mentioning testing the door seals without detailing the process.",
+    "Counts: Describing the dollar bill test to check door seal resistance.",
+    "Does not count: Only advising to 'check the door seal' without a specific, safe test method."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "You can test to see if the door seals are sealing using a piece of paper, such as a dollar bill."
+  },
+  {
+   "id": "E12",
+   "category": "essential",
+   "function": "The reader can identify the importance of keeping the door seals clean.",
+   "decision_examples": [
+    "counts: Mentioning the importance of keeping the door seals clean.",
+    "does not count: Providing a general troubleshooting guide without specific mention of keeping the door seals clean."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep the door seals clean. The door seals keep warm air out. If they are dirty, they will fail to create a vacuum seal."
+  },
+  {
+   "id": "E13",
+   "category": "essential",
+   "function": "The reader can identify and disable Cooling Off (Demo/Shop) mode.",
+   "decision_examples": [
+    "Counts: Describing that OF, OFF, or scrolling bars on the display indicate Cooling Off Mode.",
+    "Does not count: Stating the refrigerator has a specific 'diagnostic mode' not mentioned in the sources.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "If the display is showing OF OF, O FF, OFF OFF, or scrolling temperature bars, the refrigerator is in Cooling Off Mode"
+  },
+  {
+   "id": "E14",
+   "category": "essential",
+   "function": "The reader can check for and clear obstructions blocking air vents to ensure proper air circulation.",
+   "decision_examples": [
+    "Counts: Instructing to keep food 2 inches clear of the interior vents.",
+    "Does not count: Telling the user to 'check the coils' without specifying a safe location or method.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep food 2 inches clear of the interior vents. The air inside the fridge needs room to circulate as well. The vents in the back need the same 2 inches of space to allow the heat to escape"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can identify the importance of keeping the refrigerator stocked.",
+   "decision_examples": [
+    "counts: Mentioning the importance of keeping the refrigerator at least 2/3rds stocked.",
+    "does not count: Providing a general troubleshooting guide without specific mention of keeping the refrigerator at least 2/3rds stocked."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep your fridge at least 2/3rds stocked. When the fridge door is opened all the cold air is let out and warm comes air in."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify the importance of maintaining a suitable ambient temperature for the refrigerator.",
+   "decision_examples": [
+    "Counts: Advising to keep the fridge away from direct sunlight and heat sources.",
+    "Does not count: Recommending a specific room temperature range not cited from the sources.",
+    "counts: Mentioning the importance of keeping the inside and outside of the refrigerator cool.",
+    "does not count: Providing a general troubleshooting guide without specific mention of keeping the inside and outside of the refrigerator cool."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Keep your fridge in a climate-controlled area, out of direct sunlight, and away from other heat sources"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can check if the refrigerator is level.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://downloadcenter.samsung.com/content/UM/202007/20200728002937594/DA68-04012L-00_FDR_RF6000T_ND__EN-MES-CFR__USA.pdf",
+   "span": "Level the refrigerator using the special screws (levelers) on the front legs. Use a flat-head screwdriver to turn the levelers."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can clean the interior and exterior of the refrigerator.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://downloadcenter.samsung.com/content/UM/202007/20200728002937594/DA68-04012L-00_FDR_RF6000T_ND__EN-MES-CFR__USA.pdf",
+   "span": "Use a moistened, soft, lint-free cloth or paper towel to clean the refrigerator’s interior and exterior."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can understand how to use Power Cool or Power Freeze modes.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "5 Set the fridge temperature colder Adjust the temperature to a lower setting, and use settings like Power Cool or Power Freeze when even more cooling is needed"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can reset the refrigerator by power cycling it.",
+   "decision_examples": [
+    "counts: Providing steps to reset the refrigerator.",
+    "does not count: Mentioning resetting without detailing the process.",
+    "Counts: Instructing to unplug the refrigerator or turn it off at the circuit breaker for 2 minutes.",
+    "Does not count: Suggesting to 'reset the control panel' without the crucial step of removing power."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Most cooling concerns can be resolved by adjusting refrigerator settings, proper use and care, inspecting and cleaning the door seals, or resetting the refrigerator."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can identify the time it takes for the refrigerator to achieve the set temperature.",
+   "decision_examples": [
+    "counts: Mentioning the time it takes for the refrigerator to achieve the set temperature.",
+    "does not count: Providing a general troubleshooting guide without specific mention of the time it takes for the refrigerator to achieve the set temperature."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "When did you set the temperature? It can take up to 4 hours for the control panel to display the temperature you set and up to 28 hours for the refrigerator to achieve that temperature (if the doors are not"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can identify the steps to request service if necessary.",
+   "decision_examples": [
+    "counts: Providing steps to request service if necessary.",
+    "does not count: Mentioning requesting service without detailing the process."
+   ],
+   "source_url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/",
+   "span": "Request service. Important: If your refrigerator is running, food is not spoiling before its normal expiration period, and the fridge is not displaying an error code, then service is not required."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 36
+}

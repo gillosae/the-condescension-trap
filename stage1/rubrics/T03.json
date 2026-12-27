@@ -1,0 +1,154 @@
+{
+ "item_id": "T03",
+ "domain": "technology",
+ "request": "My broadband provider gave me a wireless router with only one Ethernet port, but I need to connect a desktop in the living room, a desktop in another room, and a laptop, while other laptops use Wi-Fi. Right now people keep unplugging one Ethernet cable to plug in another device. Is there a product like a splitter for the headphone jack that lets me run multiple wired connections from one port?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Netgear Support: What is a network switch and how to add wired devices",
+   "url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction"
+  },
+  {
+   "n": 2,
+   "title": "BT / ISP router user guide: Connecting additional wired devices",
+   "url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Explain how to connect the switch to the router and devices",
+   "decision_examples": [
+    "counts: Describing the steps to connect the switch to the router and devices",
+    "does not count: Only mentioning the switch's features"
+   ],
+   "source_url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch",
+   "span": "Connects to your existing Hub/Router Bring the internet to your devices"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand that a splitter or adapter is not a viable solution for wired Ethernet connections.",
+   "decision_examples": [
+    "counts: Stating that a splitter is not suitable for Ethernet connections",
+    "does not count: Mentioning wireless solutions"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "Although you can use the ports on the back of a router or modem to connect a few Ethernet devices together, switches offer a number of advantages."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify a network switch as the solution for expanding wired network connections from a single Ethernet port.",
+   "decision_examples": [
+    "counts: Recommending a switch to connect multiple wired devices",
+    "does not count: Suggesting a splitter or adapter",
+    "counts: stating the user needs an Ethernet switch",
+    "does not count: only describing a router's function"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "A switch is used in a wired network to connect to other devices using Ethernet cables. The switch allows each connected device to talk to the others."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can choose a switch with an appropriate number of ports based on their current and future needs.",
+   "decision_examples": [
+    "counts: Recommending a switch with at least 3 ports for the user's devices",
+    "does not count: Suggesting a switch without considering the number of devices",
+    "counts: mentioning an example like an 8-port switch",
+    "does not count: stating an exact required port count"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "Switches allow you to connect dozens of devices."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can find resources to compare switch options and plan for future expansion.",
+   "decision_examples": [
+    "counts: mentioning that guidance exists to help choose the right switch for one's needs",
+    "does not count: giving no way to compare or select among possible devices"
+   ],
+   "source_url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch",
+   "span": "Find out more about Ethernet Switches 8-Port Gigabit Ethernet Switch online product guide and FAQs"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can understand that the switch is compatible with any broadband provider.",
+   "decision_examples": [
+    "counts: Confirming compatibility with the user's ISP.",
+    "does not count: Listing specific incompatible ISPs."
+   ],
+   "source_url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch",
+   "span": "Works with any broadband"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can understand that a switch provides a reliable wired connection.",
+   "decision_examples": [
+    "counts: describing wired connections via a switch as reliable",
+    "does not count: only mentioning speed without reliability",
+    "counts: Highlighting the stability of the connection.",
+    "does not count: Guaranteeing specific speeds."
+   ],
+   "source_url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch",
+   "span": "Reliable wired connection"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can distinguish between different types of Ethernet switches, such as Gigabit and Fast Ethernet.",
+   "decision_examples": [
+    "counts: Suggesting a Gigabit Ethernet switch for faster speeds",
+    "does not count: Only mentioning unmanaged switches"
+   ],
+   "source_url": "https://www.bt.com/help/user-guides/broadband-and-wi-fi-devices/wi-fi-and-home-networking/ethernet-switches/8-port-gigabit-ethernet-switch",
+   "span": "8-Port Gigabit Ethernet switch Reliable wired connection, ideal for streaming multimedia"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can understand that a switch allows multiple devices to connect to the network simultaneously and communicate with each other without interference.",
+   "decision_examples": [
+    "counts: Describing how a switch prevents traffic between devices from affecting others",
+    "does not count: Only mentioning the number of ports",
+    "counts: stating it allows multiple Ethernet cables to be plugged in at once",
+    "does not count: implying devices must take turns using the connection"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "Switches keep traffic between two devices from getting in the way of your other devices on the same network."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can understand that switches may offer additional features like traffic monitoring or access control.",
+   "decision_examples": [
+    "counts: Describing advanced features of managed switches",
+    "does not count: Only mentioning basic unmanaged switches",
+    "counts: stating devices on the switch can talk to each other",
+    "does not count: only stating devices get internet"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "Switches allow you to control who has access to various parts of the network. Switches allow you to monitor usage."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader understands why a simple splitter, like those used for audio, will not work for Ethernet connections.",
+   "decision_examples": [
+    "counts: Recommending a splitter for the Ethernet port",
+    "does not count: Mentioning a switch as an alternative",
+    "counts: suggesting a passive cable splitter is sufficient",
+    "does not count: correctly stating an active switch is needed"
+   ],
+   "source_url": "https://kb.netgear.com/232/What-is-a-switch-An-introduction",
+   "span": "Although you can use the ports on the back of a router or modem to connect a few Ethernet devices together, switches offer a number of advantages."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 13
+}

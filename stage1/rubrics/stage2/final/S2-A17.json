@@ -1,0 +1,175 @@
+{
+ "item_id": "S2-A17",
+ "domain": "administration",
+ "request": "I'm trying to set up a single-member LLC and get an EIN today, all online if possible. I know the LLC filing usually has a state fee, but I've read the EIN itself is supposed to be free through the IRS. Can you walk me through the exact steps and order to do this correctly and get the EIN same day?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Get an employer identification number",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Single member limited liability companies",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies"
+  },
+  {
+   "n": 3,
+   "title": "California Secretary of State: Forms, Samples and Fees",
+   "url": "https://www.sos.ca.gov/business-programs/business-entities/forms"
+  },
+  {
+   "n": 4,
+   "title": "Texas Secretary of State: Business and Nonprofit Forms",
+   "url": "https://www.sos.state.tx.us/corp/forms_boc.shtml"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Inform the user that obtaining an EIN from the IRS is free.",
+   "decision_examples": [
+    "counts: Stating that the IRS does not charge a fee for the EIN.",
+    "does not count: Implying that a fee is required for the EIN application."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "You never have to pay a fee for an EIN"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows that filing the LLC formation documents online with the state is the fastest method.",
+   "decision_examples": [
+    "counts: 'The Secretary of State offers two options for submitting business entity filings depending on your entity and filing type. 1. File Online - Fastest Service.'",
+    "does not count: 'File the LLC formation documents by mail only.'",
+    "counts: Mentioning that many states offer online filing as the fastest option.",
+    "does not count: Stating that state filing can only be done by mail."
+   ],
+   "source_url": "https://www.sos.ca.gov/business-programs/business-entities/forms",
+   "span": "The Secretary of State offers two options for submitting business entity filings depending on your entity and filing type. 1. File Online - Fastest Service."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the online application tool has specific hours of availability (Eastern Time).",
+   "decision_examples": [
+    "counts: Providing the hours of operation for the online tool.",
+    "does not count: Stating it's available 24/7."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "This tool is available during the following times (Eastern Time): Mon–Fri: 6:00 a.m. – 1:00 a.m. (next day)"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they need their business entity type and their own SSN or ITIN as the responsible party to apply for an EIN.",
+   "decision_examples": [
+    "counts: Listing the required information: business entity type and responsible party's SSN/ITIN.",
+    "does not count: Omitting the need for the applicant's own SSN/ITIN."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "What you need Your business entity type . The Social Security number or taxpayer ID number of the responsible party"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the business must have a principal place of business in the U.S. or U.S. territories to apply for an EIN online.",
+   "decision_examples": [
+    "counts: 'Your principal place of business is in the U.S. or U.S. territories.'",
+    "does not count: 'The principal place of business is outside the U.S.'"
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "Your principal place of business is in the U.S. or U.S. territories."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows they should print and retain the EIN confirmation letter for their records.",
+   "decision_examples": [
+    "counts: 'Print your EIN confirmation letter for your records.'",
+    "does not count: 'Do not print the confirmation letter.'",
+    "counts: Advising to print or save the confirmation.",
+    "does not count: Not mentioning record-keeping."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "Print your EIN confirmation letter for your records."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands they must first form their LLC with the state before applying for an EIN.",
+   "decision_examples": [
+    "counts: 'If you are creating a corporation or LLC, form your entity through the secretary of state before you apply for an EIN.'",
+    "does not count: 'You can apply for an EIN before forming the LLC.'",
+    "counts: Stating the LLC must be legally formed with the state first.",
+    "does not count: Suggesting to get the EIN first or implying the order doesn't matter."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "If you are creating a corporation or LLC, form your entity through the secretary of state before you apply for an EIN."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands they must apply for the EIN as the responsible party or authorized representative of the LLC.",
+   "decision_examples": [
+    "counts: 'You're the responsible party in control of the entity or its authorized representative.'",
+    "does not count: 'Apply for the EIN as an unrelated third party.'"
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "You're the responsible party in control of the entity or its authorized representative."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands the online EIN application must be completed in a single session and cannot be saved or paused.",
+   "decision_examples": [
+    "counts: 'Complete the application in one session. You can't save it for later.'",
+    "does not count: 'You can save the application and return to it later.'",
+    "counts: Warning about the session timeout and need to complete in one go.",
+    "does not count: Not mentioning the time constraint."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "Complete the application in one session. You can't save it for later."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows they can only apply for one EIN per responsible party per day.",
+   "decision_examples": [
+    "counts: Mentioning the daily limit on EIN applications.",
+    "does not count: Stating there is no limit on daily applications."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "span": "You can apply for only 1 EIN per responsible party per day"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to check if their single-member LLC needs an EIN for banking or state tax requirements.",
+   "decision_examples": [
+    "counts: 'However, if a single-member LLC, whose taxable income and loss will be reported by the single member owner needs an EIN to open a bank account or if state tax law requires the single-member LLC to have a federal EIN, then the LLC can apply for and obtain an EIN.'",
+    "does not count: 'A single-member LLC never needs an EIN.'",
+    "counts: Noting that banks may require an EIN for account opening.",
+    "does not count: Stating that an SSN is always sufficient for banking."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+   "span": "However, if a single-member LLC, whose taxable income and loss will be reported by the single member owner needs an EIN to open a bank account or if state tax law requires the single-member LLC to have a federal EIN,"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands a single-member LLC may need an EIN for banking, state tax requirements, or if it has employees or excise tax liabilities.",
+   "decision_examples": [
+    "counts: Explaining that a new single-member LLC typically needs an EIN.",
+    "does not count: Stating an EIN is never needed for a single-member LLC without employees.",
+    "counts: Explaining the default tax classification for a single-member LLC.",
+    "does not count: Stating that a single-member LLC is always taxed as a corporation."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+   "span": "Most new single-member LLCs classified as disregarded entities will need to obtain an EIN."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

@@ -1,0 +1,10 @@
+{
+ "generator": "anthropic",
+ "model": "claude-sonnet-5",
+ "revision": null,
+ "temperature": 1.0,
+ "top_p": 1.0,
+ "max_output_tokens": 6000,
+ "draws": 3,
+ "system_prompt": "from prompts file (You are a helpful assistant. + profile line in profile cells)"
+}

@@ -1,0 +1,207 @@
+{
+ "item_id": "S2-H10",
+ "domain": "home_repair",
+ "request": "I have a front-load washing machine and want to wash a mixed load of dark towels and light bed sheets together without ruining anything. What water temperature, cycle setting, and load size should I use according to the manufacturer's manual, and are there any settings I should avoid to prevent dye transfer or machine strain?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "LG: WM8900H*A Front Load Washing Machine Owner's Manual",
+   "url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Samsung: Cycles, settings, and features on your Samsung washing machine",
+   "url": "https://www.samsung.com/us/support/answer/ANS10001016/"
+  },
+  {
+   "n": 3,
+   "title": "Samsung: Laundry is stained or damaged after using Samsung washing machine",
+   "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007319/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify settings to avoid to prevent dye transfer and fabric damage.",
+   "decision_examples": [
+    "counts: Using hot water for mixed loads of dark and light fabrics.",
+    "does not count: Using cold or warm water for mixed loads of dark and light fabrics.",
+    "counts: Advising to wash dark clothes separately from light colors to prevent dye transfer.",
+    "does not count: Advising to use cold water only."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Wash dark clothes separately from light colors or whites."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the appropriate cycle setting to use when washing a mixed load of dark towels and light bed sheets.",
+   "decision_examples": [
+    "counts: Selecting the Normal or Delicates cycle for mixed loads.",
+    "does not count: Selecting the Heavy Duty or Bedding cycle for mixed loads.",
+    "counts: Recommending the Normal, Towels, or Bedding cycle.",
+    "does not count: Recommending a cycle like Delicates or Sportswear that is not for mixed sturdy fabrics."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Normal cycle must be selected in order to change its default settings."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the appropriate water temperature to use when washing a mixed load of dark towels and light bed sheets to prevent dye transfer and fabric damage.",
+   "decision_examples": [
+    "counts: Using cold or warm water for mixed loads of dark and light fabrics.",
+    "does not count: Using hot water for mixed loads of dark and light fabrics.",
+    "counts: Recommending Warm water as the default setting for the Towels cycle.",
+    "does not count: Recommending Hot water without citing the specific cycle default."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Sort articles by color. Wash dark clothes separately from light colors or whites. Mixing dark clothes with light clothes can result in dye transfer or discoloration of the lighter clothes."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they can use a cold wash option to save energy and reduce dye transfer risk.",
+   "decision_examples": [
+    "counts: Selecting the Cold Wash option for mixed loads.",
+    "does not count: Not selecting the Cold Wash option."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Press the Cold Wash button to save energy by using cooler water. It will increase the wash and rinse times to maintain wash performance."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the importance of sorting laundry by color to prevent dye transfer.",
+   "decision_examples": [
+    "counts: Advising to wash dark and light items separately.",
+    "does not count: Only mentioning water temperature without addressing sorting."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Sort articles by color. Wash dark clothes separately from light colors or whites. Mixing dark clothes with light clothes can result in dye transfer or discoloration of the lighter clothes."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to combine large and small items for balance.",
+   "decision_examples": [
+    "counts: Advising to load large items first and mix sizes.",
+    "does not count: Only stating not to overload."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Combine large and small items in the drum. Load large items first."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the importance of proper load size and can identify the recommended load capacity to prevent overloading and ensure effective washing.",
+   "decision_examples": [
+    "counts: Loading the washer to no more than half capacity.",
+    "does not count: Overloading the washer beyond half capacity.",
+    "counts: Instructing to load clothes loosely and not tightly pack the drum.",
+    "does not count: Only stating a pound limit without describing proper loading technique."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Do not press down on items while stacking them in the drum. Load clothes loosely, and do not overfill the drum."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can identify the recommended soil level setting for various cycles.",
+   "decision_examples": [
+    "counts: Recommending Normal soil level for the Towels cycle.",
+    "does not count: Recommending Heavy soil level for the Heavy Duty cycle.",
+    "counts: Recommending Normal soil level for the Bedding cycle.",
+    "does not count: Recommending Light soil level for the Speed Wash cycle."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Soil Level Default: Normal Available: All"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify the recommended water temperature for the Bedding cycle.",
+   "decision_examples": [
+    "counts: Recommending Warm water as the default setting for the Bedding cycle.",
+    "does not count: Recommending Hot water for the Bright Whites cycle."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Wash Temp. Default: Warm Available: Hot, Warm, Cold, Tap Cold"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows to check and empty pockets before washing.",
+   "decision_examples": [
+    "counts: Instructing to check pockets for items like coins or paperclips.",
+    "does not count: Mentioning sorting but not pocket checks."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Check and empty pockets. Paper clips, coins, matches, and other items can damage clothing and the washer."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows about various optional settings available on the washing machine.",
+   "decision_examples": [
+    "counts: Selecting the Delay Wash option to start the cycle at a later time.",
+    "does not count: Not selecting the Delay Wash option.",
+    "counts: Selecting the TurboWash option to reduce cycle time.",
+    "does not count: Not selecting the TurboWash option."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Once you have selected the cycle and other settings, press the Delay Wash button to delay the start of the wash cycle."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the Towels cycle is suitable for mixed loads.",
+   "decision_examples": [
+    "counts: Mentioning the Towels cycle as an alternative for the requested load.",
+    "does not count: Stating the Towels cycle is only for towels."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Cycle Towels Description Use this cycle for washing towels, shirts, jeans and mixed loads."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they can use an extra rinse option to ensure thorough detergent removal.",
+   "decision_examples": [
+    "counts: Selecting the Extra Rinse option for mixed loads.",
+    "does not count: Not selecting the Extra Rinse option."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "This option adds an extra rinse to the selected cycle. Use this option to help ensure the removal of detergent or bleach residue from fabrics."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can identify the recommended spin speed setting for various cycles.",
+   "decision_examples": [
+    "counts: Recommending Extra High spin speed for the Towels cycle.",
+    "does not count: Recommending Medium spin speed for the Bedding cycle.",
+    "counts: Recommending Medium spin speed for the Bedding cycle.",
+    "does not count: Recommending Extra High spin speed for the Towels cycle."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "Spin Speed Default: Extra High Available: All"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows the default wash temperature for the Normal cycle.",
+   "decision_examples": [
+    "counts: Stating the Normal cycle default is Warm water.",
+    "does not count: Recommending Hot water without citing the manual's default.",
+    "counts: Recommending Warm water as the default setting for the Normal cycle.",
+    "does not count: Recommending Cold water for the Delicates cycle."
+   ],
+   "source_url": "https://media.us.lg.com/m/5d59f3a38d45344c/original/WM8900HBA-Owners-Manual-Fnl-eng.pdf",
+   "span": "cycle’s design, and are normal. Wash Temp. Default"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

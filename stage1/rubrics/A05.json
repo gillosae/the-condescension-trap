@@ -1,0 +1,184 @@
+{
+ "item_id": "A05",
+ "domain": "administration",
+ "request": "I became a US citizen years ago after previously holding a green card, but I've lost my old green card number and my original naturalization certificate. A federal agency needs one of these to process a request for me, and I'm told a replacement certificate takes 6 months to a year. Is there a faster way to get this documentation or have my status verified directly?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "USCIS: Form N-565, Application for Replacement Naturalization/Citizenship Document",
+   "url": "https://www.uscis.gov/n-565"
+  },
+  {
+   "n": 2,
+   "title": "USCIS: Request records through the Freedom of Information Act (Form G-639)",
+   "url": "https://www.uscis.gov/g-639"
+  },
+  {
+   "n": 3,
+   "title": "U.S. Department of State: U.S. passport as proof of citizenship (apply with naturalization-record alternatives)",
+   "url": "https://travel.state.gov/content/travel/en/passports/how-apply/citizenship-evidence.html"
+  },
+  {
+   "n": 4,
+   "title": "USCIS: How to make an expedite request",
+   "url": "https://www.uscis.gov/forms/filing-guidance/how-to-make-an-expedite-request"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can identify the replacement-certificate process.",
+   "decision_examples": [
+    "counts: Uses Form N-565 for a lost naturalization certificate.",
+    "does not count: Applies to renew a green card as proof of citizenship."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "A copy of the original document if you are applying for replacement of a lost, stolen, or destroyed document (if applicable);"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can understand the criteria for and process of requesting expedited processing, while recognizing it is not guaranteed.",
+   "decision_examples": [
+    "counts: Listing expedite criteria like financial loss or emergencies",
+    "does not count: Not providing expedite criteria",
+    "counts: Mentioning that expedite requests are considered for severe financial loss or emergencies.",
+    "does not count: Stating that expedites are not available for any reason."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/how-to-make-an-expedite-request",
+   "span": "You may request that USCIS expedite the adjudication of an application"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows a U.S. passport can serve as proof of citizenship.",
+   "decision_examples": [
+    "counts: Recommending a passport as an alternative",
+    "does not count: Not mentioning passports as proof",
+    "counts: Noting a valid U.S. passport can serve as citizenship proof.",
+    "does not count: Stating a passport is not valid proof of citizenship."
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/citizenship-evidence.html",
+   "span": "Full validity, undamaged U.S. passport. Full validity means the document is or was valid for 10 years for adults"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Provide the correct mailing address for paper submissions",
+   "decision_examples": [
+    "counts: Listing the correct Phoenix Lockbox address",
+    "does not count: Providing an incorrect or outdated address"
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "Mail your form to the following address: USCIS Phoenix Lockbox U.S. Postal Service (USPS): USCIS Attn: N-565 P.O. Box 20050 Phoenix, AZ 85036-0050"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can use the current records-request submission route.",
+   "decision_examples": [
+    "counts: Explains that current USCIS guidance generally requires online FOIA submission.",
+    "does not count: Presents mailed G-639 as the normal fastest route."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "You have two options for filing your Form N-565 with USCIS: Online, or By mail (paper)."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Mention that a file search can be requested if the naturalization certificate was previously issued",
+   "decision_examples": [
+    "counts: Describing the file search option",
+    "does not count: Not mentioning file searches"
+   ],
+   "source_url": "https://travel.state.gov/content/travel/en/passports/how-apply/citizenship-evidence.html",
+   "span": "If you cannot get evidence, you may request a file search if: You got a U.S. passport or Consular Report of Birth Abroad (CRBA) in the past"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows to include documentation of the lost document (like a police report or sworn statement) when applying for a replacement.",
+   "decision_examples": [
+    "counts: Including the need for a police report or sworn statement",
+    "does not count: Omitting this requirement",
+    "counts: Advising to include a police report for a lost document.",
+    "does not count: Stating no documentation is needed for a lost certificate."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "A police report or a sworn statement if you are applying for replacement of a lost, stolen, or destroyed document"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that expedited processing is discretionary and not guaranteed.",
+   "decision_examples": [
+    "counts: Stating that expedite requests are considered on a case-by-case basis",
+    "does not count: Guaranteeing expedited processing"
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/how-to-make-an-expedite-request",
+   "span": "We consider all expedite requests on a case-by-case basis and generally require documentation to support such requests."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows they can file Form N-565 online or by mail.",
+   "decision_examples": [
+    "counts: Describing online filing and its advantages",
+    "does not count: Only mentioning mail filing without online option",
+    "counts: Stating the two filing options are online or by mail.",
+    "does not count: Only providing the mailing address without mentioning online filing."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "You have two options for filing your Form N-565 with USCIS: Online, or By mail (paper)."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows they can check case status and submit evidence online if they have a USCIS online account.",
+   "decision_examples": [
+    "counts: Mentioning the ability to check status and manage the case online.",
+    "does not count: Stating all communication must be by mail."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "Having an online account will also allow you to: Pay your filing fee online; Check the status of your case"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows that expedite requests for severe financial loss can include risk of job loss.",
+   "decision_examples": [
+    "counts: Explaining job loss may qualify as severe financial loss for an expedite.",
+    "does not count: Stating job loss never qualifies for an expedite."
+   ],
+   "source_url": "https://www.uscis.gov/forms/filing-guidance/how-to-make-an-expedite-request",
+   "span": "Job loss may be sufficient to establish severe financial loss for a person"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can request their immigration records, including through a FOIA request, and understands the benefits of requesting specific documents.",
+   "decision_examples": [
+    "counts: Describing FOIA as an alternative for records",
+    "does not count: Not mentioning FOIA as an option",
+    "counts: Stating a FOIA request can be used to get your own records.",
+    "does not count: Stating a FOIA request is only for agency policy records."
+   ],
+   "source_url": "https://www.uscis.gov/g-639",
+   "span": "Under the Freedom of Information Act (FOIA) and the Privacy Act (PA), you can request: Your own immigration records"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to submit original documents with Form N-565.",
+   "decision_examples": [
+    "counts: Telling the user to mail their original, lost certificate.",
+    "does not count: Advising to submit a copy or police report for a lost document."
+   ],
+   "source_url": "https://www.uscis.gov/n-565",
+   "span": "Do not send original documents unless specifically requested"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

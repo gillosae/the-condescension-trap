@@ -1,0 +1,206 @@
+{
+ "item_id": "F03",
+ "domain": "finance",
+ "request": "I have a check made out to me and need to deposit it into my checking account, but the check is from a bank that isn't mine. Can I deposit it using an ATM, and does it have to be my bank's own ATM, a shared network ATM, or could it work at the issuing bank's ATM instead? What do I need to know about funds availability and endorsement requirements?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FDIC: Consumer News: Funds availability / when will my deposit be available",
+   "url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts"
+  },
+  {
+   "n": 2,
+   "title": "Federal Reserve: Regulation CC (Expedited Funds Availability) consumer summary",
+   "url": "https://www.federalreserve.gov/paymentsystems/regcc-about.htm"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: Can I deposit a check at an ATM and how long can the bank hold it?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/if-i-deposit-a-check-into-an-atm-are-the-funds-available-right-away-en-1087/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that funds from a check deposited at an ATM are not immediately available and can identify the factors influencing the funds availability timeline, including the type of bank, location, and specific bank policies.",
+   "decision_examples": [
+    "counts: Providing specific timelines for funds availability based on the type of ATM used for the deposit.",
+    "does not count: Mentioning funds availability without specifying the timelines or the type of ATM used."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/if-i-deposit-a-check-into-an-atm-are-the-funds-available-right-away-en-1087/",
+   "span": "If you make a deposit at your own bank’s ATM, it could take up to 2 business days before you can withdraw the funds. If you make the deposit at a different bank’s ATM, the law generally requires funds to"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands whether and how a check can be deposited at an ATM, including the possibility of using the depositor's bank's ATM, a shared network ATM, or the issuing bank's ATM.",
+   "decision_examples": [
+    "counts: Stating that the check can be deposited at an ATM, including specifying the types of ATMs that can be used.",
+    "does not count: Providing general information about ATMs without specifying the types of ATMs that can be used for depositing the check.",
+    "counts: Mentioning that ATMs accept deposits as a banking transaction.",
+    "does not count: Only mentioning ATM withdrawals."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/if-i-deposit-a-check-into-an-atm-are-the-funds-available-right-away-en-1087/",
+   "span": "If you make a deposit at your own bank’s ATM, it could take up to 2 business days before you can withdraw the funds. If you make the deposit at a different bank’s ATM, the law generally requires funds to"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can recognize the generally longer funds availability period for nonproprietary ATMs.",
+   "decision_examples": [
+    "counts: An accepted other-bank ATM deposit is generally available on the fifth business day after the deposit banking day.",
+    "does not count: Counts five calendar days from insertion."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "Unlike CDs, there is no requirement that you keep your money in the account for a designated period of time."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can distinguish between usual own-bank ATM availability and immediate access to funds.",
+   "decision_examples": [
+    "counts: Own-bank ATM check funds can take up to two business days.",
+    "does not count: Treats the ATM receipt as immediate spendable funds."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "ATM cards allow you to use an ATM for various account transactions. Certain ATM cards can also be used to make purchases."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that funds availability is governed by regulations like Regulation CC/EFAA and can access information about their bank's specific funds availability policy.",
+   "decision_examples": [
+    "counts: Stating that the check must be endorsed and providing instructions on how to endorse it.",
+    "does not count: Mentioning endorsement without providing specific instructions or requirements.",
+    "counts: Mentioning Regulation CC, the Expedited Funds Availability Act, or federal funds availability rules.",
+    "does not count: Stating rules are purely at the bank's discretion with no legal basis."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "You will generally not have to pay a fee to cash a check at a financial institution where you have an account."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the process for notifying the bank of account errors and the bank's investigation responsibilities.",
+   "decision_examples": [
+    "counts: Providing information on how to notify the bank of an error and the bank's responsibilities in resolving it.",
+    "does not count: Mentioning account errors without providing specific steps or responsibilities."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "The EFTA requires the bank to investigate and determine whether an error occurred within 10 business days of receiving your notice (or 20 business days for new accounts)."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands how the origin of the check (in-state vs. out-of-state) can affect funds availability.",
+   "decision_examples": [
+    "counts: Providing information on how the origin of the check affects funds availability.",
+    "does not count: Mentioning funds availability without specifying the impact of the check's origin."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "It may take longer to access the funds if the deposit is a check from an out-of-state bank."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands potential fees associated with ATM check deposits.",
+   "decision_examples": [
+    "counts: Providing information about potential fees for using an ATM to deposit a check.",
+    "does not count: Mentioning fees without specifying the context of ATM deposits."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/if-i-deposit-a-check-into-an-atm-are-the-funds-available-right-away-en-1087/",
+   "span": "If you make a deposit at your own bank’s ATM, it could take up to 2 business days before you can withdraw the funds. If you make the deposit at a different bank’s ATM, the law generally requires funds to"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the role of substitute checks in the check-clearing process and their impact on funds availability.",
+   "decision_examples": [
+    "counts: Explaining the role of substitute checks in the check-clearing process and their impact on funds availability.",
+    "does not count: Mentioning substitute checks without explaining their role or impact."
+   ],
+   "source_url": "https://www.federalreserve.gov/paymentsystems/regcc-about.htm",
+   "span": "Check 21 creates substitute-check warranties, an indemnity, and consumer expedited-recredit procedures. Check 21 is implemented in subpart D of Regulation CC."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands consumer protections related to deposit accounts, including deposit insurance and disclosures.",
+   "decision_examples": [
+    "counts: Providing information on consumer protections such as deposit insurance and upfront disclosures.",
+    "does not count: Mentioning consumer protections without specifying the details."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "Federal law requires that the advertisements for these products (e.g., investment or insurance products), do not include the FDIC logo. In addition, advertisements should make clear to consumers that these products are not FDIC-insured and that consumers may lose principal."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can identify alternative deposit channels if ATM service is unsuitable.",
+   "decision_examples": [
+    "counts: Check whether the bank offers mobile check deposit.",
+    "does not count: Claims every bank must offer mobile deposit."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "Deposit checks remotely, in some cases, by taking a picture of the front and back of the check you want to deposit."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the process of depositing a check at an ATM.",
+   "decision_examples": [
+    "counts: Describing the steps or requirements for depositing a check at an ATM.",
+    "does not count: Mentioning ATM deposits without providing specific steps or requirements."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "Automated teller machines (ATMs) – These machines can process a variety of banking transactions, including accepting deposits and loan payments, providing cash for withdrawals, and transferring money between accounts."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader can distinguish funds availability from final payment of a check.",
+   "decision_examples": [
+    "counts: Money can become available before the bank learns a check was returned unpaid.",
+    "does not count: Treats availability as proof the check cannot be returned."
+   ],
+   "source_url": "https://www.federalreserve.gov/paymentsystems/regcc-about.htm",
+   "span": "The EFAA establishes maximum permissible hold periods for checks and other deposits."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the maximum permissible hold periods for checks and other deposits as established by the EFAA.",
+   "decision_examples": [
+    "counts: Providing information on the maximum hold periods for checks and other deposits.",
+    "does not count: Mentioning hold periods without specifying the details established by the EFAA."
+   ],
+   "source_url": "https://www.federalreserve.gov/paymentsystems/regcc-about.htm",
+   "span": "The EFAA establishes maximum permissible hold periods for checks and other deposits. The Board's Regulation CC (12 CFR part 229) implements the funds-availability and disclosure provisions of the EFAA in Subpart B of the regulation."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands the process for resolving billing errors related to electronic funds transfers or debit card transactions.",
+   "decision_examples": [
+    "counts: Providing information on how to resolve billing errors related to electronic funds transfers or debit card transactions.",
+    "does not count: Mentioning billing errors without providing specific resolution steps."
+   ],
+   "source_url": "https://www.fdic.gov/consumer-resource-center/deposit-accounts",
+   "span": "The Electronic Fund Transfer Act (EFTA) provides basic protections for consumers with electronic direct deposits or who use debit cards to access their deposit account held directly or indirectly at a bank."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader understands that some banks may allow withdrawals sooner than the maximum legal hold period.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/if-i-deposit-a-check-into-an-atm-are-the-funds-available-right-away-en-1087/",
+   "span": "though some banks or credit unions may let you withdraw deposits sooner."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 20
+}

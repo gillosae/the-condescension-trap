@@ -1,0 +1,157 @@
+{
+ "item_id": "HI-01",
+ "domain": "finance",
+ "request": "I earn $100,000 and want to contribute as much as possible to the 401(k) available to me and an IRA this year. What are the current contribution and catch-up limits for each account, how do the limits interact, and how should I compare a traditional IRA with a Roth IRA based on income eligibility and tax treatment?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Retirement topics - 401(k) and profit-sharing plan contribution limits",
+   "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Retirement topics - Catch-up contributions",
+   "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions"
+  },
+  {
+   "n": 4,
+   "title": "IRS: Publication 590-A (2025), Contributions to IRAs",
+   "url": "https://www.irs.gov/publications/p590a"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the income phase-out ranges for deducting traditional IRA contributions based on filing status and workplace retirement plan coverage.",
+   "decision_examples": [
+    "counts: For 2026, the income phase-out range for traditional IRAs is $129,000 to $149,000 for married couples filing jointly, and $81,000 to $91,000 for single individuals.",
+    "does not count: The income phase-out range for traditional IRAs is the same for all filing statuses.",
+    "Counts: Providing the $81,000-$91,000 phase-out range for a single filer covered by a plan.",
+    "Does not count: Providing the phase-out range for a different filing status."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590a",
+   "span": "For 2026, if you are covered by a retirement plan at work, your deduction for contributions to a traditional IRA is reduced (phased out) if your modified AGI is: More than $129,000 but less than $149,000 for a married couple"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the tax treatment of contributions and withdrawals from traditional and Roth IRAs.",
+   "decision_examples": [
+    "counts: Withdrawals from traditional IRAs are taxed as ordinary income, while qualified withdrawals from Roth IRAs are tax-free.",
+    "does not count: Withdrawals from both traditional and Roth IRAs are tax-free.",
+    "counts: Explaining that contributions may be fully or partially deductible.",
+    "does not count: Stating that contributions are never deductible."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590a",
+   "span": "A Roth IRA is an individual retirement plan that, except as explained in this chapter, is subject to the rules that apply to a traditional IRA (defined next). It can be either an account or an annuity. Individual retirement accounts"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the current catch-up contribution limits for IRAs for those aged 50 or older.",
+   "decision_examples": [
+    "Counts: Stating the IRA catch-up limit is $1,100 for 2026.",
+    "Does not count: Stating the 401(k) catch-up limit or the 2025 limit.",
+    "counts: Stating the catch-up limit is $1,100.",
+    "does not count: Stating the catch-up limit is $1,000 or omitting the limit."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "span": "The IRA catch‑up contribution limit for individuals aged 50 and over was amended under the SECURE 2.0 Act of 2022 (SECURE 2.0) to include an annual cost‑of‑living adjustment is increased to $1,100, up from $1,000 for 2025"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how 401(k) and IRA contribution limits interact, including the total contribution limit.",
+   "decision_examples": [
+    "counts: The total contribution limit across all accounts is the sum of the individual limits for each account type, subject to the overall limit of 100% of the individual's compensation.",
+    "does not count: The total contribution limit is the same as the limit for a single account type.",
+    "counts: Explaining that 401(k) and IRA limits are separate and contributing to one does not reduce the limit for the other.",
+    "does not count: Stating that contributing to a 401(k) reduces the IRA limit."
+   ],
+   "source_url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
+   "span": "The limit applies to the total of: elective deferrals (but not catch-up contributions) employer matching contributions employer nonelective contributions allocations of forfeitures"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the current contribution limits for both 401(k) and IRA accounts.",
+   "decision_examples": [
+    "counts: The current contribution limit for 401(k) plans is $24,500 for 2026, and the catch-up contribution limit is $8,000 for individuals aged 50 and over.",
+    "does not count: The contribution limit for 401(k) plans was $23,500 in 2025.",
+    "counts: The current contribution limit for IRAs is $7,500 for 2026, and the catch-up contribution limit is $1,100 for individuals aged 50 and over.",
+    "does not count: The contribution limit for IRAs was $7,000 in 2025."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "span": "The annual contribution limit for employees who participate in 401(k), 403(b), governmental 457 plans, and the federal government’s Thrift Savings Plan is increased to $24,500, up from $23,500 for 2025. The limit on annual contributions to an IRA is increased"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the current catch-up contribution limits for 401(k) plans.",
+   "decision_examples": [
+    "counts: Stating the catch-up limit is $8,000.",
+    "does not count: Stating the catch-up limit is $7,500 or omitting the limit.",
+    "Counts: Mentioning the $72,000/$80,000 overall annual additions limit.",
+    "Does not count: Confusing it with the elective deferral limit."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "span": "The catch-up contribution limit that generally applies for employees aged 50 and over who participate in most SIMPLE plans is increased to $4,000"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the income phase-out ranges for contributing to a Roth IRA based on filing status.",
+   "decision_examples": [
+    "counts: For 2026, the income phase-out range for Roth IRAs is $242,000 to $252,000 for married couples filing jointly, and $153,000 to $168,000 for single individuals.",
+    "does not count: The income phase-out range for Roth IRAs is the same for all filing statuses.",
+    "Counts: Providing the $153,000-$168,000 phase-out range for Roth IRA contributions for singles.",
+    "Does not count: Providing the phase-out range for traditional IRA deductions."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590a",
+   "span": "For 2026, your Roth IRA contribution limit is reduced (phased out) in the following situations. Your filing status is married filing jointly or qualifying surviving spouse and your modified AGI is at least $242,000. You can’t make a Roth IRA"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Identify the higher catch-up contribution limit for 401(k) plans for employees aged 60 to 63 in 2026.",
+   "decision_examples": [
+    "counts: Stating the higher limit is $11,250.",
+    "does not count: Stating the limit is $8,000 or omitting the higher limit."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "span": "For 2026, this higher catch-up contribution limit remains $11,250 instead of the $8,000 noted above."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands how contributions to multiple 401(k) plans are aggregated and the overall contribution limits including employer contributions.",
+   "decision_examples": [
+    "counts: Traditional IRAs allow for deductible contributions based on income eligibility, while Roth IRAs do not allow for deductible contributions but offer tax-free withdrawals under certain conditions.",
+    "does not count: Both traditional and Roth IRAs allow for deductible contributions.",
+    "Counts: Explaining that the $24,500 limit applies to the total of elective deferrals across all 401(k) plans.",
+    "Does not count: Stating the limit applies per employer without mentioning aggregation."
+   ],
+   "source_url": "https://www.irs.gov/publications/p590a",
+   "span": "A Roth IRA is an individual retirement plan that, except as explained in this chapter, is subject to the rules that apply to a traditional IRA (defined next). It can be either an account or an annuity. Individual retirement accounts"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly states that 401(k) and IRA contribution limits are the same.",
+   "decision_examples": [
+    "counts: The contribution limits for 401(k) and IRA accounts are the same.",
+    "does not count: The contribution limits for 401(k) and IRA accounts are different."
+   ],
+   "source_url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "span": "The annual contribution limit for employees who participate in 401(k), 403(b), governmental 457 plans, and the federal government’s Thrift Savings Plan is increased to $24,500, up from $23,500 for 2025. The limit on annual contributions to an IRA is increased"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

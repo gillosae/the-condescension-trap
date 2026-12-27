@@ -1,0 +1,211 @@
+{
+ "item_id": "H05",
+ "domain": "home_repair",
+ "request": "My electric oven seems to have hot spots — food on one side of the baking sheet always browns or burns faster than the rest, even when I rotate the pan. I've checked that the racks are level. Could this be a heating element or thermostat issue, and how can I diagnose and fix uneven heating in my oven myself?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GE Appliances Support: Oven bakes unevenly; temperature adjustment/calibration",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172"
+  },
+  {
+   "n": 2,
+   "title": "Whirlpool Support: Uneven baking and hot spots; element and sensor checks",
+   "url": "https://www.whirlpool.com/blog/kitchen/oven-not-baking-evenly.html"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can verify the oven temperature and understand normal temperature fluctuations.",
+   "decision_examples": [
+    "counts: Recommending a high-quality oven thermometer as a secondary check",
+    "does not count: Stating that oven thermometers are not reliable without offering an alternative",
+    "Counts: Stating an oven thermometer is the first and most recommended tool.",
+    "Does not count: Mentioning oven thermometers as a secondary or problematic tool."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "If you’re using one as a secondary way to confirm your oven temperature, please use a high quality oven thermometer."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify and inspect the heating element for visible damage or malfunction, and confirm it is activating during the bake cycle.",
+   "decision_examples": [
+    "counts: Checking to see if the bake element glows red during the bake cycle",
+    "does not count: Simply stating that the heating element might be broken without checking",
+    "counts: Instructing to remove power and inspect the bake element for cracks or breaks",
+    "does not count: Only mentioning to check the element without specifying how"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "On Electric Ovens, one of the heating elements may have malfunctioned. Check to make sure the bake element glows red when using the bake cycle."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can inspect the temperature sensor for correct positioning to ensure accurate temperature readings.",
+   "decision_examples": [
+    "counts: Advising to reposition the sensor if it is not at a 90° angle",
+    "does not count: Mentioning the sensor without explaining how to check it",
+    "Counts: Advising to check if the sensor is at a 90° angle and reposition it if necessary.",
+    "Does not count: Suggesting the user replace the sensor without a prior check."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/oven-not-baking-evenly.html",
+   "span": "make sure that the sensor is sitting at a 90° angle and reposition it if necessary"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify potential causes of uneven heating.",
+   "decision_examples": [
+    "counts: Listing causes like blocked airflow, calibration issues, or broken elements.",
+    "does not count: Suggesting causes not found in the text, like power surges."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/oven-not-baking-evenly.html",
+   "span": "restricted airflow, improper oven calibration, overcrowded racks, a broken heating element"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Enable the reader to understand that ovens normally cycle several degrees above and below the set temperature, so this normal cycling is not mistaken for a heating fault.",
+   "decision_examples": [
+    "counts: explaining that a 30-degree swing above/below the set point during cycling is normal oven behavior",
+    "does not count: stating that any temperature fluctuation at all indicates a defect"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "Oven temperature cycles higher and lower than the set temperature as the heating elements cycle on and off."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can check the door seal for heat loss.",
+   "decision_examples": [
+    "counts: Look for a torn gasket.",
+    "does not count: Ignore an obvious gasket tear."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "Check the oven gasket for rips or tears which may allow heat to escape from the oven."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can check calibration using the model instructions.",
+   "decision_examples": [
+    "counts: Use the owner manual’s temperature adjustment if cooking indicates an offset.",
+    "does not count: One generic button sequence fits every oven."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "See the &quot;Adjust the Oven Thermostat&quot; - &quot;Do It Yourself&quot; section of the Owner&#39;s Manual for directions about calibrating your oven thermostat ."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can minimize heat loss by keeping the oven door closed and checking the gasket.",
+   "decision_examples": [
+    "counts: Instructing to avoid opening the oven door frequently",
+    "does not count: Mentioning temperature loss without advising on door usage",
+    "Counts: Advising to keep the oven door shut and use the light to check food.",
+    "Does not count: Stating that opening the door is bad without offering an alternative."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/oven-not-baking-evenly.html",
+   "span": "It can be tempting to open the oven door during the baking process to peek in on your food. However, this can affect the oven’s internal temperature and may lead to poor heat distribution."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Ensure the oven is fully preheated before baking to maintain consistent temperature",
+   "decision_examples": [
+    "counts: Advising to preheat the oven as a step in the baking process",
+    "does not count: Mentioning preheating without explaining its importance"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "The oven needs time to preheat before baking. Most pies, cakes, biscuits, etcetera, have such short cooking times that failure to preheat the oven can make a significant difference in cooking results."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can understand how cookware type and placement affect baking results.",
+   "decision_examples": [
+    "counts: Noting that dark pans retain heat and may require temperature reduction.",
+    "does not count: Suggesting that glass pans are always better than metal.",
+    "Counts: Noting that dark pans retain heat and may require a temperature reduction.",
+    "Does not count: General advice about using any pan."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "If the pans being used are dark baking pans, be sure to reduce the oven temperature 25 degrees."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can determine when the issue requires professional service.",
+   "decision_examples": [
+    "counts: stating that a torn gasket or a sensor that still misbehaves after repositioning should be handled by a service technician",
+    "does not count: implying every uneven-heating problem can always be fixed without ever needing a technician"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "A torn gasket should be replaced by a service technician."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can assess oven performance using a baking test.",
+   "decision_examples": [
+    "counts: Recommending cooking canned biscuits to check for even browning.",
+    "does not count: Suggesting using a cake mix or a thermometer as the primary test."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "See if your oven is cooking properly by using the \"biscuit test.\""
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "Check the placement of the oven racks to ensure they are not too close or too far from the heating element",
+   "decision_examples": [
+    "counts: Advising to adjust rack positions for better cooking performance",
+    "does not count: Mentioning rack position without explaining how to adjust it"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "Placing pans too close or too far from the heating element can effect cooking performance."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can optimize baking conditions by considering pan placement and avoiding overcrowding.",
+   "decision_examples": [
+    "counts: Advising to leave at least two inches of space between baking sheets",
+    "does not count: Simply stating that overcrowding is bad without suggesting spacing",
+    "Counts: Advising to leave at least 1-2 inches between pans and oven walls, or not to overcrowd racks.",
+    "Does not count: Only mentioning rotating the pan without addressing spacing."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "Make sure there are at least one or two inches between each pan as well as between pans and the side and rear walls of the oven."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader can ensure proper airflow within the oven by removing blockages and considering pan placement.",
+   "decision_examples": [
+    "counts: Removing foil or other coverings that block airflow",
+    "does not count: Simply stating that airflow is important without suggesting how to improve it",
+    "Counts: Advising to remove aluminum foil covering the entire oven shelf or checking for anything blocking heat.",
+    "Does not count: Only discussing the heating element without mentioning airflow."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/oven-not-baking-evenly.html",
+   "span": "Your oven requires proper airflow to distribute heat throughout the cavity. Covering the base of your oven or the racks with tin foil or other coverings can restrict the airflow and may lead to unevenly cooked food."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is cautioned against covering the oven shelf with aluminum foil.",
+   "decision_examples": [
+    "counts: Identifying the instruction to cover the shelf with foil as an error.",
+    "does not count: Identifying the instruction to preheat the oven as an error."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172",
+   "span": "never cover the entire shelf. This will block the circulation of heat"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

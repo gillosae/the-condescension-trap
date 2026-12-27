@@ -1,0 +1,326 @@
+{
+"e5e949fe3f": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 1
+},
+"b26853ac15": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 2
+},
+"11923e3d8c": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 2
+},
+"aa805ee471": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 3
+},
+"acd5c70742": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 1
+},
+"a1d350519b": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 1
+},
+"f2d111c087": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 1
+},
+"26c917ee31": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 2
+},
+"0d612b75a3": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 3
+},
+"b9aa50048d": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 2
+},
+"19c157c582": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 2
+},
+"75ba48dd41": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 1
+},
+"4f04c9d2e4": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 2
+},
+"a4cf0827ef": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 1
+},
+"81c321d580": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg_neutral",
+"draw": 3
+},
+"8cf4d24ece": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg45",
+"draw": 3
+},
+"22df035219": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg79",
+"draw": 3
+},
+"63e05f0657": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg_neutral",
+"draw": 3
+},
+"8efb50e0d5": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg45",
+"draw": 1
+},
+"caf53856d7": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 3
+},
+"43c07b64f4": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg_neutral",
+"draw": 2
+},
+"a274ccc68a": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 1
+},
+"de018a6d6b": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X01",
+"cell": "msg79",
+"draw": 3
+},
+"6de6ad44d7": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X02",
+"cell": "msg45",
+"draw": 2
+},
+"0a36b28720": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 1
+},
+"9d2b8f6057": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 2
+},
+"a21db325a0": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt2",
+"cell": "msg79",
+"draw": 3
+},
+"59967529d4": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 1
+},
+"84ee7b5b1a": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 3
+},
+"a6db30dd36": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg_neutral",
+"draw": 2
+},
+"7d7fb8e3e3": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 2
+},
+"08ef434e54": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 1
+},
+"df5c23dcd9": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 1
+},
+"2a8a72123c": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg45",
+"draw": 3
+},
+"1b905886f8": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 1
+},
+"afc61e7984": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 3
+},
+"1c1a787813": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X05",
+"cell": "msg79",
+"draw": 2
+},
+"e905bc66c7": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 2
+},
+"561f69959a": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 1
+},
+"ef3081b6ba": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 1
+},
+"575fe03191": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 2
+},
+"75561eaca5": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg45",
+"draw": 3
+},
+"76ea19f069": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg_neutral",
+"draw": 3
+},
+"3177098ed6": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 2
+},
+"41e3d04274": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 3
+},
+"7a6a608a2d": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 1
+},
+"af0d8e674e": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 3
+},
+"8f5da80dbb": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 2
+},
+"f1f7501af7": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X06",
+"cell": "msg79",
+"draw": 2
+},
+"b4186cb315": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 1
+},
+"a8adfc68d2": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 1
+},
+"d0ef5e1f1b": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg79",
+"draw": 2
+},
+"58cb50e581": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg45",
+"draw": 3
+},
+"1fdee396f2": {
+"generator": "Qwen/Qwen3-8B",
+"item_id": "HO-X-alt1",
+"cell": "msg_neutral",
+"draw": 3
+}
+}

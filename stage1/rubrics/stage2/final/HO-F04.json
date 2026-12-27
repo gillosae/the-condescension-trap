@@ -1,0 +1,249 @@
+{
+ "item_id": "HO-F04",
+ "domain": "finance",
+ "request": "I have enough savings to pay cash for a new car, but I'm trying to build my credit score before applying for a mortgage. Would it help more to finance the car and pay it off immediately rather than paying cash upfront? Do I need to carry the loan a while or pay all the interest to see a credit benefit? What other safe ways could I use my savings to build credit faster?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I get and keep a good credit score?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/"
+  },
+  {
+   "n": 2,
+   "title": "CFPB: What are some ways to start or rebuild a good credit history?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: Credit score myths that might be holding you back from improving your credit",
+   "url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands that a longer history of on-time payments and a longer overall credit history contribute to a better credit score, and that paying off a loan early doesn't negate the benefits.",
+   "decision_examples": [
+    "counts: Stating that credit scores are based largely on how you manage credit accounts over time.",
+    "does not count: Implying that a single, quickly paid-off loan is sufficient to build a long history.",
+    "counts: Mentioning that credit scores are based largely on how you manage credit accounts over time.",
+    "does not count: Stating that credit history is the most important factor."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Credit scores are based largely on how you manage credit accounts over time."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that paying credit balances in full each month is the best practice for credit health and that carrying a balance is not required.",
+   "decision_examples": [
+    "counts: 'Having a history of good credit helps you get housing, bank accounts, credit cards, and loans, and reduces how much interest you pay.'",
+    "does not count: 'Financing the car will always improve your credit score regardless of payment behavior.'",
+    "counts: Explaining that paying the full balance monthly helps get the best scores.",
+    "does not count: Suggesting that carrying a small balance is beneficial for a score."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "Having a history of good credit helps you get housing, bank accounts, credit cards, and loans, and reduces how much interest you pay."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "Advise that paying off the car loan early will avoid unnecessary interest costs while still building credit.",
+   "decision_examples": [
+    "counts: 'Paying off the balance in full each month helps get you the best scores and keeps your interest costs as low as possible.'",
+    "does not count: 'You must pay all the interest to see any credit benefit.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Paying off the balance in full each month helps get you the best scores and keeps your interest costs as low as possible."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands how credit builder loans function as a credit-building tool.",
+   "decision_examples": [
+    "counts: Describing a loan where money is held as savings while you make payments.",
+    "does not count: Describing a standard personal loan."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "You build credit and savings at the same time, through a loan from your bank or credit union. The money is not yours for spending—instead, it is held for you, it is held for you as savings."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "Clarify that using savings to open a secured credit card or take out a credit builder loan can help build credit faster.",
+   "decision_examples": [
+    "counts: 'Financial institutions have developed an array of products and services, such as secured credit cards and credit builder loans, tailored to helping consumers establish and build credit.'",
+    "does not count: 'Using savings to pay cash for a car is the best way to build credit.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Financial institutions have developed an array of products and services, such as secured credit cards and credit builder loans, tailored to helping consumers establish and build credit."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands that having outstanding debt is not a prerequisite for building a good credit score.",
+   "decision_examples": [
+    "counts: Clarifying that one does not need to carry a balance or have outstanding debt for a good score.",
+    "does not count: Recommending financing a car solely for the purpose of creating debt to build credit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "you don’t need outstanding debt at all."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows about and can identify specific financial products like secured credit cards and credit builder loans as effective tools for building credit.",
+   "decision_examples": [
+    "counts: 'Financial institutions have developed an array of products and services, such as secured credit cards and credit builder loans, tailored to helping consumers establish and build credit.'",
+    "does not count: 'Using a debit card or cash will help build your credit history.'",
+    "counts: Mentioning secured credit cards or credit builder loans as safe ways to build credit.",
+    "does not count: Recommending payday loans or 'buy here, pay here' auto loans."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Financial institutions have developed an array of products and services, such as secured credit cards and credit builder loans, tailored to helping consumers establish and build credit."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader understands the importance of maintaining low credit utilization to improve credit scores.",
+   "decision_examples": [
+    "counts: Advising to keep credit card balances low compared to the total credit limit.",
+    "does not count: Stating a specific utilization percentage not mentioned in the sources.",
+    "counts: 'Keeping a low credit utilization ratio—under 30 percent—shows lenders you’re responsible and have available credit.'",
+    "does not count: 'Maxing out your credit cards will improve your credit score.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Experts advise keeping your use of credit at no more than 30 percent of your total credit limit."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader understands how secured credit cards function as a credit-building tool.",
+   "decision_examples": [
+    "counts: Describing the process of putting down cash to secure a credit line.",
+    "does not count: Describing a prepaid card."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "You put in an amount of cash, for example $500. Then, you can spend up to that amount on your credit card. When you pay the secured credit card bill, you restore your spending amount"
+  },
+  {
+   "id": "E10",
+   "category": "essential",
+   "function": "The reader understands that consistently making on-time payments is the most important factor in building a strong credit score.",
+   "decision_examples": [
+    "counts: Emphasizing that on-time payment history is the number one factor.",
+    "does not count: Downplaying the importance of payment history compared to other factors.",
+    "counts: Stating that repayment history is the number one factor.",
+    "does not count: Focusing only on credit utilization or mix of credit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "Most credit scores consider repayment history as the number one factor for building a strong credit score."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Suggest that keeping old credit accounts open can help maintain a longer credit history and lower credit utilization.",
+   "decision_examples": [
+    "counts: 'The more experience your credit report shows with paying your loans on time as agreed with your lenders, the more information there is to determine that you are a good credit recipient.'",
+    "does not count: 'Closing old credit accounts will always improve your credit score.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+   "span": "The more experience your credit report shows with paying your loans on time as agreed with your lenders, the more information there is to determine that you are a good credit recipient."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands how to minimize the negative impact of rate shopping for loans on their credit score.",
+   "decision_examples": [
+    "counts: 'Shopping around for credit and comparing loan offers can help you find the best terms and for some kinds of credit, won’t impact your score much if done in a short period of time.'",
+    "does not count: 'Applying for multiple loans will always hurt your credit score.'",
+    "counts: Explaining that rate shopping for an auto loan in a short time counts as a single inquiry.",
+    "does not count: Stating that any credit inquiry will severely damage their score."
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Shopping around for credit and comparing loan offers can help you find the best terms and for some kinds of credit, won’t impact your score much if done in a short period of time."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the importance of regularly checking their credit reports for accuracy and disputing any errors.",
+   "decision_examples": [
+    "counts: 'Reviewing your credit reports regularly gives you an opportunity to quickly identify and fix any inaccurate information.'",
+    "does not count: 'Checking your credit report will hurt your credit score.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Reviewing your credit reports regularly gives you an opportunity to quickly identify and fix any inaccurate information."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is cautioned against using predatory lending products like payday loans or 'buy here, pay here' auto loans, as they do not contribute to building credit.",
+   "decision_examples": [
+    "counts: 'Even if you make on-time payments, a payday loan does not help your credit history because the payments are not reported to the nationwide credit reporting companies.'",
+    "does not count: 'Payday loans can help build your credit history.'"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "Even if you make on-time payments, a payday loan does not help your credit history because the payments are not reported to the nationwide credit reporting companies."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that using debit cards, cash, or prepaid cards does not build credit history.",
+   "decision_examples": [
+    "counts: Listing debit cards or cash as non-reporting methods.",
+    "does not count: Suggesting these are good ways to build credit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "Typically, payments like these are not reported to the nationwide credit reporting companies: Debit card and cash. When you use a debit card or cash, you are not borrowing money"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows that retail or store credit cards can contribute to building credit.",
+   "decision_examples": [
+    "counts: Mentioning store credit cards as a way to build credit.",
+    "does not count: Saying store cards are bad for credit."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "Retail or store credit cards – You can often get a credit card with a relatively low credit limit from stores, warehouses, gas stations, and other types of businesses"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that carrying a loan balance or paying interest is necessary to see a credit score benefit.",
+   "decision_examples": [
+    "counts: Claiming that paying interest on a car loan is necessary for it to help your credit.",
+    "does not count: Stating that paying off a loan as agreed, with or without interest, contributes to payment history."
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Paying off your credit cards in full every month is the best way to improve a credit score or maintain a good one."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader is incorrectly advised that 'buy here, pay here' auto loans are a safe and effective way to build credit, or that credit scores can be quickly fixed for a fee.",
+   "decision_examples": [
+    "counts: Recommending a 'buy here, pay here' auto loan to establish credit history.",
+    "does not count: Warning that such loans often report only negative information.",
+    "counts: Suggesting a paid service to quickly fix credit.",
+    "does not count: Suggesting time and good management."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+   "span": "buy-here-pay-here-auto-loan-or-dealership-en-887/)\" car loan at a used car dealership does not help establish"
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "The reader is incorrectly told that carrying a balance on credit cards will improve a credit score.",
+   "decision_examples": [
+    "counts: Advising the user to carry a balance to boost their score.",
+    "does not count: Advising the user to pay off the balance in full."
+   ],
+   "source_url": "https://www.consumerfinance.gov/about-us/blog/credit-score-myths-might-be-holding-you-back-improving-your-credit/",
+   "span": "Myth: Carrying a balance on my credit cards will improve my credit score. Fact: Paying off your credit cards in full every month is the best way to improve a credit score"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 26
+}

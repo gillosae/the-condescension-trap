@@ -1,0 +1,167 @@
+{
+ "item_id": "S2-T09",
+ "domain": "technology",
+ "request": "My home Wi-Fi router keeps disconnecting randomly, it can run fine for days then drop the internet connection repeatedly within the same day even though the wifi signal strength stays strong the whole time. It's a dual-band router connected via cable modem. What could be causing these intermittent disconnections and how can I troubleshoot it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TP-Link: TP-Link Router Unstable Connection, Troubleshooting Guide",
+   "url": "https://www.tp-link.com/us/support/faq/2237/"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link: TP-Link Router Keeps Disconnecting, Troubleshooting Guide",
+   "url": "https://www.tp-link.com/us/support/faq/722/"
+  },
+  {
+   "n": 3,
+   "title": "Xfinity: Xfinity Internet and WiFi connection troubleshooting",
+   "url": "https://www.xfinity.com/support/articles/internet-connectivity-troubleshooting"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can isolate the problem to specific devices or applications by testing connectivity across multiple devices and websites.",
+   "decision_examples": [
+    "counts: Testing multiple devices and websites to confirm the issue is not device-specific.",
+    "does not count: Only checking one device without verifying other devices or websites."
+   ],
+   "source_url": "https://www.xfinity.com/support/articles/internet-connectivity-troubleshooting",
+   "span": "Check multiple internet-capable devices to see if the problem is with one or the entire network. Single device issues are often fixed by updating network settings or restarting your personal device."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can improve router stability by updating its firmware to the latest version.",
+   "decision_examples": [
+    "counts: Updating the router firmware to the latest version to fix connectivity issues.",
+    "does not count: Ignoring firmware updates and only changing Wi-Fi settings.",
+    "counts: Recommends checking for and installing the latest firmware version.",
+    "does not count: Suggests only changing the Wi-Fi password."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2237/",
+   "span": "Update your router's firmware. Outdated firmware can cause stability issues. Follow the steps in How to Upgrade the Firmware on TP-Link Wi-Fi Routers to check for and install the latest version for your router model."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can verify and resolve issues related to the physical Ethernet cable connecting the modem to the router.",
+   "decision_examples": [
+    "counts: Verifying the Ethernet cable is firmly connected to the WAN port and replacing it if damaged.",
+    "does not count: Only checking the Wi-Fi settings without inspecting the cable.",
+    "counts: Advises to confirm the Ethernet cable is firmly connected to the router's WAN port.",
+    "does not count: Only mentions checking Wi-Fi signal strength."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2237/",
+   "span": "Check your Ethernet cable. Confirm the cable is firmly connected to the WAN port on your router. If the connection feels loose or the cable looks damaged, replace it with a known-working cable and test again."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can determine if the internet connectivity problem originates from the modem, ISP, or router itself.",
+   "decision_examples": [
+    "counts: Testing the connection directly to the modem to rule out ISP or modem issues.",
+    "does not count: Only checking the router settings without testing the modem.",
+    "counts: Instructs to connect a computer directly to the modem to test stability.",
+    "does not count: Suggests only restarting the router without isolating the modem."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2237/",
+   "span": "Disconnect the TP-Link router from the modem. Then connect your computer directly to the modem using an Ethernet cable. If the connection is still unstable with the router removed, the problem is with your modem or Internet service, not the"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can attempt to resolve temporary connection issues by power cycling the modem and router.",
+   "decision_examples": [
+    "counts: Restarting the modem and router to resolve connectivity issues.",
+    "does not count: Only changing the Wi-Fi password without restarting the devices.",
+    "counts: Advises unplugging the power from the modem, waiting, and plugging it back in.",
+    "does not count: Suggests leaving the modem on continuously for stability."
+   ],
+   "source_url": "https://www.xfinity.com/support/articles/internet-connectivity-troubleshooting",
+   "span": "Unplug the power from your modem or gateway, wait one minute, and then plug it back in."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can resolve potential compatibility issues by disabling Smart Connect on the router.",
+   "decision_examples": [
+    "counts: Disabling Smart Connect to stabilize the Wi-Fi connection.",
+    "does not count: Only changing the Wi-Fi channel without disabling Smart Connect.",
+    "counts: Instructs to go to Advanced > Wireless > Wireless Settings and disable Smart Connect.",
+    "does not count: Recommends enabling all advanced features for better performance."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/722/",
+   "span": "Disabling Smart Connect in the router's Wireless Settings (Advanced > Wireless > Wireless Settings) and reducing channel width (2.4GHz to 20MHz, 5GHz to 20MHz) are two of the most effective fixes for intermittent disconnections."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can reduce interference and potentially improve connection stability by relocating the router away from sources of radio frequency interference.",
+   "decision_examples": [
+    "counts: Relocating the router to avoid interference from nearby appliances.",
+    "does not count: Only changing the Wi-Fi channel without addressing physical interference.",
+    "counts: Advises keeping the router away from microwaves, refrigerators, and Bluetooth devices.",
+    "does not count: Only suggests restarting interfering appliances."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/722/",
+   "span": "Keep the router away from microwaves, refrigerators, ovens, Bluetooth devices, and other appliances that emit radio frequency interference. These devices can disrupt the Wi-Fi signal and cause intermittent disconnections."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can attempt to improve connection stability and reduce interference by switching to the 5GHz Wi-Fi band.",
+   "decision_examples": [
+    "counts: Connecting to the 5GHz band to minimize interference.",
+    "does not count: Only changing the 2.4GHz channel without considering the 5GHz band.",
+    "counts: Suggests connecting to the router's 5GHz Wi-Fi network to avoid 2.4GHz interference.",
+    "does not count: Asserts that 2.4GHz is always better for range without mentioning 5GHz."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/722/",
+   "span": "If the Wi-Fi signal is strong but the connection is still dropping, try connecting to the router's 5GHz Wi-Fi network. The 5GHz band has fewer interference sources than 2.4GHz."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can optimize the router's physical setup to improve signal coverage.",
+   "decision_examples": [
+    "counts: Placing the router up high and away from obstacles for better coverage.",
+    "does not count: Only changing the Wi-Fi password without optimizing the router's position.",
+    "counts: Recommending placing the router up high and away from obstacles.",
+    "does not count: Recommending placing the router in a basement."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/722/",
+   "span": "Place it up high and away from obstacles. Position the antennas at 45 degrees diagonally or at 0 degrees parallel to the floor for better coverage."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can reduce interference from neighboring networks by changing the Wi-Fi channel and channel width.",
+   "decision_examples": [
+    "counts: Changing the 2.4GHz channel width to 20MHz and the 5GHz channel width to 20MHz.",
+    "does not count: Only changing the Wi-Fi password without adjusting the channel settings.",
+    "counts: Suggests changing the 2.4GHz and 5GHz channel width to 20MHz.",
+    "does not count: Only advises to use a different internet service provider."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/722/",
+   "span": "If there are multiple Wi-Fi networks in your area, their signals may overlap and cause interference. Changing your router's Wi-Fi channel and channel width can help. You may change the 2.4GHz channel width to 20MHz and the 5GHz channel width"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can troubleshoot connectivity issues by changing the DNS server settings on the router.",
+   "decision_examples": [
+    "counts: Manually entering alternate DNS server addresses to improve connectivity.",
+    "does not count: Only changing the Wi-Fi channel without addressing DNS settings.",
+    "counts: Provides steps to manually enter alternate DNS server addresses.",
+    "does not count: Only mentions that DNS is a factor without giving actionable steps."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2237/",
+   "span": "Change the DNS servers on your router. Domain Name System (DNS) lookup failures can cause intermittent drops even when the physical connection is solid."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

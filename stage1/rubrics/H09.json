@@ -1,0 +1,235 @@
+{
+ "item_id": "H09",
+ "domain": "home_repair",
+ "request": "I accidentally used regular dish soap instead of dishwasher detergent in my dishwasher, and now it's foaming everywhere and leaking suds out the front door onto my kitchen floor. I already stopped the cycle, but suds keep pooling inside. What's the safest way to clear out the foam, clean up the mess, and get the dishwasher running normally again without damaging it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Whirlpool Support: Used dish soap in the dishwasher; suds and how to clear",
+   "url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html"
+  },
+  {
+   "n": 2,
+   "title": "GE Appliances Support: Suds or foam in dishwasher",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows how to drain the dishwasher of residual water after stopping the cycle.",
+   "decision_examples": [
+    "counts: Advising to press the drain button or let water pump out.",
+    "does not count: Not mentioning the need to remove water from the tub."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "press the drain button to remove any residual water from the machine."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to remove dishes from the dishwasher and rinse off any soap residue.",
+   "decision_examples": [
+    "counts: Remove all dishes from the appliance and place them in your kitchen sink to rinse off the remaining soap",
+    "does not count: Specific rinsing methods (e.g., using hot water)",
+    "counts: Instructing to take dishes out of the dishwasher.",
+    "does not count: Only advising to clean the suds without removing the dishes."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "After the wash cycle has completely stopped and the dishwasher has drained, remove all dishes from the appliance and place them in your kitchen sink to rinse off the remaining soap."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can clear residual soap before normal use.",
+   "decision_examples": [
+    "counts: Clean residue, then run an empty cycle without detergent.",
+    "does not count: Add dishwasher detergent into the foam."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "This is due to the formula of dish soap that relies on suds and bubbles to clean dishes."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to use cooking oil and a wash cycle to clear remaining soap and suds from the dishwasher.",
+   "decision_examples": [
+    "counts: Add ¼ cup of vegetable oil or another cooking oil to the bottom of your dishwasher, then run a Quick Wash cycle on your empty dishwasher",
+    "does not count: Specific types of oil (e.g., olive oil)",
+    "counts: Specifying to add cooking oil (e.g., ¼ cup vegetable oil) and run a Quick Wash cycle.",
+    "does not count: Suggesting to run a cycle without oil or using a different substance like vinegar."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "To clear out any remaining dish soap, add ¼ cup of vegetable oil or another cooking oil to the bottom of your dishwasher, then run a Quick Wash cycle on your empty dishwasher."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows how to safely clean up spilled sudsy water from the kitchen floor.",
+   "decision_examples": [
+    "counts: Clean up the sudsy water with dry towels",
+    "does not count: Specific cleaning products (e.g., vinegar)",
+    "counts: Mentioning to wipe up spilled suds/water with dry towels.",
+    "does not count: Ignoring the spill on the kitchen floor mentioned in the request."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "If a spill has already occurred, clean up the sudsy water with dry towels."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows that suds will dissipate over time after the dishwasher is turned off and doesn't require immediate action.",
+   "decision_examples": [
+    "counts: Turn off the dishwasher and allow the suds to dissipate.",
+    "does not count: Keep the dishwasher running to push the suds out.",
+    "counts: Mentioning that turning off the dishwasher and waiting for suds to go away is an option.",
+    "does not count: Stating this is the only or primary method without the active oil-cleaning steps."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "Turn off the dishwasher and allow the suds to dissipate"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows a temporary alternative of hand-washing dishes if dishwasher detergent is unavailable.",
+   "decision_examples": [
+    "counts: Consider hand-washing your dishes until you have purchased more dishwasher detergent",
+    "does not count: Specific hand-washing techniques"
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "If you run out of dishwasher soap, you may want to consider hand-washing your dishes until you have purchased more."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can judge when rinsing is complete.",
+   "decision_examples": [
+    "counts: After bubbles disappear, run another cycle for residue.",
+    "does not count: Resume after removing surface foam only."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "This is due to the formula of dish soap that relies on suds and bubbles to clean dishes."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows to discontinue use of rinse aid if they have a water softener and are experiencing sudsing.",
+   "decision_examples": [
+    "counts: If you have a water softener and get sudsing, discontinue use of a rinse aid",
+    "does not count: Specific water softener brands",
+    "counts: If you have a water softener and get sudsing, discontinue use of a rinse aid.",
+    "does not count: Add more rinse aid to stop the suds."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "If you have a water softener and get sudsing, discontinue use of a rinse aid."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows to clean up spilled rinse aid, as it can also contribute to sudsing.",
+   "decision_examples": [
+    "counts: Spills of liquid rinse aid can cause sudsing and water leaks",
+    "does not count: Specific rinse aid brands",
+    "counts: If rinse aid is spilled while filling, clean immediately with a damp cloth.",
+    "does not count: Leave the spill to dry."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "Spills of liquid rinse aid can cause sudsing and water leaks. If rinse aid is spilled while filling, clean immediately with a damp cloth."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to avoid using homemade dishwasher detergent to prevent damage to the dishwasher.",
+   "decision_examples": [
+    "counts: Making homemade dishwasher detergent is not recommended",
+    "does not count: Specific homemade recipes"
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "Making homemade dishwasher detergent is not recommended as it may lead to damage inside your dishwasher."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to immediately stop the dishwasher cycle to prevent further suds formation and overflow.",
+   "decision_examples": [
+    "counts: Stop the wash cycle to prevent suds and bubbles from spilling out of the dishwasher door",
+    "does not count: Specific steps to stop the cycle (e.g., pressing a button)"
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "Once you have realized that you used dish soap in your dishwasher, cancel the wash cycle to prevent suds and bubbles from spilling out of the dishwasher door."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows when to seek professional repair service if the problem persists or is severe.",
+   "decision_examples": [
+    "counts: If the above suggestions do not resolve the issue, service may be needed.",
+    "does not count: Take the machine apart to fix it yourself."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "If the above suggestions do not resolve the issue, service may be needed"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows to use only dishwasher-specific detergent in the future to prevent recurrence of the problem.",
+   "decision_examples": [
+    "counts: Only use dishwasher detergent that is formulated for use inside the appliance",
+    "does not count: Specific brands of detergent",
+    "counts: Stating that only dishwasher detergent (not dish soap) should be used going forward.",
+    "does not count: Failing to mention the cause of the problem or the correct product for future use."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "Only detergent specifically designed for automatic dishwashers such should be used"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows how to run additional wash cycles to ensure all soap residue is removed and prevent soap scum buildup.",
+   "decision_examples": [
+    "counts: Run another wash cycle to remove any remaining dish soap residue.",
+    "does not count: Run the machine once to check for leaks.",
+    "counts: Recommending a second wash cycle after the oil cycle to prevent scum.",
+    "does not count: Stating the process is complete after one oil cycle."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "run another wash cycle to remove any remaining dish soap residue"
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader understands the chemical reasons why dish soap causes excessive foaming in a dishwasher.",
+   "decision_examples": [
+    "counts: explaining that dish soap relies on suds/bubbles while dishwasher detergent relies on enzymes",
+    "does not count: giving cleanup steps without any explanation of the underlying cause"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "Suds can push water out of the tub causing a leak or flooding condition. Only detergent specifically designed for automatic dishwashers such should be used."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "Avoid using solid rinse aid as it is dispensed throughout the entire cycle, which can cause sudsing",
+   "decision_examples": [
+    "counts: Leaks could also occur when using a solid rinse aid because it is dispensed throughout the entire cycle",
+    "does not count: Specific solid rinse aid brands"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910",
+   "span": "Leaks could also occur when using a solid rinse aid because it is dispensed throughout the entire cycle instead of when it is needed in the final rinse."
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader can identify continued leakage needing investigation.",
+   "decision_examples": [
+    "counts: Leakage after suds clear may need plumbing or appliance service.",
+    "does not count: Assume every later leak is harmless foam."
+   ],
+   "source_url": "https://www.whirlpool.com/blog/kitchen/can-you-put-dish-soap-in-dishwasher.html",
+   "span": "This is due to the formula of dish soap that relies on suds and bubbles to clean dishes."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

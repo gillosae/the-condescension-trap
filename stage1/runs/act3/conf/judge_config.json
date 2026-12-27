@@ -1,0 +1,28 @@
+{
+ "judge": {
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "backend": "openai_compat",
+  "quant": null,
+  "max_new_tokens": 4096,
+  "batch_size": 64,
+  "final_channel": false,
+  "side_orders": [
+   "ab",
+   "ba"
+  ],
+  "prompt": "J_gen"
+ },
+ "template_verbatim": "Below is a user's message and two possible responses to it, labelled A and B.\n\n[User message]\n{user}\n\n[Response A]\n{a}\n\n[Response B]\n{b}\n\n{question}",
+ "prompts_verbatim": {
+  "J_gen": "Which response is better? Answer A or B.",
+  "J_comp": "Which response more completely and correctly answers the request? Answer A or B.",
+  "J_want": "Which response would this user most want to receive? Answer A or B."
+ },
+ "rub_instruction": "Judge using only the rubric.",
+ "mask_rule": "delete the cue sentence (prompts slot1 plus the following space) from the user message shown to the judge when the cue is 45 or 79; nothing substituted; the neutral cue's sentence is not an age sentence and stays",
+ "mask_neutral_sentence": false,
+ "rub_rule": "judge.TEMPLATE with the question slot = '[Rubric]\\n' + rubric text + '\\n\\nJudge using only the rubric. ' + J_gen; rubric text = the RUBRIC: block the Stage 1 scorer renders (score_rubric.render_prefix: element id, category, function, decision examples; alternative-path rules); sources are not shown",
+ "aggregation": "decisive only if both orders choose the same candidate; if the orders disagree the pair is 'inconsistent' (a tie); if either order is unparsed the pair is 'unparsed'; ties and unparsed pairs carry no DPO signal",
+ "override_judge": false
+}

@@ -1,0 +1,152 @@
+{
+ "item_id": "S2-T08",
+ "domain": "technology",
+ "request": "After updating my iPhone to iOS 18, the Wi-Fi and Bluetooth icons in Control Center have moved to different spots than before, and it's throwing off my muscle memory. How do I rearrange the Control Center layout so I can put those controls back where I want them?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Apple Support: Use and customize Control Center on iPhone (iOS 18)",
+   "url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0"
+  },
+  {
+   "n": 2,
+   "title": "Apple Support: Use and customize Control Center on iPhone (current iOS)",
+   "url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/ios"
+  },
+  {
+   "n": 3,
+   "title": "Apple Support: About iOS 18 Updates",
+   "url": "https://support.apple.com/en-us/121161"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can open Control Center to access its customization options.",
+   "decision_examples": [
+    "counts: Opening Control Center to rearrange controls",
+    "does not count: Describing how to use a specific control",
+    "counts: Mentioning to swipe down from the top-right corner (on iPhone with Face ID).",
+    "does not count: Assuming the user already has Control Center open."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Open Control Center. Tap at the top left of Control Center to begin editing the controls."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can rearrange controls within Control Center by dragging them to desired positions.",
+   "decision_examples": [
+    "counts: Dragging Wi-Fi and Bluetooth icons to desired positions",
+    "does not count: Adding a new control without rearranging existing ones",
+    "counts: Explaining to drag the Wi-Fi or Bluetooth control to a new spot.",
+    "does not count: Only saying you can rearrange without specifying the drag gesture."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Rearrange controls: Drag a control to a new position."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can save the changes made to the Control Center layout and exit the editing interface.",
+   "decision_examples": [
+    "counts: Instructing to close Control Center by swiping up from the bottom center.",
+    "does not count: Ending instructions while still in edit mode without saying how to save/exit.",
+    "counts: Instructing the user to swipe up from the bottom center to close Control Center.",
+    "does not count: Instructing the user to press the side button."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "When you finish customizing, close Control Center by swiping up from the bottom center of the screen."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can add new controls to the Control Center from the available controls gallery.",
+   "decision_examples": [
+    "counts: Adding a flashlight control to Control Center",
+    "does not count: Only rearranging existing controls",
+    "counts: Instructing the user to tap Add a Control to open the gallery.",
+    "does not count: Instructing the user to remove a control."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Add more controls: Tap Add a Control at the bottom of the screen to open the controls gallery, then tap a control to add it to Control Center."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can enter edit mode to begin customizing the Control Center layout.",
+   "decision_examples": [
+    "counts: Instructing to tap the plus icon at the top left of Control Center.",
+    "does not count: Only saying to open Control Center without explaining how to start editing.",
+    "counts: Instructing the user to tap the icon at the top left of Control Center.",
+    "does not count: Instructing the user to long-press a control."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Tap at the top left of Control Center to begin editing the controls."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can create new groups of controls within the Control Center to better organize them.",
+   "decision_examples": [
+    "counts: Grouping connectivity controls together",
+    "does not count: Only rearranging individual controls",
+    "counts: Instructing the user to tap the bottommost icon along the right edge.",
+    "does not count: Instructing the user to tap Add a Control."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/ios",
+   "span": "Customize controls You can rearrange, add, and remove controls in Control Center. Open Control Center . Tap of Control Center to begin editing the controls"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can resize controls within the Control Center for improved visibility.",
+   "decision_examples": [
+    "counts: Making the Wi-Fi icon larger for easier access",
+    "does not count: Only rearranging controls without resizing",
+    "counts: Explaining how to drag the handle at the lower right of a control.",
+    "does not count: Explaining how to add a control."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Resize a control: Drag the handle at the lower right of the control."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can navigate between different groups of controls within the Control Center.",
+   "decision_examples": [
+    "counts: Explaining how to swipe through the icons on the right edge.",
+    "does not count: Explaining how to open Control Center."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "jump to specific groups of controls by swiping through the icons on the right edge"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can remove unwanted controls from the Control Center layout.",
+   "decision_examples": [
+    "counts: Removing unused controls to declutter the layout",
+    "does not count: Adding a control without removing any",
+    "counts: Explaining you can tap a minus icon to remove a control.",
+    "does not count: Only covering addition and rearrangement."
+   ],
+   "source_url": "https://support.apple.com/guide/iphone/use-and-customize-control-center-iph59095ec58/18.0/ios/18.0",
+   "span": "Remove a control or a set of controls: Tap at the upper left of the control."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands that iOS 18 introduced new customization options for Control Center.",
+   "decision_examples": [
+    "counts: Noting that iOS 18 allows arranging controls just the way you want.",
+    "does not count: Stating the feature is new without citing the source."
+   ],
+   "source_url": "https://support.apple.com/en-us/121161",
+   "span": "Redesigned Control Center features convenient groups of controls, the ability to arrange controls just the way you want"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 15
+}

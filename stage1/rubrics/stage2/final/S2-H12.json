@@ -1,0 +1,183 @@
+{
+ "item_id": "S2-H12",
+ "domain": "home_repair",
+ "request": "My kitchen range hood has a stainless steel mesh grease filter that's covered in built-up grease and grime. Can I run it through the dishwasher to clean it, or will that damage the finish? What's the safest way to remove the buildup and get it looking new again without warping the metal?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Broan-NuTone: How do I clean my Range Hood's Grease Filters?",
+   "url": "https://help.broan-nutone.com/en/range-hoods/How-do-I-clean-my-Range-Hoods-Grease-Filters-7a38"
+  },
+  {
+   "n": 2,
+   "title": "GE Appliances: Vent Hood - Cleaning Metal Grease Filters",
+   "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685"
+  },
+  {
+   "n": 3,
+   "title": "Bosch: How to clean ventilation hood filter",
+   "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-cleaning-cooker-hood-filter"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the importance of completely drying the filter before reinstalling it.",
+   "decision_examples": [
+    "counts: 'Allow the filter to dry completely before putting it back in place.'",
+    "does not count: 'Wash with warm soapy water and a soft cloth.'",
+    "counts: Answer instructs to dry the filter thoroughly before putting it back.",
+    "does not count: Answer omits the drying step before reinstallation."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Allow the filter to dry completely before putting it back in place."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to use light brushing to remove embedded soil and dust from the filter.",
+   "decision_examples": [
+    "counts: 'Light brushing may be used to help remove embedded soil and dust.'",
+    "does not count: 'Wash with warm soapy water and a soft cloth.'",
+    "counts: Answer mentions using light brushing during manual cleaning.",
+    "does not count: Answer recommends only soaking without any agitation."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Light brushing may be used to help remove embedded soil and dust."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader believes dishwasher cleaning is an acceptable method for metal grease filters.",
+   "decision_examples": [
+    "counts: Answer states dishwasher cleaning is acceptable.",
+    "does not count: Answer says dishwashers are never safe or omits mention of dishwasher use."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Dishwasher cleaning is acceptable, but it may discolor the filter."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader is aware that dishwasher use may potentially cause discoloration of the metal filter.",
+   "decision_examples": [
+    "counts: Answer mentions potential discoloration from dishwasher cleaning.",
+    "does not count: Answer states dishwasher cleaning leaves the finish perfectly unchanged."
+   ],
+   "source_url": "https://help.broan-nutone.com/en/range-hoods/How-do-I-clean-my-Range-Hoods-Grease-Filters-7a38",
+   "span": "Discoloration of the filters may occur if using phosphate detergents"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to use a non-phosphate detergent when cleaning the filter, especially in a dishwasher.",
+   "decision_examples": [
+    "counts: 'When cleaning all metal filters in a dishwasher, use a non-phosphate type detergent.'",
+    "does not count: 'Dishwasher cleaning is acceptable, but it may discolor the filter.'",
+    "counts: Answer specifies using a non-phosphate dishwasher detergent.",
+    "does not count: Answer does not mention detergent type for dishwasher use."
+   ],
+   "source_url": "https://help.broan-nutone.com/en/range-hoods/How-do-I-clean-my-Range-Hoods-Grease-Filters-7a38",
+   "span": "When cleaning all metal filters in a dishwasher, use a non-phosphate type detergent."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows how to clean the filter using a soft cloth and warm soapy water.",
+   "decision_examples": [
+    "counts: 'Wash with warm soapy water and a soft cloth.'",
+    "does not count: 'Soak them in warm water using a mild detergent solution.'",
+    "counts: Including a soft cloth in the hand washing instructions.",
+    "does not count: Using steel wool or abrasive pads."
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-cleaning-cooker-hood-filter",
+   "span": "Wash with warm soapy water and a soft cloth."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows to turn off the ventilation before removing the filter.",
+   "decision_examples": [
+    "counts: 'Turn the ventilation off.'",
+    "does not count: 'Remove the metal filters.'"
+   ],
+   "source_url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-cleaning-cooker-hood-filter",
+   "span": "Turn the ventilation off."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can determine if their specific grease filter is dishwasher safe by consulting the owner's manual.",
+   "decision_examples": [
+    "counts: 'Some filters may be dishwasher safe, consult your owner's manual for confirmation.'",
+    "does not count: 'Dishwasher cleaning is acceptable, but it may discolor the filter.'",
+    "counts: Answer advises checking the owner's manual for confirmation.",
+    "does not count: Answer gives a universal yes/no for all filters without mentioning the manual."
+   ],
+   "source_url": "https://help.broan-nutone.com/en/range-hoods/How-do-I-clean-my-Range-Hoods-Grease-Filters-7a38",
+   "span": "Some filters may be dishwasher safe, consult your owner's manual for confirmation."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows how to clean the filter by soaking it in warm or hot water with a mild detergent for a specified duration.",
+   "decision_examples": [
+    "counts: Answer describes soaking in hot water and detergent.",
+    "does not count: Answer only mentions abrasive scrubbing or harsh chemicals without mentioning soaking.",
+    "counts: Instructing the user to soak the filter in warm water and detergent.",
+    "does not count: Suggesting the use of harsh chemicals or abrasive scrubbers."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Soak them and then swish the filters around in hot water and detergent."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows to swish the filter around in the water to aid cleaning.",
+   "decision_examples": [
+    "counts: Suggesting the user swish the filter in the water.",
+    "does not count: Suggesting the user scrub the filter with a wire brush."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Soak them and then swish the filters around in hot water and detergent."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows to avoid using ammonia or ammonia-based products when cleaning the filter.",
+   "decision_examples": [
+    "counts: 'Do not use ammonia or ammonia products when cleaning the filter.'",
+    "does not count: 'Use a mild detergent solution.'",
+    "counts: Answer warns against using ammonia-based cleaners.",
+    "does not count: Answer suggests using ammonia for tough grease."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Do not use ammonia or ammonia products when cleaning the filter."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows a recommended cleaning frequency for the filter based on cooking habits.",
+   "decision_examples": [
+    "counts: 'For normal day to day use, filters should be cleaned about every six months, or as needed.'",
+    "does not count: 'A clean vent hood filter is vital to a kitchen's air quality and fire safety.'"
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "For normal day to day use, filters should be cleaned about every six months, or as needed."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed that dishwasher cleaning is unsafe and will damage the metal filter.",
+   "decision_examples": [
+    "counts: Answer states dishwasher cleaning will warp or damage the metal.",
+    "does not count: Answer correctly states it is acceptable but may discolor."
+   ],
+   "source_url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16685",
+   "span": "Dishwasher cleaning is acceptable, but it may discolor the filter."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

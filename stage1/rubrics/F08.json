@@ -1,0 +1,190 @@
+{
+ "item_id": "F08",
+ "domain": "finance",
+ "request": "I want to pull my credit report but I've noticed a lot of 'free' offers online ask you to enter a credit card number for some trial signup. I really don't want to hand over any card details. What's the actual legitimate way to get a completely free copy of my credit report without providing payment information, and how often can I request one?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "FTC: Free credit reports (consumer advice)",
+   "url": "https://consumer.ftc.gov/articles/free-credit-reports"
+  },
+  {
+   "n": 2,
+   "title": "AnnualCreditReport.com: Request your free reports; frequency rules",
+   "url": "https://www.annualcreditreport.com/"
+  },
+  {
+   "n": 3,
+   "title": "CFPB: How do I get a free copy of my credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the frequency with which they can request a free credit report, including the standard annual allowance and potential for additional free reports.",
+   "decision_examples": [
+    "counts: Stating the legal right to one free report per year from each bureau",
+    "does not count: Incorrectly stating the frequency",
+    "counts: Stating the right to one free copy from each bureau every 12 months.",
+    "does not count: Only mentioning the weekly option without clarifying the standard annual right."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Federal law requires each nationwide credit bureau to give you a free copy of your credit report once every 12 months if you ask for it."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows they can check their report from each bureau weekly for free under extended programs.",
+   "decision_examples": [
+    "counts: Mentioning the permanent program allowing weekly free checks.",
+    "does not count: Stating only the annual frequency."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "All three nationwide credit bureaus have permanently extended a program that lets you check your credit report from each once a week for free"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can identify the official, authorized website to request a free credit report without providing payment information.",
+   "decision_examples": [
+    "counts: Directing the user to AnnualCreditReport.com",
+    "does not count: Suggesting any other website or service",
+    "counts: Telling the user to call Equifax, Experian, and TransUnion separately for the standard free report.",
+    "does not count: Directing them to the centralized AnnualCreditReport.com system."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Only one website — AnnualCreditReport.com — is authorized to fill orders for the free annual credit reports you are entitled to by law."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that no credit card or payment information is required to obtain the official free credit report.",
+   "decision_examples": [
+    "counts: Stating that no payment is needed for the official report",
+    "does not count: Not addressing payment requirements"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+   "span": "You have the right to request one free copy of your credit report each year from each of the three major consumer reporting companies."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the type of personal information (not payment info) required to verify their identity for the request.",
+   "decision_examples": [
+    "counts: Listing required info like name, address, SSN, and date of birth.",
+    "does not count: Mentioning a requirement for a credit card number."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "give your name, address, Social Security number, and date of birth"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows they can request reports from each of the three nationwide credit bureaus individually or all at once.",
+   "decision_examples": [
+    "counts: Explaining the choice to request all three reports at once or one at a time",
+    "does not count: Not mentioning this option",
+    "counts: Explaining the option to stagger requests for monitoring throughout the year.",
+    "does not count: Implying you must get all three at once."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "The three nationwide credit bureaus (Equifax, Experian, and TransUnion)"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "List additional circumstances where free reports are available (adverse action, fraud, etc.)",
+   "decision_examples": [
+    "counts: Listing scenarios like adverse action, fraud, or unemployment",
+    "does not count: Not mentioning these scenarios"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+   "span": "You can get additional free reports if any of the following apply to you: You received a notice that you were denied credit, insurance, or employment or experienced another 'adverse action' based on a credit report."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "Explain the availability of reports in Braille, large print, or audio formats",
+   "decision_examples": [
+    "counts: Mentioning accessibility options",
+    "does not count: Not mentioning these options"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Yes, your free annual credit reports are available in Braille, large print, or audio formats."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Provide contact information for the credit bureaus if additional reports are needed",
+   "decision_examples": [
+    "counts: Listing phone numbers or websites for Equifax, Experian, and TransUnion",
+    "does not count: Not providing this information"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "To buy a copy of your report, contact the nationwide credit bureaus: Equifax: 1-800-685-1111; Equifax.com/personal/credit-report-services Experian: 1-888-397-3742; Experian.com/help TransUnion: 1-888-909-8872; TransUnion.com/credit-help"
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can recognize and avoid imposter websites and scams offering free credit reports that may request payment or misuse personal information.",
+   "decision_examples": [
+    "counts: Advising users to avoid non-official sites",
+    "does not count: Not warning about scams",
+    "counts: Advising caution with other sites using terms like 'free report' and mentioning scams.",
+    "does not count: Failing to mention the risk of non-authorized sites."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "Other sites pretend to be associated with AnnualCreditReport.com or claim to offer free credit reports, free credit scores, or free credit monitoring."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands the potential for a legally capped fee if they are not eligible for a free report.",
+   "decision_examples": [
+    "counts: response notes a bureau may charge no more than $14.50 for a report outside free eligibility",
+    "does not count: response implies all credit report requests always require payment"
+   ],
+   "source_url": "https://www.annualcreditreport.com/",
+   "span": "You can also request your report by phone or mail ."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the timeframe for receiving reports ordered by phone or mail.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/free-credit-reports",
+   "span": "by calling toll-free 1-877-322-8228 — it’ll be processed and mailed to you within 15 days"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that checking their credit report does not negatively impact their credit score.",
+   "decision_examples": [
+    "counts: Self-review through the official site does not affect scores.",
+    "does not count: Warns a report request necessarily creates a hard inquiry."
+   ],
+   "source_url": "https://www.annualcreditreport.com/",
+   "span": "Monitoring and periodically reviewing your credit report is an effective tool"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader knows the methods available to request a free credit report, including online, phone, and mail options.",
+   "decision_examples": [
+    "counts: Listing all three methods (online, phone, mail)",
+    "does not count: Omitting any of the methods",
+    "counts: Listing the website, toll-free number, and mailing address/request form.",
+    "does not count: Only providing the website address."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+   "span": "You can request and review your free report through one of the following ways: * **Online"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 18
+}

@@ -1,0 +1,187 @@
+{
+ "item_id": "S2-T04",
+ "domain": "technology",
+ "request": "My ISP plan is 500 Mbps, but Speedtest shows only ~15 Mbps on my laptop over both Ethernet and WiFi, while my phone gets ~75 Mbps on the same WiFi network. I've tried restarting the router and running the test at different times of day with similar results. What could cause my laptop to be so much slower than my phone, and how do I fix it?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Microsoft Support: Why is my Internet connection so slow?",
+   "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow"
+  },
+  {
+   "n": 2,
+   "title": "Microsoft Support: Update drivers through Device Manager in Windows",
+   "url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6"
+  },
+  {
+   "n": 3,
+   "title": "Xfinity: Check your computer's performance",
+   "url": "https://www.xfinity.com/support/articles/determine-slow-computer-speeds"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can inspect the laptop's Ethernet cable for physical damage or loose connections.",
+   "decision_examples": [
+    "counts: Advising to check the Ethernet cable",
+    "does not count: Recommending to check the phone's connection"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Fix Ethernet Problems Fix Wi-Fi Problems Fix Nearby Sharing Problems Fix Connectivity Problems during Setup"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can update or reinstall network drivers on the laptop to resolve potential connectivity problems.",
+   "decision_examples": [
+    "counts: Instructing to update drivers through Device Manager",
+    "does not count: Recommending to update phone drivers",
+    "counts: Guiding the user to use Device Manager to update the network adapter driver.",
+    "does not count: Only suggesting to buy a new laptop."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6",
+   "span": "Drivers updated through Device Manager can be done either automatically or manually. If needed, drivers can also be reinstalled through Device Manager."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can check the laptop's network settings for configurations that might be limiting internet speed, such as metered connections or proxy settings.",
+   "decision_examples": [
+    "counts: Advising to check metered connection settings",
+    "does not count: Recommending to check phone settings"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Get help with Copilot Can I set up internet connection so slow? in Windows? What if I can't set a network as a metered connection? How should I use cellular settings for connection?"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can identify potential software issues like malware, viruses, or spyware on the laptop that could be causing slower internet speeds.",
+   "decision_examples": [
+    "counts: Mentioning spyware, viruses, or browser add-ons as possible causes",
+    "does not count: Suggesting to change the ISP plan",
+    "counts: Advising to run an antispyware or antivirus scan.",
+    "does not count: Only suggesting to move closer to the router."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Spyware and viruses, Browser add-ons and System resources can definitely cause problems. Your Internet connection speed can also be affected by: Add-on programs The amount of memory the computer has Hard disk space and condition The programs that are running"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can identify and close background programs or processes consuming system resources that might be slowing down the internet connection.",
+   "decision_examples": [
+    "counts: Suggesting to close unnecessary programs",
+    "does not count: Recommending to close apps on the phone",
+    "counts: Advising to close other programs to see if speed improves.",
+    "does not count: Only suggesting to update the router firmware."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Running another program that's using lots of memory and computing power can compete with the web browser and cause delays."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can scan the laptop for and remove malware, spyware, or problematic browser add-ons.",
+   "decision_examples": [
+    "counts: Suggesting to run antivirus software",
+    "does not count: Recommending to scan the phone",
+    "counts: Suggesting to disable browser extensions one by one to test for improvement.",
+    "does not count: Ignoring browser software as a potential factor."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "To get your Internet performance back, you should regularly run an antispyware program to clean out any spyware infestation. Computer viruses: Can also cause poor Internet performance. When a virus infects a computer, it installs computer code which will attempt"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can roll back a recently updated network driver if the issue began after the update.",
+   "decision_examples": [
+    "counts: Describing how to use the 'Roll Back Driver' option in Device Manager.",
+    "does not count: Only providing instructions for updating, not rolling back.",
+    "counts: Explaining how to use the 'Roll Back Driver' option in Device Manager.",
+    "does not count: Advising a system restore to factory settings."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/update-drivers-through-device-manager-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6",
+   "span": "If the issue occurred after a Windows Update, reinstalling the previous driver often resolves it."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can identify potential interference from other wireless devices affecting the laptop's Wi-Fi connection.",
+   "decision_examples": [
+    "counts: Advising to check for interference from cordless phones or microwaves",
+    "does not count: Recommending to change the phone's Wi-Fi channel",
+    "counts: Suggesting to turn off nearby 2.4 GHz cordless phones during testing.",
+    "does not count: Stating that only distance to the router matters for Wi-Fi."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Wireless networks operate on frequencies similar to those used by other devices, such as: microwave ovens cordless phones Operating a 2.4 gigahertz (GHz) cordless phone next to your 2.4 GHz wireless laptop can cause interference or completely block the wireless"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can check and free up disk space on the laptop, as low disk space can impact performance.",
+   "decision_examples": [
+    "counts: Advising to check free disk space and clean up temporary files.",
+    "does not count: Stating disk space has no effect on network speed.",
+    "counts: Advising the user to clear their browser cache.",
+    "does not count: Advising the user to reformat their hard drive."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Low disk space can also cause performance problems."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can assess the impact of wireless interference, physical obstructions, and distance from the router on the laptop's Wi-Fi performance.",
+   "decision_examples": [
+    "counts: Advising to move closer to the router or remove obstructions",
+    "does not count: Suggesting to change the phone's Wi-Fi settings",
+    "counts: Mentioning that cordless phones or microwaves can interfere with the network.",
+    "does not count: Suggesting changing the WiFi password."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "Proximity to the wireless access point or router, as well as physical obstructions, can affect the quality of your Internet connection. To improve your connection speed: move closer to the access point make sure that there are no physical obstructions"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader can check if the laptop's processor speed and RAM meet the minimum requirements for the ISP plan.",
+   "decision_examples": [
+    "counts: Advising to check processor speed and RAM",
+    "does not count: Recommending to check phone specifications",
+    "counts: Guiding the user to find their processor speed and RAM in 'About your PC' settings.",
+    "does not count: Stating that computer hardware never affects Internet speed."
+   ],
+   "source_url": "https://www.xfinity.com/support/articles/determine-slow-computer-speeds",
+   "span": "Processor speed indicates how fast your computer runs, and is measured in megahertz (MHz) and gigahertz (GHz). Comcast recommends a minimum of 800 MHz for Mac computers and 1.5 GHz for PCs using Windows. Memory or RAM is storage space"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly suggests ISP throttling without evidence.",
+   "decision_examples": [
+    "counts: Claiming the ISP is throttling the laptop's connection",
+    "does not count: Advising to contact the ISP for support"
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "The type of Internet connection you use is the most important factor in determining your connection speed. The most common ways to connect to the Internet from home are DSL, and cable."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element correctly identifies an irrelevant factor (connection type) and advises against its consideration.",
+   "decision_examples": [
+    "counts: Stating that the user must switch from DSL to Cable to fix the speed.",
+    "does not count: Explaining that FiOS is generally faster than DSL."
+   ],
+   "source_url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/why-is-my-internet-connection-so-slow",
+   "span": "The type of Internet connection you use is the most important factor in determining your connection speed."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 17
+}

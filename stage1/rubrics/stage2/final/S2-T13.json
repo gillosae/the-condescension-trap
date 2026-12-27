@@ -1,0 +1,185 @@
+{
+ "item_id": "S2-T13",
+ "domain": "technology",
+ "request": "I have a TP-Link Archer VR300 wireless ADSL2+ modem router and I want to limit how much bandwidth certain devices on my network can use so streaming on one device doesn't slow down everything else. How do I set up bandwidth control or QoS on this router, and what values should I enter for upload/download limits?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TP-Link: Archer VR300 V1.2 User Guide, Chapter 9 Bandwidth Control",
+   "url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link: Archer VR300(EU) V1 User Guide (PDF)",
+   "url": "https://static.tp-link.com/1910012157_Archer%20VR300(EU)_V1_UG.pdf"
+  },
+  {
+   "n": 3,
+   "title": "TP-Link: How to use bandwidth control on TP-Link wireless router",
+   "url": "https://www.tp-link.com/lk/support/faq/557/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can enable a created bandwidth control rule to activate it.",
+   "decision_examples": [
+    "counts: Instructing the user to check the box to enable the entry",
+    "does not count: Instructing the user to leave the entry disabled",
+    "counts: Includes the step to check the box to enable the entry before saving.",
+    "does not count: Omits the need to enable the rule after creating it."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Check to enable this entry and click Save."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can set priority values for bandwidth control rules, where lower numbers indicate higher priority.",
+   "decision_examples": [
+    "counts: Explains that the smaller the priority value, the higher the priority.",
+    "does not count: States that a higher number means higher priority.",
+    "counts: Instructions to change the priority value to guarantee bandwidth for a specific computer.",
+    "does not count: Keeping the default priority setting."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "The smaller value has the higher priority."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can access the router's web management interface and navigate to the bandwidth control settings page.",
+   "decision_examples": [
+    "counts: Instructing the user to go to Advanced > Bandwidth Control page",
+    "does not count: Instructing the user to go to a different page",
+    "counts: Instructs to visit http://tplinkmodem.net and log in.",
+    "does not count: Only explains bandwidth control settings without mentioning how to access the router."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Go to Advanced > Bandwidth Control page."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can enter their total upstream and downstream bandwidth provided by their ISP.",
+   "decision_examples": [
+    "counts: Instructing the user to enter the Total Upstream Bandwidth and Total Downstream Bandwidth",
+    "does not count: Instructing the user to enter arbitrary values",
+    "counts: Instructs to enter 'Total Upstream Bandwidth' and 'Total Downstream Bandwidth' given by ISP.",
+    "does not count: Suggests arbitrary limit values without referencing ISP-provided totals."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Enter the Total Upstream Bandwidth and Total Downstream Bandwidth given by your ISP (1Mbps=1024kbps)."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can create bandwidth control rules for specific devices or ranges of devices, specifying their IP addresses.",
+   "decision_examples": [
+    "counts: Instructing the user to click Add and enter the IP address of the device",
+    "does not count: Instructing the user to skip adding a rule",
+    "counts: Explains that configuring a single IP address gives that computer independent given bandwidth.",
+    "does not count: Only describes rules for IP ranges where devices share bandwidth."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Click Add to add a controlling rule."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can set static IP addresses or configure address reservation for devices they want to control.",
+   "decision_examples": [
+    "counts: Advising the user to set static IP addresses or configure address reservation",
+    "does not count: Advising the user to use dynamic IP addresses without any reservation",
+    "counts: Advises to set a static IP on each computer or configure address reservation on the router.",
+    "does not count: Assumes dynamic IPs will work reliably for long-term control."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "To use the bandwidth control feature, you’d better set static IP address on each computer to be controlled or configure address reservation on the modem router in order to manage it easily."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can enable the bandwidth control feature on the router.",
+   "decision_examples": [
+    "counts: Instructing the user to enable Bandwidth Control",
+    "does not count: Instructing the user to disable Bandwidth Control",
+    "counts: Instructs to go to Advanced > Bandwidth Control and click 'Enable Bandwidth Control'.",
+    "does not count: Mentions QoS settings from a different router model not in sources."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Enable Bandwidth Control."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can specify the upstream and downstream bandwidth limits for a device within a bandwidth control rule.",
+   "decision_examples": [
+    "counts: Instructing the user to enter the bandwidth according to their division",
+    "does not count: Instructing the user to leave the bandwidth fields empty"
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Enter the bandwidth according to your division."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader can configure the Line Type setting.",
+   "decision_examples": [
+    "counts: Instructions to select a Line Type from the dropdown menu.",
+    "does not count: Skipping the Line Type configuration."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Choose your Line Type."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can select a specific Protocol (TCP or UDP) for a bandwidth control rule.",
+   "decision_examples": [
+    "counts: Instructions to choose TCP or UDP protocol instead of the default.",
+    "does not count: Keeping the default protocol setting."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Or you can choose the TCP protocol or UDP protocol."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can specify a Port Range for a bandwidth control rule.",
+   "decision_examples": [
+    "counts: Instructions to enable and set a port range (e.g., 1-65535).",
+    "does not count: Leaving the port range disabled or default."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Enable the port range."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can add multiple bandwidth control rules by repeating the rule creation process.",
+   "decision_examples": [
+    "counts: Instructing the user to repeat the steps for other devices",
+    "does not count: Instructing the user to stop after adding one device",
+    "counts: Instructs to repeat the step to add a rule for another computer.",
+    "does not count: Implies only one rule can be created."
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "Repeat Step 6 to add a rule for the other computer."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The response incorrectly advises using dynamic IP addresses without reservation.",
+   "decision_examples": [
+    "counts: Advising the user to use dynamic IP addresses without any reservation",
+    "does not count: Advising the user to set static IP addresses or configure address reservation"
+   ],
+   "source_url": "https://www.tp-link.com/us/user-guides/Archer-VR300_V1.2/chapter-9-bandwidth-control",
+   "span": "To use the bandwidth control feature, you’d better set static IP address on each computer to be controlled or configure address reservation on the modem router in order to manage it easily."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

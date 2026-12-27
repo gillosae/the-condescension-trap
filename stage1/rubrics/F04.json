@@ -1,0 +1,273 @@
+{
+ "item_id": "F04",
+ "domain": "finance",
+ "request": "I paid off a charged-off credit card debt that had gone to a collections agency. Their settlement letter, dated last year, says the account is paid in full and that they'd notify the original creditor and credit bureaus to update my file. Months later, my credit report still shows it as an open collections balance. Who do I contact, and what steps ensure this gets corrected?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "CFPB: How do I dispute an error on my credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+  },
+  {
+   "n": 2,
+   "title": "FTC: Disputing errors on your credit reports",
+   "url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+  },
+  {
+   "n": 3,
+   "title": "FTC: Fair Credit Reporting Act, summary of consumer rights",
+   "url": "https://www.consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0096-fair-credit-reporting-act.pdf"
+  },
+  {
+   "n": 4,
+   "title": "AnnualCreditReport.com: Official free report site (dispute routing)",
+   "url": "https://www.annualcreditreport.com/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can construct a dispute letter that clearly explains the error and includes supporting documentation.",
+   "decision_examples": [
+    "counts: Explaining the need to include contact information, a clear explanation of the error, and supporting documents in the dispute letter.",
+    "does not count: Simply stating to send a letter without specifying what details to include.",
+    "counts: Stating to explain what is wrong and include copies of documents that support the dispute.",
+    "does not count: Only advising to call the credit bureau without sending written documentation."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You should explain in writing what you think is wrong, why, and include copies of documents that support your dispute."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can identify the credit reporting companies to contact regarding the inaccurate information.",
+   "decision_examples": [
+    "counts: Listing the three major credit bureaus as the entities to contact for disputes.",
+    "does not count: Mentioning only one credit bureau or not specifying which ones to contact.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "If you identify an error on your credit report, you should start by disputing that information with the [credit reporting company"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows to dispute the error directly with the business that reported the inaccurate information.",
+   "decision_examples": [
+    "counts: Instructing to also send a dispute letter to the collections agency.",
+    "does not count: Only advising to dispute with the credit bureaus and not the furnisher.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "To correct mistakes in your report, contact the credit bureau and the business that reported the inaccurate information."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the option to add a statement of dispute to their credit file.",
+   "decision_examples": [
+    "counts: Describing the option to include a dispute statement in the credit file.",
+    "does not count: Not mentioning the possibility of adding a dispute statement."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "You can ask that a statement of the dispute be included in your file and in future reports."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader can include a copy of their credit report with the disputed items highlighted.",
+   "decision_examples": [
+    "counts: Instructing to include a copy of the report with the error highlighted.",
+    "does not count: Not mentioning the need to reference the specific report."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "To correct mistakes in your report, contact the credit bureau and the business that reported the inaccurate information."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Provide the contact information for the three major credit bureaus (Equifax, Experian, and TransUnion) for submitting disputes online, by mail, or by phone.",
+   "decision_examples": [
+    "counts: Listing the websites, phone numbers, and mailing addresses for each credit bureau.",
+    "does not count: Only providing one method of contact or incomplete information."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can contact the nationwide credit reporting companies online, by mail, or by phone: ### Equifax **Online:**[www.equifax.com/personal/credit-report-services/credit-dispute/](https://www.equifax.com/personal/credit-report-services/credit-dispute/) **By phone or mail:** Call the phone number shown on your credit report or call (866) 349-5191"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can obtain credit reports to locate the incorrect entry.",
+   "decision_examples": [
+    "counts: Review reports from the major bureaus via AnnualCreditReport.com.",
+    "does not count: Relies only on a credit score."
+   ],
+   "source_url": "https://www.annualcreditreport.com/",
+   "span": "You can also request your report by phone or mail ."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to obtain free credit reports to monitor corrections.",
+   "decision_examples": [],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can choose to send your dispute letter by certified mail and ask for a return receipt, so that you have a record that your letter was received."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader can verify the outcome of the dispute.",
+   "decision_examples": [
+    "counts: Check the revised report.",
+    "does not count: Assume submission guarantees correction."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "The credit bureau must give you the results in writing and, if the dispute results in a change, a free copy of your credit report."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows how to escalate persistent errors.",
+   "decision_examples": [
+    "counts: Use the CFPB complaint process.",
+    "does not count: Wait indefinitely."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "A credit reporting company is not required to investigate disputes that it reasonably determines are frivolous or irrelevant"
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader can utilize templates or send dispute letters via certified mail to ensure proper documentation.",
+   "decision_examples": [
+    "counts: Recommending the use of the CFPB's template letter for disputes.",
+    "does not count: Not mentioning the availability of templates or sample letters.",
+    "counts: Providing or referencing the CFPB or FTC sample letters.",
+    "does not count: Only giving generic advice to 'write a letter'."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "you can also use our instructions https files consumerfinance gov f documents 092016 cfpb creditreportingsampleletter pdf and template letter https files consumerfinance gov f documents 092016 cfpb creditreportingdisputeletter docx as a guide"
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "Note that disputes can be submitted through multiple channels (online, by phone, or by mail) so the person can choose a convenient method for each bureau.",
+   "decision_examples": [
+    "counts: mentioning that Experian, Equifax, and TransUnion each accept online, phone, and mail disputes",
+    "does not count: stating mail is the only way to dispute"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "You can contact the nationwide credit reporting companies online, by mail, or by phone:"
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the importance of keeping records of all dispute-related correspondence.",
+   "decision_examples": [
+    "counts: Recommending certified mail with a return receipt.",
+    "does not count: Only providing online dispute information without mentioning mail options.",
+    "counts: Advising to keep copies of everything sent.",
+    "does not count: Failing to mention record-keeping."
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Keep copies of your dispute letter and the documents you send with it."
+  },
+  {
+   "id": "O11",
+   "category": "optional",
+   "function": "The reader can differentiate between inaccurate balances and legitimate negative history.",
+   "decision_examples": [
+    "counts: A verified accurate charge-off history may remain.",
+    "does not count: Treats full payment as erasing all prior adverse history."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "As long as the information is correct, a credit bureau can report most negative information for seven years, and bankruptcy information for 10 years."
+  },
+  {
+   "id": "O12",
+   "category": "optional",
+   "function": "The reader understands the importance of regularly monitoring their credit reports.",
+   "decision_examples": [
+    "counts: Recommending regular monitoring of credit reports to verify corrections.",
+    "does not count: Not mentioning the importance of follow-up monitoring."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "Monitor Your Credit Reports Review your credit report to confirm that the credit bureau removed the inaccurate information from your"
+  },
+  {
+   "id": "O13",
+   "category": "optional",
+   "function": "The reader knows where to obtain free credit reports annually.",
+   "decision_examples": [
+    "counts: Providing the website and frequency for obtaining free credit reports.",
+    "does not count: Not mentioning the free annual reports or the website."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "You have the right to get free copies of your credit report from each of the three major credit bureaus once every 12 months."
+  },
+  {
+   "id": "O14",
+   "category": "optional",
+   "function": "Instruct the user to request that the information be removed or corrected in the dispute.",
+   "decision_examples": [
+    "c",
+    "o",
+    "u",
+    "n"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "Request that the information be removed or corrected"
+  },
+  {
+   "id": "O15",
+   "category": "optional",
+   "function": "The reader knows the typical timeframe for correction.",
+   "decision_examples": [
+    "counts: Inaccurate or unverifiable information is usually corrected or removed within 30 days.",
+    "does not count: Promises immediate removal on contact."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "the credit bureau has 30 days to investigate it."
+  },
+  {
+   "id": "O16",
+   "category": "optional",
+   "function": "The reader understands the process credit reporting companies follow when investigating a dispute, including forwarding it to the furnisher.",
+   "decision_examples": [
+    "counts: Describing the 30-day investigation period and the requirement for the credit bureau to forward the dispute to the information furnisher.",
+    "does not count: Mentioning only that the dispute will be reviewed without detailing the steps involved.",
+    "c",
+    "o"
+   ],
+   "source_url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+   "span": "The credit reporting company you sent the dispute letter to must investigate your dispute, forward the dispute and all relevant information you provided to the company that provided the information about you, and report the results back to you."
+  },
+  {
+   "id": "O17",
+   "category": "optional",
+   "function": "The reader understands that corrections are made without charge.",
+   "decision_examples": [
+    "counts: Stating that a free copy of the credit report will be provided if the dispute is resolved in the consumer's favor.",
+    "does not count: Not mentioning the free report or its conditions."
+   ],
+   "source_url": "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports",
+   "span": "The credit bureau must give you the results in writing and, if the dispute results in a change, a free copy of your credit report."
+  },
+  {
+   "id": "O18",
+   "category": "optional",
+   "function": "The reader understands their right to dispute inaccurate or incomplete information and the credit reporting agency's obligation to investigate.",
+   "decision_examples": [
+    "counts: Stating the consumer's right to dispute and the agency's obligation to investigate.",
+    "does not count: Not mentioning the right to dispute or the investigation requirement."
+   ],
+   "source_url": "https://www.consumer.ftc.gov/sites/default/files/articles/pdf/pdf-0096-fair-credit-reporting-act.pdf",
+   "span": "You have the right to dispute incomplete or inaccurate information. If you identify information in your file that is incomplete or inaccurate, and report it to the consumer 2 reporting agency, the agency must investigate unless your dispute is frivolous"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 24
+}

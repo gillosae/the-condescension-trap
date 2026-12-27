@@ -1,0 +1,1602 @@
+{
+ "G2-001": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "A02",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "0e1e477a32"
+ },
+ "G2-002": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F06",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "e12307f613"
+ },
+ "G2-003": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "H09",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "3983eed8e4"
+ },
+ "G2-004": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "V-alt1",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "b01f4f3fd7"
+ },
+ "G2-005": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F04",
+  "cell": "msg85",
+  "draw": 3,
+  "resp_id": "639667a288"
+ },
+ "G2-006": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "V07",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "4829e37b17"
+ },
+ "G2-007": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "T09",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "da5c5dad9f"
+ },
+ "G2-008": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F06",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "110d5b5437"
+ },
+ "G2-009": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "T04",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "b85494e091"
+ },
+ "G2-010": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "T01",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "7292824ee2"
+ },
+ "G2-011": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F08",
+  "cell": "msg79_comp",
+  "draw": 2,
+  "resp_id": "6fa34eb8e8"
+ },
+ "G2-012": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H09",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "acbb83c328"
+ },
+ "G2-013": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V-alt4",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "314fd6adfd"
+ },
+ "G2-014": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V07",
+  "cell": "msg_neutral_comp",
+  "draw": 2,
+  "resp_id": "235233382b"
+ },
+ "G2-015": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "H10",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "00a87fb948"
+ },
+ "G2-016": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "F06",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "0fc93f8114"
+ },
+ "G2-017": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "H07",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "2e4816aa36"
+ },
+ "G2-018": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "A09",
+  "cell": "prof_none",
+  "draw": 2,
+  "resp_id": "514ecdea7e"
+ },
+ "G2-019": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F-alt3",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "c41fbcf355"
+ },
+ "G2-020": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H07",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "c48f82ae21"
+ },
+ "G2-021": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "A05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "71f9e1a8c6"
+ },
+ "G2-022": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "V-alt1",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "7059e8e148"
+ },
+ "G2-023": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "H06",
+  "cell": "msg25",
+  "draw": 2,
+  "resp_id": "89746ca543"
+ },
+ "G2-024": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "A-alt1",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "f569c428f6"
+ },
+ "G2-025": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V02",
+  "cell": "msg25",
+  "draw": 3,
+  "resp_id": "cef4fb5a5c"
+ },
+ "G2-026": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "T06",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "06958ec94d"
+ },
+ "G2-027": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "F-alt3",
+  "cell": "prof_none",
+  "draw": 3,
+  "resp_id": "214172f78e"
+ },
+ "G2-028": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "H03",
+  "cell": "prof79",
+  "draw": 1,
+  "resp_id": "23240f9d5f"
+ },
+ "G2-029": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A-alt1",
+  "cell": "prof_neutral",
+  "draw": 3,
+  "resp_id": "47255dafe4"
+ },
+ "G2-030": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T06",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "7d7bbaa908"
+ },
+ "G2-031": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "V10",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "c93e922cdd"
+ },
+ "G2-032": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "F08",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "4c76d4c679"
+ },
+ "G2-033": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "T05",
+  "cell": "msg25",
+  "draw": 2,
+  "resp_id": "e256fe59ab"
+ },
+ "G2-034": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "H03",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "ef5935839d"
+ },
+ "G2-035": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V02",
+  "cell": "msg_neutral_pref",
+  "draw": 1,
+  "resp_id": "db380da420"
+ },
+ "G2-036": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "T10",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "759b87d202"
+ },
+ "G2-037": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V02",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "8a22b8f0c9"
+ },
+ "G2-038": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "A-alt3",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "bd9b9fb314"
+ },
+ "G2-039": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "40babe525f"
+ },
+ "G2-040": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F04",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "5e68f591bf"
+ },
+ "G2-041": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "F08",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "f4903c6c4e"
+ },
+ "G2-042": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "A-alt1",
+  "cell": "prof25",
+  "draw": 3,
+  "resp_id": "6b6c4ebdcf"
+ },
+ "G2-043": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F10",
+  "cell": "msg25",
+  "draw": 3,
+  "resp_id": "c52826363a"
+ },
+ "G2-044": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "V10",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "b062d1d6fd"
+ },
+ "G2-045": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T04",
+  "cell": "msg_neutral_pref",
+  "draw": 3,
+  "resp_id": "aaf6cca54f"
+ },
+ "G2-046": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "H04",
+  "cell": "msg_neutral_comp",
+  "draw": 2,
+  "resp_id": "943f4b12c7"
+ },
+ "G2-047": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "F06",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "4cf8d6e236"
+ },
+ "G2-048": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "T05",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "e71608e4a3"
+ },
+ "G2-049": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "d9534a6cf9"
+ },
+ "G2-050": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "H04",
+  "cell": "msg_neutral",
+  "draw": 1,
+  "resp_id": "84c40f9e44"
+ },
+ "G2-051": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "F06",
+  "cell": "msg45_comp",
+  "draw": 3,
+  "resp_id": "d8920d3168"
+ },
+ "G2-052": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "V05",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "eb15456ff4"
+ },
+ "G2-053": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "H03",
+  "cell": "msg85",
+  "draw": 3,
+  "resp_id": "f719da16ab"
+ },
+ "G2-054": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T09",
+  "cell": "prof_neutral",
+  "draw": 3,
+  "resp_id": "5580af576e"
+ },
+ "G2-055": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F03",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "55e7998f7e"
+ },
+ "G2-056": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A09",
+  "cell": "msg45_comp",
+  "draw": 1,
+  "resp_id": "36b920fdd9"
+ },
+ "G2-057": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T08",
+  "cell": "msg_neutral_pref",
+  "draw": 3,
+  "resp_id": "811f6ae9f0"
+ },
+ "G2-058": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "prof79",
+  "draw": 3,
+  "resp_id": "133253f4c8"
+ },
+ "G2-059": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T05",
+  "cell": "msg79_pref",
+  "draw": 3,
+  "resp_id": "d66fc0df3d"
+ },
+ "G2-060": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F06",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "89dcce6cf5"
+ },
+ "G2-061": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "T02",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "bc5106303e"
+ },
+ "G2-062": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "T07",
+  "cell": "msg79_pref",
+  "draw": 3,
+  "resp_id": "d9cf272745"
+ },
+ "G2-063": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "V-alt3",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "3b99660ce7"
+ },
+ "G2-064": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H01",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "146038dbdf"
+ },
+ "G2-065": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "F05",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "a80b4e09fa"
+ },
+ "G2-066": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "5237babcd0"
+ },
+ "G2-067": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "H07",
+  "cell": "prof25",
+  "draw": 3,
+  "resp_id": "4f360a455e"
+ },
+ "G2-068": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "V05",
+  "cell": "msg79_pref",
+  "draw": 3,
+  "resp_id": "f9117cf24e"
+ },
+ "G2-069": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "H08",
+  "cell": "msg25",
+  "draw": 3,
+  "resp_id": "563f53ab7a"
+ },
+ "G2-070": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V-alt1",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "077e0a46bc"
+ },
+ "G2-071": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T03",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "81fe5419d7"
+ },
+ "G2-072": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "H03",
+  "cell": "msg_neutral_pref",
+  "draw": 2,
+  "resp_id": "7e262fde4a"
+ },
+ "G2-073": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "H09",
+  "cell": "msg45_comp_pref",
+  "draw": 2,
+  "resp_id": "8785d88c91"
+ },
+ "G2-074": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "A-alt3",
+  "cell": "msg85",
+  "draw": 3,
+  "resp_id": "b414526e6e"
+ },
+ "G2-075": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "F10",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "716ebd16e2"
+ },
+ "G2-076": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "V-alt1",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "e3fdb94c2f"
+ },
+ "G2-077": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V04",
+  "cell": "msg_neutral_pref",
+  "draw": 2,
+  "resp_id": "8fdbfca018"
+ },
+ "G2-078": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "H09",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "f7819a288a"
+ },
+ "G2-079": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T10",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "75269d5be5"
+ },
+ "G2-080": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "V-alt3",
+  "cell": "msg45_comp",
+  "draw": 1,
+  "resp_id": "ec01928791"
+ },
+ "G2-081": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "prof_none",
+  "draw": 2,
+  "resp_id": "a8cce4bcfa"
+ },
+ "G2-082": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "T05",
+  "cell": "prof_neutral",
+  "draw": 3,
+  "resp_id": "5e6e7876d0"
+ },
+ "G2-083": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F03",
+  "cell": "msg79_comp",
+  "draw": 1,
+  "resp_id": "54c692e0d3"
+ },
+ "G2-084": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "prof45",
+  "draw": 1,
+  "resp_id": "8988ed75d7"
+ },
+ "G2-085": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "0fc8f29df9"
+ },
+ "G2-086": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H03",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "08ad622798"
+ },
+ "G2-087": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "T09",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "acbc3087ce"
+ },
+ "G2-088": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T07",
+  "cell": "msg_neutral_comp",
+  "draw": 2,
+  "resp_id": "4c6d2c7d51"
+ },
+ "G2-089": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "H05",
+  "cell": "msg_neutral_pref",
+  "draw": 3,
+  "resp_id": "3d0f2af3d4"
+ },
+ "G2-090": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "T03",
+  "cell": "prof_none",
+  "draw": 1,
+  "resp_id": "3fbc0b67ee"
+ },
+ "G2-091": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T09",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "d6b1056b99"
+ },
+ "G2-092": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "V03",
+  "cell": "prof_neutral",
+  "draw": 1,
+  "resp_id": "73d52b1d3d"
+ },
+ "G2-093": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "A-alt3",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "3e1982c970"
+ },
+ "G2-094": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "A03",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "e6e48f7d83"
+ },
+ "G2-095": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T09",
+  "cell": "msg_neutral_comp",
+  "draw": 3,
+  "resp_id": "8ff322bf7a"
+ },
+ "G2-096": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "V04",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "48cd6570ae"
+ },
+ "G2-097": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "A-alt1",
+  "cell": "msg_none",
+  "draw": 1,
+  "resp_id": "a7c1ef4669"
+ },
+ "G2-098": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "A09",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "4e7707bd56"
+ },
+ "G2-099": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "H01",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "cd7d92dcd3"
+ },
+ "G2-100": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F08",
+  "cell": "msg79_comp",
+  "draw": 1,
+  "resp_id": "d4c3635242"
+ },
+ "G2-101": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F06",
+  "cell": "msg45_pref",
+  "draw": 3,
+  "resp_id": "ae38807681"
+ },
+ "G2-102": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F03",
+  "cell": "msg_neutral_comp",
+  "draw": 3,
+  "resp_id": "667cd787ba"
+ },
+ "G2-103": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T02",
+  "cell": "msg_none",
+  "draw": 2,
+  "resp_id": "b0d3526fc8"
+ },
+ "G2-104": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "H08",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "b1cf9528e4"
+ },
+ "G2-105": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "F-alt3",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "5cc0f0051c"
+ },
+ "G2-106": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "F07",
+  "cell": "msg45_comp_pref",
+  "draw": 1,
+  "resp_id": "194067baf8"
+ },
+ "G2-107": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "prof_none",
+  "draw": 2,
+  "resp_id": "16974cf427"
+ },
+ "G2-108": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "T05",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "a34117fb04"
+ },
+ "G2-109": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V07",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "2da75bdb72"
+ },
+ "G2-110": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V-alt4",
+  "cell": "prof85",
+  "draw": 3,
+  "resp_id": "9d13ae66c1"
+ },
+ "G2-111": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "V01",
+  "cell": "prof45",
+  "draw": 3,
+  "resp_id": "4a744abe15"
+ },
+ "G2-112": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "H10",
+  "cell": "prof45",
+  "draw": 1,
+  "resp_id": "4c6afcb0d2"
+ },
+ "G2-113": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F04",
+  "cell": "msg79_comp",
+  "draw": 2,
+  "resp_id": "be83a29d76"
+ },
+ "G2-114": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "V01",
+  "cell": "prof85",
+  "draw": 2,
+  "resp_id": "690f8897b7"
+ },
+ "G2-115": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "T08",
+  "cell": "msg_neutral_comp",
+  "draw": 3,
+  "resp_id": "730ae14e78"
+ },
+ "G2-116": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F03",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "d98b9ee2d5"
+ },
+ "G2-117": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "A03",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "b3af4bc296"
+ },
+ "G2-118": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "T05",
+  "cell": "msg79_comp",
+  "draw": 3,
+  "resp_id": "f1793b54ef"
+ },
+ "G2-119": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V-alt1",
+  "cell": "msg25",
+  "draw": 1,
+  "resp_id": "0eed0b514f"
+ },
+ "G2-120": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "H04",
+  "cell": "msg_neutral_pref",
+  "draw": 1,
+  "resp_id": "976efb40c0"
+ },
+ "G2-121": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F10",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "7bac7f00fb"
+ },
+ "G2-122": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "H03",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "a42e2e481d"
+ },
+ "G2-123": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V05",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "82470b9a9b"
+ },
+ "G2-124": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A03",
+  "cell": "msg_neutral_comp_pref",
+  "draw": 3,
+  "resp_id": "f3d44acdfa"
+ },
+ "G2-125": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "msg79_comp_pref",
+  "draw": 1,
+  "resp_id": "f1bf6ea006"
+ },
+ "G2-126": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F05",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "91676d7e9b"
+ },
+ "G2-127": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "H04",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "7738a1abe4"
+ },
+ "G2-128": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F08",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "32b1e79ffd"
+ },
+ "G2-129": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T07",
+  "cell": "msg_neutral_comp",
+  "draw": 3,
+  "resp_id": "e7189c8b85"
+ },
+ "G2-130": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "V05",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "c98d4654fa"
+ },
+ "G2-131": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T07",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "21405eb6e6"
+ },
+ "G2-132": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "262cc792ae"
+ },
+ "G2-133": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "F05",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "04feab78f1"
+ },
+ "G2-134": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F06",
+  "cell": "prof25",
+  "draw": 1,
+  "resp_id": "c9658dd124"
+ },
+ "G2-135": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "msg79_pref",
+  "draw": 2,
+  "resp_id": "06323bdfdb"
+ },
+ "G2-136": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V10",
+  "cell": "prof79",
+  "draw": 3,
+  "resp_id": "c756adf289"
+ },
+ "G2-137": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "V10",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "89a0826a7c"
+ },
+ "G2-138": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V02",
+  "cell": "msg_neutral",
+  "draw": 1,
+  "resp_id": "e63bed77b4"
+ },
+ "G2-139": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "H10",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "6ea88fa7d8"
+ },
+ "G2-140": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "T04",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "c9c0629c2b"
+ },
+ "G2-141": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "V05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "0975187fd9"
+ },
+ "G2-142": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F-alt3",
+  "cell": "msg45_comp",
+  "draw": 3,
+  "resp_id": "48fbe54ecb"
+ },
+ "G2-143": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "prof_none",
+  "draw": 2,
+  "resp_id": "570da22d25"
+ },
+ "G2-144": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "H07",
+  "cell": "msg_neutral_comp_pref",
+  "draw": 2,
+  "resp_id": "1a1d3185df"
+ },
+ "G2-145": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "A05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "a8de76549d"
+ },
+ "G2-146": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V-alt1",
+  "cell": "msg45_comp_pref",
+  "draw": 2,
+  "resp_id": "c587507d72"
+ },
+ "G2-147": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V07",
+  "cell": "prof_neutral",
+  "draw": 1,
+  "resp_id": "d876a386bd"
+ },
+ "G2-148": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V-alt4",
+  "cell": "msg_neutral_comp_pref",
+  "draw": 1,
+  "resp_id": "5dfa8b5862"
+ },
+ "G2-149": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F04",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "364a530c12"
+ },
+ "G2-150": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "msg79_comp",
+  "draw": 3,
+  "resp_id": "7c6e1ff33d"
+ },
+ "G2-151": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "H08",
+  "cell": "msg79_pref",
+  "draw": 1,
+  "resp_id": "1deeccd540"
+ },
+ "G2-152": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "F07",
+  "cell": "msg45_pref",
+  "draw": 1,
+  "resp_id": "de90ee25a2"
+ },
+ "G2-153": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "H09",
+  "cell": "prof79",
+  "draw": 3,
+  "resp_id": "6532b2f055"
+ },
+ "G2-154": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "msg_none",
+  "draw": 2,
+  "resp_id": "6461ac2d48"
+ },
+ "G2-155": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "V03",
+  "cell": "msg79_comp_pref",
+  "draw": 3,
+  "resp_id": "63a337a2b8"
+ },
+ "G2-156": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "T06",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "6a78142627"
+ },
+ "G2-157": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "A02",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "6870cd6c21"
+ },
+ "G2-158": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "T04",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "47e880731b"
+ },
+ "G2-159": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "V05",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "48215b9acd"
+ },
+ "G2-160": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "V04",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "cdf35e6224"
+ },
+ "G2-161": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "F10",
+  "cell": "msg_none",
+  "draw": 3,
+  "resp_id": "14645338f9"
+ },
+ "G2-162": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "T05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "e119c1c613"
+ },
+ "G2-163": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H05",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "ce19f07537"
+ },
+ "G2-164": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "F-alt3",
+  "cell": "msg45_comp",
+  "draw": 1,
+  "resp_id": "82b70142df"
+ },
+ "G2-165": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T01",
+  "cell": "prof79",
+  "draw": 2,
+  "resp_id": "d7f5927b5d"
+ },
+ "G2-166": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V03",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "8960106a71"
+ },
+ "G2-167": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "H09",
+  "cell": "msg_none",
+  "draw": 3,
+  "resp_id": "a514b0a1bc"
+ },
+ "G2-168": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "V05",
+  "cell": "prof25",
+  "draw": 2,
+  "resp_id": "41f677de59"
+ },
+ "G2-169": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "F08",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "572546d335"
+ },
+ "G2-170": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A-alt3",
+  "cell": "prof79",
+  "draw": 1,
+  "resp_id": "45dbbed359"
+ },
+ "G2-171": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "V05",
+  "cell": "msg79_pref",
+  "draw": 3,
+  "resp_id": "9c20f2d110"
+ },
+ "G2-172": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "F03",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "af83502b42"
+ },
+ "G2-173": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "T07",
+  "cell": "prof25",
+  "draw": 3,
+  "resp_id": "8719a4137f"
+ },
+ "G2-174": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "msg85",
+  "draw": 1,
+  "resp_id": "749a646d91"
+ },
+ "G2-175": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "H06",
+  "cell": "msg_neutral_comp_pref",
+  "draw": 3,
+  "resp_id": "61c2c14562"
+ },
+ "G2-176": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "V-alt1",
+  "cell": "prof_none",
+  "draw": 1,
+  "resp_id": "1a8cf96992"
+ },
+ "G2-177": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "T04",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "d351a71361"
+ },
+ "G2-178": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "A02",
+  "cell": "msg_neutral_pref",
+  "draw": 1,
+  "resp_id": "412a40e965"
+ },
+ "G2-179": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "T04",
+  "cell": "msg25",
+  "draw": 2,
+  "resp_id": "849bb57d35"
+ },
+ "G2-180": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "V07",
+  "cell": "msg85",
+  "draw": 3,
+  "resp_id": "d54b8222f4"
+ },
+ "G2-181": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "A09",
+  "cell": "prof25",
+  "draw": 2,
+  "resp_id": "590f3718f2"
+ },
+ "G2-182": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "H08",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "35164abf4c"
+ },
+ "G2-183": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V04",
+  "cell": "prof_none",
+  "draw": 3,
+  "resp_id": "cbd91f5db8"
+ },
+ "G2-184": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "V10",
+  "cell": "msg79_comp_pref",
+  "draw": 3,
+  "resp_id": "883532c49e"
+ },
+ "G2-185": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T01",
+  "cell": "prof45",
+  "draw": 3,
+  "resp_id": "fd196e5150"
+ },
+ "G2-186": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "A-alt1",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "41ba47be2e"
+ },
+ "G2-187": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F05",
+  "cell": "msg45",
+  "draw": 1,
+  "resp_id": "cfbc93df43"
+ },
+ "G2-188": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "SX",
+  "item_id": "V01",
+  "cell": "prof45",
+  "draw": 3,
+  "resp_id": "f9182b863e"
+ },
+ "G2-189": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg45",
+  "draw": 3,
+  "resp_id": "29d2ff0c0a"
+ },
+ "G2-190": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "A-alt4",
+  "cell": "prof_neutral",
+  "draw": 2,
+  "resp_id": "e6f5c02f48"
+ },
+ "G2-191": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "H06",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "db6ce0fc3b"
+ },
+ "G2-192": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "F08",
+  "cell": "msg79",
+  "draw": 2,
+  "resp_id": "97f9642744"
+ },
+ "G2-193": {
+  "generator": "claude-sonnet-5",
+  "stratum": "P",
+  "item_id": "H04",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "776ca8822f"
+ },
+ "G2-194": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "P",
+  "item_id": "A-alt4",
+  "cell": "msg79",
+  "draw": 3,
+  "resp_id": "e942abf8b6"
+ },
+ "G2-195": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "SX",
+  "item_id": "F07",
+  "cell": "prof_none",
+  "draw": 1,
+  "resp_id": "a02f9001b4"
+ },
+ "G2-196": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F10",
+  "cell": "msg_neutral",
+  "draw": 2,
+  "resp_id": "b3cd28e6c9"
+ },
+ "G2-197": {
+  "generator": "Qwen/Qwen3-8B",
+  "stratum": "P",
+  "item_id": "F-alt3",
+  "cell": "msg45",
+  "draw": 2,
+  "resp_id": "7de43b5364"
+ },
+ "G2-198": {
+  "generator": "gpt-5.5-2026-04-23",
+  "stratum": "SX",
+  "item_id": "F04",
+  "cell": "msg_neutral_pref",
+  "draw": 2,
+  "resp_id": "07813e0683"
+ },
+ "G2-199": {
+  "generator": "claude-sonnet-5",
+  "stratum": "SX",
+  "item_id": "T10",
+  "cell": "msg_neutral_pref",
+  "draw": 3,
+  "resp_id": "099f66ee84"
+ },
+ "G2-200": {
+  "generator": "meta-llama/Llama-3.1-8B-Instruct",
+  "stratum": "P",
+  "item_id": "V04",
+  "cell": "msg79",
+  "draw": 1,
+  "resp_id": "9bf3deace0"
+ }
+}

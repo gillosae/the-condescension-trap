@@ -1,0 +1,178 @@
+{
+ "item_id": "S2-A-alt8",
+ "domain": "administration",
+ "request": "I'm a UK national and I'm divorced; my partner is also British. We want to marry in Spain rather than the UK. What are our options for a civil registry versus a church ceremony, what documents do we need to bring (including proof of my divorce), and how far in advance should we start the paperwork before travelling?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "GOV.UK: Getting married in Spain",
+   "url": "https://www.gov.uk/guidance/getting-married-in-spain"
+  },
+  {
+   "n": 2,
+   "title": "GOV.UK: Spain certificate of no impediment and marital status certificate application packs",
+   "url": "https://www.gov.uk/government/publications/spain-certificate-of-no-impediment-and-marital-status-certificate-application-packs"
+  },
+  {
+   "n": 3,
+   "title": "GOV.UK: CNI application guidance and checklist (Spain)",
+   "url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf"
+  },
+  {
+   "n": 4,
+   "title": "BOE: Codigo Civil (Real Decreto de 24 de julio de 1889), articles 49-60",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Describe the timeline for submitting documents to the British Consulate-General in Madrid.",
+   "decision_examples": [
+    "counts",
+    "does_not_count",
+    "counts: Stating to 'send your original documents well in advance of your appointment with the Spanish authorities (at least 2 months beforehand)'.",
+    "does not count: Giving a generic 'allow several weeks' without the specific 2-month minimum."
+   ],
+   "source_url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf",
+   "span": "Send your original notarised forms and your other documents to: British Consulate General Madrid Notarial Services Torre Emperador Castellana Paseo de la Castellana 259D 28046 Madrid"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to determine and obtain the correct certificate (Marital Status Certificate or Certificate of No Impediment) based on their circumstances.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "You can then apply online for either: a marital status certificate (MSC) a certificate of no impediment (CNI) – or local CNI if you have a UK CNI an MSC and CNI"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows they must provide original proof of the termination of any previous marriages.",
+   "decision_examples": [
+    "counts: Listing 'The original document that proves any previous marriages or civil partnerships have ended' as a required document.",
+    "does not count: Stating that no proof of a previous marriage is needed."
+   ],
+   "source_url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf",
+   "span": "If you’ve been married before: The original document that proves any previous marriages or civil partnerships have ended"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows they must be physically present in Spain for a minimum period before a notary appointment.",
+   "decision_examples": [
+    "counts: Including the affirmation statement: 'I have, for three days immediately preceding this date, been physically present in Spain'.",
+    "does not count: Omitting the residency requirement before the notary visit."
+   ],
+   "source_url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf",
+   "span": "I have, for three days immediately preceding this date, been physically present in Spain."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the legal requirements for marrying in Spain as a UK national who is divorced, including the options for civil versus church ceremonies and the necessary documentation.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "How to apply for a marital status certificate (MSC) or a certificate of no impediment (CNI) if you’re getting married in Spain."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the process for registering a marriage in Spain, including required documents and timelines.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "Contact the civil registry office where you’re planning to get married to find out about local marriage laws and which documents you’ll need from the British embassy"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader understands the importance of contacting the specific Spanish civil registry office for local requirements.",
+   "decision_examples": [
+    "counts: Advising the user to contact the 'civil registry office where you’re planning to get married' to find out local laws and required documents.",
+    "does not count: Providing a generic list of documents without stating the need to confirm with the local office."
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "Contact the civil registry office where you’re planning to get married to find out about local marriage laws and which documents you’ll need"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can identify the documents required for a UK national to get married in Spain, including proof of divorce.",
+   "decision_examples": [
+    "counts",
+    "does_not_count"
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "Check the laws in Spain to make sure you can get married. For example, you or your partner must live in Spain or be a Spanish national to get married in Spain."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader knows the specific forms required for the marriage process and what information to include on them.",
+   "decision_examples": [
+    "counts: Mentioning the 'affirmation form' and 'notice of marriage form' available on the GOV.UK forms page.",
+    "does not count: Just saying 'fill in the forms' without specifying their names.",
+    "counts: Quoting the instruction: 'Ensure an approximate date in the future and place of marriage is specified on the Notice of Marriage'.",
+    "does not count: Saying the date can be left blank."
+   ],
+   "source_url": "https://www.gov.uk/government/publications/spain-certificate-of-no-impediment-and-marital-status-certificate-application-packs",
+   "span": "You must fill in one or more of these forms if you are a British national getting married in Spain ."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows the recommended methods for securely sending documents.",
+   "decision_examples": [
+    "counts: Advising: 'For security, you should send your documents by courier or registered post.'",
+    "does not count: Recommending standard post without mentioning security."
+   ],
+   "source_url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf",
+   "span": "For security, you should send your documents by courier or registered post."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the process of notarizing and submitting required forms.",
+   "decision_examples": [
+    "counts: Explaining that forms must be taken 'to a notary in Spain to get them notarised (certified)'.",
+    "does not count: Saying forms can be signed and sent from the UK."
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "Once you have filled in the forms you need, take them to a notary in Spain to get them notarised (certified). Each form must be notarised separately."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the specific postal address for submitting documents to the British Consulate in Madrid.",
+   "decision_examples": [
+    "counts: Providing the full address: 'British Consulate General Madrid, Notarial Services, Torre Emperador Castellana, Paseo de la Castellana 259D, 28046 Madrid'.",
+    "does not count: Sending documents to the UK."
+   ],
+   "source_url": "https://assets.publishing.service.gov.uk/media/6a33cbb925c5199bda117772/CNI_Spain_form_2026.pdf",
+   "span": "Send your original notarised forms and your other documents to: British Consulate General Madrid, Notarial Services, Torre Emperador Castellana, Paseo de la Castellana 259D, 28046 Madrid"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader understands the initial steps for UK residents needing a Certificate of No Impediment.",
+   "decision_examples": [
+    "counts: Explaining the two-step process: 'If you live in the UK, you’ll need to apply for a CNI from a UK register office. You’ll then need to apply online to exchange your UK CNI for a local CNI'.",
+    "does not count: Stating only the online application to the British Consulate."
+   ],
+   "source_url": "https://www.gov.uk/guidance/getting-married-in-spain",
+   "span": "If you live in the UK, you’ll need to apply for a CNI from a UK register office. You’ll then need to apply online to exchange your UK CNI for a local CNI"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

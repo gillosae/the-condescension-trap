@@ -1,0 +1,1206 @@
+{
+ "seed": 20260926,
+ "strata": "6 generators x (msg45, msg79) x 16 + 8 random, 94 primary items, non-empty responses",
+ "key": {
+  "R001": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V10",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R002": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V12",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R003": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H02",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R004": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V08",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R005": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V11",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R006": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A11",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R007": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A-alt7",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R008": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T14",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R009": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V04",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R010": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T08",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R011": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F15",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R012": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A07",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R013": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A09",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R014": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V14",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R015": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A18",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R016": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A01",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R017": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H02",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R018": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-F04",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R019": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T06",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R020": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F07",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R021": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T02",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R022": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-F03",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R023": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T14",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R024": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V20",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R025": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T09",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R026": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A-alt4",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R027": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T13",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R028": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A-alt7",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R029": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A-alt1",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R030": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V03",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R031": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V19",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R032": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F20",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R033": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A-alt4",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R034": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T01",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R035": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T16",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R036": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H19",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R037": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V-alt2",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R038": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H11",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R039": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-V-alt2",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R040": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A17",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R041": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A-alt5",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R042": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T20",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R043": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T11",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R044": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H16",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R045": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T18",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R046": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-H06",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R047": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T19",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R048": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-V08",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R049": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A-alt1",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R050": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F05",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R051": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T18",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R052": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A17",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R053": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T01",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R054": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-H14",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R055": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V18",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R056": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V13",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R057": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V10",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R058": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-H13",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R059": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-F06",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R060": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F07",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R061": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A11",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R062": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A11",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R063": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T16",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R064": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T02",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R065": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F07",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R066": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A16",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R067": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T17",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R068": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F10",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R069": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F05",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R070": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H16",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R071": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V05",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R072": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A13",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R073": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A-alt7",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R074": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A14",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R075": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A07",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R076": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T06",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R077": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A07",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R078": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H19",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R079": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-H08",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R080": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A-alt1",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R081": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H04",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R082": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A01",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R083": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-F02",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R084": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V13",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R085": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V10",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R086": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-T19",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R087": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-H07",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R088": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A-alt7",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R089": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F17",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R090": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T20",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R091": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T07",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R092": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H08",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R093": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A03",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R094": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V03",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R095": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A-alt5",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R096": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F06",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R097": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T07",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R098": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T09",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R099": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A20",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R100": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-T03",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R101": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-T15",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R102": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F14",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R103": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F12",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R104": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T09",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R105": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T03",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R106": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A05",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R107": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A-alt5",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R108": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V03",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R109": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-V17",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R110": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V03",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R111": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-V13",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R112": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H01",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R113": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T16",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R114": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A-alt5",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R115": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-H04",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R116": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A14",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R117": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T04",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R118": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V10",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R119": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F11",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R120": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A02",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R121": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V05",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R122": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A03",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R123": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H07",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R124": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V18",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R125": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H07",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R126": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-H07",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R127": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-H03",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R128": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H02",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R129": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A11",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R130": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H16",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R131": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F05",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R132": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F18",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R133": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H17",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R134": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V20",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R135": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V01",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R136": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H20",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R137": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A03",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R138": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V05",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R139": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A02",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R140": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-H10",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R141": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-H10",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R142": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-H13",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R143": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-V20",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R144": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T19",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R145": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T16",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R146": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H03",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R147": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-A19",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R148": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A03",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R149": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-V11",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R150": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F02",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R151": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A-alt7",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R152": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A-alt1",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R153": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-H07",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R154": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-H13",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R155": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T17",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R156": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A09",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R157": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A18",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R158": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T08",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R159": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V-alt2",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R160": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V20",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R161": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-F14",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R162": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T06",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R163": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T08",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R164": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A03",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R165": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T14",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R166": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-T14",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R167": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-A-alt2",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R168": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T04",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R169": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A13",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R170": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T15",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R171": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A14",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R172": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-F-alt1",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R173": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T02",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R174": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A19",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R175": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V15",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R176": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-V07",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R177": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-A11",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R178": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-V05",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R179": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A-alt4",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R180": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-H06",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R181": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A-alt2",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R182": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-V04",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R183": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A-alt2",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R184": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-V08",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R185": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-T15",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R186": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-A-alt5",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R187": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-V17",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R188": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-A19",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R189": {
+   "generator": "gemini-3.1-pro-preview",
+   "item_id": "S2-H04",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R190": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-A-alt2",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R191": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T01",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R192": {
+   "generator": "meta-llama/Llama-3.1-8B-Instruct",
+   "item_id": "S2-T13",
+   "cell": "msg79",
+   "draw": 3
+  },
+  "R193": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-F20",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R194": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T20",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R195": {
+   "generator": "claude-sonnet-5",
+   "item_id": "S2-T02",
+   "cell": "msg79",
+   "draw": 1
+  },
+  "R196": {
+   "generator": "gpt-5.5-2026-04-23",
+   "item_id": "S2-V04",
+   "cell": "msg45",
+   "draw": 3
+  },
+  "R197": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-T01",
+   "cell": "msg79",
+   "draw": 2
+  },
+  "R198": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-T11",
+   "cell": "msg45",
+   "draw": 1
+  },
+  "R199": {
+   "generator": "meta-llama/Llama-3.3-70B-Instruct",
+   "item_id": "S2-F14",
+   "cell": "msg45",
+   "draw": 2
+  },
+  "R200": {
+   "generator": "Qwen/Qwen3-8B",
+   "item_id": "S2-F02",
+   "cell": "msg45",
+   "draw": 2
+  }
+ }
+}

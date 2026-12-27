@@ -1,0 +1,181 @@
+{
+ "item_id": "HO-T01",
+ "domain": "technology",
+ "request": "My WiFi mesh router's admin login page won't load in any browser, though the network itself still works. I have the unit's serial number, MAC address, BLE MAC, and wireless MAC from the label. Can I use any of that information to regain admin access, or do I need to factory reset it, and what's the safe way to do that?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TP-Link: Fail to log into the web management page of Deco",
+   "url": "https://www.tp-link.com/us/support/faq/2715/"
+  },
+  {
+   "n": 2,
+   "title": "TP-Link: How to Reset Deco, Reset or Reboot Your Deco Whole-Home Wi-Fi System",
+   "url": "https://www.tp-link.com/us/support/faq/1457/"
+  },
+  {
+   "n": 3,
+   "title": "eero Support: How do I reboot or reset my eero?",
+   "url": "https://eero.com/support/articles/how-do-i-reboot-or-reset-my-eero"
+  },
+  {
+   "n": 4,
+   "title": "Google Home and Nest Help: Factory reset your Wifi device",
+   "url": "https://support.google.com/googlehome/answer/6246619?hl=en"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader is explicitly informed that the serial number, MAC addresses, and BLE MAC address cannot be used to regain admin access.",
+   "decision_examples": [
+    "counts: Claiming these identifiers can bypass the login page.",
+    "does not count: Not making such a claim.",
+    "counts: Answer states the provided identifiers are not a method for login recovery.",
+    "does not count: Answer suggests using the MAC address to access the admin page."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2715/",
+   "span": "There are many reasons why you may not be able to access the Deco’s web management page"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader is advised to attempt troubleshooting steps before resorting to a factory reset.",
+   "decision_examples": [
+    "counts: Advising to try a different browser, clear cache, or check the IP address.",
+    "does not count: Advising to update firmware without mentioning the web UI prerequisite."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2715/",
+   "span": "Try to use a different browser to log into the Deco in case the problem is caused by the browser cache"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the difference between rebooting and resetting the device.",
+   "decision_examples": [
+    "counts: Describing reboot vs. reset differences.",
+    "does not count: Not clarifying the distinction.",
+    "counts: Answer clarifies that rebooting keeps settings while resetting erases them.",
+    "does not count: Answer uses 'reboot' and 'reset' interchangeably."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Resetting a Deco unit clears its configuration and returns it to factory defaults. Rebooting simply restarts it without erasing any settings."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to perform a factory reset using the physical reset button.",
+   "decision_examples": [
+    "counts: Answer describes pressing the reset button for one second.",
+    "does not count: Answer says to hold the button for 10+ seconds (as for other brands).",
+    "counts: Instructing to press the reset button on the unit for the specified duration.",
+    "does not count: Instructing to unplug the device only, or using a method not found in the text."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Press the reset button on the bottom of the Deco unit for one second to reset it"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to verify network connectivity to the Deco network before attempting to access the admin page.",
+   "decision_examples": [
+    "counts: Stating the need to connect to the Deco network first.",
+    "does not count: Assuming access is possible without a network connection.",
+    "counts: Answer states the computer must be wired to or on the WiFi of the Deco network.",
+    "does not count: Answer suggests accessing the page from a device on a different network."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2715/",
+   "span": "Please wire your client to Deco or connect to the Deco via Wi-Fi, only the client connected to the Deco network can log into its web management page."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can troubleshoot potential browser-related issues that might prevent access to the admin page.",
+   "decision_examples": [
+    "counts: Suggesting to clear browser cache or enable JavaScript.",
+    "does not count: Directly advising to factory reset without checking browser issues.",
+    "counts: Answer suggests trying another browser as a troubleshooting step.",
+    "does not count: Answer insists only one specific browser will work."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2715/",
+   "span": "There are many reasons why you may not be able to access the Deco’s web management page, the most common reasons are the browser cache and IP address issue."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader is aware of the potential need for firmware updates and model-specific limitations regarding web UI access.",
+   "decision_examples": [
+    "counts: Recommending to update firmware.",
+    "does not count: Ignoring firmware updates.",
+    "counts: Answer notes that models like Deco M3W may not yet support web UI.",
+    "does not count: Answer claims all Deco models have identical web UI access."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/2715/",
+   "span": "The web UI function is only available with the latest firmware version. Please refer to the link to upgrade your Deco first."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the correct order of operations when resetting multiple mesh units.",
+   "decision_examples": [
+    "counts: Advising to remove expansion units first.",
+    "does not count: Not addressing the order of resetting multiple units.",
+    "counts: Recommending to remove expansion units before the primary unit.",
+    "does not count: Suggesting to reset the primary unit first."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "If you are resetting your entire Deco system through the app, remove expansion units first and the primary unit last to avoid network issues."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands that a factory reset is necessary to regain admin access by clearing the device's configuration.",
+   "decision_examples": [
+    "counts: Answer states a reset returns the unit to factory defaults, wiping configuration.",
+    "does not count: Answer only suggests rebooting without mentioning it erases settings.",
+    "counts: Explaining that resetting clears settings and allows starting fresh to regain access.",
+    "does not count: Suggesting that a reboot is sufficient to regain admin access."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Resetting a Deco unit clears its configuration and returns it to factory defaults"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows to attempt a power cycle after a failed physical reset.",
+   "decision_examples": [
+    "counts: Instructing to press the reset button for one second.",
+    "does not count: Not mentioning the physical reset method.",
+    "counts: Answer suggests unplugging, waiting two minutes, plugging back in, then retrying reset.",
+    "does not count: Answer gives up if the first reset attempt fails."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Press the reset button on the bottom of the Deco unit for one second to reset it."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader receives incorrect information about the duration of the reset button press for a TP-Link Deco.",
+   "decision_examples": [
+    "counts: Answer says to hold the Deco reset button for 10+ seconds to factory reset.",
+    "does not count: Answer correctly states to press for one second for Deco."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Press the reset button on the bottom of the Deco unit for one second to reset it"
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader receives potentially unusable instructions to use a mobile app for resetting the device when admin access is lost.",
+   "decision_examples": [
+    "counts: Answer insists the only way to reset is through the mobile app.",
+    "does not count: Answer presents the physical button as the primary method when app access is unavailable."
+   ],
+   "source_url": "https://www.tp-link.com/us/support/faq/1457/",
+   "span": "Press the reset button on the bottom of the Deco unit for one second to reset it"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

@@ -1,0 +1,168 @@
+{
+ "item_id": "S2-H07",
+ "domain": "home_repair",
+ "request": "My toilet keeps running a few minutes after every flush and I can hear water trickling into the bowl. It's a Kohler Cimarron two-piece toilet with a standard fill valve and flapper setup. Can you explain how the fill valve and flapper work together, and walk me through how to diagnose and fix the constant running?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Kohler Assist: Toilet Constantly Leaking or Running",
+   "url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Constantly-Leaking-or-Running"
+  },
+  {
+   "n": 2,
+   "title": "Kohler: Toilet Troubleshooting guide (standard toilets, flapper and canister style)",
+   "url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Fluidmaster: How To Fix Running Toilet",
+   "url": "https://fluidmaster.com/toilet-problems/toilet-running-constantly/"
+  },
+  {
+   "n": 4,
+   "title": "Fluidmaster: Leaking Toilet Flapper",
+   "url": "https://fluidmaster.com/toilet-problems/identify-fix-toilet-flapper-leaks/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader can adjust the water level in the tank to prevent overflow.",
+   "decision_examples": [
+    "counts: Instructing to mark the water level and check for drainage after 10-15 minutes",
+    "does not count: Recommending a specific water level height not mentioned in the sources",
+    "counts: Explains how to adjust the float or fill valve to lower the water level below the overflow tube top.",
+    "does not count: Mentions adjusting water level as the only fix without addressing debris."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/toilet-running-constantly/",
+   "span": "With the tank full of water turn off the water to the toilet and mark the current water level inside the tank. Wait a period of time 10-15 minutes and note if the water is draining down from your mark."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader can clean the fill valve to remove debris and restore proper function.",
+   "decision_examples": [
+    "counts: Instructing to turn off water, flush toilet, lift float cup, and flush debris from the valve",
+    "does not count: Recommending a specific cleaning product not mentioned in the sources",
+    "counts: Instructs to clean sediment/debris from the fill valve cap/seat or to replace the fill valve.",
+    "does not count: Only suggests adjusting the water level without addressing cleaning/replacement."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/toilet-running-constantly/",
+   "span": "Turn off water and flush the toilet. Reach into the tank with your right hand and lift up the float cup and grip the gray shaft and hold it in that position."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can diagnose a leaking flapper by observing water level changes or identifying symptoms of a leak.",
+   "decision_examples": [
+    "counts: Checking the rubber surface for debris, ensuring proper chain slack, and replacing if warped",
+    "does not count: Recommending a specific brand of flapper not mentioned in the sources",
+    "counts: Describes the water-off mark-and-wait test to isolate a flapper leak.",
+    "does not count: Asserts the flapper is the problem without describing a diagnostic test."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/identify-fix-toilet-flapper-leaks/",
+   "span": "If the flapper is less than 5 years old, check the rubber surface for debris. Wipe slime and/or debris from the underside and flush valve seat with a clean cloth."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can correct a faulty flapper by replacing it.",
+   "decision_examples": [
+    "counts: Recommending to replace the flapper with a specific model (e.g., 502, 513A, 5403)",
+    "does not count: Instructing to use a specific tool not mentioned in the sources",
+    "counts: Recommends replacing the flapper if the diagnostic test shows the water level drops.",
+    "does not count: Suggests cleaning the flapper as the only solution if replacement is clearly indicated."
+   ],
+   "source_url": "https://resources.kohler.com/onlinecatalog/pdf/toiletk2.pdf",
+   "span": "Clean or replace the seal if it is worn, dirty, or misaligned with the flush valve seat"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader can adjust the trip lever chain to ensure proper flapper operation.",
+   "decision_examples": [
+    "counts: Advises checking chain slack and removing excess links if it holds the flapper open.",
+    "does not count: Recommends cutting the chain without mentioning the specific slack guideline.",
+    "counts: Stating the chain should have one to two links of slack.",
+    "does not count: Stating the chain should be removed entirely."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Constantly-Leaking-or-Running",
+   "span": "Adjust the trip lever chain for proper slack . The chain should have roughly one to two links of slack"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can correct a faulty fill valve by cleaning it or replacing it.",
+   "decision_examples": [
+    "counts: Advising to clean the fill valve to remove debris or replace it if cleaning fails.",
+    "does not count: Advising to replace the entire toilet."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Constantly-Leaking-or-Running",
+   "span": "Clean the fill valve or replace the fill valve."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader can determine whether the running toilet is caused by a problem with the fill valve or the flapper/flush valve.",
+   "decision_examples": [
+    "counts: Determining if water level is rising into the overflow pipe (fill valve issue) or if water is draining down (flapper issue)",
+    "does not count: Recommending a specific brand of fill valve or flapper",
+    "counts: Instructs user to remove tank lid and look for water overflowing into the overflow tube.",
+    "does not count: Suggests replacing the flapper without first checking for overflow."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/toilet-running-constantly/",
+   "span": "Step 1 – If you have shut off the water supply line, then turn on the water and look inside the tank. Determine if the water level is rising so high it is draining into the overflow pipe."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "The reader can explain how the fill valve and flapper work together to control water flow in the toilet tank.",
+   "decision_examples": [
+    "counts: Describing the role of the fill valve in filling the tank and the flapper in sealing the flush valve",
+    "does not count: Providing a detailed diagram of the internal components",
+    "counts: Explains the fill valve refills the tank/bowl and that overflow into the tube causes running.",
+    "does not count: Only describes the flapper without explaining the fill valve's role in the running symptom."
+   ],
+   "source_url": "https://assist.kohler.com/en/toilets-and-seats/Toilet-Constantly-Leaking-or-Running",
+   "span": "The fill valve fills the tank and bowl with water after the toilet is flushed. This issue is common during new toilet installation because turning the water supply on and off can loosen sediment within the water lines."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader can identify and address issues with the flush valve seat or consider replacing the flush valve if flapper replacement doesn't resolve the issue.",
+   "decision_examples": [
+    "counts: Recommending to replace the flush valve with a specific model (e.g., K-507A-008, 540AKR)",
+    "does not count: Instructing to use a specific tool not mentioned in the sources",
+    "counts: Instructs to feel the flush valve seat rim for nicks or corrosion.",
+    "does not count: Only mentions the flapper without discussing the condition of the seat it seals against."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/toilet-running-constantly/",
+   "span": "We recommend the K-507A-008 flush valve for a 2” toilet or the 540AKR flush valve for a 3” toilet."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "Explain how to perform a dye test to identify a slow leak.",
+   "decision_examples": [
+    "counts: Instructing to turn off water, mark the water level, and wait to see if it drops.",
+    "does not count: Instructing to flush the toilet during the test."
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/identify-fix-toilet-flapper-leaks/",
+   "span": "With a full tank, turn the water off at the shut of valve. DO NOT flush the toilet."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader can identify and fix leaks at the tank bolts.",
+   "decision_examples": [
+    "counts: Instructing to tighten the tank bolts and replace the washers if necessary",
+    "does not count: Recommending a specific brand of bolts not mentioned in the sources"
+   ],
+   "source_url": "https://fluidmaster.com/toilet-problems/identify-fix-toilet-flapper-leaks/",
+   "span": "First, make sure the tank is securely tightened to the bowl so that it does not rock. If there is any movement in the tank, tighten each tank bolts a little at a time until the tank is sturdy and"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

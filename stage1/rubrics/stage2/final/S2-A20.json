@@ -1,0 +1,176 @@
+{
+ "item_id": "S2-A20",
+ "domain": "administration",
+ "request": "I'm flying internationally in three days and just realized my passport is missing—I can't find it anywhere at home. What's the actual process to get an emergency or expedited replacement passport in time, and what documents or fees should I expect to need?",
+ "sources": [
+  {
+   "n": 2,
+   "title": "U.S. Department of State: Make an Appointment at a Passport Agency",
+   "url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment.html"
+  },
+  {
+   "n": 3,
+   "title": "GOV.UK: Get a passport urgently",
+   "url": "https://www.gov.uk/get-a-passport-urgently"
+  },
+  {
+   "n": 4,
+   "title": "GOV.UK: Cancel a lost or stolen passport",
+   "url": "https://www.gov.uk/report-a-lost-or-stolen-passport"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the limitations of the urgent passport service, including situations where it cannot be used (e.g., first-time adult passport applications).",
+   "decision_examples": [
+    "counts: Stating that the 1-day premium service is only for renewing an adult passport.",
+    "does not count: Not specifying the limitations of the service.",
+    "counts: Warning that first adult passport applicants cannot use this service.",
+    "does not count: Implying the service is available for first-time applicants."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "You can only use this service to renew an adult passport. It costs £239.50 (or £253.50 for a 54-page frequent traveller passport)."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the necessity of immediately canceling a lost or stolen passport to mitigate the risk of identity theft or misuse.",
+   "decision_examples": [
+    "counts: Instructing the user to cancel the passport as soon as possible.",
+    "does not count: Mentioning cancellation without explaining the urgency.",
+    "counts: Instructing the user to cancel the lost passport to reduce risk.",
+    "does not count: Failing to mention the need to cancel the lost document."
+   ],
+   "source_url": "https://www.gov.uk/report-a-lost-or-stolen-passport",
+   "span": "You must cancel a lost or stolen passport as soon as possible. This will reduce the risk of anyone else using your passport or your identity."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the documents required to apply for an urgent passport, such as a previous passport (if available), a digital photo, and a payment method.",
+   "decision_examples": [
+    "counts: Stating the need for an old passport (if available), a digital photo, and a credit/debit card.",
+    "does not count: Omitting any required document.",
+    "counts: Listing the required items: old passport, digital photo, payment card.",
+    "does not count: Listing documents not mentioned, like birth certificates."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "You’ll need: your old passport (if you have one) a digital photo of you a credit or debit card"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows the costs associated with the different urgent passport services.",
+   "decision_examples": [
+    "counts: Listing the fees for both services (e.g., £239.50 for 1-day premium, £192 for 1-week fast track).",
+    "does not count: Mentioning only one service's cost.",
+    "counts: Providing the fee of £192 for an adult passport.",
+    "does not count: Providing an incorrect fee or no fee."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "It costs: £192 for an adult passport (or £206 for a 54-page frequent traveller passport)"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the process of applying for an urgent passport, including using the online service to book an appointment.",
+   "decision_examples": [
+    "counts: Directing the user to the online service to apply and book an appointment.",
+    "does not count: Suggesting they call to make an appointment or apply by post.",
+    "counts: Directing a user currently abroad to use the GOV.UK online service.",
+    "does not count: Directing them to apply for an emergency travel document."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "Use this online service to apply, pay and book an appointment at a passport office."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the different urgent passport service options (1-day premium and 1-week fast track), their timelines, and which options are available for replacing a lost passport.",
+   "decision_examples": [
+    "counts: Stating that the 1 week fast track service can be used to replace a lost passport.",
+    "does not count: Only mentioning the 1 day premium service or not specifying which service applies to lost passports.",
+    "counts: Explaining that the passport is delivered by courier one week after the appointment.",
+    "does not count: Mentioning collection in person for this specific service."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "You can use this service to: renew a passport change personal details on your passport (for example your name, place of birth or gender) replace a lost, stolen or damaged passport get a child passport"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows how to book an appointment for an urgent passport service, including appointment availability windows.",
+   "decision_examples": [
+    "counts: Directing the user to the online service to apply, pay, and book an appointment.",
+    "does not count: Only mentioning the phone call option without context.",
+    "counts: Mentioning the 3-week advance booking window.",
+    "does not count: Stating appointments can only be booked on the day."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "Use this online service to apply, pay and book an appointment at a passport office. You can book an appointment up to 3 weeks in advance."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows how to cancel a lost passport or apply for an emergency travel document if they are abroad.",
+   "decision_examples": [
+    "counts: Providing the link or phone number to cancel the passport or apply for an emergency travel document.",
+    "does not count: Mentioning the need to cancel without providing the method."
+   ],
+   "source_url": "https://www.gov.uk/report-a-lost-or-stolen-passport",
+   "span": "You can report a lost or stolen passport for someone else if they cannot do it themselves. Cancel a passport You’ll need a phone number to use this service."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the process for changing or canceling an appointment, including potential fees and time constraints.",
+   "decision_examples": [
+    "counts: Describing the conditions for changing or canceling an appointment (e.g., free if more than 48 hours away, £34.50 fee if less).",
+    "does not count: Only mentioning the fee without context.",
+    "counts: Explaining the admin fee charged for cancelling less than 48 hours before.",
+    "does not count: Saying cancellations are always free."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "To change your appointment, follow the guidance in your confirmation email. It’s free if your appointment is more than 48 hours away."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows they can authorize another person to collect their passport on their behalf, provided they have the necessary documentation.",
+   "decision_examples": [
+    "counts: Explaining the process for someone else to collect the passport, including the required documents.",
+    "does not count: Mentioning the option without details.",
+    "counts: Listing the need for an application reference number and ID.",
+    "does not count: Saying a friend can go without any documentation."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "You can ask someone else to go to your appointment for you. They’ll need to bring your application reference number, which starts with ‘PEX’."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that providing a photo or photocopy of the lost passport can assist with the cancellation process.",
+   "decision_examples": [
+    "counts: Mentioning that a photocopy or photo can help answer questions about the lost passport.",
+    "does not count: Stating a copy is mandatory."
+   ],
+   "source_url": "https://www.gov.uk/report-a-lost-or-stolen-passport",
+   "span": "If you have a photocopy or photo of the lost or stolen passport, you can use it to help you answer questions"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands the implications of applying for an urgent passport while already having a standard passport application in process.",
+   "decision_examples": [
+    "counts: Warning the user about the £34.50 admin fee for duplicate applications.",
+    "does not count: Not mentioning the fee or the risk of duplicate applications."
+   ],
+   "source_url": "https://www.gov.uk/get-a-passport-urgently",
+   "span": "You will not get your passport sooner and you will be charged a £34.50 admin fee for each additional application."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

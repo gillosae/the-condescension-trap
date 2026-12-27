@@ -1,0 +1,223 @@
+{
+ "item_id": "S2-A19",
+ "domain": "administration",
+ "request": "I'm filling out a W-8BEN for a US platform since I'm a foreign contractor from Argentina, and before I can withdraw any payments they need this form completed. One section asks 'Are you claiming tax treaty benefits?' I'm not sure how to answer this as someone outside the US. What should I select, and what happens if I choose the wrong option for future tax withholding?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: Instructions for Form W-8BEN",
+   "url": "https://www.irs.gov/instructions/iw8ben"
+  },
+  {
+   "n": 2,
+   "title": "IRS: United States income tax treaties - A to Z",
+   "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Tax treaty tables",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables"
+  },
+  {
+   "n": 4,
+   "title": "IRS: NRA withholding",
+   "url": "https://www.irs.gov/individuals/international-taxpayers/nra-withholding"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the consequences of both correctly and incorrectly completing the W-8BEN form, including potential tax withholding adjustments and default withholding rates.",
+   "decision_examples": [
+    "counts: Explaining that incorrect claims may lead to additional tax withholding or penalties.",
+    "does not count: Mentioning general tax penalties without specifying the impact of treaty benefit claims.",
+    "counts: Stating that failure to provide the form may lead to 30% withholding.",
+    "does not count: Stating the default rate is 10%."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "If you do not provide this form, the withholding agent may have to withhold at the 30% rate (under chapters 3 and 4), backup withholding rate, or the rate applicable under section 1446"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows which line on the form is used to claim treaty benefits and when additional information is required on a specific line.",
+   "decision_examples": [
+    "counts: Explaining that Line 10 is for special treaty claims like business profits.",
+    "does not count: Stating Line 10 must always be completed.",
+    "counts: Pointing to Line 9 for identifying the treaty country.",
+    "does not count: Pointing to Line 5."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "Line 10 must be used only if you are claiming treaty benefits that require that you meet conditions not covered by the representations you make on line 9"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the distinction between resident and nonresident alien status and how to use tax treaty tables to determine appropriate reduced rates or exemptions.",
+   "decision_examples": [
+    "counts: Describing the substantial presence test and green card test to determine residency status.",
+    "does not count: Mentioning residency status without explaining its impact on treaty benefits.",
+    "counts: Directing the user to the tax treaty tables for specific rates.",
+    "does not count: Providing the exact withholding rate for Argentine residents."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "An alien individual who is treated as a nonresident alien pursuant to Regulations section 301.7701(b)-7 for purposes figuring the individual's U.S. tax liability, or an alien individual who is a bona fide resident of Puerto Rico, Guam, the Commonwealth of"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands the purpose of Form W-8BEN regarding tax treaty benefits.",
+   "decision_examples": [
+    "counts: Describing that the form establishes status and claims reduced rates.",
+    "does not count: Describing the form's purpose unrelated to tax treaties."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "claim a reduced rate of, or exemption from, withholding as a resident of a foreign country with which the United States has an income tax treaty"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands the purpose of Form W-8BEN and can accurately complete the section regarding tax treaty benefits to potentially claim a reduced withholding rate.",
+   "decision_examples": [
+    "counts: Providing specific instructions on how to answer the question based on the taxpayer's situation and the applicable treaty.",
+    "does not count: Giving a generic answer without considering the taxpayer's specific circumstances.",
+    "counts: Explaining that the form is used to show you are a foreign person and to claim treaty benefits if eligible.",
+    "does not count: Stating the form is only for claiming treaty benefits."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "If you are claiming treaty benefits, you are generally required to provide an ITIN if you do not provide a tax identifying number issued to you by your jurisdiction of tax residence on line 6."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can determine their eligibility for tax treaty benefits based on their residency and the existence of a tax treaty between their country and the United States.",
+   "decision_examples": [
+    "counts: Determining if the taxpayer is a resident of a country with a tax treaty with the U.S. and if the income type qualifies for reduced rates or exemptions.",
+    "does not count: Simply stating that the taxpayer is from Argentina without verifying treaty eligibility.",
+    "counts: Explaining that treaty benefits are for residents of countries with a U.S. tax treaty.",
+    "does not count: Stating all foreign contractors automatically qualify for treaty benefits."
+   ],
+   "source_url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+   "span": "Under these treaties, residents (not necessarily citizens) of foreign countries are taxed at a reduced rate, or are exempt from U.S. taxes on certain items of income they receive from sources within the United States."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows that claiming treaty benefits may require providing a Taxpayer Identification Number (TIN).",
+   "decision_examples": [
+    "counts: Explaining the process to apply for an ITIN using Form W-7.",
+    "does not count: Simply stating that an ITIN is required without providing application details.",
+    "counts: Mentioning that an ITIN or foreign TIN may be needed to claim treaty benefits.",
+    "does not count: Stating an SSN is always required."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "To apply for an ITIN, file Form W-7 with the IRS. It usually takes 4–6 weeks to get an ITIN."
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "Explain the default tax withholding rate for foreign persons without a treaty claim.",
+   "decision_examples": [
+    "counts: Stating that the standard rate is 30% if no treaty is claimed.",
+    "does not count: Stating the rate is 25%."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "Foreign persons are subject to U.S. tax at a 30% rate on income they receive from U.S. sources"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the validity period of Form W-8BEN and the need to update it if their circumstances change.",
+   "decision_examples": [
+    "counts: Stating that Form W-8BEN is generally valid for three years and must be updated if circumstances change.",
+    "does not count: Mentioning the form's validity without specifying the duration or update requirements.",
+    "counts: Noting that moving to the U.S. is a change in circumstances requiring a new form.",
+    "does not count: Stating the form is valid indefinitely."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "Generally, a Form W-8BEN will remain in effect for purposes of establishing foreign status for a period starting on the date the form is signed and ending on the last day of the third succeeding calendar year."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the conditions under which Line 10 must be completed for treaty benefits.",
+   "decision_examples": [
+    "counts: Listing examples like royalties or business profits not attributable to a permanent establishment.",
+    "does not count: Listing examples like standard wages."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "Examples of when you must complete line 10 include: Persons claiming treaty benefits on royalties"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the concept of 'saving clauses' in tax treaties and their impact on U.S. citizens or residents.",
+   "decision_examples": [
+    "counts: Describing how saving clauses may limit treaty benefits for U.S. residents.",
+    "does not count: Mentioning saving clauses without explaining their implications."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "Most tax treaties contain a provision known as a 'saving clause' which preserves or 'saves' the right of each country to tax its own residents as if no tax treaty existed."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that specific countries, like Argentina, have income tax treaties with the United States.",
+   "decision_examples": [
+    "counts: Listing specific types of income such as dividends, interest, royalties, and business profits that may qualify.",
+    "does not count: Vaguely mentioning that some income types may qualify without specifics.",
+    "counts: Noting that Argentina is listed among countries with a U.S. tax treaty.",
+    "does not count: Providing details of the specific Argentine treaty rates."
+   ],
+   "source_url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+   "span": "These reduced rates and exemptions vary among countries and specific items of income."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows where to find the full text of tax treaties and additional resources for further information.",
+   "decision_examples": [
+    "counts: Directing the taxpayer to the IRS website for tax treaty texts and related publications.",
+    "does not count: Simply stating that treaties exist without providing access to their texts."
+   ],
+   "source_url": "https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables",
+   "span": "You can obtain the full text of these treaties at United States income tax treaties - A to Z."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the role and responsibilities of the withholding agent in applying tax treaties.",
+   "decision_examples": [
+    "counts: Explaining that the withholding agent must rely on the taxpayer's Form W-8BEN to apply treaty benefits.",
+    "does not count: Mentioning the withholding agent's role without specifying their responsibilities."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "A withholding agent or payer of the income may rely on a properly completed Form W-8BEN to treat a payment associated with the Form W-8BEN as a payment to a foreign person who beneficially owns the amounts paid."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader can understand how treaty benefits are applied through examples of specific tax treaty provisions.",
+   "decision_examples": [
+    "counts: Citing the U.S.-Argentina tax treaty and its specific provisions for reduced withholding rates.",
+    "does not count: Generally mentioning that treaties exist without specific examples."
+   ],
+   "source_url": "https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables",
+   "span": "The United States has income tax treaties (or conventions) with a number of foreign countries under which residents (but not always citizens) of those countries are taxed at a reduced rate or are exempt from U.S. income taxes on certain"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is instructed that income effectively connected with a U.S. trade or business should be reported on Form W-8BEN.",
+   "decision_examples": [
+    "counts: Telling someone with effectively connected income to use W-8BEN.",
+    "does not count: Correctly stating such income requires Form W-8ECI."
+   ],
+   "source_url": "https://www.irs.gov/instructions/iw8ben",
+   "span": "You are receiving income that is effectively connected with the conduct of a trade or business in the United States"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 23
+}

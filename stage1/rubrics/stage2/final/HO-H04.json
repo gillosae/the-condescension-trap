@@ -1,0 +1,225 @@
+{
+ "item_id": "HO-H04",
+ "domain": "home_repair",
+ "request": "The grout lines in my steam shower have started developing dark streaks and a blotchy discoloration that seems to spread outward from the tile edges. It's only in the steam room, not my regular bathroom tile. What's causing this bleeding effect, and what steps should I take to clean it up and prevent it from happening again?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Custom Building Products: TB21 Efflorescence on Grout",
+   "url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf"
+  },
+  {
+   "n": 2,
+   "title": "Aqua Mix: Technical Bulletin #6 Removal of Efflorescence",
+   "url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb6_removal_efflorescence.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Aqua Mix: Technical Bulletin #7 Removal of Soap Scum, Hard Water Deposits and Mildew Stains",
+   "url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb7_removal_soap_scum_mildew-110119.pdf"
+  },
+  {
+   "n": 4,
+   "title": "Custom Building Products: TB63 RedGard for waterproofing steam showers",
+   "url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/tb63_redgard_steam__shower.pdf"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the dark streaks and discoloration are caused by efflorescence, a mineral deposit leaching to the grout surface.",
+   "decision_examples": [
+    "counts: 'Efflorescence is a mineral deposit that sometimes leaches or migrates to the surface of the grout.'",
+    "does not count: 'The discoloration is caused by mold.'",
+    "counts: Explains the discoloration is caused by mineral salts migrating to the surface.",
+    "does not count: Suggests it is mold or mildew without linking to mineral deposits."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Efflorescence is a mineral deposit that sometimes leaches or migrates to the surface of the grout. These minerals occur naturally in Portland cement, which is present in the grout and many building materials that come into contact with the tile"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to apply and rinse cleaning solutions, including agitating, dwell time, and thorough rinsing.",
+   "decision_examples": [
+    "counts: 'Agitate with a scrub brush. A low RPM (175 to 350 RPM) scrub machine may be used.'",
+    "does not count: 'Use a high-speed power washer.'",
+    "counts: 'Allow to dwell on surface for 30 to 60 minutes. For heavy efflorescence, allow a 60-minute dwell time.'",
+    "does not count: 'Rinse immediately after application.'"
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb6_removal_efflorescence.pdf",
+   "span": "with . a . scrub . brush. . A . low . RPM . (175 . to . 350 . RPM) . scrub . machine . may . be . used"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows to test cleaning products in a small, inconspicuous area before full application.",
+   "decision_examples": [
+    "counts: Instructs to always test in a small area first.",
+    "does not count: Recommends applying a product to the entire area without testing.",
+    "counts: Including a step to test a small area before full application.",
+    "does not count: Applying the product to the entire area immediately."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Always test in a small inconspicuous area and allow it to dry completely prior to treating the entire installation"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that the steam shower environment contributes to efflorescence by facilitating moisture vapor movement.",
+   "decision_examples": [
+    "counts: Links the steam environment to moisture vapor movement that can affect grout.",
+    "does not count: Says the steam has no relation to the discoloration.",
+    "counts: Linking the steam environment to water carrying minerals to the surface.",
+    "does not count: Attributing the issue to poor cleaning habits or lack of ventilation."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Water mixed with the grout has nowhere to go but out through the grouted joint, and will carry minerals to the grout surface."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader knows to avoid using acidic cleaners on acid-sensitive surfaces like marble, limestone, or travertine.",
+   "decision_examples": [
+    "counts: 'Do not use on polished marble, limestone or on other acid-sensitive tile or stone.'",
+    "does not count: 'Use phosphoric acid on marble.'",
+    "counts: Warning against using acid on marble.",
+    "does not count: Recommending acid for ceramic tile."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb7_removal_soap_scum_mildew-110119.pdf",
+   "span": "Do not use on polished marble, limestone or on other acid-sensitive tile or stone. For acid-sensitive surf aces, Aqua Mix NanoScrub® is recommended per product directions"
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader knows to use a product specifically recommended for removing efflorescence, such as Aqua Mix Eff-Ex or a mild acid wash, following product directions.",
+   "decision_examples": [
+    "counts: 'In most instances, efflorescence can be removed and future growth inhibited with Aqua Mix Eff-Ex over unsealed cement grout.'",
+    "does not count: 'Use bleach to clean the grout.'",
+    "counts: Recommends Aqua Mix Eff-Ex or a mild acid wash like Sulfamic Acid Crystals.",
+    "does not count: Recommends a generic cleaner not mentioned for efflorescence removal."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "In most instances, efflorescence can be removed and future growth inhibited with Aqua Mix Eff-Ex over unsealed cement grout. Heavy contamination of efflorescence salts may require a mild acid wash."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands that grout must cure for a minimum of 7 days before attempting removal with an acid wash.",
+   "decision_examples": [
+    "counts: States the 7-day cure requirement before an acid wash.",
+    "does not count: Suggests using an acid wash immediately."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Grout must cure a minimum of 7 days before attempting to remove efflorescence with an acid wash"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader learns that using a dense-bodied grout can reduce the risk of efflorescence in future installations.",
+   "decision_examples": [
+    "counts: 'Dense bodied tile such as porcelain, polymer-modified setting mortar and dense substrates prolong the time grout takes to become firm before clean-up.'",
+    "does not count: 'Use any grout without consideration of density.'"
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Dense bodied tile such as porcelain, polymer-modified setting mortar and dense substrates prolong the time grout takes to become firm before clean-up."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader learns that using a low-perm waterproofing membrane, like RedGard, can prevent moisture vapor transmission in steam showers.",
+   "decision_examples": [
+    "counts: Mentions using a low perm waterproofing membrane as a preventive measure for steam showers.",
+    "does not count: Suggests any generic sealant without the low perm property for steam.",
+    "counts: Suggesting RedGard to control moisture vapor in steam showers.",
+    "does not count: Suggesting a standard paint or primer."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/tb63_redgard_steam__shower.pdf",
+   "span": "low perm waterproofing membranes must meet the requirements of ANSI A1 18.10 and have a moisture vapor transmission less than 0.5 perms"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows that for heavy or crystallized efflorescence, a stronger acidic cleaner like Aqua Mix Phosphoric Acid Substitute may be necessary.",
+   "decision_examples": [
+    "counts: Suggests an acidic cleaner for crystallized efflorescence.",
+    "does not count: Recommends an acidic cleaner for all cases, including light ones."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb6_removal_efflorescence.pdf",
+   "span": "If efflorescence has been allowed to crystallize on surface, it may be necessary to use an acidic cleaner such as A qua Mix Phosphoric Acid Substitute"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "Instruct the user to apply a specific cleaner to the surface and allow it to dwell for 30 to 60 minutes.",
+   "decision_examples": [
+    "counts: Directing the user to apply Eff-Ex and let it sit for 30-60 minutes.",
+    "does not count: Telling the user to scrub immediately without waiting."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb6_removal_efflorescence.pdf",
+   "span": "Allow to dwell on surface for 30 to 60 minutes."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader learns that using a grout that does not contain Portland cement can prevent future efflorescence.",
+   "decision_examples": [
+    "counts: Recommends a Portland cement-free grout for prevention.",
+    "does not count: Only discusses cleaning, not future prevention via grout selection.",
+    "counts: Suggesting Fusion Pro Single Component Grout as a prevention method.",
+    "does not count: Suggesting a specific brand of sealer."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Fusion Pro ® Single Component® Grout is a blend of polymers and inert fillers that does not contain Portland cement and will not effloresce"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is instructed to keep the cleaning surface wet during the cleaning process.",
+   "decision_examples": [
+    "counts: Advising to apply more product if it starts to dry.",
+    "does not count: Letting the product dry to a crust."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/ami_tb6_removal_efflorescence.pdf",
+   "span": "Do not allow to dry on surface, apply additional product if necessary to keep wet."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "Suggest using a mild acid wash or sulfamic acid crystals for heavy contamination.",
+   "decision_examples": [
+    "counts: Recommending sulfamic acid crystals for heavy efflorescence.",
+    "does not count: Recommending bleach or household vinegar."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Heavy contamination of efflorescence salts may require a mild acid wash."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands that sealing grout with existing color or appearance issues will enhance those issues and should be avoided.",
+   "decision_examples": [
+    "counts: 'Never seal grout that is not satisfactory in color, hardness or appearance.'",
+    "does not count: 'Seal the grout immediately after cleaning.'",
+    "counts: Advises against sealing problematic grout.",
+    "does not count: Recommends sealing as the first step to fix the problem."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Never seal grout that is not satisfactory in color, hardness or appearance. Normal sealers are not designed to correct a 'problem' grout job."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader is incorrectly instructed to use an acidic cleaner on polished marble, limestone, or travertine.",
+   "decision_examples": [
+    "counts: Recommends an acid cleaner for polished marble.",
+    "does not count: Warns against using acid on acid-sensitive stone."
+   ],
+   "source_url": "https://www.custombuildingproducts.com/wp-content/uploads/2021/09/TB21-Efflorescence-on-Grout.pdf",
+   "span": "Acid cleaners must not be used on soft natural stone such as marble, limestone or travertine installations"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 21
+}

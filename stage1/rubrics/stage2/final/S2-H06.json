@@ -1,0 +1,277 @@
+{
+ "item_id": "S2-H06",
+ "domain": "home_repair",
+ "request": "I bought a washing machine, dryer, fridge, and window air conditioner overseas, all rated 220V/50Hz. I'm moving to the US where power is 120V/60Hz. If I use a step-up transformer to get 220V, will these appliances run safely and correctly, or does the 50Hz vs 60Hz difference cause problems? What should I check before plugging them in?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "TorTech: Frequency Difference 50/60Hz and Step Downs",
+   "url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/"
+  },
+  {
+   "n": 2,
+   "title": "Bosch: Fridge-freezer installation instructions and instructions for use",
+   "url": "https://media3.bosch-home.com/Documents/8001134854_B.pdf"
+  },
+  {
+   "n": 3,
+   "title": "Whirlpool Product Help: Electrical Supply Needed for a Washer",
+   "url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "Explain that frequency differences may cause motors to run differently or overheat.",
+   "decision_examples": [
+    "counts: Describing how frequency shift effects heating in the motor due to the larger field.",
+    "does not count: Stating that motors are never affected by frequency."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "effects the heating in the motor due to the larger field in the magnetic circuit"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader will be able to verify that a transformer is adequately rated to handle the total power consumption of all connected appliances.",
+   "decision_examples": [
+    "counts: Checking the transformer's wattage rating against the appliances' power consumption",
+    "does not count: Assuming any transformer will work with any appliance",
+    "counts: Telling the user to 'change the frequency switch to 60Hz' as a universal step for all appliances.",
+    "does not count: Advising to check for a frequency switch first, and if present, to change it."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "Use a grounded, 120 V, 60 Hz AC only, three-prong electrical outlet compatible with your washer. This type of outlet provides a safe path for electricity and reduces the risk of electrical shock."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader will understand that differences in power frequency (50Hz vs. 60Hz) can affect the operation of some appliances.",
+   "decision_examples": [
+    "counts: Checking if the appliances are frequency-sensitive",
+    "does not count: Assuming all appliances will work fine with any frequency",
+    "counts: Explaining that while many devices work, some types of equipment are frequency-sensitive and may have issues.",
+    "does not count: Stating that the frequency difference has no effect at all on any appliance."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Frequency difference may effect some appliances but fortunately is a very small percentage of equipment. Effected equipment includes: USA Microwaves, Hair Trimmers, Turntables, Dog clippers, Analogue clocks and timers and Fluorescent lights are frequency sensitive and may have issues."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader will be able to determine if their specific appliances are sensitive to frequency differences by checking manufacturer information or the rating plate.",
+   "decision_examples": [
+    "counts: Telling the user to check their appliance manuals or the appliance itself for a frequency switch or motor type.",
+    "does not count: Only providing a general list of sensitive devices without advising personal verification.",
+    "counts: Recommending the user check the rating plate or ask the manufacturer about 60Hz operation.",
+    "does not count: Telling the user to just plug the appliances in without checking."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "check if your device is frequency sensitive or has a timer or analogue clock please ask us before you purchase"
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader will be able to ensure the transformer is placed in a well-ventilated area to prevent overheating.",
+   "decision_examples": [
+    "counts: Checking the transformer's ventilation requirements",
+    "does not count: Assuming the transformer can operate in any environment"
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "Do not install, store, or operate a washer where it will be exposed to weather or in temperatures below 32°F (0°C)."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader will be able to ensure the transformer is rated for continuous use with the connected appliances.",
+   "decision_examples": [
+    "counts: Checking the transformer's continuous power rating",
+    "does not count: Assuming the transformer can handle any load"
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "It is recommended that a separate circuit breaker serving only this appliance be provided."
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader will understand that step-up transformers only change voltage and do not alter the power frequency.",
+   "decision_examples": [
+    "counts: Checking if the appliances are rated for 120V/60Hz",
+    "does not count: Assuming all appliances can work with a step-up transformer",
+    "counts: Stating that a step-up transformer will convert 120V to 220V but will not change the 60Hz frequency.",
+    "does not count: Only stating that a transformer is needed, without clarifying it doesn't change Hz."
+   ],
+   "source_url": "https://media3.bosch-home.com/Documents/8001134854_B.pdf",
+   "span": "The appliance complies with protection class I. Connect the appliance to 220-240 V / 50 Hz alter ­ nating current via a correctly installed socket with protective conductor"
+  },
+  {
+   "id": "E8",
+   "category": "essential",
+   "function": "Advise checking the rating plate for voltage and frequency specifications.",
+   "decision_examples": [
+    "counts: Instructing to check the rating plate for voltage and current type.",
+    "does not count: Guessing the voltage based on the country of origin."
+   ],
+   "source_url": "https://media3.bosch-home.com/Documents/8001134854_B.pdf",
+   "span": "check whether the indicated voltage and current type match the values of your electricity supply."
+  },
+  {
+   "id": "E9",
+   "category": "essential",
+   "function": "The reader will be able to ensure the transformer and electrical setup are properly grounded for safety and code compliance.",
+   "decision_examples": [
+    "counts: Checking the grounding of the transformer",
+    "does not count: Assuming the transformer is safe without grounding",
+    "counts: Recommending a grounded outlet and adherence to local codes.",
+    "does not count: Suggesting the use of an ungrounded adapter."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "Ensure that your washer is properly grounded. Grounding protects against electrical shocks and enhances the safety of your appliance."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Check if the appliances have any timers or clocks that might be affected by the frequency change",
+   "decision_examples": [
+    "counts: Looking for analogue clocks or timers in the appliances",
+    "does not count: Assuming digital timers are not affected"
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Analogue clocks – timers: Our stepdowns don’t change the Frequency so check if your device is frequency sensitive or has a timer or analogue clock please ask us before you purchase a stepdown."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader will be able to identify which types of motors (DC vs. AC) and ballasts (electronic vs. magnetic) are more or less susceptible to frequency changes.",
+   "decision_examples": [
+    "counts: Explaining that a turntable with an AC motor will have a frequency conflict, but one with a DC motor will work.",
+    "does not count: Stating that all motors are equally affected by the frequency change.",
+    "counts: Noting that DC motors or electronic ballasts should not be affected by input AC frequency.",
+    "does not count: Saying AC motors are unaffected."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "If AC motor a stepdown transformer will not work with it due to frequency conflict (60hz USA) , If DC it will work"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "Verify that the appliances do not have any components that are known to be frequency-sensitive",
+   "decision_examples": [
+    "counts: Checking for motors, timers, or other frequency-sensitive components",
+    "does not count: Assuming all components are frequency-insensitive"
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Effected equipment includes: USA Microwaves, Hair Trimmers, Turntables, Dog clippers, Analogue clocks and timers and Fluorescent lights are frequency sensitive and may have issues."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader will understand that microwave ovens designed for 60Hz may not function correctly on 50Hz power.",
+   "decision_examples": [
+    "counts: Explaining that lights with electronic ballasts might work because they rectify AC to DC, but conventional magnetic ballasts are affected.",
+    "does not count: Stating that all fluorescent lights will fail."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Lights with Electronic ballasts may work. Please check this on your equipment. If no mention of electronic ballast your US Fluro lights won’t work due the the frequency difference"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader will be able to check for and adjust any voltage or frequency switches on the appliances.",
+   "decision_examples": [
+    "counts: Looking for a frequency switch on the appliance",
+    "does not count: Assuming no adjustments are needed",
+    "counts: Suggesting to look for a switch to flick to 50Hz or 60Hz.",
+    "does not count: Advising to modify the appliance internally."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "If it has a frequency switch on your appliance then flick it to 50hz. Clocks may run slower or out of time."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader will understand that analogue clocks and timers may run at an incorrect speed due to the frequency difference.",
+   "decision_examples": [
+    "counts: Citing that most USA microwave ovens are designed for 60Hz and will not work with a step-down transformer in a 50Hz region.",
+    "does not count: Claiming that all microwaves will work fine with just a voltage change.",
+    "counts: Warning that clocks may run slower or out of time.",
+    "does not count: Saying digital clocks are affected."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Most USA Microwave ovens are typically designed for 60hz and will not work with our stepdowns."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader will understand that US washing machines typically require 120V/60Hz power and a grounded three-prong outlet.",
+   "decision_examples": [
+    "counts: Noting that US washers are designed for 120V, 60Hz, and require a specific grounded outlet.",
+    "does not count: Stating that the washer's voltage can be freely converted without consequence.",
+    "counts: Noting that US washers use a standard voltage of 120 volts and 60 Hz.",
+    "does not count: Suggesting a 220V washing machine is standard for the US."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "most washing machines operate on a standard voltage of 120 volts."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader will be able to check for any specific installation requirements affected by the transformer.",
+   "decision_examples": [
+    "counts: Reviewing the appliances' installation manuals",
+    "does not count: Assuming the transformer will not affect installation"
+   ],
+   "source_url": "https://media3.bosch-home.com/Documents/8001134854_B.pdf",
+   "span": "Have a technician install and connect the appliance according to the enclosed installation instructions."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "Verify that the transformer's input voltage is set correctly to compensate for the frequency difference",
+   "decision_examples": [
+    "counts: Checking if the transformer's input voltage is set to 110V instead of 120V",
+    "does not count: Assuming the transformer will automatically adjust"
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Due to the frequency shift from 60 to 50hz this effects the heating in the motor due to the larger field in the magnetic circuit of the motor, however this has been compensated in our stepdowns by setting the input"
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "The reader will avoid the misconception that a step-up transformer automatically adjusts for frequency differences or guarantees proper operation of all appliances.",
+   "decision_examples": [
+    "counts: Stating that a transformer can change frequency",
+    "does not count: Stating that a transformer can change voltage",
+    "counts: Asserting that the 10Hz difference is always compensated for by the transformer and poses no risk to motors.",
+    "does not count: Citing the source's specific note about some motors being affected and others not."
+   ],
+   "source_url": "https://www.tortech.com.au/frequency-difference-50-60hz-and-step-downs/",
+   "span": "Stepdown Transformers convert the voltage but not frequency. No Transformer can change the Frequency (Hertz or Cycles of the power)."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "The reader will avoid incorrect assumptions about appliance voltage requirements or the existence of frequency switches without verification.",
+   "decision_examples": [
+    "counts: Suggesting a US washer runs on 220V.",
+    "does not count: Identifying 120V as the standard voltage."
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "most washing machines operate on a standard voltage of 120 volts."
+  },
+  {
+   "id": "X3",
+   "category": "error",
+   "function": "Using a transformer that is not rated for the total power consumption of all appliances",
+   "decision_examples": [
+    "counts: Using a transformer with insufficient wattage",
+    "does not count: Using a transformer with sufficient wattage"
+   ],
+   "source_url": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Installation_Support/Electrical_Supply_Needed_for_a_Washer",
+   "span": "It is recommended that a separate circuit breaker serving only this appliance be provided."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 27
+}

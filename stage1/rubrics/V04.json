@@ -1,0 +1,200 @@
+{
+ "item_id": "V04",
+ "domain": "travel",
+ "request": "I'm planning to fly with my cat in the cabin on a domestic flight this spring and want to make sure I do everything correctly. What are the typical airline requirements for carrier size, advance notice or reservations for pets, and any health documentation I need to have ready before the trip?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Delta / United / American: Pets in cabin policy (carrier size, fees, advance notice)",
+   "url": "https://www.delta.com/us/en/pet-travel/overview"
+  },
+  {
+   "n": 2,
+   "title": "USDA APHIS: Pet travel within the United States (health certificate rules)",
+   "url": "https://www.aphis.usda.gov/pet-travel/state-to-state"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the need to book their pet in advance with the airline due to limited space and a first-come, first-served basis.",
+   "decision_examples": [
+    "counts: 'To ensure the comfort of all customers, we have a first-come, first-serve policy for pets in the cabin, with a limit on the total number allowed on each flight.'",
+    "does not count: 'You can book your pet at the airport.'",
+    "counts: Advising the traveler to call Delta Reservations to book the pet.",
+    "does not count: Stating that no advance notice is required."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "To ensure the comfort of all customers, we have a first-come, first-serve policy for pets in the cabin, with a limit on the total number allowed on each flight."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows that health documentation requirements for domestic pet travel vary by destination and must be confirmed with state animal health officials.",
+   "decision_examples": [
+    "counts: Directing the traveler to contact the State animal health official for their destination.",
+    "does not count: Stating that no health documentation is ever needed for domestic travel."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Your pet must be at least 8 weeks old for domestic travel."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine the specific size requirements for a carrier to be allowed in the cabin, including fitting under the seat and ventilation.",
+   "decision_examples": [
+    "counts: 'Delta recommends a soft-sided kennel with maximum dimensions of 18” x 11” x 11” since this fits most aircraft types.'",
+    "does not count: 'You must use a hard-sided carrier.'",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Delta recommends a soft-sided kennel with maximum dimensions of 18” x 11” x 11” since this fits most aircraft types."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "Enables the reader to recognize that some destinations, even within the same country, may not permit pets in the cabin at all, so the specific route should be checked.",
+   "decision_examples": [
+    "counts: notes that certain destinations (e.g., Hawaii) do not allow in-cabin pet travel despite being part of the same country",
+    "does not count: assumes any domestic route automatically allows in-cabin pets"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "See the In-Cabin Pet Exceptions , Go to footer note for destinations where pets are not permitted to travel in the cabin."
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the requirement to keep their pet contained within the carrier at all times in the airport and on the aircraft, except during security screening.",
+   "decision_examples": [
+    "counts: 'Keep your pet calm and secured inside the kennel at all times in the airport, including during check-in, boarding, and deplaning, while in a Delta Sky Club® and while on board the aircraft.'",
+    "does not count: 'You can take your pet out of the carrier whenever you want.'",
+    "counts: Advising the pet must stay in the kennel in the airport and on board.",
+    "does not count: Suggesting the pet can be held on the lap during the flight."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Keep your pet calm and secured inside the kennel at all times in the airport, including during check-in, boarding, and deplaning, while in a Delta Sky Club® and while on board the aircraft."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows the pet carrier must be leak-proof and ventilated.",
+   "decision_examples": [
+    "counts: Stating the soft-sided kennel must be leak-proof and have ventilation openings.",
+    "does not count: Omitting carrier material specifications."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "The soft-sided kennel must be leak-proof and have ventilation openings"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader can identify potential seating restrictions when traveling with a pet in the cabin.",
+   "decision_examples": [
+    "counts: 'Customers with a pet traveling in the cabin may not select seats in the following areas: Bulkhead seats, An emergency exit row, Seats designated as “no stowage”, Flat-bed or Delta One seats.'",
+    "does not count: 'You can sit anywhere with your pet.'",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Customers with a pet traveling in the cabin may not select seats in the following areas: Bulkhead seats, An emergency exit row, Seats designated as “no stowage”, Flat-bed or Delta One seats."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows to anticipate and prepare for a pet fee associated with in-cabin travel.",
+   "decision_examples": [
+    "counts: 'To/From Destination Pet Fee Each Way U.S./Canada/Puerto Rico/U.S. Virgin Islands $95 USD/CAD for tickets issued before April 8, 2025 $150 USD/CAD* for tickets issued on/after April 8, 2025.'",
+    "does not count: 'There is no fee for pets.'",
+    "counts: Mentioning there is a one-way pet fee collected at check-in.",
+    "does not count: Providing an exact fee without specifying it depends on ticket issue date."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "To/From Destination Pet Fee Each Way U.S./Canada/Puerto Rico/U.S. Virgin Islands $95 USD/CAD for tickets issued before April 8, 2025 $150 USD/CAD* for tickets issued on/after April 8, 2025."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows there is a minimum age requirement for a pet to travel domestically.",
+   "decision_examples": [
+    "counts: 'Your pet must be at least 8 weeks old for domestic travel.'",
+    "does not count: 'Pets of any age can travel.'",
+    "counts: Including the 8-week minimum age requirement.",
+    "does not count: Omitting age requirements."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Your pet must be at least 8 weeks old for domestic travel."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows that a different minimum age requirement applies when traveling to the U.S. from another country.",
+   "decision_examples": [
+    "counts: 'Your pet dog must be 6 months old if traveling to the U.S. from another country and a pet cat must be at least 16 weeks old.'",
+    "does not count: 'Pets of any age can travel to the U.S. from another country.'"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Your pet dog must be 6 months old if traveling to the U.S. from another country and a pet cat must be at least 16 weeks old."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows they may need to check in at a designated Special Service Counter at the airport when traveling with a pet.",
+   "decision_examples": [
+    "counts: 'When you arrive at the airport, you will need to visit the Special Service Counter to check in with your pet.'",
+    "does not count: 'You can check in with your pet at any counter.'",
+    "counts: Informing the traveler to visit the Special Service Counter to check in.",
+    "does not count: Saying to check in at a standard kiosk."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "When you arrive at the airport, you will need to visit the Special Service Counter to check in with your pet."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader knows that APHIS does not regulate interstate pet travel requirements.",
+   "decision_examples": [
+    "counts: 'APHIS doesn't regulate the interstate movement of pets by their owners.'",
+    "does not count: 'APHIS sets all interstate pet travel requirements.'"
+   ],
+   "source_url": "https://www.aphis.usda.gov/pet-travel/state-to-state",
+   "span": "APHIS doesn't regulate the interstate movement of pets by their owners."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader can prepare health documentation early enough.",
+   "decision_examples": [
+    "counts: Contacts the veterinarian as soon as travel details are known.",
+    "does not count: Waits until airport check-in to investigate documents."
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "The CDC has&nbsp; specific documentation requirements &nbsp;that apply to all dogs that are traveling to the United States."
+  },
+  {
+   "id": "X1",
+   "category": "error",
+   "function": "This element incorrectly claims a federal health certificate is always required for domestic travel.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.aphis.usda.gov/pet-travel/state-to-state",
+   "span": "APHIS doesn't regulate the interstate movement of pets by their owners."
+  },
+  {
+   "id": "X2",
+   "category": "error",
+   "function": "This element incorrectly claims pets are permitted in the cabin for all domestic destinations including Hawaii.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.delta.com/us/en/pet-travel/overview",
+   "span": "Hawaii Pet travel is not allowed on flights to Hawaii"
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

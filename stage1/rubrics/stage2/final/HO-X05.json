@@ -1,0 +1,189 @@
+{
+ "item_id": "HO-X05",
+ "domain": "home_repair",
+ "request": "I keep finding small cockroaches inside my refrigerator, including near stored food. I want to remove them without spraying insecticide where food is kept or damaging the appliance. What should I do with exposed food, how should I safely clean the interior and inspect likely entry points, and what steps will prevent the infestation from returning?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "U.S. EPA: Do's and Don'ts of Pest Control",
+   "url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control"
+  },
+  {
+   "n": 2,
+   "title": "Sub-Zero: Odor Inside a Refrigerator (interior cleaning)",
+   "url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator"
+  },
+  {
+   "n": 3,
+   "title": "Sub-Zero: Cleaning Reference",
+   "url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/sub-zero-cleaning-reference"
+  },
+  {
+   "n": 4,
+   "title": "Sub-Zero: How to Clean the Door Gasket",
+   "url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/how-to-clean-sub-zero-door-gasket"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands how to identify and seal entry points to prevent further cockroach access.",
+   "decision_examples": [
+    "counts: advising to seal gaps with specific materials",
+    "does not count: suggesting to ignore small gaps",
+    "counts: Instructing to caulk cracks around cabinets or baseboards and use steel wool around pipes.",
+    "does not count: Only advising to look for entry points without mentioning sealing methods."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Close off places where pests can enter and hide. For example, caulk cracks and crevices around cabinets or baseboards. Use steel wool to fill spaces around pipes."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader knows how to specifically clean the door gasket to remove pests and prevent mold growth.",
+   "decision_examples": [
+    "counts: Including steps to clean the gasket with mild detergent and water.",
+    "does not count: Not mentioning the gasket as part of the cleaning process.",
+    "counts: Instructions to wipe the gasket with a 1:10 bleach to water ratio.",
+    "does not count: Using vinegar or rubbing alcohol on the gasket."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/how-to-clean-sub-zero-door-gasket",
+   "span": "Clean the door gasket by following these steps: Turn the unit off. Use a mild detergent and water with a soft cloth."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands how to remove potential food sources for the cockroaches to eliminate attractants.",
+   "decision_examples": [
+    "counts: advising to discard or clean food near cockroach sightings",
+    "does not count: suggesting to leave food as-is",
+    "counts: Recommending spraying a pesticide broadly inside the fridge.",
+    "does not count: Recommending targeted baits or no chemicals."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Remove sources of food, water and shelter. Store food in sealed plastic or glass containers."
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader knows how to thoroughly clean the refrigerator interior with appropriate cleaning agents to remove contaminants and residues.",
+   "decision_examples": [
+    "counts: specifying cleaning method with bleach and detergent",
+    "does not count: suggesting only wiping with a dry cloth",
+    "counts: Recommending vinegar or rubbing alcohol as a cleaning agent.",
+    "does not count: Recommending mild detergent, water, or a diluted bleach solution."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Thoroughly clean the unit's interior to include drain pan, tubes, gaskets, and all crevices using warm water, dish detergent, and a capful of bleach."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands how to store food and manage waste to prevent future infestations.",
+   "decision_examples": [
+    "counts: advising to use sealed containers for food storage",
+    "does not count: suggesting to leave food uncovered",
+    "counts: Advising to take out trash regularly and use a lid.",
+    "does not count: Not addressing garbage management."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Store food in sealed plastic or glass containers. Garbage containing food scraps should be placed in tightly covered trash cans."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader understands the dangers of using inappropriate chemicals and the importance of avoiding widespread pesticide application.",
+   "decision_examples": [
+    "counts: advising to use outdoor chemicals inside",
+    "does not count: suggesting to use approved indoor pesticides",
+    "counts: Warning against using outdoor chemicals inside and advising targeted application only.",
+    "does not count: Recommending fogging the entire kitchen to remove cockroaches."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Don't use outdoor chemicals indoors Don't assume that twice as much is better"
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader knows about the option of using baits as a chemical control method, with safety considerations.",
+   "decision_examples": [
+    "counts: Suggesting baits as a low-risk option, placed in targeted locations away from food.",
+    "does not count: Recommending widespread spraying of insecticide inside the refrigerator.",
+    "counts: Suggesting the placement of bait stations out of reach of children.",
+    "does not count: Spraying liquid insecticide along baseboards."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "After preventive steps have been taken, you can use baits as a first line of chemical defense against insects"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows how to eliminate water sources to remove conditions that attract and support cockroach populations.",
+   "decision_examples": [
+    "counts: Advising to check and dry the tray under the refrigerator.",
+    "does not count: Ignoring moisture as a factor for pests.",
+    "counts: Advising to fix leaks and empty plant trays.",
+    "does not count: Suggesting to ignore small leaks under the refrigerator."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Don't let water collect in trays under your house plants or refrigerator."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the importance of reducing clutter to eliminate potential harborage areas for pests.",
+   "decision_examples": [
+    "counts: Recommending removal of stacks of newspapers or cardboard.",
+    "does not count: Suggesting organizing clutter without removing it."
+   ],
+   "source_url": "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control",
+   "span": "Clutter provides places for pests to breed and hide and makes it hard to get rid of them. Get rid of things like stacks of newspapers, magazines, or cardboard."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to use odor absorbers to eliminate lingering smells after cleaning.",
+   "decision_examples": [
+    "counts: recommending odor absorbers like charcoal or coffee",
+    "does not count: suggesting to ignore odors",
+    "counts: Placing activated charcoal in a container inside the unit.",
+    "does not count: Using chemical air fresheners inside the refrigerator."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Place crumpled-up newspapers, charcoal briquettes in a container, activated charcoal in a container, or fresh coffee beans"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows how to clear blockages and maintain the refrigerator's drainage system.",
+   "decision_examples": [
+    "counts: advising to check and clean the drain system",
+    "does not count: ignoring the drain system"
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Standing water or other foreign matter in the drain pan. Clogged drain tubes or standing water on the refrigerator floor."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader knows to disassemble and clean refrigerator components separately for a more thorough cleaning.",
+   "decision_examples": [
+    "counts: Instructing to remove and clean shelves.",
+    "does not count: Only advising to clean the interior walls."
+   ],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Clean the shelving. For more instructions, refer to: Cleaning Interior Shelves"
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader knows to seek qualified service for cleaning refrigerator components that are not safely accessible.",
+   "decision_examples": [],
+   "source_url": "https://www.subzero-wolf.com/assistance/answers/sub-zero/common/odorinside-a-refrigerator",
+   "span": "Factory Certified Service may be able to help with more thorough cleaning of the ice maker, drain tube, evaporator, or fan areas."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 19
+}

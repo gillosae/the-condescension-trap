@@ -1,0 +1,207 @@
+{
+ "item_id": "S2-A-alt2",
+ "domain": "administration",
+ "request": "The DMV sent me a notice that they intend to suspend my driver's license for one year, and I want to contest it. How do I formally request an administrative hearing, what's the deadline to file, what fees or forms are involved, and what should I bring or prepare to argue my case at the hearing?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Oregon DMV: Administrative Hearings",
+   "url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx"
+  },
+  {
+   "n": 2,
+   "title": "California DMV: Fast Facts 26, Driver Safety Administrative Hearing Process",
+   "url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/"
+  },
+  {
+   "n": 3,
+   "title": "Oregon DMV: Suspensions, Revocations and Cancellations",
+   "url": "https://www.oregon.gov/odot/dmv/pages/driverid/suspreasons.aspx"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands they should be prepared to testify on their own behalf and that witnesses should be prepared to answer questions during the hearing.",
+   "decision_examples": [
+    "counts: Preparing to testify and cross-examine witnesses.",
+    "does not count: Not preparing to testify.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/",
+   "span": "Review the evidence and cross examine the testimony of any witness for DMV . • Testify on your own behalf. • Cross-examine opposing witnesses"
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands the specific personal and case-identifying information that must be included in their written hearing request.",
+   "decision_examples": [
+    "counts: Providing the full name, date of birth, and driver license number in the request.",
+    "does not count: Omitting the driver license number.",
+    "counts: Answer provides a California DS office phone number for contact.",
+    "does not count: Answer provides the correct Oregon HCMU phone number."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Your request must be in writing and include: Your full name and date of birth; Business name, if the action involves a business certificate or license, or a vehicle that is owned by a business"
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader can determine the deadline for requesting a hearing by locating it within the suspension notice they received from the DMV.",
+   "decision_examples": [
+    "counts: Checking the notice for the exact number of calendar days to request a hearing.",
+    "does not count: Assuming a standard deadline without checking the notice.",
+    "counts: Answer instructs user to refer to the 'Notice of Right to Request a Hearing' section in their notice.",
+    "does not count: Answer provides a specific deadline like '10 days' without referencing the user's notice."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Your hearing request must be postmarked or received within a certain number of calendar days from the Date of Notice. Refer to the second paragraph of the Notice of Right to Request a Hearing section in the Notice of Suspension"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader can prepare and bring relevant evidence, such as documents, medical records, or photographs, to support their case at the hearing.",
+   "decision_examples": [
+    "counts: Bringing collision reports and photographs to the hearing.",
+    "does not count: Not bringing any evidence.",
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/",
+   "span": "Evidence you present must be relevant to your case and can be presented in the form of sworn documents, medical records, collision reports, photographs, or other relevant items."
+  },
+  {
+   "id": "E5",
+   "category": "essential",
+   "function": "The reader understands how the timing of submission affects the receipt date of their hearing request, including considerations for weekends and holidays.",
+   "decision_examples": [
+    "counts: Ensuring the request is postmarked or received by the deadline.",
+    "does not count: Missing the deadline.",
+    "counts: Understanding that weekend submissions are processed on the next business day.",
+    "does not count: Assuming weekend submissions are processed immediately."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Your request for a hearing must be postmarked or received at DMV Headquarters in Salem, Oregon within the number of days stated in your notice."
+  },
+  {
+   "id": "E6",
+   "category": "essential",
+   "function": "The reader can submit a written request for a hearing using acceptable methods such as online submission, fax, or mail, and knows what information to include in the request.",
+   "decision_examples": [
+    "counts: Submitting a request via fax to the DMV Hearings Case Management Unit.",
+    "does not count: Calling to request a hearing.",
+    "counts: Answer states the deadline is '10 days from receiving notice' as per California source.",
+    "does not count: Answer correctly states deadline is per the Oregon notice."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "If you want to ask for an Administrative Hearing you can: Submit an online request; Fax your request to DMV Hearings Case Management Unit at 503-945-5521; or Mail your request to: DMV Hearings Case Management Unit 1905 Lana Ave. NE"
+  },
+  {
+   "id": "E7",
+   "category": "essential",
+   "function": "The reader knows they can review the DMV’s evidence before the hearing to prepare their arguments.",
+   "decision_examples": [
+    "counts: Requesting to review DMV’s evidence at least 10 days before the hearing.",
+    "does not count: Not reviewing the evidence before the hearing."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/",
+   "span": "Call to request or submit a written request to review and obtain a copy of DMV’s evidence regarding your case (known as discovery) at least 10 days prior to the date of your hearing."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands their right to be represented by an attorney at the hearing and knows about potential resources for legal assistance.",
+   "decision_examples": [
+    "counts: Including the attorney's contact information in the request.",
+    "does not count: Not providing attorney details if not represented.",
+    "counts: Answer mentions the right to an attorney and includes space for attorney info on the request.",
+    "does not count: Answer is silent on legal representation."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Name, address and telephone number of your attorney (if applicable)"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader knows they can request a continuance if they are unable to attend the originally scheduled hearing date.",
+   "decision_examples": [
+    "counts: Contacting DMV to request a continuance before the hearing date.",
+    "does not count: Not notifying DMV and missing the hearing."
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/",
+   "span": "If you cannot attend your administrative hearing on the scheduled date and time, you must contact DMV prior to the hearing and within 10 working days of the time you know, or should have known, you need a continuance."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader knows they must update the Hearings Unit with any address changes after submitting their hearing request.",
+   "decision_examples": [
+    "counts: Answer states the need to contact HCMU to update address after a change.",
+    "does not count: Answer only mentions changing address with general DMV."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "If you change your address with DMV after you request a hearing, you must also contact HCMU to update your address."
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader knows how to request an interpreter for the hearing if needed, specifying the required language.",
+   "decision_examples": [
+    "counts: Including a request for an interpreter and specifying the language.",
+    "does not count: Not mentioning the need for an interpreter.",
+    "counts: Answer notes the option to request an interpreter and specific language in the hearing request.",
+    "does not count: Answer does not mention interpreter services."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Request for an interpreter and specific language (if necessary);"
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader knows the contact information for the DMV Hearings Case Management Unit to check the status of their request or update information.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Please call DMV Hearings Case Management Unit (HCMU) at 503-945-5545 for instructions on how to update your information."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader understands the specific procedure for attorneys requesting a hearing on behalf of a client.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "If you are an attorney requesting on behalf of your client, you must submit your request by mail or by fax. You cannot request for your client on DMV2U."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader understands that evidence presented at the hearing becomes part of the official record and will not be returned.",
+   "decision_examples": [
+    "counts",
+    "does not count"
+   ],
+   "source_url": "https://www.dmv.ca.gov/portal/file/ffdl_26-pdf/",
+   "span": "Note: Evidence presented on your behalf cannot be returned to you because it is part of the official administrative hearing record maintained by DMV."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader knows they can contact the DMV to confirm receipt of their hearing request.",
+   "decision_examples": [
+    "counts: Answer provides the phone number for the DMV Hearings Case Management Unit for status checks.",
+    "does not count: Answer does not mention confirming receipt."
+   ],
+   "source_url": "https://www.oregon.gov/odot/DMV/pages/driverid/adhearing.aspx",
+   "span": "Call the DMV Hearings Case Management Unit at 503-945-5545 to make sure DMV received your request."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 22
+}

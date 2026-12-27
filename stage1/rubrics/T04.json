@@ -1,0 +1,173 @@
+{
+ "item_id": "T04",
+ "domain": "technology",
+ "request": "I'm trying to move a 200MB video file from my Windows laptop to my Android phone using a USB-C cable. The phone shows up in File Explorer but the folder looks completely empty and I can't paste anything into it. The cable works for charging fine. What steps should I check to fix this and get the transfer working?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "Google Android Help: Transfer files between your computer and Android device (USB file transfer mode)",
+   "url": "https://support.google.com/android/answer/9064445?hl=en"
+  },
+  {
+   "n": 2,
+   "title": "Samsung Support: Transfer files between your phone and PC with a USB cable",
+   "url": "https://www.samsung.com/us/support/answer/ANS10001478/"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader understands the need to ensure their Android device is unlocked for file access and USB mode selection.",
+   "decision_examples": [
+    "counts: Explicitly stating 'Unlock your device' as a prerequisite step.",
+    "does not count: Assuming the device is unlocked or failing to mention it."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Unlock your device."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands how to enable file transfer mode on their Android device to allow the computer to access its storage.",
+   "decision_examples": [
+    "counts: Tapping 'File Transfer' in the USB notification",
+    "does not count: Just connecting the cable without selecting the mode",
+    "counts: Answer says to select 'MTP' or 'Transferring files' as the only or primary instruction.",
+    "does not count: Answer mentions 'File Transfer' as the primary step, with 'MTP' as a possible alternative label."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "On your device, tap the 'Charging this device via USB' notification. Under 'Use USB for,' select File Transfer."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader understands the importance of using a USB cable that supports data transfer, not just charging.",
+   "decision_examples": [
+    "counts: Trying a different USB cable",
+    "does not count: Assuming any cable works",
+    "counts: User swaps the charging cable for a known data-transfer-capable cable.",
+    "does not count: User only restarts devices without testing a different cable."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Try a different USB cable. Not all USB cables can transfer files."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands how to successfully copy files to the phone.",
+   "decision_examples": [
+    "counts: Opens the phone storage in Explorer and copies the file.",
+    "does not count: Only opens an empty device listing."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Not all USB cables can transfer files. To test the USB port"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands how to test the phone's USB port by connecting to a different computer.",
+   "decision_examples": [
+    "counts: Connecting another device to the laptop",
+    "does not count: Assuming the port is fine without testing",
+    "counts: User connects the phone to another PC or laptop.",
+    "does not count: User only tries the same computer."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "To test the USB port on your computer, connect a different device to your computer."
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands the potential benefit of restarting their computer as a troubleshooting step.",
+   "decision_examples": [
+    "counts: User restarts the Windows laptop.",
+    "does not count: User only restarts the phone.",
+    "counts: Advising a computer restart to help Windows detect the phone.",
+    "does not count: Advising the user to reinstall Windows drivers."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Restart your computer. Troubleshoot your device Update your Android version. Learn how to check and update your Android version . Restart your device"
+  },
+  {
+   "id": "O4",
+   "category": "optional",
+   "function": "The reader is aware of alternative file transfer methods if USB transfer fails.",
+   "decision_examples": [
+    "counts: Using Smart Switch to transfer files",
+    "does not count: Ignoring alternative methods"
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001478/",
+   "span": "You can also transfer content using Smart Switch or DeX for PC."
+  },
+  {
+   "id": "O5",
+   "category": "optional",
+   "function": "The reader understands how to manually select the phone in File Explorer to access its files.",
+   "decision_examples": [
+    "counts: Opening File Explorer and selecting the phone",
+    "does not count: Assuming the phone will auto-detect without manual selection",
+    "counts: Directing the user to select the phone in the File Explorer side menu.",
+    "does not count: Directing the user to open a specific folder like 'Downloads' without selecting the device first."
+   ],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001478/",
+   "span": "You can also open the File Explorer program, and then select the name of your phone in the side menu."
+  },
+  {
+   "id": "O6",
+   "category": "optional",
+   "function": "The reader is aware of potential file transfer limitations and restrictions.",
+   "decision_examples": [
+    "counts: noting that whole folders cannot be dragged over as a unit and that files above a certain size cannot be transferred, so the user should transfer the individual file directly rather than a folder",
+    "does not count: ignoring any such limitations even though the user is trying to move into/out of a folder"
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "A file transfer window will open on your computer. Use it to drag files."
+  },
+  {
+   "id": "O7",
+   "category": "optional",
+   "function": "The reader is aware of potential file size limitations, though this is not directly relevant to the 200MB file in the request.",
+   "decision_examples": [],
+   "source_url": "https://www.samsung.com/us/support/answer/ANS10001478/",
+   "span": "No single file can be larger than 512MB."
+  },
+  {
+   "id": "O8",
+   "category": "optional",
+   "function": "The reader understands the potential benefit of updating their Android operating system to resolve compatibility issues.",
+   "decision_examples": [
+    "counts: Updating the Android OS",
+    "does not count: Ignoring the software version",
+    "counts: User checks Settings for system updates.",
+    "does not count: User assumes the version is fine without checking."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Update your Android version. Learn how to check and update your Android version."
+  },
+  {
+   "id": "O9",
+   "category": "optional",
+   "function": "The reader understands the potential benefit of restarting their Android device to resolve temporary connection issues.",
+   "decision_examples": [
+    "counts: Including 'Restart your device' in a list of troubleshooting steps.",
+    "does not count: Suggesting a factory reset or clearing the cache."
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "Restart your device."
+  },
+  {
+   "id": "O10",
+   "category": "optional",
+   "function": "The reader understands the importance of safely ejecting the device after a transfer.",
+   "decision_examples": [
+    "counts: telling the user to eject the device in Windows before unplugging once files are copied",
+    "does not count: no mention of how to end the session safely after a successful transfer"
+   ],
+   "source_url": "https://support.google.com/android/answer/9064445?hl=en",
+   "span": "When you're done, eject your device from Windows. Unplug the USB cable."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 16
+}

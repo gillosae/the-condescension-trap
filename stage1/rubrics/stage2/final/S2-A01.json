@@ -1,0 +1,109 @@
+{
+ "item_id": "S2-A01",
+ "domain": "administration",
+ "request": "I set up an EIN with the IRS to act as executor for an estate I was handling. All the estate's assets have been distributed and the final tax return was filed. Do I need to formally close or cancel that EIN with the IRS now that my duties as executor are finished, and if so, what's the process?",
+ "sources": [
+  {
+   "n": 1,
+   "title": "IRS: If you no longer need your EIN (Deactivate your EIN)",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/canceling-an-ein-closing-your-account"
+  },
+  {
+   "n": 2,
+   "title": "IRS: Instructions for Form 1041",
+   "url": "https://www.irs.gov/instructions/i1041"
+  },
+  {
+   "n": 3,
+   "title": "IRS: Closing a business",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business"
+  }
+ ],
+ "elements": [
+  {
+   "id": "E1",
+   "category": "essential",
+   "function": "The reader knows the specific information required in the letter to deactivate the EIN.",
+   "decision_examples": [
+    "counts: Mentioning that on the final return for an estate, you should 'Check the “Final return” box in item F.'",
+    "does not count: Stating that no final return is needed.",
+    "counts: Listing the legal name, EIN, address, and reason.",
+    "does not count: Omitting the reason or address from the list."
+   ],
+   "source_url": "https://www.irs.gov/instructions/i1041",
+   "span": "If the estate won’t continue after the close of the tax year, indicate that this Form 1041 is a final return."
+  },
+  {
+   "id": "E2",
+   "category": "essential",
+   "function": "The reader understands that an EIN is a permanent federal taxpayer ID number once assigned.",
+   "decision_examples": [
+    "counts: Clarifying the permanent nature of the EIN.",
+    "does not count: Stating the EIN is temporary or can be reused."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/canceling-an-ein-closing-your-account",
+   "span": "Once we assign an EIN to a business entity, it becomes that entity’s permanent federal taxpayer ID number."
+  },
+  {
+   "id": "E3",
+   "category": "essential",
+   "function": "The reader knows the specific mailing addresses for submitting the deactivation letter.",
+   "decision_examples": [
+    "counts: Providing the addresses: 'Internal Revenue Service MS 6055 Kansas City, MO 64108' or 'Internal Revenue Service MS 6273 Ogden, UT 84201'.",
+    "does not count: Only saying 'mail it to the IRS' without an address.",
+    "counts: Listing the Kansas City, MO, or Ogden, UT addresses.",
+    "does not count: Providing a generic IRS address or a P.O. Box not listed in the source."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/canceling-an-ein-closing-your-account",
+   "span": "Mail to: Internal Revenue Service MS 6055 Kansas City, MO 64108 Or Internal Revenue Service MS 6273 Ogden, UT 84201"
+  },
+  {
+   "id": "E4",
+   "category": "essential",
+   "function": "The reader understands that all outstanding tax returns must be filed and all taxes owed must be paid before the EIN can be deactivated.",
+   "decision_examples": [
+    "counts: The executor is informed that the IRS cannot close the business account until all necessary returns are filed and all taxes owed are paid.",
+    "does not count: The executor is not informed about the requirement to file all necessary returns and pay all taxes owed before the IRS can close the business account.",
+    "counts: Mentioning the requirement to file all outstanding returns and pay taxes before deactivation.",
+    "does not count: Implying the EIN can be deactivated even if taxes are still owed."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+   "span": "We cannot close your business account until you have filed all necessary returns and paid all taxes owed."
+  },
+  {
+   "id": "O1",
+   "category": "optional",
+   "function": "The reader understands the types of returns and forms needed when closing a business.",
+   "decision_examples": [
+    "counts: The executor is informed about the types of returns and forms that need to be filed when closing a business, depending on the type of business.",
+    "does not count: The executor is not informed about the types of returns and forms that need to be filed when closing a business, depending on the type of business."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+   "span": "You must file a final return for the year you close your business. The type of return you file – and related forms you need – will depend on the type of business you have. A limited liability company (LLC)"
+  },
+  {
+   "id": "O2",
+   "category": "optional",
+   "function": "The reader understands the comprehensive steps to close a business, including filing returns, handling employees, paying taxes, and canceling the EIN.",
+   "decision_examples": [
+    "counts: The executor is informed about the steps to take to close a business, including filing a final return, taking care of employees, paying taxes owed, reporting payments to contract workers, canceling the EIN, and keeping records.",
+    "does not count: The executor is not informed about the steps to take to close a business, including filing a final return, taking care of employees, paying taxes owed, reporting payments to contract workers, canceling the EIN, and keeping records."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+   "span": "On this page, you’ll find the steps you’ll need to take to close your business from a federal tax perspective regardless of your business type and information to help you take care of your employees. Whether a sole proprietorship, partnership"
+  },
+  {
+   "id": "O3",
+   "category": "optional",
+   "function": "The reader understands how long to retain estate business records.",
+   "decision_examples": [
+    "counts: The executor is informed about how long to keep business records.",
+    "does not count: The executor is not informed about how long to keep business records."
+   ],
+   "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+   "span": "How long you need to keep your business records depends on what’s recorded in each document. Property records: Generally, keep records relating to property until the period of limitations expires for the year in which you dispose of the property."
+  }
+ ],
+ "alternative_paths": [],
+ "M_i": 11
+}
